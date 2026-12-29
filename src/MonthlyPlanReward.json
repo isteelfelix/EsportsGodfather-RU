@@ -12,14 +12,14 @@
     "Result": "Подписчики"
   },
   "ClubRewardTypes_AbilityExp": {
-    "CardDesc": "Опыт {type} ×{val}",
+    "CardDesc": "Распределяемый опыт {type} ×{val}",
     "Result": "Опыт {type}"
   },
   "ClubRewardTypes_UnlockClubMedal": {
     "CardDesc": "Разблокировать медаль"
   },
   "ClubRewardTypes_RandomTrainingGroup": {
-    "CardDesc": "Курс РТ ранга {rank} ×{val}",
+    "CardDesc": "Случайный курс рутинной тренировки ранга {rank} ×{val}",
     "Result": "Курс рутинной тренировки"
   }
 }

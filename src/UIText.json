@@ -42,19 +42,19 @@
     "Text": "Не указано"
   },
   "Universe_Poke": {
-    "Text": "Размен"
+    "Text": "Харасс"
   },
   "Universe_Move": {
-    "Text": "Передвижение"
+    "Text": "Перемещение"
   },
   "Universe_Fight": {
-    "Text": "Схватка"
+    "Text": "Инициация"
   },
   "Universe_GetGold": {
-    "Text": "Фарм"
+    "Text": "Фарм золота"
   },
   "Universe_Assistant": {
-    "Text": "Поддержка"
+    "Text": "Саппорт"
   },
   "Universe_GetExP": {
     "Text": "Опыт +{0}"
@@ -135,13 +135,13 @@
     "Text": "Ваш ход: бан {0}"
   },
   "General_Title": {
-    "Text": "Подсказка"
+    "Text": "Совет"
   },
   "General_Age": {
     "Text": "Возраст"
   },
   "General_Age_1": {
-    "Text": ""
+    "Text": "лет"
   },
   "General_Fan": {
     "Text": "Фанаты"
@@ -195,10 +195,10 @@
     "Text": "Увеличивает максимальное здоровье, получаемое за золото."
   },
   "General_Harass_Desc": {
-    "Text": "Шанс попадания при харассе за раунд."
+    "Text": "Шанс попадания при харассе каждый ход."
   },
   "General_CardAttack_Desc": {
-    "Text": "Шанс попадания атакой картой на линии."
+    "Text": "Шанс попадания при атаке картой по вражескому герою на линии."
   },
   "General_RoundIndex": {
     "Text": "Раунд {0}"
@@ -315,7 +315,7 @@
     "Text": "Сонливость"
   },
   "BattleMain_Hero045_Des": {
-    "Text": "Получает 1 заряд каждый раз, когда разыгрываете [key_c]карту, не принадлежащую Ацидии[/color]. Этот эффект усиливает карты героя Ацидии."
+    "Text": "Влияет на эффекты карт героя Аседии."
   },
   "BattleMain_MonsterCount_Tip": {
     "Text": "Счётчик убийств монстров"
@@ -331,5 +331,272 @@
   },
   "FightEndCondition_Card36": {
     "Text": "Лубош или цель погибает."
+  },
+  "ArchiveSkillHeroTitle": {
+    "Text": "Навыки героев"
+  },
+  "ArchiveSkillAthleteTitle": {
+    "Text": "Навыки игроков"
+  },
+  "ArchiveSkillSearch": {
+    "Text": "Поиск навыков…"
+  },
+  "ArchiveSkillEmpty": {
+    "Text": "Навыки не найдены"
+  },
+  "ArchiveSkillLevel": {
+    "Text": "Ур. {0}"
+  },
+  "ArchiveAll": {
+    "Text": "Все"
+  },
+  "ArchiveTabTraitCard": {
+    "Text": "Игрок"
+  },
+  "ArchiveTabStrategy": {
+    "Text": "Прочее"
+  },
+  "ArchiveBattleTrait": {
+    "Text": "Боевые черты"
+  },
+  "ArchiveDevelopTrait": {
+    "Text": "Черты развития"
+  },
+  "ArchiveCollectionSearch": {
+    "Text": "Поиск по названию или эффекту"
+  },
+  "ArchiveUnlocked": {
+    "Text": "Открыто"
+  },
+  "ArchiveLocked": {
+    "Text": "Закрыто"
+  },
+  "ArchiveRole": {
+    "Text": "Позиция"
+  },
+  "ArchiveCost": {
+    "Text": "Стоимость"
+  },
+  "ArchiveEmpty": {
+    "Text": "Ничего не найдено"
+  },
+  "ArchiveCardDetail": {
+    "Text": "О карте"
+  },
+  "ArchiveTraitDetail": {
+    "Text": "О черте"
+  },
+  "ArchiveSortCostUp": {
+    "Text": "Стоимость ↑"
+  },
+  "ArchiveSortCostDown": {
+    "Text": "Стоимость ↓"
+  },
+  "ArchiveSortHero": {
+    "Text": "Герой ↑"
+  },
+  "ArchiveSortName": {
+    "Text": "Название ↑"
+  },
+  "ArchiveSortDefault": {
+    "Text": "По умолчанию"
+  },
+  "ArchiveSort": {
+    "Text": "Сортировка"
+  },
+  "ArchiveResultCount": {
+    "Text": "Найдено {0} / {1}"
+  },
+  "ArchiveNoSelection": {
+    "Text": "Нет доступных вариантов"
+  },
+  "ArchiveCommonCard": {
+    "Text": "Общая карта"
+  },
+  "ArchiveSelected": {
+    "Text": "Выбрано: {0}"
+  },
+  "ArchiveHeroList": {
+    "Text": "Герои"
+  },
+  "ArchiveHeroSearch": {
+    "Text": "Поиск героев"
+  },
+  "ArchiveReset": {
+    "Text": "Сбросить фильтры"
+  },
+  "ArchiveHeroLockNote": {
+    "Text": "Сначала открытые"
+  },
+  "ArchiveMastery": {
+    "Text": "Древо мастерства"
+  },
+  "ArchiveViewDetail": {
+    "Text": "Подробнее"
+  },
+  "ArchiveAbility": {
+    "Text": "Особая способность"
+  },
+  "ArchiveAllVariants": {
+    "Text": "Все варианты"
+  },
+  "ArchiveHeroCards": {
+    "Text": "Карты героя"
+  },
+  "ArchiveClass": {
+    "Text": "Класс"
+  },
+  "ArchiveDamage": {
+    "Text": "Урон"
+  },
+  "ArchiveDistance": {
+    "Text": "Дальность"
+  },
+  "ArchiveClose": {
+    "Text": "Закрыть"
+  },
+  "ArchiveMasteryTab": {
+    "Text": "Мастерство"
+  },
+  "ArchiveEquipmentList": {
+    "Text": "Экипировка"
+  },
+  "ArchiveEquipmentDetail": {
+    "Text": "О предмете"
+  },
+  "ArchiveAllEquipment": {
+    "Text": "Вся экипировка"
+  },
+  "ArchiveCurrentVersion": {
+    "Text": "Текущая версия"
+  },
+  "ArchiveOtherVersion": {
+    "Text": "Другие версии"
+  },
+  "ArchivePriceUp": {
+    "Text": "Цена ↑"
+  },
+  "ArchivePriceDown": {
+    "Text": "Цена ↓"
+  },
+  "ArchivePrevious": {
+    "Text": "Предыдущий предмет"
+  },
+  "ArchiveNext": {
+    "Text": "Следующий предмет"
+  },
+  "ArchiveReducedMotionOn": {
+    "Text": "Меньше анимации — вкл."
+  },
+  "ArchiveReducedMotionOff": {
+    "Text": "Меньше анимации — выкл."
+  },
+  "CreditsGameTitle": {
+    "Text": "Esports Godfather"
+  },
+  "CreditsStudioName": {
+    "Text": "Asteroid Game Studio"
+  },
+  "CreditsHeading": {
+    "Text": "Титры"
+  },
+  "CreditsEnding": {
+    "Text": "Спасибо за игру. Мы чемпионы!"
+  },
+  "CreditsSkipHint": {
+    "Text": "Удерживайте ЛКМ для ускорения · Нажмите ESC или быстро щёлкните трижды для пропуска"
+  },
+  "CreditsAffairName": {
+    "Text": "Титры (спасибо за игру)"
+  },
+  "CreditsCommentatorPrefix": {
+    "Text": "Комментатор "
+  },
+  "SimpleHeroPushing": {
+    "Text": "Сила давления"
+  },
+  "SimpleHeroHarass": {
+    "Text": "Точность харасса"
+  },
+  "SimpleHeroEvasion": {
+    "Text": "Уклонение"
+  },
+  "SimpleHeroGoldGain": {
+    "Text": "Прирост золота"
+  },
+  "SimpleHeroCriticalChance": {
+    "Text": "Шанс крит. удара"
+  },
+  "SimpleHeroCriticalDamage": {
+    "Text": "Крит. урон"
+  },
+  "SimpleHeroSpeed": {
+    "Text": "Скорость"
+  },
+  "SimpleHeroAccuracy": {
+    "Text": "Точность"
+  },
+  "SimpleHeroPresence": {
+    "Text": "Присутствие"
+  },
+  "CurrentDate": {
+    "Text": "Текущая дата"
+  },
+  "WorldsHighlightScore": {
+    "Text": "Яркие моменты в этой игре +{0}"
+  },
+  "WorldsHighlightCap": {
+    "Text": "Лимит наград за игру исчерпан"
+  },
+  "ClubChangesRules": {
+    "Text": "{0} меняет правила"
+  },
+  "BlueTeamCoach": {
+    "Text": "Тренер синей команды"
+  },
+  "ArchiveNoContent": {
+    "Text": "Нет данных"
+  },
+  "CalendarMonth00": {
+    "Text": "Месяц 0"
+  },
+  "CalendarMonth01": {
+    "Text": "Январь"
+  },
+  "CalendarMonth02": {
+    "Text": "Февраль"
+  },
+  "CalendarMonth03": {
+    "Text": "Март"
+  },
+  "CalendarMonth04": {
+    "Text": "Апрель"
+  },
+  "CalendarMonth05": {
+    "Text": "Май"
+  },
+  "CalendarMonth06": {
+    "Text": "Июнь"
+  },
+  "CalendarMonth07": {
+    "Text": "Июль"
+  },
+  "CalendarMonth08": {
+    "Text": "Август"
+  },
+  "CalendarMonth09": {
+    "Text": "Сентябрь"
+  },
+  "CalendarMonth10": {
+    "Text": "Октябрь"
+  },
+  "CalendarMonth11": {
+    "Text": "Ноябрь"
+  },
+  "CalendarMonth12": {
+    "Text": "Декабрь"
+  },
+  "TeamManagementTitle": {
+    "Text": "Управление командой"
   }
 }

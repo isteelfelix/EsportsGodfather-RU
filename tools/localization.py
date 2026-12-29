@@ -57,7 +57,11 @@ def tokens(s, ui):
     if ui:
         args = [a.split("=", 1)[0] for a in args]
     tags = re.findall(r'<[a-zA-Z/][^<>\n]*>|\[l_[a-zA-Z_]+:[^\]]+\]', s)
-    return Counter(args + tags)
+    return Counter(args + tags + re.findall(r"@\w+@", s))
+
+
+def color_balance(s):
+    return len(re.findall(r"\[(?:\w+_c|\w+_color|color=[^\]]+)\]", s)) - s.count("[/color]")
 
 
 def check(folder):
@@ -77,6 +81,10 @@ def check(folder):
             errors.append(("tokens", k))
         if re.search(r'(^\s*(?:TODO:|// TODO)|@[A-Z]\b|\ufffd)', b) and b != a:
             errors.append(("unfinished", k))
+        if color_balance(b) and not color_balance(a):
+            errors.append(("unbalanced color", k))
+        if re.search(r'\[l_\w+:[^]]*\[|\[(?:\w+_c|\w+_color)\]\[(?:\w+_c|\w+_color)\]', b) and b != a:
+            errors.append(("nested tag", k))
         if k[2] in ("TextureUrl", "API") and a != b:
             errors.append(("identifier", k))
     print(f"{len(original)} fields, {sum(k[0]=='UI' for k in original)} UI entries, {len(errors)} errors")

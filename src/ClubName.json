@@ -698,5 +698,50 @@
   "BA13": {
     "FullName": "Наблюдатель",
     "ShortName": "НАБ"
+  },
+  "Test_S_ClubAI_1": {
+    "FullName": "1000 капель"
+  },
+  "Test_S_ClubAI_2": {
+    "FullName": "Золотой орёл"
+  },
+  "Test_S_ClubAI_3": {
+    "FullName": "Майк"
+  },
+  "Test_S_ClubAI_4": {
+    "FullName": "OAB"
+  },
+  "Test_S_ClubAI_5": {
+    "FullName": "Брат Дун"
+  },
+  "Test_S_ClubAI_6": {
+    "FullName": "Хэтяньцзы"
+  },
+  "Test_S_ClubAI_7": {
+    "FullName": "Якумо"
+  },
+  "Test_S_ClubAI_8": {
+    "FullName": "Сяолинь"
+  },
+  "Test_S_ClubAI_9": {
+    "FullName": "Сяопан"
+  },
+  "Test_S_ClubAI_10": {
+    "FullName": "EZA"
+  },
+  "Test_S_ClubAI_11": {
+    "FullName": "Сяньюнь"
+  },
+  "Test_S_ClubAI_12": {
+    "FullName": "Обсидиановая фигура"
+  },
+  "Test_S_ClubAI_13": {
+    "FullName": "ZY"
+  },
+  "Test_S_ClubAI_14": {
+    "FullName": "Сизиф"
+  },
+  "Test_S_ClubAI_15": {
+    "FullName": "MOTO"
   }
 }

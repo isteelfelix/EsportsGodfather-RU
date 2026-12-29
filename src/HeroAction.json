@@ -230,7 +230,7 @@
   },
   "60": {
     "Action": "Атака",
-    "SpecialAction": "",
+    "SpecialAction": "Поддерживающая атака",
     "SpecialActionSpeed": "11"
   },
   "62": {
@@ -295,16 +295,34 @@
   "20_1_1": {
     "Action": "Атака"
   },
-  "58_1": {
+  "75": {
     "Action": "Атака",
-    "SpecialAction": ""
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
   },
-  "43_1": {
+  "76": {
     "Action": "Атака",
-    "SpecialAction": ""
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
   },
-  "20_1": {
+  "77": {
     "Action": "Атака",
-    "SpecialAction": ""
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "78": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "79": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "80": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
   }
 }

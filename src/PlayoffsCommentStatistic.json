@@ -1,0 +1,20 @@
+{
+  "AthleteAbility_All": {
+    "Des": "Все характеристики"
+  },
+  "AthleteAbility_Aggressive": {
+    "Des": "Атака"
+  },
+  "AthleteAbility_Defence": {
+    "Des": "Защита"
+  },
+  "AthleteAbility_Exercise": {
+    "Des": "Механика"
+  },
+  "AthleteAbility_Reflection": {
+    "Des": "Реакция"
+  },
+  "AthleteAbility_Farming": {
+    "Des": "Фарм"
+  }
+}
