@@ -1,8 +1,39 @@
-work/
+# Local data, diagnostics and packages
+/work/
+/patches/
+/dist/
 *.dump
+*.log
+*.zip
+*.bundle
+
+# Build outputs and development environments
 bin/
 obj/
-dist/
-*.zip
+*.dll
+*.exe
+*.pdb
+*.user
+.vs/
+.idea/
+.vscode/
+.venv/
 __pycache__/
-patches/
+*.py[cod]
+.ruff_cache/
+Thumbs.db
+.DS_Store
+
+# Local credentials and Steam publishing files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.vdf
+*.acf
+steam_appid.txt
+ssfn*
+/secrets/
+*.local.*

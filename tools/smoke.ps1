@@ -1,6 +1,7 @@
+#Requires -Version 7.0
 param(
-    [string]$GameDir = 'D:\Steam\steamapps\common\Esports Godfather',
-    [string]$Pack = "$PSScriptRoot\..\dist\3544601792"
+    [Parameter(Mandatory)][string]$GameDir,
+    [Parameter(Mandatory)][string]$Pack
 )
 $ErrorActionPreference = 'Stop'
 $managed = Join-Path $GameDir 'Esport Godfather_Data\Managed'
@@ -9,6 +10,7 @@ foreach ($lib in 'UnityEngine.CoreModule','UnityEngine','Newtonsoft.Json','Utili
 }
 $manifest = Get-Content -LiteralPath "$Pack\mod.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 $dll = [Reflection.Assembly]::LoadFrom((Resolve-Path -LiteralPath (Join-Path "$Pack\Dll" $manifest.dllPaths[0])).Path)
+if ($dll.GetName().Version.ToString(3) -ne $manifest.version) { throw 'DLL and mod versions differ' }
 $scriptInstance = $dll.CreateInstance('RUmod.MyModScript')
 if ($scriptInstance -isnot [Mod.ModScrptBase]) { throw 'Invalid mod entry point' }
 $lang = Join-Path $Pack 'Localization\English'

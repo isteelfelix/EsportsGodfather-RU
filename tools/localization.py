@@ -1,10 +1,11 @@
 """Extract, compare and check Esports Godfather language packs. Python 3.10+."""
+
 import argparse
-from collections import Counter
 import json
-from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
+from collections import Counter
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 XML = "EnglishFGUI.xml"
@@ -21,14 +22,23 @@ def unique(pairs):
 
 def extract(game, dest):
     import UnityPy
-    bundle, = (game / "Esport Godfather_Data/StreamingAssets/aa/StandaloneWindows64").glob("setting_assets_all_*.bundle")
+
+    (bundle,) = (game / "Esport Godfather_Data/StreamingAssets/aa/StandaloneWindows64").glob(
+        "setting_assets_all_*.bundle"
+    )
     env = UnityPy.load(str(bundle))
-    pack, = [obj for name, obj in env.container.items() if name.endswith("/LanguagePackSettingObject/English.asset")]
+    (pack,) = [
+        obj
+        for name, obj in env.container.items()
+        if name.endswith("/LanguagePackSettingObject/English.asset")
+    ]
     tree = pack.read_typetree()
     dest.mkdir(parents=True, exist_ok=False)
     for block in tree["textBlocks"]:
-        rows = unique((r["key"], unique((c["key"], c["value"]) for c in r["value"]["kvPairs"]))
-                      for r in block["itemTextDict"]["kvPairs"])
+        rows = unique(
+            (r["key"], unique((c["key"], c["value"]) for c in r["value"]["kvPairs"]))
+            for r in block["itemTextDict"]["kvPairs"]
+        )
         path = dest / (block["key"] + ".json")
         path.write_text(json.dumps(rows, ensure_ascii=False, indent=2), "utf-8")
     (dest / XML).write_bytes(tree["fairyGuiXml"].encode("utf-8"))
@@ -56,7 +66,7 @@ def tokens(s, ui):
     args = re.findall(r"\{([^{}]+)\}", s)
     if ui:
         args = [a.split("=", 1)[0] for a in args]
-    tags = re.findall(r'<[a-zA-Z/][^<>\n]*>|\[l_[a-zA-Z_]+:[^\]]+\]', s)
+    tags = re.findall(r"<[a-zA-Z/][^<>\n]*>|\[l_[a-zA-Z_]+:[^\]]+\]", s)
     return Counter(args + tags + re.findall(r"@\w+@", s))
 
 
@@ -68,7 +78,7 @@ def check(folder):
     original = fields(ROOT / "en")
     ru = fields(folder)
     errors = []
-    if {p.name for p in folder.glob("*.json")} != {p.name for p in (ROOT/"en").glob("*.json")}:
+    if {p.name for p in folder.glob("*.json")} != {p.name for p in (ROOT / "en").glob("*.json")}:
         errors.append("Different table names")
     for k in original.keys() ^ ru.keys():
         errors.append(("key", k))
@@ -79,15 +89,20 @@ def check(folder):
             errors.append(("empty", k))
         if tokens(a, ui) != tokens(b, ui):
             errors.append(("tokens", k))
-        if re.search(r'(^\s*(?:TODO:|// TODO)|@[A-Z]\b|\ufffd)', b) and b != a:
+        if re.search(r"(^\s*(?:TODO:|// TODO)|@[A-Z]\b|\ufffd)", b) and b != a:
             errors.append(("unfinished", k))
         if color_balance(b) and not color_balance(a):
             errors.append(("unbalanced color", k))
-        if re.search(r'\[l_\w+:[^]]*\[|\[(?:\w+_c|\w+_color)\]\[(?:\w+_c|\w+_color)\]', b) and b != a:
+        if (
+            re.search(r"\[l_\w+:[^]]*\[|\[(?:\w+_c|\w+_color)\]\[(?:\w+_c|\w+_color)\]", b)
+            and b != a
+        ):
             errors.append(("nested tag", k))
         if k[2] in ("TextureUrl", "API") and a != b:
             errors.append(("identifier", k))
-    print(f"{len(original)} fields, {sum(k[0]=='UI' for k in original)} UI entries, {len(errors)} errors")
+    print(
+        f"{len(original)} fields, {sum(k[0] == 'UI' for k in original)} UI entries, {len(errors)} errors"
+    )
     if errors:
         for error in sorted(errors, key=str)[:25]:
             print(error)
@@ -112,8 +127,11 @@ if __name__ == "__main__":
         extract(opt.game, opt.dest)
     else:
         old, new, ru = map(fields, [ROOT / "en", opt.next, ROOT / "src"])
-        report = [[*k, new.get(k), old.get(k), ru.get(k)] for k in sorted(old.keys() | new.keys())
-                  if old.get(k) != new.get(k)]
+        report = [
+            [*k, new.get(k), old.get(k), ru.get(k)]
+            for k in sorted(old.keys() | new.keys(), key=lambda k: (k[0], k[1], k[2] or ""))
+            if old.get(k) != new.get(k)
+        ]
         with opt.report.open("x", encoding="utf-8") as f:
             json.dump(report, f, ensure_ascii=False, indent=2)
         print(len(report), "changes")

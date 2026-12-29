@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Preserve the exact bytes loaded by the game, including embedded line breaks.
+src/** -text
+en/** -text
+mod.json -text
+en/** linguist-vendored
+src/** linguist-detectable=false

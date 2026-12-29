@@ -26,7 +26,8 @@ namespace RUmod
                 return;
             }
             english.fairyGuiXml = File.ReadAllText(xmlPath);
-            Debug.Log("[RU Mod] 4.0.19 loaded " + xmlPath);
+            var version = typeof(MyModScript).Assembly.GetName().Version.ToString(3);
+            Debug.Log($"[RU Mod] {version} loaded {xmlPath}");
         }
     }
 }
