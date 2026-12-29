@@ -1,0 +1,13 @@
+{
+  "name": "Test L",
+  "name_localization": {
+    "English": "RU",
+    "Chinese": "RU"
+  },
+  "author": "Chieftain",
+  "version": "0.9.1",
+  "dllPaths": [
+    "RU\\RU.dll"
+  ],
+  "dependency": []
+}

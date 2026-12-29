@@ -1,0 +1,92 @@
+{
+  "Multi_Action": {
+    "Text": "Множественные действия"
+  },
+  "Assist": {
+    "Text": "Ассист"
+  },
+  "Push": {
+    "Text": "Отталкивание"
+  },
+  "CounterJungle": {
+    "Text": "Контр-джангл"
+  },
+  "Shield": {
+    "Text": "Щит"
+  },
+  "LongFightExpert": {
+    "Text": "Эксперт длительных боёв"
+  },
+  "Stun": {
+    "Text": "Оглушение"
+  },
+  "Debuff": {
+    "Text": "Наложение эффекта"
+  },
+  "Enhancement": {
+    "Text": "Усиление"
+  },
+  "LateCarry": {
+    "Text": "Лейт-керри"
+  },
+  "FieldAttacker": {
+    "Text": "Полевая атака"
+  },
+  "Initiator": {
+    "Text": "Инициатор"
+  },
+  "Summoner": {
+    "Text": "Призыватель"
+  },
+  "ExtraGold": {
+    "Text": "Дополнительное золото"
+  },
+  "Bounty": {
+    "Text": "Награда"
+  },
+  "Strategy": {
+    "Text": "Стратегия"
+  },
+  "Protect": {
+    "Text": "Защитник"
+  },
+  "Nuke": {
+    "Text": "Мощный урон"
+  },
+  "BuffSteal": {
+    "Text": "Воровство баффов"
+  },
+  "Buff": {
+    "Text": "Бафф"
+  },
+  "AOEDamage": {
+    "Text": "Урон по области"
+  },
+  "Heal": {
+    "Text": "Исцеление"
+  },
+  "AttributeSteal": {
+    "Text": "Воровство атрибутов"
+  },
+  "BuffExpert": {
+    "Text": "Мастер баффов"
+  },
+  "Ganker": {
+    "Text": "Гэнкер"
+  },
+  "Durable": {
+    "Text": "Выносливый"
+  },
+  "ResourceFightExpert": {
+    "Text": "Эксперт боёв за объекты"
+  },
+  "DebuffResistance": {
+    "Text": "Сопротивление эффектам"
+  },
+  "DispelDebuff": {
+    "Text": "Снятие эффектов"
+  },
+  "AttributeGrowth": {
+    "Text": "Рост атрибутов"
+  }
+}

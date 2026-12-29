@@ -1,0 +1,497 @@
+{
+  "Fight_TauntTip": {
+    "Text": "Вы должны атаковать цель, которая использует насмешку."
+  },
+  "Config_Quality_0": {
+    "Text": "Очень низкое"
+  },
+  "Config_Quality_1": {
+    "Text": "Низкое"
+  },
+  "Config_Quality_2": {
+    "Text": "Среднее"
+  },
+  "Config_Quality_3": {
+    "Text": "Высокое"
+  },
+  "Config_Quality_4": {
+    "Text": "Очень высокое"
+  },
+  "Config_Quality_5": {
+    "Text": "Ультра"
+  },
+  "Config_Display_0": {
+    "Text": "Полный экран"
+  },
+  "Config_Display_1": {
+    "Text": "Оконный"
+  },
+  "Config_Display_2": {
+    "Text": "Без рамки"
+  },
+  "Config_Language_Chinese": {
+    "Text": "中文"
+  },
+  "Config_Language_English": {
+    "Text": "English"
+  },
+  "Config_CG_0": {
+    "Text": "Вкл."
+  },
+  "Config_CG_1": {
+    "Text": "Выкл."
+  },
+  "Config_Dialog_0": {
+    "Text": "Вкл."
+  },
+  "Config_Dialog_1": {
+    "Text": "Выкл."
+  },
+  "Config_Frame_0": {
+    "Text": "30"
+  },
+  "Config_Frame_1": {
+    "Text": "60"
+  },
+  "Config_Frame_2": {
+    "Text": "144"
+  },
+  "Config_Frame_3": {
+    "Text": "Без ограничений"
+  },
+  "Ran_Upgrade001": {
+    "Text": "Увеличивает на [buff_color]50%[/color] шанс критического удара при первом попадании в бою."
+  },
+  "Ran_Upgrade002": {
+    "Text": "Когда вы разыгрываете [l_card:\"111\"], немедленно добавьте [l_card:\"112\"] в руку."
+  },
+  "Ran_Upgrade003": {
+    "Text": "Когда вы разыгрываете [l_card:\"111\"], [key_c]атакуйте[/color] целевого героя, и эта атака [buff_color]может нанести критический удар[/color]."
+  },
+  "SpecialUnitName_Base": {
+    "Text": "База"
+  },
+  "SpecialUnitName_TowerSpecial": {
+    "Text": "Башня"
+  },
+  "SpecialUnitName_Tower": {
+    "Text": "Башня"
+  },
+  "SpecialUnitName_Tower_TopOuter": {
+    "Text": "Верхняя внешняя"
+  },
+  "SpecialUnitName_Tower_TopInner": {
+    "Text": "Верхняя внутренняя"
+  },
+  "SpecialUnitName_Tower_MidOuter": {
+    "Text": "Средняя внешняя"
+  },
+  "SpecialUnitName_Tower_MidInner": {
+    "Text": "Средняя внутренняя"
+  },
+  "SpecialUnitName_Tower_BotOuter": {
+    "Text": "Нижняя внешняя"
+  },
+  "SpecialUnitName_Tower_BotInner": {
+    "Text": "Нижняя внутренняя"
+  },
+  "SpecialUnitName_Dragon": {
+    "Text": "Дракон"
+  },
+  "SpecialUnitName_Pioneer": {
+    "Text": "Герольд"
+  },
+  "SpecialUnitName_Colossus": {
+    "Text": "Колосс"
+  },
+  "SpecialFightName_Final": {
+    "Text": "Финальный бой"
+  },
+  "SpecialUnitName_Dragon_Desc": {
+    "Text": "Силовое начало командного боя."
+  },
+  "SpecialUnitName_Pioneer_Desc": {
+    "Text": "Силовое начало командного боя."
+  },
+  "SpecialUnitName_Colossus_Desc": {
+    "Text": "Силовое начало командного боя."
+  },
+  "SpecialUnitName_Tower_Desc": {
+    "Text": "Базовая атака и здоровье башен."
+  },
+  "SpecialFightName_Final_Desc": {
+    "Text": "Каждый герой возрождается с 100% здоровья, затем начинается силовой командный бой."
+  },
+  "CardTargetType_Hero": {
+    "Text": "Герой"
+  },
+  "CardTargetType_Unit": {
+    "Text": "Юнит"
+  },
+  "CardTargetType_Card": {
+    "Text": "Карта"
+  },
+  "CardTargetType_Region": {
+    "Text": "Регион"
+  },
+  "CardTargetType_Lane": {
+    "Text": "Линия"
+  },
+  "CardTargetType_Cell": {
+    "Text": "Шестигранник"
+  },
+  "CardTargetType_CardSetting": {
+    "Text": "Карта"
+  },
+  "Tab_Rule": {
+    "Text": "Правила"
+  },
+  "Team_Red": {
+    "Text": "Красная команда"
+  },
+  "Team_Blue": {
+    "Text": "Синяя команда"
+  },
+  "DailyTraining_ShowDetail": {
+    "Text": "Показать детали"
+  },
+  "DailyTraining_HideDetail": {
+    "Text": "Скрыть детали"
+  },
+  "BreakthroughTask": {
+    "Text": "Задача прорыва"
+  },
+  "Date_Year": {
+    "Text": "Год {0}"
+  },
+  "Date_Month": {
+    "Text": "Месяц {0}"
+  },
+  "Date_Week": {
+    "Text": "Неделя {0}"
+  },
+  "Date_Week_Serial": {
+    "Text": "Неделя {0}"
+  },
+  "Date_Year_Serial": {
+    "Text": "Год {0}"
+  },
+  "Date_Format_Default": {
+    "Text": "м Н, г"
+  },
+  "Date_Format_MW": {
+    "Text": "м Н"
+  },
+  "SeasonEnd_Promote": {
+    "Text": "Продвижение!"
+  },
+  "SeasonEnd_Activity": {
+    "Text": "Анонс"
+  },
+  "BestMVP_BestWeek": {
+    "Text": "Звезда недели"
+  },
+  "BestMVP_BestMonth": {
+    "Text": "Звезда месяца"
+  },
+  "BestMVP_BestSeason": {
+    "Text": "Звезда сезона"
+  },
+  "BestTeam_BestWeek": {
+    "Text": "Состав недели"
+  },
+  "BestTeam_BestMonth": {
+    "Text": "Состав месяца"
+  },
+  "BestTeam_BestSeason": {
+    "Text": "Состав сезона"
+  },
+  "MostWatchedTeam_Month": {
+    "Text": "Самая популярная команда месяца"
+  },
+  "MostWatchedTeam_Season": {
+    "Text": "Самая популярная команда сезона"
+  },
+  "Selection_Personal": {
+    "Text": "Личная статистика"
+  },
+  "Selection_HeroDamage": {
+    "Text": "Средний урон по героям"
+  },
+  "Selection_TakeDamagePerDie": {
+    "Text": "Средний полученный урон/смерть"
+  },
+  "Selection_Legendary": {
+    "Text": "Легендарный сезона"
+  },
+  "Selection_TripleKill": {
+    "Text": "Тройное убийство сезона"
+  },
+  "Selection_UseHeroCount": {
+    "Text": "Использовано героев в этом сезоне"
+  },
+  "Selection_UseAthleteCardCount": {
+    "Text": "Среднее использование карт"
+  },
+  "Selection_CounterpointAdvantage": {
+    "Text": "Среднее преимущество на линии"
+  },
+  "Selection_DamageConversionRate": {
+    "Text": "Урон/золото"
+  },
+  "Selection_InjuryConversionRate": {
+    "Text": "Полученный урон/золото"
+  },
+  "Selection_PeakPaying": {
+    "Text": "Пик фарма"
+  },
+  "ClubUpgrade_StartStudy": {
+    "Text": "Купить"
+  },
+  "ClubUpgrade_Studying": {
+    "Text": "В процессе"
+  },
+  "Organizing": {
+    "Text": "Комитет"
+  },
+  "TraitCooldown": {
+    "Text": "Перезарядка: "
+  },
+  "Thank0": {
+    "Text": "Поздравляем с прохождением Серии претендентов. Мы ценим вашу игру!\n\n[color=#ffff66]Нажмите «Продолжить», чтобы сыграть первые 8 матчей Лиги 2.[/color]"
+  },
+  "Thank1": {
+    "Text": "Поздравляем с прохождением демоверсии «Esports Godfather». Мы ценим вашу игру!\n\nБольше героев, навыков, карт, снаряжения, высшие лиги и новые правила... Следите за официальной версией «Esports Godfather»!\n\nКроме того, мы проводим конкурс на название. Если хотите, чтобы ваш ник был добавлен в игру, оставьте комментарий в теме на форуме Steam!\n\n*Английская локализация ещё не завершена, исправления будут в ближайшее время, спасибо за понимание!"
+  },
+  "MedalReward_Mastry": {
+    "Text": "Мастерство"
+  },
+  "MedalReward_Fan": {
+    "Text": "Подписчик"
+  },
+  "MedalReward_Ability": {
+    "Text": "Опыт навыков спортсмена"
+  },
+  "MedalReward_MM": {
+    "Text": "Мастерство"
+  },
+  "AICoachName": {
+    "Text": "Тренер"
+  },
+  "Transfer_Fire": {
+    "Text": "Вы уверены, что хотите уволить этого спортсмена?"
+  },
+  "Transfer_Sign": {
+    "Text": "Вы уверены, что хотите подписать этого спортсмена?"
+  },
+  "Transfer_Sell": {
+    "Text": "Вы уверены, что хотите продать этого спортсмена?"
+  },
+  "Transfer_Talk": {
+    "Text": "Вы уверены, что хотите начать переговоры о трансфере с этим спортсменом?"
+  },
+  "Transfer_Replace": {
+    "Text": "Состав команды заполнен; подписание заменит игрока на той же позиции."
+  },
+  "Transfer_LackBudget": {
+    "Text": "У вас недостаточно бюджета."
+  },
+  "Transfer_FullAthlete": {
+    "Text": "Можно держать только 2 спортсмена на каждой позиции. Чтобы подписать этого, уволите или продайте кого-то."
+  },
+  "Transfer_FullTrainingAthlete": {
+    "Text": "Невозможно подписать из-за переполненной академии."
+  },
+  "Transfer_Skip": {
+    "Text": "Вы уверены, что хотите пропустить это трансферное окно?"
+  },
+  "Rank": {
+    "Text": "Ранг {0}"
+  },
+  "CustomAthlete_RepeatTrait": {
+    "Text": "Ваш {heroRole} уже выбрал это, заменить?"
+  },
+  "CustomAthlete_RepeatImage": {
+    "Text": "Ваш {heroRole} уже выбрал это, заменить?"
+  },
+  "Overdue": {
+    "Text": "Истекает через {value} {timeType}."
+  },
+  "LeagueSummary_MVP": {
+    "Text": "MVP"
+  },
+  "LeagueSummary_WeekStar": {
+    "Text": "Звезда недели"
+  },
+  "LeagueSummary_MonthStar": {
+    "Text": "Звезда месяца"
+  },
+  "LeagueSummary_SeasonStar": {
+    "Text": "Звезда сезона"
+  },
+  "LeagueSummary_WeekLineup": {
+    "Text": "Состав недели"
+  },
+  "LeagueSummary_MonthLineup": {
+    "Text": "Состав месяца"
+  },
+  "LeagueSummary_SeasonLineup3": {
+    "Text": "Состав сезона (Вариант 3)"
+  },
+  "LeagueSummary_SeasonLineup2": {
+    "Text": "Состав сезона (Вариант 2)"
+  },
+  "LeagueSummary_SeasonLineup1": {
+    "Text": "Состав сезона (Вариант 1)"
+  },
+  "Max": {
+    "Text": "Лимит"
+  },
+  "NotBattleData": {
+    "Text": "Нет записей"
+  },
+  "AchieveTip": {
+    "Text": "Некоторые достижения можно разблокировать только на сложности {level=十八层地狱}."
+  },
+  "CanAchieve": {
+    "Text": "Вы можете разблокировать все достижения на этой сложности."
+  },
+  "Transfer_FinalTeam": {
+    "Text": "Хотите участвовать в следующем сезоне с этим составом?\n(Игроки, не входящие в состав, покинут клуб.)"
+  },
+  "CoachNote_Export": {
+    "Text": "Вы уверены, что хотите экспортировать заметки тренера?"
+  },
+  "CoachNote_Import": {
+    "Text": "Вы уверены, что хотите импортировать заметки тренера?"
+  },
+  "CoachNote_Warning": {
+    "Text": "Необходимо подписаться на предмет «Заметки тренера» в мастерской Steam."
+  },
+  "Custom_AchieveWarming": {
+    "Text": "Изменение этой опции отключит достижения «Путешествие в ад»."
+  },
+  "NoAvailableHero": {
+    "Text": "Нет доступных героев"
+  },
+  "Custom_ChangeTip": {
+    "Text": "Эти изменения отключат достижения «Путешествие в ад». Продолжить?"
+  },
+  "Custom_HigherTip": {
+    "Text": "Можно изменять только в сторону увеличения"
+  },
+  "ModSaveTip": {
+    "Text": "Сохранить настройки мода и перезапустить Esports Godfather?"
+  },
+  "Charm": {
+    "Text": "Харизма"
+  },
+  "ModLoadError": {
+    "Text": "Ошибка загрузки мода"
+  },
+  "DeleteImage": {
+    "Text": "Удалить это изображение?"
+  },
+  "DailyTraining_TrainingResult": {
+    "Text": "Этот курс не может завершиться критическим успехом."
+  },
+  "NotRenew": {
+    "Text": "Игроки, с которыми не продлён контракт, покинут клуб. Продолжить?"
+  },
+  "SkipScoutSearch": {
+    "Text": "Пропустить поиск скаутом?"
+  },
+  "SkipSearchCycle": {
+    "Text": "Пропустить этот период поиска?"
+  },
+  "YouthAthlete": {
+    "Text": "Академия"
+  },
+  "OfficialAthlete": {
+    "Text": "Профессионал"
+  },
+  "ConfirmDelete": {
+    "Text": "Удалить?"
+  },
+  "UploadLimit": {
+    "Text": "Достигнут лимит загруженных данных."
+  },
+  "LinkSteamFail": {
+    "Text": "Не удалось подключиться к Steam."
+  },
+  "SkipClubUpgrade": {
+    "Text": "Пропустить улучшение клуба?"
+  },
+  "SkipNewTraitSet": {
+    "Text": "Выбрав «Пропустить», вы потеряете возможность разблокировать тактический стиль в этот раз. Повторно выбрать черту матча и разблокировать тактический стиль можно будет при следующем прорыве."
+  },
+  "ConfirmBuyScout": {
+    "Text": "Нанять этого скаута?"
+  },
+  "ConfirmBuyBluePrint": {
+    "Text": "Купить этот чертёж?"
+  },
+  "NoSeat": {
+    "Text": "Нет мест"
+  },
+  "NoAthlete": {
+    "Text": "Нет доступных спортсменов"
+  },
+  "SkipTeamBuilding": {
+    "Text": "Пропустить тимбилдинг?"
+  },
+  "CustomWarning": {
+    "Text": "Выбор этой опции может значительно усложнить игру."
+  },
+  "CustomWarningTitle": {
+    "Text": "Некоторые ваши выборы могут значительно усложнить игру. Вы уверены, что хотите продолжить?"
+  },
+  "LowBuyWill": {
+    "Text": "Низкое желание"
+  },
+  "Saving": {
+    "Text": "Сохранение"
+  },
+  "SaveFail": {
+    "Text": "Ошибка сохранения"
+  },
+  "OutdatedVersion": {
+    "Text": "Этот файл сохранения нельзя загрузить из-за устаревшей версии."
+  },
+  "StatResetTip": {
+    "Text": "Из-за отсутствия данных в предыдущей версии могут быть аномалии в отображении.\nПоэтому статистика героев и снаряжения была сброшена, и теперь данные будут собираться заново."
+  },
+  "NoDlc": {
+    "Text": "Это сохранение содержит DLC."
+  },
+  "LackMod": {
+    "Text": "Этот файл сохранения содержит неактивные моды. Загрузка сохранения может вызвать проблемы. Продолжить?"
+  },
+  "DLC": {
+    "Text": "DLC {0}"
+  },
+  "CareerResetTip": {
+    "Text": "Из-за отсутствия записанных данных в предыдущей версии возможны аномалии в отображаемых данных."
+  },
+  "RePlayTheMatch": {
+    "Text": "Страховка закончилась, и вы выбываете. Нажмите «Подтвердить», чтобы переиграть и выиграть последний матч для продвижения дальше.\nНажмите «Отмена», чтобы завершить этот забег и удалить это сохранение."
+  },
+  "LoadTip": {
+    "Text": "Доступный для тестирования контент — серия «Завоеватель» (рогалик). «Континентальная Про-лига» (классический режим) будет доступна во время теста Мирового чемпионата и скоро будет включена в тест. Следите за новостями!"
+  },
+  "SkipRogueMatch": {
+    "Text": "Страховка не исчерпана; вы можете нажать «Подтвердить», чтобы пропустить следующий матч, потратив страховку. Страховка восстановится при переходе на следующую стадию."
+  },
+  "SkipFickleRules": {
+    "Text": "Вы уверены, что хотите пропустить замену правил?"
+  },
+  "Card211TipPart": {
+    "Text": "Некоторые карты этого героя нельзя копировать."
+  },
+  "Card211TipAll": {
+    "Text": "Все карты этого героя нельзя копировать."
+  },
+  "BPCustomWarning": {
+    "Text": "[critDmg_color]Если параметр «Правила версии — Частота разблокировки новых героев» не установлен как «Все разблокировано с начала», то вы не можете выбрать здесь Лигу 2 или Лигу 1.[/color]"
+  }
+}

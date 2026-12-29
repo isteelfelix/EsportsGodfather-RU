@@ -1,0 +1,702 @@
+{
+  "D_ClubAI1": {
+    "FullName": "Крысиные Игры",
+    "ShortName": "РИ"
+  },
+  "D_ClubAI2": {
+    "FullName": "Абстрактный Джокер",
+    "ShortName": "АД"
+  },
+  "D_ClubAI3": {
+    "FullName": "Пират Пламени",
+    "ShortName": "ПП"
+  },
+  "D_ClubAI4": {
+    "FullName": "Милая Лягушка",
+    "ShortName": "МЛ"
+  },
+  "D_ClubAI5": {
+    "FullName": "100 Воинов",
+    "ShortName": "100В"
+  },
+  "D_ClubAI6": {
+    "FullName": "Уродливый Пингвин",
+    "ShortName": "УП"
+  },
+  "C_ClubAI1": {
+    "FullName": "Команда АСЕ",
+    "ShortName": "АСЕ"
+  },
+  "C_ClubAI2": {
+    "FullName": "Команда 42",
+    "ShortName": "42"
+  },
+  "C_ClubAI3": {
+    "FullName": "РНЖ",
+    "ShortName": "РНЖ"
+  },
+  "C_ClubAI4": {
+    "FullName": "TT Курица",
+    "ShortName": "ТТК"
+  },
+  "C_ClubAI5": {
+    "FullName": "Пицца Пати",
+    "ShortName": "ПП"
+  },
+  "C_ClubAI6": {
+    "FullName": "Команда Бот",
+    "ShortName": "КБ"
+  },
+  "C_ClubAI7": {
+    "FullName": "Титан 11",
+    "ShortName": "Т11"
+  },
+  "C_ClubAI8": {
+    "FullName": "Галактическая Субмарина",
+    "ShortName": "ГС"
+  },
+  "C_ClubAI9": {
+    "FullName": "Хотпот Геймин",
+    "ShortName": "ХГ"
+  },
+  "C_ClubAI10": {
+    "FullName": "Монстр Кулинар",
+    "ShortName": "МК"
+  },
+  "C_ClubAI11": {
+    "FullName": "Кибер Пёс",
+    "ShortName": "КП"
+  },
+  "C_ClubAI12": {
+    "FullName": "Команда Облако",
+    "ShortName": "КО"
+  },
+  "B_ClubAI1": {
+    "FullName": "Меч в Камне",
+    "ShortName": "МК"
+  },
+  "B_ClubAI2": {
+    "FullName": "Морская Звезда Консервированная",
+    "ShortName": "МЗК"
+  },
+  "B_ClubAI3": {
+    "FullName": "Рыцари Розовых Свиней",
+    "ShortName": "РРС"
+  },
+  "B_ClubAI4": {
+    "FullName": "Трёхголовый Пёс",
+    "ShortName": "ТП"
+  },
+  "B_ClubAI5": {
+    "FullName": "Мистер Q",
+    "ShortName": "МQ"
+  },
+  "B_ClubAI6": {
+    "FullName": "Удачная Карп",
+    "ShortName": "УК"
+  },
+  "B_ClubAI7": {
+    "FullName": "Воин №0",
+    "ShortName": "№0"
+  },
+  "B_ClubAI8": {
+    "FullName": "GG Клуб",
+    "ShortName": "ГГК"
+  },
+  "B_ClubAI9": {
+    "FullName": "Стрела в Колено",
+    "ShortName": "СК"
+  },
+  "B_ClubAI10": {
+    "FullName": "НЛО",
+    "ShortName": "НЛО"
+  },
+  "B_ClubAI11": {
+    "FullName": "Новый Человек",
+    "ShortName": "НЧ"
+  },
+  "A_ClubAI1": {
+    "FullName": "Каменный Лев",
+    "ShortName": "КЛ"
+  },
+  "A_ClubAI2": {
+    "FullName": "Бог Ян",
+    "ShortName": "БЯ"
+  },
+  "A_ClubAI3": {
+    "FullName": "Избранный",
+    "ShortName": "ИЗ"
+  },
+  "A_ClubAI4": {
+    "FullName": "KAIJIU Гейминг",
+    "ShortName": "КГ"
+  },
+  "A_ClubAI5": {
+    "FullName": "Голубая Молния",
+    "ShortName": "ГМ"
+  },
+  "A_ClubAI6": {
+    "FullName": "Ядовитое Яблоко",
+    "ShortName": "ЯЯ"
+  },
+  "A_ClubAI7": {
+    "FullName": "Кодовое Имя 7",
+    "ShortName": "К7"
+  },
+  "A_ClubAI8": {
+    "FullName": "Фараон Гейминг",
+    "ShortName": "ФГ"
+  },
+  "A_ClubAI9": {
+    "FullName": "Локомотив",
+    "ShortName": "ЛОКО"
+  },
+  "A_ClubAI10": {
+    "FullName": "Астральный Атлас",
+    "ShortName": "АА"
+  },
+  "A_ClubAI11": {
+    "FullName": "Панда Король",
+    "ShortName": "ПК"
+  },
+  "DA1": {
+    "FullName": "Каменный Лев",
+    "ShortName": "КЛ"
+  },
+  "DA2": {
+    "FullName": "Бог Ян",
+    "ShortName": "БЯ"
+  },
+  "DA3": {
+    "FullName": "Избранный",
+    "ShortName": "ИЗ"
+  },
+  "DA4": {
+    "FullName": "KAIJIU Гейминг",
+    "ShortName": "КГ"
+  },
+  "DA5": {
+    "FullName": "Голубая Молния",
+    "ShortName": "ГМ"
+  },
+  "DA6": {
+    "FullName": "Ядовитое Яблоко",
+    "ShortName": "ЯЯ"
+  },
+  "DA7": {
+    "FullName": "Кодовое Имя 7",
+    "ShortName": "К7"
+  },
+  "DA8": {
+    "FullName": "Фараон Гейминг",
+    "ShortName": "ФГ"
+  },
+  "DA9": {
+    "FullName": "Локомотив",
+    "ShortName": "ЛОКО"
+  },
+  "DA10": {
+    "FullName": "Астральный Атлас",
+    "ShortName": "АА"
+  },
+  "DA11": {
+    "FullName": "Панда Король",
+    "ShortName": "ПК"
+  },
+  "DA12": {
+    "FullName": "Чёрная Пантера",
+    "ShortName": "ЧП"
+  },
+  "DA13": {
+    "FullName": "Разбитая Скала",
+    "ShortName": "РС"
+  },
+  "DB1": {
+    "FullName": "Меч в Камне",
+    "ShortName": "МК"
+  },
+  "DB2": {
+    "FullName": "Морская Звезда Консервированная",
+    "ShortName": "МЗК"
+  },
+  "DB3": {
+    "FullName": "Рыцари Розовых Свиней",
+    "ShortName": "РРС"
+  },
+  "DB4": {
+    "FullName": "Трёхголовый Пёс",
+    "ShortName": "ТП"
+  },
+  "DB5": {
+    "FullName": "Мистер Q",
+    "ShortName": "MQ"
+  },
+  "DB6": {
+    "FullName": "Удачная Карп",
+    "ShortName": "УК"
+  },
+  "DB7": {
+    "FullName": "Воин №0",
+    "ShortName": "№0"
+  },
+  "DB8": {
+    "FullName": "GG Клуб",
+    "ShortName": "ГГК"
+  },
+  "DB9": {
+    "FullName": "Стрела в Колено",
+    "ShortName": "СК"
+  },
+  "DB10": {
+    "FullName": "НЛО",
+    "ShortName": "НЛО"
+  },
+  "DB11": {
+    "FullName": "Новый Человек",
+    "ShortName": "НЧ"
+  },
+  "DC1": {
+    "FullName": "Команда АСЕ",
+    "ShortName": "АСЕ"
+  },
+  "DC2": {
+    "FullName": "Команда 42",
+    "ShortName": "42"
+  },
+  "DC3": {
+    "FullName": "РНЖ",
+    "ShortName": "РНЖ"
+  },
+  "DC4": {
+    "FullName": "TT Курица",
+    "ShortName": "ТТК"
+  },
+  "DC5": {
+    "FullName": "Пицца Пати",
+    "ShortName": "ПП"
+  },
+  "DC6": {
+    "FullName": "Команда Бот",
+    "ShortName": "КБ"
+  },
+  "DC7": {
+    "FullName": "Титан 11",
+    "ShortName": "Т11"
+  },
+  "DC8": {
+    "FullName": "Галактическая Субмарина",
+    "ShortName": "ГС"
+  },
+  "DC9": {
+    "FullName": "Хотпот Гейминг",
+    "ShortName": "ХГ"
+  },
+  "DC10": {
+    "FullName": "Монстр Кулинар",
+    "ShortName": "МК"
+  },
+  "DC11": {
+    "FullName": "Кибер Пёс",
+    "ShortName": "КП"
+  },
+  "DC12": {
+    "FullName": "Команда Облако",
+    "ShortName": "КО"
+  },
+  "DD1": {
+    "FullName": "Крысиные Игры",
+    "ShortName": "РИ"
+  },
+  "DD2": {
+    "FullName": "Абстрактный Джокер",
+    "ShortName": "АД"
+  },
+  "DD3": {
+    "FullName": "Пират Пламени",
+    "ShortName": "ПП"
+  },
+  "DD4": {
+    "FullName": "Милая Лягушка",
+    "ShortName": "МЛ"
+  },
+  "DD5": {
+    "FullName": "100 Воинов",
+    "ShortName": "100В"
+  },
+  "DD6": {
+    "FullName": "Уродливый Пингвин",
+    "ShortName": "УП"
+  },
+  "RA1": {
+    "FullName": "Таинственный Том",
+    "ShortName": "ТТ"
+  },
+  "RA2": {
+    "FullName": "Рюкзак Гейминг",
+    "ShortName": "РГ"
+  },
+  "RA3": {
+    "FullName": "Морозный Смилодон",
+    "ShortName": "МС"
+  },
+  "RA4": {
+    "FullName": "Красный Герцог",
+    "ShortName": "КГ"
+  },
+  "RA5": {
+    "FullName": "Зелёный Эльф",
+    "ShortName": "ЗЭ"
+  },
+  "RA6": {
+    "FullName": "Дракон Эспортс",
+    "ShortName": "ДЭ"
+  },
+  "RA7": {
+    "FullName": "Скелет Пират",
+    "ShortName": "СП"
+  },
+  "RA8": {
+    "FullName": "5 Листов Клевер",
+    "ShortName": "5ЛК"
+  },
+  "RA9": {
+    "FullName": "Красный Капюшон",
+    "ShortName": "КК"
+  },
+  "RA10": {
+    "FullName": "Дикая Лошадь",
+    "ShortName": "ДЛ"
+  },
+  "RA11": {
+    "FullName": "Божественный Источник",
+    "ShortName": "БИ"
+  },
+  "RA12": {
+    "FullName": "Пикси Гейминг",
+    "ShortName": "ПГ"
+  },
+  "RA13": {
+    "FullName": "Тайный Страж",
+    "ShortName": "ТС"
+  },
+  "RB1": {
+    "FullName": "Призрак Гейминг",
+    "ShortName": "ПГ"
+  },
+  "RB2": {
+    "FullName": "Команда Янтарь",
+    "ShortName": "КЯ"
+  },
+  "RB3": {
+    "FullName": "Зелёная Бутылка",
+    "ShortName": "ЗБ"
+  },
+  "RB4": {
+    "FullName": "Деревянная Сова",
+    "ShortName": "ДС"
+  },
+  "RB5": {
+    "FullName": "Двойной Тост",
+    "ShortName": "ДТ"
+  },
+  "RB6": {
+    "FullName": "Чиби Следопыт",
+    "ShortName": "ЧС"
+  },
+  "RB7": {
+    "FullName": "Мороженое",
+    "ShortName": "М"
+  },
+  "RB8": {
+    "FullName": "Кошмарная Коза",
+    "ShortName": "КК"
+  },
+  "RB9": {
+    "FullName": "Офицер Майк",
+    "ShortName": "ОМ"
+  },
+  "RB10": {
+    "FullName": "Команда Безликая",
+    "ShortName": "КБ"
+  },
+  "RB11": {
+    "FullName": "Полдник",
+    "ShortName": "П"
+  },
+  "RC1": {
+    "FullName": "Минотавр",
+    "ShortName": "М"
+  },
+  "RC2": {
+    "FullName": "Лесная Лягушка",
+    "ShortName": "ЛЛ"
+  },
+  "RC3": {
+    "FullName": "Слайм Гейминг",
+    "ShortName": "СГ"
+  },
+  "RC4": {
+    "FullName": "Чиби Бигфут",
+    "ShortName": "ЧБ"
+  },
+  "RC5": {
+    "FullName": "Орёл Спортс",
+    "ShortName": "ОС"
+  },
+  "RC6": {
+    "FullName": "Компас Гейминг",
+    "ShortName": "КГ"
+  },
+  "RC7": {
+    "FullName": "Кокосовое Дерево",
+    "ShortName": "КД"
+  },
+  "RC8": {
+    "FullName": "Скрытое Зрение",
+    "ShortName": "СЗ"
+  },
+  "RC9": {
+    "FullName": "Травяное Молоко",
+    "ShortName": "ТМ"
+  },
+  "RC10": {
+    "FullName": "Команда Предсказатель",
+    "ShortName": "КП"
+  },
+  "RC11": {
+    "FullName": "Луркер Эспортс",
+    "ShortName": "ЛЭ"
+  },
+  "RC12": {
+    "FullName": "Кемпинг Спортс",
+    "ShortName": "КС"
+  },
+  "RC13": {
+    "FullName": "Теневой Зонг",
+    "ShortName": "ТЗ"
+  },
+  "MA1": {
+    "FullName": "Красная Акула",
+    "ShortName": "КА"
+  },
+  "MA2": {
+    "FullName": "Кунгфу Гейминг",
+    "ShortName": "КГ"
+  },
+  "MA3": {
+    "FullName": "Огромная Грудь",
+    "ShortName": "ОГ"
+  },
+  "MA4": {
+    "FullName": "Наука Гейминг",
+    "ShortName": "НГ"
+  },
+  "MA5": {
+    "FullName": "Вымышленная Бабочка",
+    "ShortName": "ВБ"
+  },
+  "MA6": {
+    "FullName": "Синий Фарфор",
+    "ShortName": "СФ"
+  },
+  "MA7": {
+    "FullName": "Звезда Смерти Гейминг",
+    "ShortName": "ЗСГ"
+  },
+  "MA8": {
+    "FullName": "Команда Виски",
+    "ShortName": "КВ"
+  },
+  "MA9": {
+    "FullName": "Младший Дьявол",
+    "ShortName": "МД"
+  },
+  "MA10": {
+    "FullName": "Брат Краб",
+    "ShortName": "БК"
+  },
+  "MA11": {
+    "FullName": "Боевой Волк",
+    "ShortName": "БВ"
+  },
+  "MA12": {
+    "FullName": "Мех Воин",
+    "ShortName": "МВ"
+  },
+  "MA13": {
+    "FullName": "Милая Тигрица",
+    "ShortName": "МТ"
+  },
+  "MB1": {
+    "FullName": "Красная Обезьяна",
+    "ShortName": "КО"
+  },
+  "MB2": {
+    "FullName": "Выдающаяся Птица",
+    "ShortName": "ВП"
+  },
+  "MB3": {
+    "FullName": "Мальчик Пустоши",
+    "ShortName": "МП"
+  },
+  "MB4": {
+    "FullName": "Золотые Жуки",
+    "ShortName": "ЗЖ"
+  },
+  "MB5": {
+    "FullName": "Мастер Мао",
+    "ShortName": "ММ"
+  },
+  "MB6": {
+    "FullName": "Фермер Гейминг",
+    "ShortName": "ФГ"
+  },
+  "MB7": {
+    "FullName": "Внутренний Мир",
+    "ShortName": "ВМ"
+  },
+  "MB8": {
+    "FullName": "Агент Эспортс",
+    "ShortName": "АЭ"
+  },
+  "MB9": {
+    "FullName": "Клён Гейминг",
+    "ShortName": "КГ"
+  },
+  "MB10": {
+    "FullName": "Клоун Про",
+    "ShortName": "КП"
+  },
+  "MB11": {
+    "FullName": "Маленький Ягнёнок",
+    "ShortName": "МЯ"
+  },
+  "MC1": {
+    "FullName": "Иной Мир Эспортс",
+    "ShortName": "ИМЭ"
+  },
+  "MC2": {
+    "FullName": "Нефритовый Шар",
+    "ShortName": "НШ"
+  },
+  "MC3": {
+    "FullName": "Команда Гоблинов",
+    "ShortName": "КГ"
+  },
+  "MC4": {
+    "FullName": "Корги Про",
+    "ShortName": "КОР"
+  },
+  "MC5": {
+    "FullName": "Команда Мамонт",
+    "ShortName": "КМ"
+  },
+  "MC6": {
+    "FullName": "Содовая Вода",
+    "ShortName": "СВ"
+  },
+  "MC7": {
+    "FullName": "Команда Ангелов",
+    "ShortName": "КА"
+  },
+  "MC8": {
+    "FullName": "Железная Лопата",
+    "ShortName": "ЖЛ"
+  },
+  "MC9": {
+    "FullName": "Микро Камень Гейминг",
+    "ShortName": "МКГ"
+  },
+  "MC10": {
+    "FullName": "Олень Сика",
+    "ShortName": "ОС"
+  },
+  "MC11": {
+    "FullName": "Призрак Гейминг",
+    "ShortName": "ПГ"
+  },
+  "MC12": {
+    "FullName": "Золотой Кирпич",
+    "ShortName": "ЗК"
+  },
+  "MC13": {
+    "FullName": "Тайна Эспортс",
+    "ShortName": "ТЭ"
+  },
+  "MD1": {
+    "FullName": "Супергерой",
+    "ShortName": "СГ"
+  },
+  "MD2": {
+    "FullName": "Команда Ладья",
+    "ShortName": "КЛ"
+  },
+  "MD3": {
+    "FullName": "Золотой Дельфин",
+    "ShortName": "ЗД"
+  },
+  "MD4": {
+    "FullName": "Команда Спокойствие",
+    "ShortName": "КС"
+  },
+  "MD5": {
+    "FullName": "Океанский Дракон",
+    "ShortName": "ОД"
+  },
+  "MD6": {
+    "FullName": "Надзиратель",
+    "ShortName": "Н"
+  },
+  "BA1": {
+    "FullName": "Первая Годовщина",
+    "ShortName": "ПГ"
+  },
+  "BA2": {
+    "FullName": "Шляпная Банда",
+    "ShortName": "ШБ"
+  },
+  "BA3": {
+    "FullName": "Большая Чаша Лапши",
+    "ShortName": "БЧЛ"
+  },
+  "BA4": {
+    "FullName": "Крокодил",
+    "ShortName": "К"
+  },
+  "BA5": {
+    "FullName": "Одинокий Рыцарь",
+    "ShortName": "ОР"
+  },
+  "BA6": {
+    "FullName": "Ужасный Гриб",
+    "ShortName": "УГ"
+  },
+  "BA7": {
+    "FullName": "Мяу-Мяу Гейминг",
+    "ShortName": "ММГ"
+  },
+  "BA8": {
+    "FullName": "Двойной Топор",
+    "ShortName": "ДТ"
+  },
+  "BA9": {
+    "FullName": "ПИК",
+    "ShortName": "ПИК"
+  },
+  "BA10": {
+    "FullName": "Маленькая Черепаха",
+    "ShortName": "МЧ"
+  },
+  "BA11": {
+    "FullName": "Громовая Птица",
+    "ShortName": "ГП"
+  },
+  "BA12": {
+    "FullName": "Руна Два",
+    "ShortName": "РД"
+  },
+  "BA13": {
+    "FullName": "Наблюдатель",
+    "ShortName": "НАБ"
+  }
+}

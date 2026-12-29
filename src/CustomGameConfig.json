@@ -1,0 +1,29 @@
+{
+  "Battle_HPWarning_0": {
+    "Text": "0 %"
+  },
+  "Battle_HPWarning_1": {
+    "Text": "15 %"
+  },
+  "Battle_HPWarning_2": {
+    "Text": "25 %"
+  },
+  "Battle_HPWarning_3": {
+    "Text": "35 %"
+  },
+  "Battle_HPWarning_4": {
+    "Text": "45 %"
+  },
+  "Battle_HPWarning_5": {
+    "Text": "60 %"
+  },
+  "Battle_JugPath_0": {
+    "Text": "По умолчанию"
+  },
+  "Battle_JugPath_1": {
+    "Text": "Сначала на верхнюю линию"
+  },
+  "Battle_JugPath_2": {
+    "Text": "Сначала на нижнюю линию"
+  }
+}

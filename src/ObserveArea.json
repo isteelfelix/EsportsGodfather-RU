@@ -1,0 +1,119 @@
+{
+  "ObserveArea_0_1": {
+    "Name": "(S) Скромный район"
+  },
+  "ObserveArea_1_1": {
+    "Name": "(S) Скромный район"
+  },
+  "ObserveArea_1_2": {
+    "Name": "(S) Обычный район"
+  },
+  "ObserveArea_2_1": {
+    "Name": "(M) Скромный район"
+  },
+  "ObserveArea_2_2": {
+    "Name": "(S) Обычный район"
+  },
+  "ObserveArea_2_3": {
+    "Name": "(S) Обычный район"
+  },
+  "ObserveArea_3_1": {
+    "Name": "(M) Обычный район"
+  },
+  "ObserveArea_3_2": {
+    "Name": "(M) Обычный район"
+  },
+  "ObserveArea_4_1": {
+    "Name": "(L) Обычный район"
+  },
+  "ObserveArea_4_2": {
+    "Name": "(M) Элегантный район"
+  },
+  "ObserveArea_5_1": {
+    "Name": "(M) Элегантный район"
+  },
+  "ObserveArea_5_2": {
+    "Name": "(M) Элегантный район"
+  },
+  "ObserveArea_6_1": {
+    "Name": "(M) Обычный район"
+  },
+  "ObserveArea_6_2": {
+    "Name": "(M) Обычный район"
+  },
+  "ObserveArea_6_3": {
+    "Name": "(S) Элегантный район"
+  },
+  "ObserveArea_7_1": {
+    "Name": "(M) Обычный район"
+  },
+  "ObserveArea_7_2": {
+    "Name": "(M) Элегантный район"
+  },
+  "ObserveArea_7_3": {
+    "Name": "(M) Элегантный район"
+  },
+  "ObserveArea_7_4": {
+    "Name": "(S) Роскошный район"
+  },
+  "ObserveArea_8_1": {
+    "Name": "(M) Элегантный район"
+  },
+  "ObserveArea_8_2": {
+    "Name": "(M) Элегантный район"
+  },
+  "ObserveArea_8_3": {
+    "Name": "(L) Роскошный район"
+  },
+  "ObserveArea_9_1": {
+    "Name": "(M) Обычный район"
+  },
+  "ObserveArea_9_2": {
+    "Name": "(M) Роскошный район"
+  },
+  "ObserveArea_9_3": {
+    "Name": "(M) Роскошный район"
+  },
+  "ObserveArea_10_1": {
+    "Name": "(L) Обычный район"
+  },
+  "ObserveArea_10_2": {
+    "Name": "(M) Обычный район"
+  },
+  "ObserveArea_10_3": {
+    "Name": "(S) Элегантный район"
+  },
+  "ObserveArea_10_4": {
+    "Name": "(S) Роскошный район"
+  },
+  "ObserveArea_11_1": {
+    "Name": "(L) Элегантный район"
+  },
+  "ObserveArea_11_2": {
+    "Name": "(M) Элегантный район"
+  },
+  "ObserveArea_11_3": {
+    "Name": "(M) Роскошный район"
+  },
+  "ObserveArea_11_4": {
+    "Name": "(M) Роскошный район"
+  },
+  "ObserveArea_11_5": {
+    "Name": "(S) Дворцовый район"
+  },
+  "ObserveArea_12_1": {
+    "Name": "(M) Элегантный район"
+  },
+  "ObserveArea_12_2": {
+    "Name": "(M) Элегантный район"
+  },
+  "ObserveArea_12_3": {
+    "Name": "(M) Роскошный район"
+  },
+  "ObserveArea_12_4": {
+    "Name": "(M) Роскошный район"
+  },
+  "ObserveArea_12_5": {
+    "Name": "(M) Дворцовый район"
+  }
+}

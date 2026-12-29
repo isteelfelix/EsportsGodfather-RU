@@ -1,0 +1,335 @@
+{
+  "AthleteTrain_HeroPool": {
+    "Text": "Пул героев улучшен"
+  },
+  "AthleteTrain_HeroPool_Fail": {
+    "Text": "Шанс успеха в следующей попытке"
+  },
+  "AthleteTrain_NewSkill": {
+    "Text": "Выберите новый навык или пропустите"
+  },
+  "AthleteTrain_MainAbility": {
+    "Text": "Основной"
+  },
+  "AthleteTrain_MinorAbility": {
+    "Text": "Второстепенный"
+  },
+  "AthleteTrain_SelectAbility": {
+    "Text": "Выберите атрибут для тренировки"
+  },
+  "AthleteTrain_OwnHero": {
+    "Text": "Изученный герой"
+  },
+  "AthleteTrain_BreakTip": {
+    "Text": "Атрибуты достигли предела."
+  },
+  "AthleteTrain_UseCount": {
+    "Text": "Доступные попытки"
+  },
+  "AthleteTrain_Result": {
+    "Text": "Результаты тренировки"
+  },
+  "AthleteTrain_SuccessRate": {
+    "Text": "Шанс успеха"
+  },
+  "AthleteTrain_LearnNewHero": {
+    "Text": "Нажмите, чтобы изучить нового героя."
+  },
+  "SupportUs": {
+    "Text": "Поддержать нас"
+  },
+  "Universe_None": {
+    "Text": "Не указано"
+  },
+  "Universe_Poke": {
+    "Text": "Размен"
+  },
+  "Universe_Move": {
+    "Text": "Передвижение"
+  },
+  "Universe_Fight": {
+    "Text": "Схватка"
+  },
+  "Universe_GetGold": {
+    "Text": "Фарм"
+  },
+  "Universe_Assistant": {
+    "Text": "Поддержка"
+  },
+  "Universe_GetExP": {
+    "Text": "Опыт +{0}"
+  },
+  "Universe_Week": {
+    "Text": "Неделя"
+  },
+  "Universe_TrainPoint": {
+    "Text": "Очки тренировки"
+  },
+  "Universe_CoachPoint": {
+    "Text": "Очки тренера"
+  },
+  "Universe_Budget": {
+    "Text": "Бюджет"
+  },
+  "Universe_Fans": {
+    "Text": "Фанаты"
+  },
+  "Universe_Edit": {
+    "Text": "Редактировать"
+  },
+  "Universe_Hero": {
+    "Text": "Герой"
+  },
+  "Universe_Card": {
+    "Text": "Карта"
+  },
+  "Universe_Trait": {
+    "Text": "Черта"
+  },
+  "Universe_Equip": {
+    "Text": "Экипировка"
+  },
+  "Universe_Version": {
+    "Text": "Версия"
+  },
+  "Universe_Rule": {
+    "Text": "Правило"
+  },
+  "Universe_Skill": {
+    "Text": "Навык"
+  },
+  "Universe_Archive": {
+    "Text": "Архив"
+  },
+  "Aggressive": {
+    "Text": "Атака"
+  },
+  "Defence": {
+    "Text": "Защита"
+  },
+  "Exercise": {
+    "Text": "Механика"
+  },
+  "Reflection": {
+    "Text": "Реакция"
+  },
+  "Farming": {
+    "Text": "Фарм"
+  },
+  "AllAbility": {
+    "Text": "Все"
+  },
+  "ReadyToGame_WeekIndex": {
+    "Text": "Раунд {0}"
+  },
+  "BP_Enemy_Pick": {
+    "Text": "Ход противника: выбор"
+  },
+  "BP_Enemy_Ban": {
+    "Text": "Ход противника: бан"
+  },
+  "BP_Pick": {
+    "Text": "Ваш ход: выбор {0}"
+  },
+  "BP_Ban": {
+    "Text": "Ваш ход: бан {0}"
+  },
+  "General_Title": {
+    "Text": "Подсказка"
+  },
+  "General_Age": {
+    "Text": "Возраст"
+  },
+  "General_Age_1": {
+    "Text": ""
+  },
+  "General_Fan": {
+    "Text": "Фанаты"
+  },
+  "General_AthleteEvasionFight": {
+    "Text": "Уклонение в бою"
+  },
+  "General_AthleteAccuracyBattle": {
+    "Text": "Точность на линии"
+  },
+  "General_AthleteEvasionBattle": {
+    "Text": "Уклонение на линии"
+  },
+  "General_AthleteAccuracyFight": {
+    "Text": "Точность в бою"
+  },
+  "General_AthleteEcoEfficiency": {
+    "Text": "Эффективность фарма"
+  },
+  "General_AthleteEcoTransferEfficiencyAttack": {
+    "Text": "Преобразование золота в атаку"
+  },
+  "General_AthleteEcoTransferEfficiencyDefense": {
+    "Text": "Преобразование золота в здоровье"
+  },
+  "General_Harass": {
+    "Text": "Эффективность харасса"
+  },
+  "General_CardAttack": {
+    "Text": "Точность атак картами"
+  },
+  "General_AthleteEvasionFight_Desc": {
+    "Text": "Снижает шанс быть поражённым при атаке во время боя."
+  },
+  "General_AthleteAccuracyBattle_Desc": {
+    "Text": "Повышает шанс попадания при атаке или харассе на линии."
+  },
+  "General_AthleteEvasionBattle_Desc": {
+    "Text": "Снижает шанс быть поражённым при атаке или харассе на линии."
+  },
+  "General_AthleteAccuracyFight_Desc": {
+    "Text": "Повышает шанс попадания при атаке во время боя."
+  },
+  "General_AthleteEcoEfficiency_Desc": {
+    "Text": "Увеличивает золото, получаемое от естественного прироста, фарма на линии и убийства монстров."
+  },
+  "General_AthleteEcoTransferEfficiencyAttack_Desc": {
+    "Text": "Увеличивает силу атаки, получаемую за золото."
+  },
+  "General_AthleteEcoTransferEfficiencyDefense_Desc": {
+    "Text": "Увеличивает максимальное здоровье, получаемое за золото."
+  },
+  "General_Harass_Desc": {
+    "Text": "Шанс попадания при харассе за раунд."
+  },
+  "General_CardAttack_Desc": {
+    "Text": "Шанс попадания атакой картой на линии."
+  },
+  "General_RoundIndex": {
+    "Text": "Раунд {0}"
+  },
+  "HeroConfig_EquipTip": {
+    "Text": "Экипировка не выбрана."
+  },
+  "MVP_CG": {
+    "Text": "Нажмите, чтобы продолжить"
+  },
+  "BattleData_Damage": {
+    "Text": "Урон"
+  },
+  "BattleData_TakeDamage": {
+    "Text": "Поглощённый урон"
+  },
+  "BattleData_ECO": {
+    "Text": "Золото"
+  },
+  "BattleData_TeamECO": {
+    "Text": "Золото команды"
+  },
+  "BattleData_HeroECO": {
+    "Text": "Золото героя"
+  },
+  "CountDown_Condition": {
+    "Text": "Условие победы"
+  },
+  "CountDown_Reward": {
+    "Text": "Награда"
+  },
+  "CountDown_Colossus": {
+    "Text": "Правило боя с Колоссом"
+  },
+  "BattleMessage_Reward": {
+    "Text": "Награда изменена. Текущая награда: {0}"
+  },
+  "BattleMessage_HeroDeath": {
+    "Text": "был убит."
+  },
+  "BattleMessage_BreakTower": {
+    "Text": "Башня уничтожена"
+  },
+  "BattleMessage_KillUnit": {
+    "Text": "Убит"
+  },
+  "BattleMessage_UseCard": {
+    "Text": "разыгрывает карту"
+  },
+  "BattleMessage_GetCard": {
+    "Text": "получает карту"
+  },
+  "BattleMessage_UnlockEquip": {
+    "Text": "Активировать"
+  },
+  "SelectCard_Discard": {
+    "Text": "Сбросить"
+  },
+  "SelectCard_Select": {
+    "Text": "Выбрать карту"
+  },
+  "SelectTarget_Tip": {
+    "Text": "Выберите цель {1}({0})"
+  },
+  "SelectTarget_Tip_1": {
+    "Text": "Выберите цель {2}({0}-{1})"
+  },
+  "ReadyToFight_OverCondition": {
+    "Text": "Условие окончания"
+  },
+  "ReadyToFight_Text_All": {
+    "Text": "Все"
+  },
+  "ReadyToFight_Text_CountDeath": {
+    "Text": "Счётчик смертей"
+  },
+  "ReadyToFight_Text_Team_Self": {
+    "Text": "Ваша команда"
+  },
+  "ReadyToFight_Text_Team_Enemy": {
+    "Text": "Команда противника"
+  },
+  "ReadyToFight_Text_Team_Any": {
+    "Text": "Любая команда"
+  },
+  "ReadyToFight_Text_Team_Round": {
+    "Text": "Раунд боя"
+  },
+  "ReadyToFight_Text_FightTip": {
+    "Text": "Внимание"
+  },
+  "ReadyToFight_Text_JoinFight": {
+    "Text": "Участвует в бою"
+  },
+  "ReadyToFight_Text_Building_Self": {
+    "Text": "Своя"
+  },
+  "ReadyToFight_Text_Building_Enemy": {
+    "Text": "Вражеская"
+  },
+  "ReadyToFight_Text_Building_Damage": {
+    "Text": "Урон"
+  },
+  "ReadyToFight_Text_Building_IncreaseDamage": {
+    "Text": "Прирост урона за раунд"
+  },
+  "BattleMain_Energy_Tip": {
+    "Text": "Очки стратегии"
+  },
+  "BattleMain_Energy_Des": {
+    "Text": "Тратьте очки стратегии, чтобы разыгрывать карты.\nПереходите в фазу развертывания при {TargetEnergy} очках стратегии."
+  },
+  "BattleMain_Hero045_Tip": {
+    "Text": "Сонливость"
+  },
+  "BattleMain_Hero045_Des": {
+    "Text": "Получает 1 заряд каждый раз, когда разыгрываете [key_c]карту, не принадлежащую Ацидии[/color]. Этот эффект усиливает карты героя Ацидии."
+  },
+  "BattleMain_MonsterCount_Tip": {
+    "Text": "Счётчик убийств монстров"
+  },
+  "StatusMessage_Source": {
+    "Text": "Источник"
+  },
+  "Fight_GainReward": {
+    "Text": "Получено"
+  },
+  "BattleMain_TurretCount_Tip": {
+    "Text": "Счётчик башен"
+  },
+  "FightEndCondition_Card36": {
+    "Text": "Лубош или цель погибает."
+  }
+}

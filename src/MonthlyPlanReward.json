@@ -1,0 +1,25 @@
+{
+  "ClubRewardTypes_ClubCoachPoint": {
+    "CardDesc": "Очки тренера ×{val}",
+    "Result": "Очки тренера"
+  },
+  "ClubRewardTypes_ClubTrainPoint": {
+    "CardDesc": "Очки тренировки ×{val}",
+    "Result": "Очки тренировки"
+  },
+  "ClubRewardTypes_AthleteFans": {
+    "CardDesc": "Подписчики на каждого спортсмена ×{val}",
+    "Result": "Подписчики"
+  },
+  "ClubRewardTypes_AbilityExp": {
+    "CardDesc": "Опыт {type} ×{val}",
+    "Result": "Опыт {type}"
+  },
+  "ClubRewardTypes_UnlockClubMedal": {
+    "CardDesc": "Разблокировать медаль"
+  },
+  "ClubRewardTypes_RandomTrainingGroup": {
+    "CardDesc": "Курс РТ ранга {rank} ×{val}",
+    "Result": "Курс рутинной тренировки"
+  }
+}

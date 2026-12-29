@@ -1,0 +1,310 @@
+{
+  "1": {
+    "Action": "Атака (Атака×3 после Пробуждения)",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "2": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "3": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "4": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "5": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "6": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "7": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "8": {
+    "Action": "Атака",
+    "SpecialAction": "Наложить [l_status:\"Hero_008_1\"]/Дополнительная атака",
+    "SpecialActionSpeed": "90"
+  },
+  "9": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "11": {
+    "Action": "Атака×2",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "12": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "13": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "14": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "15": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "16": {
+    "Action": "Атака",
+    "SpecialAction": "Дополнительная атака",
+    "SpecialActionSpeed": "88"
+  },
+  "17": {
+    "Action": "Атака",
+    "SpecialAction": "Особая атака",
+    "SpecialActionSpeed": "20"
+  },
+  "18": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "19": {
+    "Action": "Атака",
+    "SpecialAction": "Особая атака",
+    "SpecialActionSpeed": "35"
+  },
+  "20": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "21": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "22": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "23": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "25": {
+    "Action": "Применить щит",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "27": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "28": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "29": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "30": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "31": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "34": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "35": {
+    "Action": "Атака",
+    "SpecialAction": "Казнь",
+    "SpecialActionSpeed": "999"
+  },
+  "36": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "37": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "38": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "39": {
+    "Action": "Атака",
+    "SpecialAction": "Дополнительная атака",
+    "SpecialActionSpeed": "88"
+  },
+  "41": {
+    "Action": "Атака",
+    "SpecialAction": "Наложить [l_status:\"Hero_041_2\"]",
+    "SpecialActionSpeed": "40"
+  },
+  "43": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "44": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "45": {
+    "Action": "Атака",
+    "SpecialAction": "Наложить [l_status:\"Hero_045_1\"]",
+    "SpecialActionSpeed": "25"
+  },
+  "46": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "47": {
+    "Action": "Атака",
+    "SpecialAction": "Наложить [l_status:\"Hero_047_2\"]",
+    "SpecialActionSpeed": "99"
+  },
+  "49": {
+    "Action": "Атака",
+    "SpecialAction": "Контратака",
+    "SpecialActionSpeed": "40"
+  },
+  "50": {
+    "Action": "Восстановить HP",
+    "SpecialAction": ""
+  },
+  "51": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "52": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "53": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "54": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "55": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "56": {
+    "Action": "Атака",
+    "SpecialAction": "Дополнительная атака после первого критического удара",
+    "SpecialActionSpeed": "10"
+  },
+  "57": {
+    "Action": "Атака",
+    "SpecialAction": "Наложить [l_status:\"Hero_057_1\"] в начале",
+    "SpecialActionSpeed": "10"
+  },
+  "58": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "59": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "60": {
+    "Action": "Атака",
+    "SpecialAction": "",
+    "SpecialActionSpeed": "11"
+  },
+  "62": {
+    "Action": "Атака×2",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "63": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "64": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "65": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "66": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "67": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "68": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "69": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "70": {
+    "Action": "Атака",
+    "SpecialAction": "Наложить [l_status:\"Hero_070_2\"]",
+    "SpecialActionSpeed": "40"
+  },
+  "71": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "72": {
+    "Action": "Атака",
+    "SpecialAction": "Особая атака",
+    "SpecialActionSpeed": "20"
+  },
+  "73": {
+    "Action": "Атака"
+  },
+  "74": {
+    "Action": "Атака"
+  },
+  "58_1_1": {
+    "Action": "Атака"
+  },
+  "43_1_1": {
+    "Action": "Атака"
+  },
+  "20_1_1": {
+    "Action": "Атака"
+  },
+  "58_1": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "43_1": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  },
+  "20_1": {
+    "Action": "Атака",
+    "SpecialAction": ""
+  }
+}

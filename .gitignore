@@ -1,0 +1,7 @@
+work/
+*.dump
+bin/
+obj/
+dist/
+*.zip
+__pycache__/
