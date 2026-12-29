@@ -1,0 +1,56 @@
+{
+  "BOS00001": {
+    "ShowName": "Avg. Kill"
+  },
+  "BOS00002": {
+    "ShowName": "Avg. Death"
+  },
+  "BOS00003": {
+    "ShowName": "Avg. Gold Diff."
+  },
+  "BOS00004": {
+    "ShowName": "Avg. Gold Diff. (45th turn)"
+  },
+  "BOS00005": {
+    "ShowName": "Fight Participation"
+  },
+  "BOS00006": {
+    "ShowName": "Fight Win Rate"
+  },
+  "BOS00007": {
+    "ShowName": "Fight Survival Rate"
+  },
+  "BOS00008": {
+    "ShowName": "Avg. Kill per Fight"
+  },
+  "BOS00009": {
+    "ShowName": "FB Participation%"
+  },
+  "BOS00010": {
+    "ShowName": "Avg. Damage"
+  },
+  "BOS00011": {
+    "ShowName": "Card Usage Ratio"
+  },
+  "BOS00012": {
+    "ShowName": "Death"
+  },
+  "BOS00013": {
+    "ShowName": "Max Kill Streak"
+  },
+  "BOS00014": {
+    "ShowName": "Penta Kill"
+  },
+  "BOS00015": {
+    "ShowName": "Legendary"
+  },
+  "BOS00016": {
+    "ShowName": "Avg. Taking Damage/Death"
+  },
+  "BOS00017": {
+    "ShowName": "Initiate And Kill"
+  },
+  "BOS00018": {
+    "ShowName": "Special Teamfight Kill"
+  }
+}

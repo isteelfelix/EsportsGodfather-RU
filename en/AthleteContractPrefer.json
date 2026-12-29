@@ -1,0 +1,56 @@
+{
+  "ACP_0000": {
+    "Name": "Hope to sign for a long season"
+  },
+  "ACP_0001": {
+    "Name": "Hope to sign for a short season"
+  },
+  "ACP_0002": {
+    "Name": "Urgently need money, prefer a higher signing fee ratio"
+  },
+  "ACP_0003": {
+    "Name": "Prefer a high salary"
+  },
+  "ACP_0004": {
+    "Name": "Very concerned about personal feelings, requires high demands"
+  },
+  "ACP_0005": {
+    "Name": "Loves high budget"
+  },
+  "ACP_0006": {
+    "Name": "Wants strong teammates"
+  },
+  "ACP_0007": {
+    "Name": "Concerned about the intention to interview."
+  },
+  "ACP_0008": {
+    "Name": "Has a preference for teams with high win rates"
+  },
+  "ACP_0009": {
+    "Name": "Has a preference for teams with high dragon win rates"
+  },
+  "ACP_0010": {
+    "Name": "Has a preference for teams with high herald win rates"
+  },
+  "ACP_0011": {
+    "Name": "More interested in veteran teams"
+  },
+  "ACP_0012": {
+    "Name": "Values Coach Rank"
+  },
+  "ACP_0017": {
+    "Name": "Values fans"
+  },
+  "ACP_0014": {
+    "Name": "Strong team spirit"
+  },
+  "ACP_0015": {
+    "Name": "Obsessed with winning championships"
+  },
+  "ACP_0016": {
+    "Name": "Values teammates' talent"
+  },
+  "ACP_cha_9": {
+    "Name": "Can't accept having substitutes."
+  }
+}

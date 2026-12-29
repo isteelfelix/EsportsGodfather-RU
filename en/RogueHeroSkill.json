@@ -1,0 +1,3413 @@
+{
+  "HST_PU001_2_1": {
+    "Name": "Irritable",
+    "Desc": "<skillDetail cards=\"159\">[l_card:\"159\"]: After hitting, remove [debuff_c]2[/color] layers of [l_status:\"Hero_001_1\"].</skillDetail>"
+  },
+  "HST_PU001_2_2": {
+    "Name": "Master of Rage",
+    "Desc": "<skillDetail statuses=\"Hero_001_3\">[l_status:\"Hero_001_3\"]: Each attack increases DMG by [buff_c]5%[/color].</skillDetail>"
+  },
+  "HST_PU002_1_2": {
+    "Name": "Skull Crusher",
+    "Desc": "<skillDetail cards=\"5\">[l_card:\"5\"] additionally applies [buff_c]10[/color] [l_status:\"Hero_Utility_3\"] to the target.</skillDetail>"
+  },
+  "HST_PU002_2_1": {
+    "Name": "Tempered Through Trials",
+    "Desc": "Additionally increases ATK by [buff_c]1%[/color] of Max HP."
+  },
+  "HST_PU002_3_1": {
+    "Name": "Body Refinement",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"3\"] to the Hero card."
+  },
+  "HST_PU003_1_1": {
+    "Name": "Giant Spike",
+    "Desc": "Increase [buff_c]1[/color] presence.\nWhen taking physical DMG, additionally deals [buff_c]5%[/color] of attacker's ATK DMG to the attacker."
+  },
+  "HST_PU003_1_2": {
+    "Name": "Sturdy Fortress",
+    "Desc": "<skillDetail cards=\"7\">[l_card:\"7\"] Additionally grants [buff_c]10%[/color] of <hero/> current HP shield.</skillDetail>"
+  },
+  "HST_PU003_3_1": {
+    "Name": "Enhanced Spike",
+    "Desc": "When taking physical DMG, additionally deals [buff_c]7.5%[/color] of the attacker's ATK DMG to the attacker."
+  },
+  "HST_PU004_1_1": {
+    "Name": "Strong Will",
+    "Desc": "<skillDetail cards=\"9\">[l_card:\"9\"] </skillDetail><skillDetail cards=\"9\" statuses=\"Card_HC00009_1\">[l_status:\"Card_HC00009_1\"]: Gains an additional [buff_c]1[/color] stack of [l_status:\"Hero_004_2\"].</skillDetail>"
+  },
+  "HST_PU004_2_1": {
+    "Name": "Furious Flame",
+    "Desc": "<skillDetail statuses=\"Hero_004_2\">[l_status:\"Hero_004_2\"]: Each stack grants an additional [buff_c]6[/color] Armor.</skillDetail>"
+  },
+  "HST_PU004_2_2": {
+    "Name": "Furious Flame",
+    "Desc": "<skillDetail statuses=\"Hero_004_2\">Each stack of [l_status:\"Hero_004_2\"] provides an additional [buff_c]8%[/color] Critical Damage.</skillDetail>"
+  },
+  "HST_PU005_1_1": {
+    "Name": "Power Boost",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"11\"] to Hero cards.\n<skillDetail cards=\"11\">For every [key_c]1[/color] [l_card:\"11\"] played, gain [buff_c]8[/color] ATK.</skillDetail>"
+  },
+  "HST_PU005_2_1": {
+    "Name": "Material Scaling",
+    "Desc": "<skillDetail cards=\"140\">[l_card:\"140\"]: Gain [buff_c]100%[/color] more gold.</skillDetail>"
+  },
+  "HST_PU005_3_2": {
+    "Name": "Absorption Device MK2",
+    "Desc": "Gain [buff_c]20%[/color] more shield."
+  },
+  "HST_PU006_1_2": {
+    "Name": "Enhanced Current",
+    "Desc": "<skillDetail cards=\"12\">[l_card:\"12\"]: Apply [buff_c]2[/color] stacks of [l_status:\"Hero_006_1\"] to the target.</skillDetail>"
+  },
+  "HST_PU006_2_1": {
+    "Name": "Intensify",
+    "Desc": "<skillDetail statuses=\"Hero_006_1\">[l_status:\"Hero_006_1\"]: Each stack increases DMG by [buff_c]5[/color].</skillDetail>"
+  },
+  "HST_PU006_2_2": {
+    "Name": "Intensify",
+    "Desc": "<skillDetail statuses=\"Hero_006_1\">[l_status:\"Hero_006_1\"]: Each stack increases DMG by [buff_c]30%[/color].</skillDetail>"
+  },
+  "HST_PU006_3_1": {
+    "Name": "High Voltage",
+    "Desc": "<skillDetail cards=\"13\">[l_card:\"13\"]: Cost increases by [debuff_c]1[/color], and applies an additional [buff_c]3[/color] layers of [l_status:\"Hero_006_1\"] to the target.</skillDetail>"
+  },
+  "HST_PU007_2_1": {
+    "Name": "Happy More",
+    "Desc": "<skillDetail cards=\"146\">[l_card:\"146\"]: Increases ATK by an additional [buff_c]5[/color]×<hero/> level.</skillDetail>"
+  },
+  "HST_PU007_2_2": {
+    "Name": "Whimsical",
+    "Desc": "<skillDetail cards=\"15\">[l_card:\"15\"]: Draw an additional [buff_c]1[/color] card from the draw pile.</skillDetail>"
+  },
+  "HST_PU007_3_1": {
+    "Name": "Deadly Joke",
+    "Desc": "When applying [l_status:\"Hero_Utility_1\"], also apply [l_status:\"Hero_007_5\"] to the target."
+  },
+  "HST_PU007_3_2": {
+    "Name": "Double Brain",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"15\"] to the Hero card."
+  },
+  "HST_PU008_1_1": {
+    "Name": "Sense of Justice",
+    "Desc": "When a unit dies, <hero/>'s recovery effect increases by [buff_c]35%[/color]."
+  },
+  "HST_PU008_1_2": {
+    "Name": "Sense of Justice",
+    "Desc": "When a unit dies, <hero/>'s ATK gain increases by [buff_c]35%[/color]."
+  },
+  "HST_PU008_2_2": {
+    "Name": "Law Defender",
+    "Desc": "When an enemy Hero with [l_status:\"Hero_008_1\"] dies, <hero/> gains [buff_c]4[/color] Armor."
+  },
+  "HST_PU009_1_1": {
+    "Name": "Torrential Rain",
+    "Desc": "<skillDetail cards=\"123\">[l_card:\"123\"]: Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU009_2_1": {
+    "Name": "Master of Thunder",
+    "Desc": "<skillDetail cards=\"19\">[l_card:\"19\"]: Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU009_3_1": {
+    "Name": "Roaring Opening",
+    "Desc": "At the start of the first action phase, search [buff_c]1[/color] [l_card:\"18\"] and add it to your hand."
+  },
+  "HST_PU009_3_2": {
+    "Name": "Wrath of Thor",
+    "Desc": "<skillDetail cards=\"19\">[l_card:\"19\"] cost increases by [debuff_c]1[/color], and additionally applies [buff_c]1[/color] layer of [l_status:\"Hero_009_1\"].</skillDetail>"
+  },
+  "HST_PU011_1_1": {
+    "Name": "Concentrated Fire",
+    "Desc": "If attack hits the same target, increase DMG by [buff_c]15%[/color]."
+  },
+  "HST_PU011_1_2": {
+    "Name": "Scatter",
+    "Desc": "If attack hits different targets, DMG increases by [buff_c]7%[/color]."
+  },
+  "HST_PU012_2_1": {
+    "Name": "Firepower Component",
+    "Desc": "<skillDetail cards=\"22\">[l_card:\"22\"]: Additional ATK equal to [l_status:\"Hero_012_1\"]stacks ×[buff_c]2[/color].</skillDetail>"
+  },
+  "HST_PU012_2_2": {
+    "Name": "Durability Component",
+    "Desc": "<skillDetail cards=\"22\">[l_card:\"22\"] additionally increases [l_status:\"Hero_012_1\"] stacks ×[buff_c]20[/color] Max HP.</skillDetail>"
+  },
+  "HST_PU012_3_1": {
+    "Name": "Electric Pulse",
+    "Desc": "<skillDetail cards=\"24\">[l_card:\"24\"] additionally search [buff_c]1[/color] [l_card:\"22\"] and add it to your hand.</skillDetail>"
+  },
+  "HST_PU012_3_2": {
+    "Desc": "[l_card:\"25\"] cost increases by [debuff_c]1[/color], Turret additionally restores [buff_c]3[/color] HP, and increases [buff_c]3[/color] Max HP."
+  },
+  "HST_PU013_1_2": {
+    "Name": "Trash King's Tax",
+    "Desc": "<skillDetail cards=\"27\">[l_card:\"27\"] enters your hand, <hero/> gains [buff_c]30[/color] gold.</skillDetail>"
+  },
+  "HST_PU013_2_1": {
+    "Name": "Hidden Drawer",
+    "Desc": "<skillDetail cards=\"27\">When [l_card:\"27\"] provides [key_c]400[/color] gold, <hero/> gains [buff_c]5%[/color] Critical Damage.</skillDetail>"
+  },
+  "HST_PU013_2_2": {
+    "Name": "Extra Reserve",
+    "Desc": "<skillDetail cards=\"27\">[l_card:\"27\"] For every [key_c]100[/color] gold provided, <hero/> gains [buff_c]0.5%[/color] Critical Chance, up to [key_c]5%[/color].</skillDetail>"
+  },
+  "HST_PU013_3_2": {
+    "Name": "Simple Launcher",
+    "Desc": "<skillDetail cards=\"26\">[l_card:\"26\"]: Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU014_1_1": {
+    "Name": "Unending Surge",
+    "Desc": "<skillDetail cards=\"125\">[l_card:\"125\"]: While in hand, gains [buff_c]1[/color] token each turn.</skillDetail>"
+  },
+  "HST_PU014_1_2": {
+    "Name": "From the Deep",
+    "Desc": "<skillDetail cards=\"125\">[l_card:\"125\"]: Additional [buff_c]2%[/color]×number of tokens ATK.</skillDetail>"
+  },
+  "HST_PU014_2_1": {
+    "Name": "Dark Tide Assault",
+    "Desc": "<skillDetail cards=\"125,28\">When you play [l_card:\"28\"], for every [key_c]1[/color] attack, [l_card:\"125\"] gains [buff_c]1[/color] token.</skillDetail>"
+  },
+  "HST_PU014_2_2": {
+    "Name": "Dangerous Waters",
+    "Desc": "<skillDetail cards=\"28\">[l_card:\"28\"] range increases by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU014_3_1": {
+    "Name": "Radiance",
+    "Desc": "<skillDetail cards=\"29\">[l_card:\"29\"] Range increased by [buff_c]1[/color], attacks on Heroes [buff_c]can crit[/color].</skillDetail>"
+  },
+  "HST_PU014_3_2": {
+    "Name": "Frost Iron Trident",
+    "Desc": "Increases [buff_c]10%[/color] Critical Chance."
+  },
+  "HST_PU015_1_1": {
+    "Name": "Glacier",
+    "Desc": "<skillDetail cards=\"119\">[l_card:\"119\"]: Cost increased by [debuff_c]1[/color], additionally applies [buff_c]2[/color] stacks of [l_status:\"Hero_015_1\"] to the target.</skillDetail>"
+  },
+  "HST_PU015_1_2": {
+    "Name": "Biting Cold Wind",
+    "Desc": "<skillDetail cards=\"119\">[l_card:\"119\"]: </skillDetail><skillDetail cards=\"119\" statuses=\"Card_HC00119_1\">[l_status:\"Card_HC00119_1\"] increases DMG by [buff_c]5%[/color] of <hero/>'s Max HP.</skillDetail>"
+  },
+  "HST_PU015_2_1": {
+    "Name": "North Wind's Power",
+    "Desc": "At the start of the fight, <hero/> applies [buff_c]1[/color] layer of <heroAbility key=\"15\" con=\"15_0\">[l_status:\"Hero_015_1\"]</heroAbility><heroAbility key=\"15\" con=\"15_1\">[l_status:\"Hero_015_2\"]</heroAbility><heroAbility key=\"15\" con=\"15_2\">[l_status:\"Hero_015_3\"]</heroAbility> to all enemy units."
+  },
+  "HST_PU016_1_1": {
+    "Name": "Swift Blade",
+    "Desc": "When <hero/> enters a fight, start with [buff_c]2[/color] stacks of [l_status:\"Hero_016_1\"]."
+  },
+  "HST_PU016_1_2": {
+    "Name": "Whirlwind",
+    "Desc": "<skillDetail cards=\"31\">[l_card:\"31\"]: Draw an additional [buff_c]1[/color] card.</skillDetail>"
+  },
+  "HST_PU016_3_2": {
+    "Name": "Efficient Meditation",
+    "Desc": "<skillDetail cards=\"151\">[l_card:\"151\"]: When you discard at least [key_c]3[/color] cards, draw an additional [buff_c]1[/color] card.</skillDetail>"
+  },
+  "HST_PU017_1_1": {
+    "Name": "2 Mach",
+    "Desc": "<skillDetail cards=\"33\">[l_card:\"33\"]: Cost reduced by [buff_c]1[/color], movement distance increased by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU017_1_2": {
+    "Name": "Rapid Thinking",
+    "Desc": "<skillDetail cards=\"33\">[l_card:\"33\"]: Extra search [buff_c]1[/color] target card (Hero card priority) added to hand.</skillDetail>"
+  },
+  "HST_PU017_2_1": {
+    "Name": "Sharp Lance",
+    "Desc": "Special Attack gains [buff_c]10[/color] Penetration/[l_status:\"Hero_Utility_2\"]/[l_status:\"Hero_Utility_4\"]."
+  },
+  "HST_PU017_2_2": {
+    "Name": "Stomp",
+    "Desc": "Special Attack now targets all enemy units."
+  },
+  "HST_PU017_3_1": {
+    "Name": "Pierce",
+    "Desc": "When an attack (excluding Special Attacks) hits a melee unit, deal [buff_c]20%[/color] extra damage to [buff_c]1[/color] random enemy ranged unit."
+  },
+  "HST_PU018_1_2": {
+    "Name": "Missile Upgrade",
+    "Desc": "<skillDetail cards=\"34\">[l_card:\"34\"]: Additionally increases [buff_c]10[/color]×<hero/> level DMG.</skillDetail>"
+  },
+  "HST_PU018_2_1": {
+    "Name": "Side Machine Gun",
+    "Desc": "<skillDetail statuses=\"Hero_018_1,Hero_018_5\"><heroAbility key=\"18\" con=\"18_0\">[l_status:\"Hero_018_1\"]</heroAbility><heroAbility key=\"18\" con=\"18_1\">[l_status:\"Hero_018_5\"]</heroAbility><heroAbility key=\"18\" con=\"18_2\">[l_status:\"Hero_018_1\"]</heroAbility>Each stack additionally provides [buff_c]1.5[/color]×current match turn count ATK.</skillDetail>\n<skillDetail statuses=\"Hero_018_4\">[l_status:\"Hero_018_4\"]: When added, additionally gains [buff_c]10[/color]×<hero/> level stacks.</skillDetail>"
+  },
+  "HST_PU018_3_1": {
+    "Name": "Scorched Earth",
+    "Desc": "<skillDetail cards=\"35\">[l_card:\"35\"]: If an enemy Hero is killed, restore [buff_c]6[/color] SP.</skillDetail>"
+  },
+  "HST_PU018_3_2": {
+    "Name": "Long-Range Strike",
+    "Desc": "<skillDetail cards=\"126\">[l_card:\"126\"]: Additionally generates [buff_c]1[/color] [l_card:\"34\"].</skillDetail>\n<skillDetail statuses=\"Hero_018_4\">[l_status:\"Hero_018_4\"]: When added, additionally gains [buff_c]10[/color]×<hero/> level stacks.</skillDetail>"
+  },
+  "HST_PU019_1_1": {
+    "Name": "Armor-Piercing Sword",
+    "Desc": "Special Attack ignores [buff_c]15[/color] Armor."
+  },
+  "HST_PU019_2_1": {
+    "Name": "Heavy Stab",
+    "Desc": "Special Attack DMG increased by [buff_c]20%[/color]."
+  },
+  "HST_PU020_1_1": {
+    "Name": "Rock Solid",
+    "Desc": "<skillDetail cards=\"40\">After [l_card:\"40\"] takes effect [key_c]2[/color] times, Stone Hound gains [buff_c]30[/color] Armor.</skillDetail>"
+  },
+  "HST_PU020_1_2": {
+    "Name": "Efficient Cycle",
+    "Desc": "<skillDetail cards=\"40\">[l_card:\"40\"]: After taking effect [key_c]2[/color] times, it will deduct [debuff_c]1[/color] SP instead.</skillDetail>"
+  },
+  "HST_PU020_2_1": {
+    "Name": "Swift Stealth",
+    "Desc": "<skillDetail cards=\"166\">[l_card:\"166\"]: Movement range increased by [buff_c]1[/color] hex.</skillDetail>"
+  },
+  "HST_PU020_2_2": {
+    "Name": "Mastery of Stealth",
+    "Desc": "<skillDetail cards=\"166\">[l_card:\"166\"]: Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU020_3_1": {
+    "Name": "Hound Evolution",
+    "Desc": "<skillDetail cards=\"40\">[l_card:\"40\"]: Grants an additional [buff_c]20[/color] ATK.</skillDetail>\nStone Hound gains an additional <hero/> level ×[buff_c]60[/color] HP."
+  },
+  "HST_PU020_3_2": {
+    "Name": "Hound Evolution",
+    "Desc": "<skillDetail cards=\"40\">[l_card:\"40\"]: Grants an additional [buff_c]40[/color] ATK.</skillDetail>\nStone Hound gains an additional <hero/> level ×[buff_c]25[/color] HP."
+  },
+  "HST_PU021_1_1": {
+    "Name": "Temptation",
+    "Desc": "During the first round of the fight, <hero/>'s presence increases by [buff_c]6[/color]."
+  },
+  "HST_PU021_1_2": {
+    "Name": "Persistent Charm",
+    "Desc": "<skillDetail cards=\"41\">[l_card:\"41\"]: Cost increases by [debuff_c]1[/color], duration increases by [buff_c]2[/color].</skillDetail>"
+  },
+  "HST_PU021_2_1": {
+    "Name": "Hypnosis Mastery",
+    "Desc": "<skillDetail cards=\"145\">[l_card:\"145\"]: After playing, search [l_card:\"42\"] is added to your hand.</skillDetail>"
+  },
+  "HST_PU021_2_2": {
+    "Name": "Mind Control",
+    "Desc": "<skillDetail cards=\"145\">[l_card:\"145\"]: If the target is an enemy Hero, the target will prioritize attacking <hero/> in the next Fight.</skillDetail>"
+  },
+  "HST_PU021_3_1": {
+    "Name": "Enhanced Charge",
+    "Desc": "<skillDetail statuses=\"Hero_021_2,Hero_021_5\">The stacks gained of <heroAbility key=\"21\" con=\"21_0\">[l_status:\"Hero_021_2\"]</heroAbility><heroAbility key=\"21\" con=\"21_1\">[l_status:\"Hero_021_2\"]</heroAbility><heroAbility key=\"21\" con=\"21_2\">[l_status:\"Hero_021_5\"]</heroAbility> increase by an additional [buff_c]15%[/color] of the attacker's ATK.</skillDetail>"
+  },
+  "HST_PU022_1_1": {
+    "Name": "Secret Bounty",
+    "Desc": "At the start of the game, add [buff_c]50[/color] bounty to all enemy Heroes."
+  },
+  "HST_PU022_2_1": {
+    "Name": "Expert Bounty Hunter",
+    "Desc": "<skillDetail cards=\"43,44\">When <hero/>'s bounty reaches [key_c]200[/color], </skillDetail><skillDetail cards=\"43\">the cost of [l_card:\"43\"] is reduced by [buff_c]1[/color], </skillDetail>and <skillDetail cards=\"44\">the range of [l_card:\"44\"] is increased by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU022_3_1": {
+    "Name": "Soul Splitter",
+    "Desc": "When <hero/>'s bounty reaches [key_c]400[/color], if <hero/>'s attack hits and reduces the target's HP below [key_c]50%[/color] of <hero/>'s attack power, <hero/> will directly execute the target."
+  },
+  "HST_PU023_2_1": {
+    "Name": "Quick Force Field",
+    "Desc": "<skillDetail cards=\"45\">[l_card:\"45\"]: Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU023_2_2": {
+    "Name": "Emergency Device",
+    "Desc": "<skillDetail cards=\"45\">[l_card:\"45\"]: When the target's HP is below [key_c]60%[/color], <hero/> increases the target's Armor by [buff_c]15[/color].</skillDetail>"
+  },
+  "HST_PU023_3_1": {
+    "Name": "Durable Light",
+    "Desc": "<skillDetail cards=\"45\">[l_card:\"45\"]: Increases target's Max HP by [buff_c]30[/color]×<hero/> level.</skillDetail>"
+  },
+  "HST_PU025_1_1": {
+    "Name": "Enhanced Blessing",
+    "Desc": "<skillDetail cards=\"143\">[l_card:\"143\"] Cost increased by [debuff_c]1[/color], applies an additional [buff_c]100%[/color]<hero/> attack power shield, and increases the DMG bonus of </skillDetail><skillDetail cards=\"143\" statuses=\"Card_HC00143_1\">[l_status:\"Card_HC00143_1\"] by [buff_c]10%[/color].</skillDetail>"
+  },
+  "HST_PU025_1_2": {
+    "Name": "Nourish",
+    "Desc": "<skillDetail cards=\"143\">[l_card:\"143\"] Restores an additional [buff_c]5%[/color] Max HP per Turn. When HP is full, increases Farming Efficiency by [buff_c]15%[/color].</skillDetail>"
+  },
+  "HST_PU025_2_1": {
+    "Name": "Rune Mastery",
+    "Desc": "<skillDetail cards=\"47\">[l_card:\"47\"] provides an additional [buff_c]20%[/color] shield.</skillDetail>"
+  },
+  "HST_PU025_2_2": {
+    "Name": "Plasma",
+    "Desc": "<skillDetail cards=\"47\">[l_card:\"47\"] deals an additional [buff_c]15%[/color] DMG.</skillDetail>"
+  },
+  "HST_PU025_3_1": {
+    "Name": "Spell Enhancement",
+    "Desc": "The ATK conversion from <hero/>'s level and Gold becomes [buff_c]100%[/color]."
+  },
+  "HST_PU027_1_1": {
+    "Name": "Alien Gene",
+    "Desc": "Gain an additional [buff_c]18[/color] Max HP per level.\n<skillDetail statuses=\"Hero_027_1,Hero_027_4\">When <heroAbility key=\"27\" con=\"27_0\">[l_status:\"Hero_027_1\"]</heroAbility><heroAbility key=\"27\" con=\"27_1\">[l_status:\"Hero_027_4\"]</heroAbility><heroAbility key=\"27\" con=\"27_2\">[l_status:\"Hero_027_1\"]</heroAbility> stacks exceed [key_c]3[/color], <hero/> gains [buff_c]1%[/color]×stacks Lifesteal.</skillDetail>"
+  },
+  "HST_PU027_2_1": {
+    "Name": "Mutation",
+    "Desc": "<Oh>Gain [buff_c]18[/color] extra HP per level.\n</Oh><skillDetail cards=\"50\">When [l_card:\"50\"] transforms into [l_card:\"49\"], <hero/> gains [buff_c]3[/color] stacks of <heroAbility key=\"27\" con=\"27_0\">[l_status:\"Hero_027_3\"]</heroAbility><heroAbility key=\"27\" con=\"27_1\">[l_status:\"Hero_027_6\"]</heroAbility><heroAbility key=\"27\" con=\"27_2\">[l_status:\"Hero_027_5\"]</heroAbility>.</skillDetail>"
+  },
+  "HST_PU027_3_1": {
+    "Name": "Thickened Cell Wall",
+    "Desc": "Gain an additional [buff_c]45[/color] HP per level."
+  },
+  "HST_PU028_1_1": {
+    "Name": "Polar Strike",
+    "Desc": "Special Attack deals an additional [buff_c]4%[/color] of target's current HP as DMG."
+  },
+  "HST_PU028_2_1": {
+    "Name": "Accelerated Charge",
+    "Desc": "<skillDetail cards=\"52\">[l_card:\"52\"] changed to move [buff_c]3[/color] hexes in the specified direction.</skillDetail>"
+  },
+  "HST_PU028_2_2": {
+    "Name": "Battering Ram",
+    "Desc": "<skillDetail cards=\"52\">[l_card:\"52\"] additionally deals [buff_c]10%[/color] of target's Max HP as DMG.</skillDetail>"
+  },
+  "HST_PU028_3_1": {
+    "Name": "Enhanced Totem",
+    "Desc": "Special Attack deals [buff_c]10%[/color] more DMG to all other enemy units."
+  },
+  "HST_PU029_1_2": {
+    "Name": "Colossus",
+    "Desc": "When taking damage, gain Max HP equal to [buff_c]5%[/color] of the damage taken."
+  },
+  "HST_PU029_2_2": {
+    "Name": "Tactical Advance",
+    "Desc": "When current HP is below [key_c]50%[/color], reduces presence by [debuff_c]1[/color].\nWhen current HP is above [key_c]50%[/color], increases presence by [buff_c]2[/color]."
+  },
+  "HST_PU030_1_1": {
+    "Name": "Master of Imitation",
+    "Desc": "<skillDetail cards=\"57\">[l_card:\"57\"] gains [buff_c]15%[/color] increased attributes.</skillDetail>"
+  },
+  "HST_PU030_2_1": {
+    "Name": "Malevolence",
+    "Desc": "<skillDetail cards=\"56\">After [l_card:\"56\"] hits, steal all <img-Buff_Src>buffs and Shield from the target.</skillDetail>"
+  },
+  "HST_PU030_3_1": {
+    "Name": "Master Hunter",
+    "Desc": "<skillDetail cards=\"58\">[l_card:\"58\"] cost is reduced by [buff_c]2[/color].</skillDetail>"
+  },
+  "HST_PU030_3_2": {
+    "Name": "Prey",
+    "Desc": "<skillDetail cards=\"58\">[l_card:\"58\"] <hero/> deals an additional [buff_c]30%[/color] DMG to the target.</skillDetail>"
+  },
+  "HST_PU031_1_1": {
+    "Name": "Chicken Chance!",
+    "Desc": "<skillDetail cards=\"61\">[l_card:\"61\"] recovers an additional [buff_c]1[/color] SP.</skillDetail>"
+  },
+  "HST_PU031_1_2": {
+    "Name": "Chicken Wit!",
+    "Desc": "<skillDetail cards=\"61\">[l_card:\"61\"]: Draw an additional [buff_c]2[/color] cards.</skillDetail>"
+  },
+  "HST_PU031_2_1": {
+    "Name": "Rocket Chicken",
+    "Desc": "<skillDetail cards=\"59\">[l_card:\"59\"]: Can move up to [key_c]3[/color] hexes, shield increased by [buff_c]5%[/color].</skillDetail>"
+  },
+  "HST_PU031_3_1": {
+    "Name": "Pre-Fight Boost",
+    "Desc": "<hero/>Hero abilities In a fight are enhanced by [buff_c]75%[/color]."
+  },
+  "HST_PU034_1_1": {
+    "Name": "Colossal Shield",
+    "Desc": "At the start of Fight, gain an additional [buff_c]2[/color] layers of <heroAbility key=\"34\" con=\"34_0\">[l_status:\"Hero_034_1\"]</heroAbility><heroAbility key=\"34\" con=\"34_1\">[l_status:\"Hero_034_2\"]</heroAbility>."
+  },
+  "HST_PU034_2_1": {
+    "Name": "Self-Repair",
+    "Desc": "<skillDetail cards=\"128\">[l_card:\"128\"]: Recover an additional [buff_c]20%[/color] Max HP.</skillDetail>"
+  },
+  "HST_PU034_2_2": {
+    "Name": "High-Energy Core",
+    "Desc": "<skillDetail cards=\"128\">[l_card:\"128\"] additionally recovers [buff_c]5%[/color] Max HP and increases attack range by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU035_2_1": {
+    "Name": "Sacred Avatar",
+    "Desc": "<skillDetail cards=\"65\">[l_card:\"65\"] provides an additional [buff_c]10%[/color] shield and increases ATK by [buff_c]5%[/color].</skillDetail>"
+  },
+  "HST_PU035_3_1": {
+    "Name": "Firm Justice",
+    "Desc": "<skillDetail statuses=\"Hero_035_2\">For each stack of [l_status:\"Hero_035_2\"], <hero/> gains [buff_c]5[/color] Armor.</skillDetail>"
+  },
+  "HST_PU036_1_1": {
+    "Name": "Light Rock",
+    "Desc": "<skillDetail cards=\"66\">[l_card:\"66\"] token requirement reduced by [debuff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU036_1_2": {
+    "Name": "Death Metal",
+    "Desc": "<skillDetail cards=\"66\">[l_card:\"66\"] token requirement increased by [buff_c]1[/color], changed to <hero/>attack all enemy heroes.</skillDetail>"
+  },
+  "HST_PU036_2_1": {
+    "Name": "Destructive High Note",
+    "Desc": "<skillDetail cards=\"130\">[l_card:\"130\"] cost reduced by [buff_c]1[/color]. When hitting [key_c]3[/color] or more Heroes, gain an additional [buff_c]2[/color] layers of [l_status:\"Hero_036_1\"].</skillDetail>"
+  },
+  "HST_PU037_1_1": {
+    "Name": "Eternal Forge",
+    "Desc": "<skillDetail cards=\"69\">[l_card:\"69\"] increases damage to Turret/health recovery by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU037_1_2": {
+    "Name": "Scepter",
+    "Desc": "<skillDetail cards=\"69\">[l_card:\"69\"] cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU037_3_1": {
+    "Name": "Supreme King",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"70\"] to Hero cards."
+  },
+  "HST_PU038_1_1": {
+    "Name": "Simple Casting",
+    "Desc": "<skillDetail cards=\"72\">[l_card:\"72\"]: Cost reduced by [buff_c]2[/color].</skillDetail>"
+  },
+  "HST_PU038_1_2": {
+    "Name": "Enduring Magic",
+    "Desc": "<skillDetail cards=\"72\">When [l_card:\"72\"] enters the discard pile, tokens are no longer removed (playing still removes them).</skillDetail>"
+  },
+  "HST_PU038_2_1": {
+    "Name": "Soul Strike",
+    "Desc": "<skillDetail cards=\"73\">[l_card:\"73\"] DMG is additionally increased by [buff_c]2%[/color].</skillDetail>"
+  },
+  "HST_PU039_1_1": {
+    "Name": "Pain into Power",
+    "Desc": "<skillDetail cards=\"77\">When [l_card:\"77\"] discarded by a card, <hero/>attacks the nearest enemy Hero or Turret.</skillDetail>"
+  },
+  "HST_PU039_2_1": {
+    "Name": "Remembrance",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"77\"] to Hero cards."
+  },
+  "HST_PU039_3_1": {
+    "Name": "Resolute",
+    "Desc": "<skillDetail cards=\"77\">When [l_card:\"77\"] is discarded by a card, draw [buff_c]1[/color] card.</skillDetail>"
+  },
+  "HST_PU041_1_1": {
+    "Name": "Supply Channel",
+    "Desc": "<skillDetail cards=\"78\">[l_card:\"78\"]</skillDetail><skillDetail cards=\"79\">[l_card:\"79\"]</skillDetail><skillDetail cards=\"80\">[l_card:\"80\"]</skillDetail><skillDetail cards=\"78,79,80\"> cost [buff_c]50[/color] less Gold.</skillDetail>"
+  },
+  "HST_PU041_1_2": {
+    "Name": "More for the Same Price",
+    "Desc": "<skillDetail cards=\"78\">[l_card:\"78\"]</skillDetail><skillDetail cards=\"79\">[l_card:\"79\"]</skillDetail><skillDetail cards=\"80\">[l_card:\"80\"]</skillDetail><skillDetail cards=\"78,79,80\"> have [buff_c]25%[/color] stronger effects.</skillDetail>"
+  },
+  "HST_PU041_2_1": {
+    "Name": "Balance",
+    "Desc": "<skillDetail cards=\"81\">When [l_card:\"81\"] is in hand, each time you play [l_card:\"78\"] [l_card:\"79\"] [l_card:\"80\"], add [buff_c]1[/color] token, <hero/> gains [buff_c]4%[/color]×number of tokens Farming Efficiency.</skillDetail>"
+  },
+  "HST_PU041_2_2": {
+    "Name": "Credit Rating",
+    "Desc": "<skillDetail cards=\"81\">[l_card:\"81\"] Whenever in hand, playing [l_card:\"78\"] [l_card:\"79\"] [l_card:\"80\"] adds [buff_c]1[/color] token. <hero/> provides other allied Heroes with [buff_c]0.5%[/color]×token count Farming Efficiency.</skillDetail>"
+  },
+  "HST_PU041_3_1": {
+    "Name": "Boosted Stats",
+    "Desc": "<skillDetail statuses=\"Hero_041_2\">[l_status:\"Hero_041_2\"] additionally increases <hero/>'s [buff_c]5%[/color] ATK, [buff_c]5%[/color] Critical Chance, and [buff_c]5%[/color] Critical Damage.</skillDetail>"
+  },
+  "HST_PU043_2_1": {
+    "Name": "Loop Command",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"86\"] Hero card."
+  },
+  "HST_PU043_3_2": {
+    "Name": "Alloy Foreclaw",
+    "Desc": "Increases ATK provided by level and gold by [buff_c]10%[/color]."
+  },
+  "HST_PU044_2_1": {
+    "Name": "Burning Fury",
+    "Desc": "<skillDetail statuses=\"Hero_044_1,Hero_044_2\"><heroAbility key=\"44\" con=\"44_0\">[l_status:\"Hero_044_1\"]</heroAbility><heroAbility key=\"44\" con=\"44_1\">[l_status:\"Hero_044_2\"]</heroAbility>Each stack increases effect by [buff_c]5%[/color].</skillDetail>"
+  },
+  "HST_PU045_1_1": {
+    "Name": "Preparing to Sleep",
+    "Desc": "At the start of the game, gain [buff_c]5[/color] stacks of [l_status:\"Hero_045_2\"]."
+  },
+  "HST_PU045_2_1": {
+    "Name": "Golden Dream",
+    "Desc": "<skillDetail cards=\"88\">If the current [l_status:\"Hero_045_2\"] effect stacks reach [key_c]10[/color], [l_card:\"88\"] gains an additional [buff_c]5[/color] gold per stack of [l_status:\"Hero_045_2\"].</skillDetail>"
+  },
+  "HST_PU045_2_2": {
+    "Name": "Sweet Dream",
+    "Desc": "<skillDetail cards=\"88\">If the current [l_status:\"Hero_045_2\"] effect stacks reach [key_c]10[/color], [l_card:\"88\"] cost becomes [buff_c]0[/color].</skillDetail>"
+  },
+  "HST_PU045_3_1": {
+    "Name": "Premonition Dream",
+    "Desc": "<skillDetail cards=\"87\">If the current [l_status:\"Hero_045_2\"] effect stacks reach [key_c]5[/color], [l_card:\"87\"] additionally recovers [buff_c]1[/color] SP.</skillDetail>"
+  },
+  "HST_PU046_1_1": {
+    "Name": "Enhanced Revelation",
+    "Desc": "<skillDetail cards=\"92\">[l_card:\"92\"] will be discarded when the effect triggers, but DMG increases by [buff_c]75%[/color].</skillDetail>"
+  },
+  "HST_PU046_1_2": {
+    "Name": "Enhanced Revelation",
+    "Desc": "<skillDetail cards=\"92\">[l_card:\"92\"]: Increases DMG by [buff_c]15%[/color].</skillDetail>"
+  },
+  "HST_PU047_1_1": {
+    "Name": "Last Gasp",
+    "Desc": "<skillDetail statuses=\"Hero_047_2\">[l_status:\"Hero_047_2\"]Provides an additional [buff_c]25%[/color] ATK to allied Heroes</skillDetail>"
+  },
+  "HST_PU047_2_1": {
+    "Name": "Torment",
+    "Desc": "<skillDetail cards=\"94\">[l_card:\"94\"]'s target takes [debuff_c]8%[/color] more damage and gains [buff_c]50[/color] extra Bounty.</skillDetail>"
+  },
+  "HST_PU047_2_2": {
+    "Name": "Double Point",
+    "Desc": "<skillDetail cards=\"94\">[l_card:\"94\"]: Cost reduced by [buff_c]1[/color].</skillDetail>\nHero cards gain [buff_c]1[/color] additional [l_card:\"94\"]."
+  },
+  "HST_PU049_3_1": {
+    "Name": "Warden",
+    "Desc": "<skillDetail cards=\"95\">[l_card:\"95\"]: Each stack grants an additional [buff_c]8[/color] ATK.</skillDetail>"
+  },
+  "HST_PU050_1_1": {
+    "Name": "Abundant Rainfall",
+    "Desc": "<skillDetail cards=\"98\">[l_card:\"98\"]: When the token reaches [key_c]3[/color], the target changes to all allied heroes.</skillDetail>"
+  },
+  "HST_PU050_1_2": {
+    "Name": "Monsoon",
+    "Desc": "<skillDetail cards=\"98\">[l_card:\"98\"]: Recovers an additional [buff_c]50%[/color] of <hero/> ATK as HP.</skillDetail>"
+  },
+  "HST_PU050_2_1": {
+    "Name": "Mana Spring",
+    "Desc": "<skillDetail cards=\"150\">[l_card:\"150\"]: Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU050_3_1": {
+    "Name": "Lush",
+    "Desc": "<skillDetail cards=\"121\">[l_card:\"121\"]: Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU050_3_2": {
+    "Name": "Lush",
+    "Desc": "<skillDetail cards=\"121\">[l_card:\"121\"]: Cost increased by [debuff_c]1[/color], refreshed Creeps provide an additional [buff_c]35%[/color] gold.</skillDetail>"
+  },
+  "HST_PU051_1_1": {
+    "Name": "More Party",
+    "Desc": "<skillDetail cards=\"99\">[l_card:\"99\"]: Cost reduced by [buff_c]2[/color].</skillDetail>"
+  },
+  "HST_PU051_1_2": {
+    "Name": "Not Enough Fun",
+    "Desc": "<skillDetail cards=\"99\">[l_card:\"99\"]: Increase Fight Round count by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU051_2_1": {
+    "Name": "Endless Joy",
+    "Desc": "<skillDetail cards=\"100\">[l_card:\"100\"] now has no upper limit on tokens.</skillDetail>"
+  },
+  "HST_PU051_3_1": {
+    "Name": "Active Opening",
+    "Desc": "During the first action phase, search for [buff_c]1[/color] [l_card:\"99\"] and add it to your hand."
+  },
+  "HST_PU052_1_1": {
+    "Name": "Quietly",
+    "Desc": "<skillDetail cards=\"156\">[l_card:\"156\"] cost is reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU052_1_2": {
+    "Name": "Mobility Boost",
+    "Desc": "Adds [buff_c]1[/color] [l_card:\"156\"] to Hero cards."
+  },
+  "HST_PU052_2_1": {
+    "Name": "Enhanced Sight",
+    "Desc": "<hero/>'s DMG boost effect also works on the Field.\nGains an additional [buff_c]2[/color] ATK per level."
+  },
+  "HST_PU052_3_2": {
+    "Name": "Safety Device",
+    "Desc": "<skillDetail cards=\"103\">[l_card:\"103\"]: If the attack misses, additionally recover [buff_c]2[/color] SP.</skillDetail>"
+  },
+  "HST_PU053_1_1": {
+    "Name": "Double Steal",
+    "Desc": "<skillDetail cards=\"158\">[l_card:\"158\"]: If the attack hits, additionally perform [buff_c]1[/color] Steal.</skillDetail>"
+  },
+  "HST_PU053_1_2": {
+    "Name": "Warrior's Spirit",
+    "Desc": "<skillDetail cards=\"105,158\">[l_card:\"158\"]: If the attack hits a Hero, additionally provide [buff_c]1[/color] token to [l_card:\"105\"].</skillDetail>"
+  },
+  "HST_PU053_3_1": {
+    "Name": "Reinforced Chain",
+    "Desc": "<skillDetail cards=\"105\">[l_card:\"105\"]: Cost increased by [debuff_c]1[/color], effect changed to add [key_c]1[/color] token every [key_c]12[/color] Turns.</skillDetail>"
+  },
+  "HST_PU053_3_2": {
+    "Name": "Ghost Chain",
+    "Desc": "<skillDetail cards=\"104\">[l_card:\"104\"]: Extra search [l_card:\"105\"] add to hand.</skillDetail>"
+  },
+  "HST_PU054_1_1": {
+    "Name": "Annihilation",
+    "Desc": "<skillDetail cards=\"107\">[l_card:\"107\"] additionally increases [buff_c]5%[/color] <hero/> ATK DMG.</skillDetail>"
+  },
+  "HST_PU054_2_1": {
+    "Name": "Chaos Energy",
+    "Desc": "<skillDetail cards=\"106\">After [l_card:\"106\"] is played, search for [buff_c]1[/color] <hero/> Hero card and add it to your hand.</skillDetail>"
+  },
+  "HST_PU054_2_2": {
+    "Name": "Phantom Conduit",
+    "Desc": "<skillDetail cards=\"106\">After [l_card:\"106\"] is played, search for [buff_c]1[/color] target Hero card and add it to your hand.</skillDetail>"
+  },
+  "HST_PU055_1_1": {
+    "Name": "Enhanced Sorcery",
+    "Desc": "<hero/>'s Hero Ability is enhanced by [buff_c]50%[/color]."
+  },
+  "HST_PU055_2_1": {
+    "Name": "Savage Wisdom",
+    "Desc": "<skillDetail cards=\"109\">[l_card:\"109\"]: Draw [debuff_c]1[/color] extra card (regardless of hit).</skillDetail>"
+  },
+  "HST_PU055_2_2": {
+    "Name": "Rune Extension",
+    "Desc": "<skillDetail cards=\"109\">[l_card:\"109\"] Attack range increases by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU056_1_2": {
+    "Name": "Overheat",
+    "Desc": "When <hero/>'s Critical Chance is greater than or equal to [key_c]100%[/color], <hero/> gains [buff_c]20%[/color] Critical Damage."
+  },
+  "HST_PU056_2_1": {
+    "Name": "Progressive Amplification",
+    "Desc": "<skillDetail cards=\"113\">[l_card:\"113\"] No longer gains [buff_c]50%[/color] Critical Damage after all upgrades are completed. Instead, after playing [key_c]1[/color]/[key_c]2[/color]/[key_c]3[/color] times, gains [buff_c]10[/color]/[buff_c]15[/color]/[buff_c]25%[/color] Critical Damage.</skillDetail>"
+  },
+  "HST_PU057_1_1": {
+    "Name": "Solid Ice",
+    "Desc": "<skillDetail statuses=\"Hero_057_1\">[l_status:\"Hero_057_1\"] effect additionally grants [buff_c]10[/color] points of Armor.</skillDetail>"
+  },
+  "HST_PU057_2_1": {
+    "Name": "Sharp Hail",
+    "Desc": "<skillDetail cards=\"115\">When [l_card:\"115\"] hits an enemy hero, it applies [buff_c]10[/color] [l_status:\"Hero_Utility_3\"] for [key_c]10[/color] turns.</skillDetail>"
+  },
+  "HST_PU057_2_2": {
+    "Name": "Fierce Hail",
+    "Desc": "<skillDetail cards=\"115\">[l_card:\"115\"] Repeat an additional [buff_c]1[/color] time.</skillDetail>"
+  },
+  "HST_PU058_2_1": {
+    "Name": "Sustain",
+    "Desc": "<skillDetail cards=\"118\">[l_card:\"118\"] Duration increased by [buff_c]3[/color] turns.</skillDetail>"
+  },
+  "HST_PU058_2_2": {
+    "Name": "Swift Strike",
+    "Desc": "<skillDetail cards=\"117\">[l_card:\"117\"] Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU058_3_2": {
+    "Name": "Hunting Mark",
+    "Desc": "Before Wild Heart's attack hits, apply [buff_c]5[/color] [l_status:\"Hero_Utility_4\"] to the target."
+  },
+  "HST_PU059_2_1": {
+    "Name": "Big Ivan",
+    "Desc": "<skillDetail cards=\"147\">[l_card:\"147\"] range increased by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU059_2_2": {
+    "Name": "Directional Blast",
+    "Desc": "<skillDetail cards=\"147\">[l_card:\"147\"] reduces DMG to our Hero by [debuff_c]50%[/color].</skillDetail>"
+  },
+  "HST_PU059_3_1": {
+    "Name": "High Explosive",
+    "Desc": "<hero/>'s splash DMG is increased by [buff_c]5%[/color]."
+  },
+  "HST_PU059_3_2": {
+    "Name": "Powder Carnival",
+    "Desc": "<hero/> gains an additional [buff_c]2[/color] ATK every time attack hits."
+  },
+  "HST_PU060_1_1": {
+    "Name": "Plug and Play",
+    "Desc": "<skillDetail cards=\"157\">[l_card:\"157\"]: Cost reduced by [buff_c]2[/color].</skillDetail>"
+  },
+  "HST_PU060_2_1": {
+    "Name": "Holographic Defense",
+    "Desc": "<skillDetail cards=\"138\">[l_card:\"138\"]: The shield generated is increased by an additional [buff_c]33%[/color]<hero/>ATK.</skillDetail>"
+  },
+  "HST_PU060_2_2": {
+    "Name": "Triple Shot",
+    "Desc": "<skillDetail cards=\"139\">[l_card:\"139\"] attacks [buff_c]1[/color] more additional target.</skillDetail>"
+  },
+  "HST_PU062_1_1": {
+    "Name": "Quick Talk",
+    "Desc": "<skillDetail cards=\"162\">[l_card:\"162\"]: Search for a card even if missed.</skillDetail>"
+  },
+  "HST_PU062_1_2": {
+    "Name": "Truth Trigger",
+    "Desc": "<skillDetail cards=\"163\">[l_card:\"163\"]: Search for a card even if missed.</skillDetail>"
+  },
+  "HST_PU062_2_1": {
+    "Name": "Tear Off Disguise",
+    "Desc": "<skillDetail statuses=\"Hero_062_1\">When <hero/> attacks a target with [l_status:\"Hero_062_1\"], each stack grants <hero/> [buff_c]3[/color] Armor Penetration.</skillDetail>"
+  },
+  "HST_PU062_3_1": {
+    "Name": "Efficient Interrogation",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"161\"] to Hero cards."
+  },
+  "HST_PU062_3_2": {
+    "Name": "Negotiation Skills",
+    "Desc": "<skillDetail cards=\"162\">[l_card:\"162\"]: Spawns [l_card:\"161\"] into the draw pile instead.</skillDetail>"
+  },
+  "HST_PU064_1_2": {
+    "Name": "Inspire",
+    "Desc": "<skillDetail cards=\"180\">[l_card:\"180\"]: Cost reduced by [buff_c]1[/color].</skillDetail>\n<skillDetail statuses=\"Hero_064_2\">[l_status:\"Hero_064_2\"] additionally grants [buff_c]5%[/color] ATK of deceased units.</skillDetail>"
+  },
+  "HST_PU065_1_1": {
+    "Name": "Endless Killing Intent",
+    "Desc": "<skillDetail statuses=\"Hero_065_3\"><hero/> always retains at least [key_c]5[/color] stacks of [l_status:\"Hero_065_3\"].</skillDetail>"
+  },
+  "HST_PU065_2_1": {
+    "Name": "Bloodthirst",
+    "Desc": "In a fight, each successful attack grants an additional [buff_c]3[/color] stacks of [l_status:\"Hero_065_3\"]."
+  },
+  "HST_PU065_2_2": {
+    "Desc": "In Crimson form, <hero/> gains an additional [buff_c]1[/color] stack of [l_status:\"Hero_065_3\"] each time they deal damage to an enemy Hero."
+  },
+  "HST_PU065_3_1": {
+    "Name": "Soul Slash",
+    "Desc": "<skillDetail statuses=\"Hero_065_3\">The Penetration effect of [l_status:\"Hero_065_3\"] is increased by [buff_c]50%[/color].</skillDetail>"
+  },
+  "HST_PU065_3_2": {
+    "Name": "Soul Protection",
+    "Desc": "<skillDetail statuses=\"Hero_065_2\">[l_status:\"Hero_065_2\"] provides an additional [buff_c]5[/color] Armor.</skillDetail>"
+  },
+  "HST_PU066_1_1": {
+    "Name": "Abyssal Power",
+    "Desc": "When entering an Objective Fight or decisive Fight, gain an additional layer of [l_status:\"Hero_066_1\"]."
+  },
+  "HST_PU066_1_2": {
+    "Name": "Rapid Regeneration",
+    "Desc": "Recover all consumed feathers when [key_c]3[/color] feathers remain.\nGain [buff_c]2[/color] ATK per level."
+  },
+  "HST_PU066_3_1": {
+    "Name": "Shadow Blade",
+    "Desc": "Gains [buff_c]2%[/color] Critical Damage per level."
+  },
+  "HST_PU067_1_1": {
+    "Name": "Heavy Shell",
+    "Desc": "<skillDetail cards=\"187\">[l_card:\"187\"]: Attack deals [buff_c]125%[/color] DMG.</skillDetail>"
+  },
+  "HST_PU067_1_2": {
+    "Name": "Tactical Greeting",
+    "Desc": "<skillDetail cards=\"187\">If [l_card:\"187\"] secures a kill, restore [buff_c]1[/color] Strategy Point.</skillDetail>"
+  },
+  "HST_PU067_3_1": {
+    "Name": "Delightful Tea",
+    "Desc": "<skillDetail cards=\"186\" statuses=\"Card_HC00186_1\">[l_card:\"186\"]: Each stack of [l_status:\"Card_HC00186_1\"] provides an additional [buff_c]0.25%[/color] Critical Chance.</skillDetail>"
+  },
+  "HST_PU068_2_1": {
+    "Name": "Lucky Star",
+    "Desc": "<skillDetail cards=\"189\">[l_card:\"189\"] grants extra Shield equal to [buff_c]25%[/color] of damage dealt.</skillDetail>"
+  },
+  "HST_PU068_2_2": {
+    "Name": "Daylight Saving",
+    "Desc": "<skillDetail cards=\"190\">[l_card:\"190\"] grants extra Shield equal to [buff_c]15[/color] × level.</skillDetail>"
+  },
+  "HST_PU069_1_1": {
+    "Name": "Strong Body",
+    "Desc": "When Combat Rhythm is triggered, increase [buff_c]60[/color] Max HP."
+  },
+  "HST_PU069_1_2": {
+    "Name": "Power Strike",
+    "Desc": "When Combat Rhythm triggers an enhanced attack in a fight, also apply [buff_c]5[/color] [l_status:\"Hero_Utility_4\"] to the target."
+  },
+  "HST_PU069_2_1": {
+    "Name": "Cold Resistance",
+    "Desc": "<skillDetail statuses=\"Hero_069_2\">[l_status:\"Hero_069_2\"] effect is increased by [buff_c]3.5%[/color].</skillDetail>"
+  },
+  "HST_PU070_1_1": {
+    "Name": "Handheld Flower",
+    "Desc": "During the first action phase, spawn [buff_c]1[/color] [l_card:\"196\"] into your hand."
+  },
+  "HST_PU070_1_2": {
+    "Name": "Botany",
+    "Desc": "During the first action phase, search for [l_card:\"195\"] and add it to your hand."
+  },
+  "HST_PU070_2_1": {
+    "Name": "Knight's Investiture",
+    "Desc": "<skillDetail statuses=\"Hero_070_3\">[l_status:\"Hero_070_3\"] additionally provides [buff_c]12[/color] ATK.</skillDetail>"
+  },
+  "HST_PU070_3_2": {
+    "Name": "Floral Knowledge",
+    "Desc": "<skillDetail cards=\"195\">[l_card:\"195\"] cost is reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU071_1_1": {
+    "Name": "Straight to the Soul",
+    "Desc": "<skillDetail cards=\"199\">[l_card:\"199\"]: When hitting an enemy Hero, additionally applies [buff_c]2[/color] stacks of [l_status:\"Hero_071_1\"].</skillDetail>"
+  },
+  "HST_PU071_2_1": {
+    "Name": "Nevermore",
+    "Desc": "<skillDetail statuses=\"Hero_071_1\">[l_status:\"Hero_071_1\"] increases the kill bonus by [buff_c]15[/color] gold per stack.</skillDetail>"
+  },
+  "HST_PU071_3_1": {
+    "Name": "Nightmare",
+    "Desc": "<skillDetail cards=\"202\">[l_card:\"202\"]: Increase duration by [buff_c]1[/color] round.</skillDetail>"
+  },
+  "HST_PU072_1_2": {
+    "Name": "Pirate Game",
+    "Desc": "<skillDetail cards=\"204\">[l_card:\"204\"] grants [buff_c]50%[/color] more [l_status:\"Hero_072_1\"].</skillDetail>"
+  },
+  "HST_PU072_2_1": {
+    "Name": "A Barrel of Coins",
+    "Desc": "Gain [buff_c]200[/color] [l_status:\"Hero_072_1\"] at the start of the game."
+  },
+  "HST_PU072_3_1": {
+    "Name": "Hard Ram",
+    "Desc": "Special attack deals additional [buff_c]35[/color]×level DMG."
+  },
+  "HST_PU073_1_1": {
+    "Name": "Attraction",
+    "Desc": "<skillDetail cards=\"207\">[l_card:\"207\"]: Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU073_2_1": {
+    "Name": "Scales",
+    "Desc": "Gain an additional [buff_c]10[/color] Armor."
+  },
+  "HST_PU073_3_1": {
+    "Name": "Hallucinogen",
+    "Desc": "<skillDetail cards=\"209\">[l_card:\"209\"]: Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU073_3_2": {
+    "Name": "Severe Toxin",
+    "Desc": "<skillDetail statuses=\"Hero_073_1\">[l_status:\"Hero_073_1\"] increases [buff_c]20%[/color] DMG.</skillDetail>"
+  },
+  "HST_PU074_1_1": {
+    "Name": "Can't Wait",
+    "Desc": "In the first action phase, search for [l_card:\"212\"] and add it to your hand."
+  },
+  "HST_PU074_1_2": {
+    "Name": "Collector",
+    "Desc": "<skillDetail cards=\"212\">[l_card:\"212\"]: Cost reduced by [buff_c]2[/color].</skillDetail>"
+  },
+  "HST_PU074_2_1": {
+    "Name": "Mirror Trick",
+    "Desc": "<skillDetail cards=\"213\">[l_card:\"213\"]: Cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU074_3_1": {
+    "Name": "Memory Preservation",
+    "Desc": "<skillDetail cards=\"212\">[l_card:\"212\"]: Copied card's usage count increased by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00001": {
+    "Name": "Raid Mastery",
+    "Desc": "<skillDetail cards=\"@battle\">For this Athlete's cards, the cost of Initiate cards with a duration of no more than [key_c]2[/color] rounds is reduced by [buff_c]2[/color].</skillDetail>"
+  },
+  "HST00002": {
+    "Name": "Conqueror",
+    "Desc": "When using this Athlete's Hero card to initiate a Fight and score a kill, the Athlete gains [buff_c]12[/color] ATK and [buff_c]120[/color] Max HP."
+  },
+  "HST00003": {
+    "Name": "Swift Combo",
+    "Desc": "For every action taken during a Fight, the next action deals [buff_c]8%[/color] more DMG. Resets at the end of each round."
+  },
+  "HST00004": {
+    "Name": "Three-Strike to Victory",
+    "Desc": "The first [buff_c]3[/color] attacks in a Fight deal [buff_c]10%[/color] more damage and have [buff_c]10%[/color] higher hit rate, subsequent attacks deal [debuff_c]5%[/color] less damage."
+  },
+  "HST00005": {
+    "Name": "Barbarian",
+    "Desc": "Reduces [debuff_c]10[/color] Armor, but increases [buff_c]250[/color] Max HP."
+  },
+  "HST00006": {
+    "Name": "Siege",
+    "Desc": "In a Fight, if the number of alive ally units is greater than the enemy's, for each additional unit, this Athlete gains [buff_c]2%[/color] hit rate."
+  },
+  "HST00007": {
+    "Name": "Stable Shield",
+    "Desc": "When carrying a shield, gain [buff_c]10[/color] Armor."
+  },
+  "HST00008": {
+    "Name": "Power Shield",
+    "Desc": "When carrying a shield, gain Level × [buff_c]2[/color] ATK."
+  },
+  "HST00009": {
+    "Name": "Wild Magic",
+    "Desc": "Increases [buff_c]5%[/color] Critical Chance and [buff_c]25%[/color] Critical Damage."
+  },
+  "HST00010": {
+    "Name": "Dangerous Balance",
+    "Desc": "When Armor does not exceed [key_c]60[/color], increases [buff_c]30[/color] ATK."
+  },
+  "HST00011": {
+    "Name": "Debuff Expert",
+    "Desc": "When applying a debuff, increase [buff_c]4[/color] ATK. Up to [key_c]40[/color]."
+  },
+  "HST00012": {
+    "Name": "Steady Assault",
+    "Desc": "Reduce [debuff_c]10%[/color] Critical Chance, ATK from equipment × [buff_c]130%[/color]."
+  },
+  "HST00013": {
+    "Name": "Armor Penetration",
+    "Desc": "Increase [buff_c]5[/color] Penetration."
+  },
+  "HST00014": {
+    "Name": "Flanking Attack",
+    "Desc": "In a Fight, whenever ally tank Hero is attacked by an enemy unit, the DMG you deal to that unit next time increases by [buff_c]5%[/color]."
+  },
+  "HST00015": {
+    "Name": "Bloodthirst",
+    "Desc": "When landing a Crit in a Fight, restore [buff_c]10%[/color] ATK HP."
+  },
+  "HST00016": {
+    "Name": "Assassin's Price",
+    "Desc": "The [key_c]3[/color]rd equipment costs ×[key_c]125%[/color]. On kill, gain an additional [buff_c]100[/color] gold and [buff_c]10[/color] ATK."
+  },
+  "HST00017": {
+    "Name": "Protector",
+    "Desc": "In a fight, when the number of alive ally melee units is no more than [key_c]2[/color], add [buff_c]3[/color] Presence."
+  },
+  "HST00018": {
+    "Name": "Marksman Tenacity",
+    "Desc": "Gain an additional [buff_c]25[/color] Max HP per level, up to [key_c]250[/color]."
+  },
+  "HST00019": {
+    "Name": "Volley",
+    "Desc": "In a Fight, for each ranged ally unit, this Athlete gains [buff_c]2%[/color] hit rate and [buff_c]2%[/color] damage."
+  },
+  "HST00020": {
+    "Name": "Kill Training",
+    "Desc": "This Athlete gains [buff_c]250%[/color] EXP from kills and assists."
+  },
+  "HST00021": {
+    "Name": "Double-Edged Sword",
+    "Desc": "Dealing DMG are increased by [buff_c]10%[/color]. Taking DMG are increased by [buff_c]5%[/color]."
+  },
+  "HST00022": {
+    "Name": "Defense Training",
+    "Desc": "Increase [buff_c]1[/color] Presence and [buff_c]5[/color] Armor."
+  },
+  "HST00023": {
+    "Name": "Unexpected Wealth",
+    "Desc": "When reaching Turn [key_c]50[/color], gain [buff_c]500[/color] gold."
+  },
+  "HST00024": {
+    "Name": "Concealment",
+    "Desc": "In a fight, if the number of currently alive melee units on our side is not less than [key_c]3[/color]/[key_c]4[/color], reduce [debuff_c]1[/color]/[debuff_c]2[/color] presence."
+  },
+  "HST00025": {
+    "Desc": "Mage/SUP Hero: Gains an additional [buff_c]10[/color] Max HP and [buff_c]2[/color] ATK per level."
+  },
+  "HST00026": {
+    "Desc": "Mage Hero: (Only one copy of this effect can apply per team) Recovers [buff_c]2[/color] SP after playing the [key_c]8[/color]th card."
+  },
+  "HST00027": {
+    "Name": "Thunder Wound",
+    "Desc": "<skillDetail statuses=\"Hero_009_1\">The multiplier for [l_status:\"Hero_009_1\"] is additionally raised by (ATK/[buff_c]100[/color])%</skillDetail>"
+  },
+  "HST00028": {
+    "Name": "Voodoo Mastery",
+    "Desc": "Level cap is increased to [buff_c]25[/color], and EXP gained is multiplied by [buff_c]120%[/color]."
+  },
+  "HST00029": {
+    "Name": "Soul Drain",
+    "Desc": "Extra attacks have [buff_c]30%[/color] Lifesteal."
+  },
+  "HST00030": {
+    "Name": "Practice Makes Perfect",
+    "Desc": "<skillDetail cards=\"@all\">After playing a card from this Athlete [key_c]3[/color] times, its cost is reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00031": {
+    "Name": "Killing Power",
+    "Desc": "When this athlete participates in a kill, they gain [buff_c]6[/color] ATK, up to [key_c]5[/color] times. Upon reaching [key_c]5[/color] times, they also gain [buff_c]10%[/color] Critical Damage."
+  },
+  "HST00032": {
+    "Name": "Jungle Bounty",
+    "Desc": "Killing creeps in the enemy jungle grants an additional Level×[debuff_c]2[/color] gold."
+  },
+  "HST00033": {
+    "Name": "Shared Loot",
+    "Desc": "When other allied heroes kill creeps with cards, this athlete also gains [buff_c]35%[/color] gold."
+  },
+  "HST00034": {
+    "Name": "Wealth Offensive",
+    "Desc": "Increases [buff_c]5%[/color] Offensive Scaling. When gold reaches [key_c]6000[/color], additionally increases [buff_c]5%[/color] Offensive Scaling."
+  },
+  "HST00035": {
+    "Name": "Gilded Armor",
+    "Desc": "Increases [buff_c]5%[/color] Defensive Scaling. When gold reaches [key_c]6000[/color], additionally increases [buff_c]5%[/color] Defensive Scaling."
+  },
+  "HST00036": {
+    "Name": "Endurance Expert",
+    "Desc": "After more than [buff_c]6[/color] rounds of fighting, deals an additional [buff_c]10%[/color] DMG."
+  },
+  "HST00037": {
+    "Name": "Revenge Strike",
+    "Desc": "During a fight, after being attacked, the next attack deals an additional [buff_c]5%[/color] DMG."
+  },
+  "HST00038": {
+    "Name": "Single-use Bounty",
+    "Desc": "When playing this Athlete's [key_c]Single-use[/color] card, gain [buff_c]30[/color] gold."
+  },
+  "HST00039": {
+    "Name": "Single-use Vitality",
+    "Desc": "When playing this Athlete's [key_c]Single-use[/color] card, gain [buff_c]50[/color] Max HP, up to [key_c]400[/color]."
+  },
+  "HST00040": {
+    "Name": "Single-use Power",
+    "Desc": "When this athlete's card is played, gain [buff_c]5[/color] ATK, up to [key_c]40[/color] ATK."
+  },
+  "HST00041": {
+    "Name": "Card Power",
+    "Desc": "When playing this Athlete's card, gain [buff_c]3[/color] ATK, up to [key_c]30[/color]."
+  },
+  "HST00042": {
+    "Name": "Card Vitality",
+    "Desc": "When playing this Athlete's card, gain [buff_c]30[/color] Max HP, up to [key_c]300[/color]."
+  },
+  "HST00043": {
+    "Name": "Power Boost",
+    "Desc": "In a fight, when receiving buff effects, gain [buff_c]8[/color] ATK, up to [key_c]40[/color] ATK. Removed after Fight."
+  },
+  "HST00044": {
+    "Name": "Steady Boost",
+    "Desc": "In a fight, when receiving buff effects, gain [buff_c]2[/color] Armor, up to [key_c]10[/color] Armor. Removed after Fight."
+  },
+  "HST00045": {
+    "Name": "Steady Barrier",
+    "Desc": "In a fight, if this is the ally unit with the highest Armor among surviving units, gain [buff_c]2[/color] Presence."
+  },
+  "HST00046": {
+    "Name": "Kill Reward",
+    "Desc": "After participating in [key_c]2[/color] kills, gain [buff_c]150[/color] gold."
+  },
+  "HST00047": {
+    "Name": "Fast Attack",
+    "Desc": "When this Athlete attacks a hero and deals DMG on the Field, there is a [key_c]50%[/color] chance to draw [buff_c]1[/color] card."
+  },
+  "HST00048": {
+    "Name": "Bullying",
+    "Desc": "On the Field, deals [buff_c]5%[/color] extra DMG to enemies below [key_c]40%[/color] Max HP."
+  },
+  "HST00049": {
+    "Desc": "Recovers an additional [buff_c]8[/color] HP per Turn on the sandbox."
+  },
+  "HST00050": {
+    "Desc": "Harass has an additional [buff_c]1.5%[/color] hit rate."
+  },
+  "HST00051": {
+    "Name": "Impact",
+    "Desc": "The first attack in a fight deals bonus damage equal to [buff_c]3%[/color] of this hero's Max HP."
+  },
+  "HST00052": {
+    "Name": "Crushing DMG",
+    "Desc": "In a fight, if attacking a target with less current HP than yourself, this attack gains [buff_c]3%[/color] of your current HP ATK."
+  },
+  "HST00053": {
+    "Name": "Precision Strike",
+    "Desc": "The first attack in a fight gains [buff_c]100%[/color] Accuracy."
+  },
+  "HST00054": {
+    "Name": "Mania",
+    "Desc": "<skillDetail statuses=\"Hero_001_1\">No longer reduces [l_status:\"Hero_001_1\"] stacks per turn, and reduces [l_status:\"Hero_001_1\"] stacks by [debuff_c]3[/color] more through attacks.</skillDetail>"
+  },
+  "HST00055": {
+    "Name": "Indestructible Legacy",
+    "Desc": "<skillDetail cards=\"3\">After playing [l_card:\"3\"] [key_c]3[/color] times, the cost of [l_card:\"3\"] is reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00056": {
+    "Name": "Reviving Wind",
+    "Desc": "In a fight, recover [buff_c]3%[/color] of lost HP every [key_c]4[/color] attacks received."
+  },
+  "HST00057": {
+    "Name": "Meat Shield",
+    "Desc": "In a fight, if this unit has the highest current HP among your surviving units, gain [buff_c]2[/color] Presence."
+  },
+  "HST00058": {
+    "Name": "Blitz",
+    "Desc": "When playing a card that moves your hero, the hit rate of that hero in Fights initiated this turn increases by [buff_c]5%[/color]."
+  },
+  "HST00059": {
+    "Name": "Sole Barrier",
+    "Desc": "When entering an Objective Fight or Showdown, if your team has only [key_c]1[/color] tank hero, increase [buff_c]2[/color] Presence and [buff_c]5[/color] Armor. Remove after the Fight."
+  },
+  "HST00060": {
+    "Name": "Healing Armor",
+    "Desc": "If you deal damage to a ranged unit In a fight, recover [buff_c]100%[/color] Armor HP."
+  },
+  "HST00061": {
+    "Name": "Siege Reward",
+    "Desc": "When the first enemy Turret is destroyed, gain [buff_c]1[/color] level."
+  },
+  "HST00062": {
+    "Name": "Blood Money",
+    "Desc": "The price of the [key_c]3[/color]rd equipment ×[key_c]125%[/color]. Gain an additional [buff_c]50[/color] gold when assisting."
+  },
+  "HST00063": {
+    "Name": "Critical Burst",
+    "Desc": "In a fight, after receiving [key_c]3[/color] buff effects, gain [buff_c]15%[/color] Critical Damage. Removed after Fight."
+  },
+  "HST00064": {
+    "Name": "Hold the Line",
+    "Desc": "When entering Fight, if there are at least [key_c]3[/color] enemy units, gain [buff_c]5[/color] Armor. Removed after Fight."
+  },
+  "HST00065": {
+    "Name": "Heavy Tactics",
+    "Desc": "<skillDetail cards=\"@battle\">This Athlete's Initiate cards with a cost of at least [key_c]8[/color] have their cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00066": {
+    "Name": "Long-Range Assault",
+    "Desc": "<skillDetail cards=\"131\">[l_card:\"131\"]: Search for [l_card:\"9\"] to add to hand when hitting at least [key_c]2[/color] enemy Heroes.</skillDetail>"
+  },
+  "HST00067": {
+    "Name": "Final Shot",
+    "Desc": "<skillDetail cards=\"140\">[l_card:\"140\"] now attacks Creeps, Turrets, and enemy Heroes.</skillDetail>"
+  },
+  "HST00068": {
+    "Name": "Jungle Training",
+    "Desc": "EXP gained from killing Creeps increases by [buff_c]15%[/color]. If the Creep is killed in the enemy Jungle, the EXP increases by an additional [buff_c]45%[/color]."
+  },
+  "HST00069": {
+    "Name": "Golden Movement",
+    "Desc": "Gain [buff_c]60%[/color] Farming Efficiency when moving through card effects, lasting for [key_c]1[/color] turn."
+  },
+  "HST00070": {
+    "Name": "Burst Enhancement",
+    "Desc": "In a fight, the first attack increases [buff_c]30%[/color] Critical Damage."
+  },
+  "HST00071": {
+    "Name": "Burst Charge",
+    "Desc": "<skillDetail statuses=\"Hero_006_1\">In a fight, each time [l_status:\"Hero_006_1\"] is triggered, gain [buff_c]1[/color] stack of charge. Each stack provides [buff_c]10%[/color] Critical Chance and [buff_c]5%[/color] Critical Damage. All charges are removed after a critical attack.</skillDetail>"
+  },
+  "HST00072": {
+    "Name": "Focused Attack",
+    "Desc": "In a fight, consecutive attacks on the same target deal an additional [buff_c]10%[/color] DMG. (This effect [debuff_c]does not stack[/color] and resets when switching targets)"
+  },
+  "HST00073": {
+    "Name": "Turret Breaker",
+    "Desc": "If a card deals damage to a Turret, deal an additional [buff_c]1[/color] damage."
+  },
+  "HST00074": {
+    "Name": "More Happiness",
+    "Desc": "Max level is increased to [buff_c]25[/color]. Each time you stun an enemy In a fight (including via [l_status:\"Card_HC00146_1\"]), gain [buff_c]10%[/color] of the current required EXP for leveling up."
+  },
+  "HST00075": {
+    "Name": "Aggressive Economy",
+    "Desc": "Reduces [debuff_c]15%[/color] Farming Efficiency, but increases gold rewards from kills, assists, and destroying Turrets by [buff_c]50[/color]."
+  },
+  "HST00076": {
+    "Name": "MID Killer",
+    "Desc": "Deals an additional [buff_c]5%[/color] DMG to enemy MID Athlete."
+  },
+  "HST00077": {
+    "Name": "BOT Killer",
+    "Desc": "Deals an additional [buff_c]5%[/color] DMG to enemy BOT Athlete."
+  },
+  "HST00078": {
+    "Name": "Golden Card",
+    "Desc": "When playing this Athlete's Hero card, gain [buff_c]30[/color] gold."
+  },
+  "HST00079": {
+    "Name": "Weakness Mark",
+    "Desc": "After attacking a target unit In a fight, other units' DMG to that target increases by [buff_c]3%[/color], lasting until the next attack."
+  },
+  "HST00080": {
+    "Name": "Fortune",
+    "Desc": "When drawing a card during a Turn, gain [buff_c]50[/color] gold, effective once per action phase."
+  },
+  "HST00081": {
+    "Name": "Preparation Action",
+    "Desc": "On Turn [key_c]25[/color], spawn [buff_c]1[/color] [key_c]Single-use[/color] [l_card:\"TC10025\"] and shuffle it into the draw pile."
+  },
+  "HST00082": {
+    "Name": "Lucky Heal",
+    "Desc": "Increases [buff_c]5%[/color] Critical Chance. Applied heals and shields [buff_c]can crit[/color]."
+  },
+  "HST00083": {
+    "Name": "Imbalance Strike",
+    "Desc": "On the Field, when attacking an enemy Hero and dealing DMG, apply [buff_c]8%[/color] Vulnerability (only for Field DMG). Lasts until the end of the current action phase."
+  },
+  "HST00084": {
+    "Name": "Dominate Lane",
+    "Desc": "If located outside the outer Turret on a lane and there are no enemy Heroes within [key_c]1[/color] hex, gain an additional [buff_c]20[/color] gold per turn (affected by Farming Efficiency)."
+  },
+  "HST00085": {
+    "Name": "Death Interest",
+    "Desc": "When you get a kill, gain [buff_c]30[/color] gold per Turn (affected by Farming Efficiency) for [key_c]5[/color] Turns."
+  },
+  "HST00086": {
+    "Name": "Lane Control",
+    "Desc": "While in lane, Farming Efficiency increases by [buff_c]8%[/color], but harass hit rate decreases by [debuff_c]3%[/color]."
+  },
+  "HST00087": {
+    "Name": "Gold Farming Space",
+    "Desc": "When the enemy outer Turret in your lane is destroyed, gain [buff_c]8%[/color] Farming Efficiency. If your team's outer Turret in the same lane is still alive, gain an additional [buff_c]100[/color] gold."
+  },
+  "HST00088": {
+    "Name": "Bully",
+    "Desc": "If the opposing hero's HP is below [key_c]60%[/color] of Max HP, harass hit rate increases by [buff_c]3%[/color]."
+  },
+  "HST00089": {
+    "Name": "Ambush",
+    "Desc": "On the Field, when attacking in the Jungle, hit rate increases by [buff_c]100%[/color], and damage increases by [buff_c]5%[/color]."
+  },
+  "HST00090": {
+    "Name": "Full-body Impact",
+    "Desc": "When attacking on the battlefield, deal [buff_c]1%[/color] extra damage per [key_c]150[/color] Max HP."
+  },
+  "HST00091": {
+    "Name": "Field Positioning",
+    "Desc": "At level [key_c]6[/color]/[key_c]11[/color], reduces DMG taken from harass and card attack by [debuff_c]5[/color]/[debuff_c]10%[/color]."
+  },
+  "HST00092": {
+    "Name": "Agile Movement",
+    "Desc": "In a fight, if HP is below [key_c]60%[/color] of Max HP, Presence is halved (cannot be lower than [debuff_c]1[/color])."
+  },
+  "HST00093": {
+    "Name": "Starting Funds",
+    "Desc": "Gain [buff_c]300[/color] gold at the start of the game, but Farming Efficiency is reduced by [debuff_c]15%[/color]."
+  },
+  "HST00094": {
+    "Name": "Exclusive Recipe",
+    "Desc": "<skillDetail cards=\"@hero\">If the Hero card targets itself, the effect becomes [buff_c]150%[/color].</skillDetail>"
+  },
+  "HST00095": {
+    "Name": "Elite Education",
+    "Desc": "Farming Efficiency is reduced by [debuff_c]15%[/color].\nAt the start of the first action phase, increase level by [buff_c]2[/color]."
+  },
+  "HST00096": {
+    "Name": "Deep into Enemy Lines",
+    "Desc": "Add [buff_c]3[/color] Presence. When selecting attack targets, the presence of enemy ranged units is multiplied by [key_c]2[/color]."
+  },
+  "HST00097": {
+    "Name": "Firepower Surge",
+    "Desc": "Increases DMG dealt In a fight by [buff_c]5%[/color]. When selecting attack targets, the presence of enemy melee units is multiplied by [key_c]2[/color]."
+  },
+  "HST00098": {
+    "Name": "Crit Boost",
+    "Desc": "Upon reaching level [key_c]11[/color], increases Critical Chance by [buff_c]10%[/color]."
+  },
+  "HST00099": {
+    "Name": "Defense Collapse",
+    "Desc": "In a fight, when attacking an enemy unit with armor reduction, increase [buff_c]15%[/color] Critical Chance."
+  },
+  "HST00100": {
+    "Name": "Pumpkin Preparation",
+    "Desc": "<skillDetail statuses=\"Hero_051_1\">When entering a Fight, if Bebe's presence is among the top [key_c]2[/color] in the team, gain an additional [buff_c]0.2[/color] Armor per stack of [l_status:\"Hero_051_1\"]. Otherwise, gain an additional [buff_c]1[/color] ATK per stack. Lasts until the Fight ends.</skillDetail>"
+  },
+  "HST00101": {
+    "Name": "Showdown Power",
+    "Desc": "When the first Final Battle begins (by playing [l_card:\"RU00001\"] or a forced Final Battle), gain [buff_c]12%[/color] Offensive Scaling."
+  },
+  "HST00102": {
+    "Name": "Showdown Fortitude",
+    "Desc": "When the first Final Battle begins (by playing [l_card:\"RU00001\"] or a forced Final Battle), gain [buff_c]12%[/color] Defensive Scaling."
+  },
+  "HST00103": {
+    "Name": "Final Supply",
+    "Desc": "Upon reaching the final Turn (before the Showdown), gain [buff_c]700[/color] gold."
+  },
+  "HST00104": {
+    "Name": "Guardian Deity",
+    "Desc": "Max HP provided by Hero Skills (Including Guardian Deity) × [buff_c]150%[/color]. Increases [buff_c]100[/color] Max HP."
+  },
+  "HST00105": {
+    "Name": "Blade Master",
+    "Desc": "ATK provided by Hero Skills (Including Blade Master) × [buff_c]150%[/color]. Increases [buff_c]10[/color] ATK."
+  },
+  "HST00106": {
+    "Name": "Legendary Hero",
+    "Desc": "ATK and Max HP provided by Hero Skills (Including Legendary Hero) × [buff_c]125%[/color]. Increases ATK by [buff_c]5[/color] and Max HP by [buff_c]50[/color]."
+  },
+  "HST00107": {
+    "Name": "Steadfast Power",
+    "Desc": "Increases ATK by [buff_c]0.5[/color]×Armor. However, ATK growth per level is reduced by [debuff_c]1.5[/color]."
+  },
+  "HST00108": {
+    "Name": "Late Bloomer",
+    "Desc": "Initial ATK is reduced by [debuff_c]21[/color], but ATK growth per level is increased by [buff_c]3[/color]."
+  },
+  "HST00109": {
+    "Name": "Sharpened by Fight",
+    "Desc": "For each equipment activated, gain [buff_c]2[/color] Penetration. After activating [buff_c]3[/color] pieces, gain an additional [buff_c]2[/color] Penetration."
+  },
+  "HST00110": {
+    "Name": "Rapid Growth",
+    "Desc": "For the first [key_c]10[/color] levels, ATK growth per level increases by [buff_c]1.5[/color], and Max HP growth per level increases by [buff_c]9[/color]."
+  },
+  "HST00111": {
+    "Name": "Milestone",
+    "Desc": "When reaching level [key_c]11[/color], Offensive and Defensive Scaling increases by [buff_c]6%[/color]."
+  },
+  "HST00112": {
+    "Name": "Damage Absorption",
+    "Desc": "Other allied heroes in the same position take [debuff_c]15%[/color] less Field DMG, while you take an additional [buff_c]15%[/color] Field DMG."
+  },
+  "HST00113": {
+    "Name": "Flesh Power",
+    "Desc": "When Max HP exceeds [key_c]3500[/color], gain [buff_c]50[/color] ATK."
+  },
+  "HST00114": {
+    "Name": "Armed Tactics",
+    "Desc": "Recover [buff_c]1[/color] SP each time the equipment is activated."
+  },
+  "HST00115": {
+    "Name": "Lone Wolf",
+    "Desc": "If the Initiate card of this athlete is played to start a Fight, and only [key_c]1[/color] allied hero enters the Fight, the hero deals [buff_c]15%[/color] more DMG."
+  },
+  "HST00116": {
+    "Name": "Outnumbered",
+    "Desc": "<skillDetail cards=\"@battle\">If the Athlete's Initiate card is played to start a Fight, and the number of allied heroes is not greater than the enemy's, the Fight is extended by [buff_c]1[/color] Round.</skillDetail>"
+  },
+  "HST00117": {
+    "Name": "Radical Jungle Clear",
+    "Desc": "Only JUG Athletes can activate this.\nGold gained from Creeps increases by [buff_c]30%[/color]. When eliminating a Creep, take [debuff_c]1.5%[/color] Max HP DMG (this effect cannot reduce HP below [key_c]50%[/color])."
+  },
+  "HST00118": {
+    "Name": "Arms Scholar",
+    "Desc": "EXP gained is reduced by [debuff_c]20%[/color]. For each activated equipment, EXP gained increases by [buff_c]30%[/color]."
+  },
+  "HST00119": {
+    "Name": "Enhanced Teamfight Accuracy",
+    "Desc": "Increases hit rate by [buff_c]5%[/color] in Objective Fights and Showdowns."
+  },
+  "HST00120": {
+    "Name": "Enhanced Teamfight Evasion",
+    "Desc": "Increases combat evasion rate by +[buff_c]5%[/color] in Objective Fights and Showdowns."
+  },
+  "HST00121": {
+    "Name": "Take Initiative",
+    "Desc": "In actively initiated fights, increases [buff_c]5%[/color] hit rate."
+  },
+  "HST00122": {
+    "Name": "Living Repair",
+    "Desc": "<skillDetail cards=\"25\">[l_card:\"25\"] can choose [l_card:\"23\"] target to use, making the target immediately attack all enemy heroes: guaranteed hit, dealing [buff_c]50%[/color] DMG.</skillDetail>"
+  },
+  "HST00123": {
+    "Name": "Repair on the Fly",
+    "Desc": "<skillDetail cards=\"25\">Gain [buff_c]1[/color] stack of [l_status:\"Hero_012_1\"] after playing [l_card:\"25\"].</skillDetail>"
+  },
+  "HST00124": {
+    "Name": "Long-Range Strike",
+    "Desc": "Increases Field DMG by (distance to target × [buff_c]10[/color])%."
+  },
+  "HST00125": {
+    "Name": "Brawl",
+    "Desc": "Special Attacks cannot select a target. <skillDetail cards=\"36\">[l_card:\"36\"]'s fight initiation Range becomes [buff_c]2[/color].</skillDetail>"
+  },
+  "HST00126": {
+    "Name": "Energy Conduit",
+    "Desc": "<skillDetail cards=\"62\">[l_card:\"62\"] changes to recover HP for the target, the recovery value is still based on Peter's Max HP.</skillDetail>"
+  },
+  "HST00127": {
+    "Name": "Copy Command",
+    "Desc": "<skillDetail cards=\"85\">[l_card:\"85\"] The EXP and gold gained will be [buff_c]50%[/color] copied to the nearest allied Hero.</skillDetail>"
+  },
+  "HST00128": {
+    "Name": "Lesson of Death",
+    "Desc": "<skillDetail cards=\"93\">[l_card:\"93\"] also provides the target Hero with [buff_c]25%[/color] of the EXP needed for the current upgrade.</skillDetail>"
+  },
+  "HST00129": {
+    "Name": "Echo",
+    "Desc": "The hero ability's search for [l_card:\"96\"] becomes generate [buff_c]1[/color] [key_c]Single-use[/color], [key_c]Perishable[/color] [l_card:\"96\"] instead. Multiple copies can coexist."
+  },
+  "HST00130": {
+    "Name": "Backstab",
+    "Desc": "<skillDetail cards=\"103\">The Field attack DMG of [l_card:\"103\"] is increased by ([buff_c]1.5[/color]×Hero level)%.</skillDetail>"
+  },
+  "HST00131": {
+    "Name": "Power of Vengeance",
+    "Desc": "<skillDetail statuses=\"Hero_054_1\">When an enemy unit with [l_status:\"Hero_054_1\"] dies, increase [buff_c]10[/color] ATK until the end of the current game.</skillDetail>"
+  },
+  "HST00132": {
+    "Name": "Field Coordination",
+    "Desc": "<skillDetail cards=\"118\">While [l_card:\"118\"] is active, its target gains [buff_c]5%[/color] additional harass Accuracy (automatic harass only).</skillDetail>"
+  },
+  "HST00133": {
+    "Name": "Quantity Concept",
+    "Desc": "Initial Warden Charges become [buff_c]2[/color]. The Warden loses [debuff_c]10[/color] Armor."
+  },
+  "HST00134": {
+    "Name": "Infiltration",
+    "Desc": "Upon reaching level [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color], gain [buff_c]4[/color] Penetration each."
+  },
+  "HST00135": {
+    "Name": "Giant Slayer",
+    "Desc": "In a fight, prioritizes attacking the enemy unit with the highest HP."
+  },
+  "HST00136": {
+    "Name": "Justice Will Be Rewarded",
+    "Desc": "<skillDetail cards=\"64\">When play [l_card:\"64\"], gain [buff_c]100[/color] gold.</skillDetail>"
+  },
+  "HST00137": {
+    "Name": "Cheating",
+    "Desc": "<skillDetail statuses=\"Hero_067_1\">When entering a fight, [l_status:\"Hero_067_1\"] starts in Red.</skillDetail>"
+  },
+  "HST00138": {
+    "Name": "Swordmaster",
+    "Desc": "<skillDetail cards=\"176\">[l_card:\"176\"] cost reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00139": {
+    "Name": "Killing Aura",
+    "Desc": "When entering an Objective Fight or decisive Fight, immediately gain total number of participating units layers of [l_status:\"Hero_065_3\"]."
+  },
+  "HST00140": {
+    "Name": "Grenade",
+    "Desc": "When dealing DMG to a Turret, there is a Critical Chance probability to increase [buff_c]2[/color] DMG."
+  },
+  "HST00141": {
+    "Name": "Bernoulli Effect",
+    "Desc": "<skillDetail cards=\"120\">[l_card:\"120\"]: Duration gains +[buff_c]1[/color] round and causes other Heroes along the path to join the Fight.</skillDetail>"
+  },
+  "HST00142": {
+    "Name": "Close Encounter",
+    "Desc": "on the battlefield, both DMG taken and DMG dealt are increased by [buff_c]10%[/color]."
+  },
+  "HST00143": {
+    "Name": "Rain of Wealth",
+    "Desc": "<skillDetail cards=\"98\">The target of [l_card:\"98\"] gains [buff_c]15%[/color] Farming Efficiency for [key_c]5[/color] turns.</skillDetail>"
+  },
+  "HST00144": {
+    "Name": "Stock Up",
+    "Desc": "<skillDetail cards=\"27\">If the total cost of equipped items exceeds [key_c]9000[/color], gain an additional [buff_c]10[/color] gold whenever [l_card:\"27\"] triggers.</skillDetail>"
+  },
+  "HST00145": {
+    "Name": "The More, The Better",
+    "Desc": "If there are at least [key_c]3[/color] alive ally melee units In a fight, the total shield applied is multiplied by [buff_c]115%[/color]."
+  },
+  "HST00146": {
+    "Name": "Intensified Burning",
+    "Desc": "When a battlefield attack kills an enemy hero, gain [buff_c]3[/color] stacks of [l_status:\"Hero_059_2\"]."
+  },
+  "HST00147": {
+    "Name": "More Bombs",
+    "Desc": "<skillDetail cards=\"134\">For each destroyed enemy Turret, the cost of [l_card:\"134\"] is reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00148": {
+    "Name": "Guilty Until Proven Innocent",
+    "Desc": "<skillDetail statuses=\"Hero_062_1\">When applying [l_status:\"Hero_062_1\"] to a target without [l_status:\"Hero_062_1\"], additionally apply [buff_c]1[/color] stack.\nThe maximum stack count of [l_status:\"Hero_062_1\"] is changed to [buff_c]6[/color].</skillDetail>"
+  },
+  "HST00149": {
+    "Name": "Weakened Energy",
+    "Desc": "<skillDetail statuses=\"Hero_044_1,Hero_044_2\">In a fight, enemy units carrying <heroAbility key=\"44\" con=\"44_0\">[l_status:\"Hero_044_1\"]</heroAbility><heroAbility key=\"44\" con=\"44_1\">[l_status:\"Hero_044_2\"]</heroAbility> deal [debuff_c]8%[/color] less damage when attacking Lady Deadfire.</skillDetail>"
+  },
+  "HST00150": {
+    "Name": "Golden Shell",
+    "Desc": "<skillDetail cards=\"175\">[l_card:\"175\"] gains [buff_c]20[/color] gold each time it attacks and hits the opposing Hero.</skillDetail>"
+  },
+  "HST00151": {
+    "Name": "Regular Customer",
+    "Desc": "The first equipment price ×[key_c]90%[/color]."
+  },
+  "HST00152": {
+    "Name": "Void",
+    "Desc": "Presence reduced by [debuff_c]2[/color], Max HP ×[debuff_c]75%[/color]."
+  },
+  "HST00153": {
+    "Name": "Warrior",
+    "Desc": "Presence increases by [buff_c]1[/color], and increases Offensive Scaling by [buff_c]8%[/color]."
+  },
+  "HST00154": {
+    "Name": "Heartbringer",
+    "Desc": "On the Field, when this hero applies buffs, shields, or healing, the target hero gains [buff_c]10%[/color] Farming Efficiency for [key_c]5[/color] turns."
+  },
+  "HST00155": {
+    "Name": "Plan",
+    "Desc": "When entering the action phase for the first time, search for [key_c]1[/color] hero card of this Athlete and add it to your hand."
+  },
+  "HST00156": {
+    "Name": "Precise Recovery",
+    "Desc": "When shuffle back triggered for the first time, search for [key_c]1[/color] card of the Athlete and add it to your hand."
+  },
+  "HST00157": {
+    "Desc": "Increases hit rate of harass against the opposing Athlete by +[buff_c]3%[/color]."
+  },
+  "HST00158": {
+    "Desc": "Increases hit rate of Field card attacks against the opposing Athlete by +[buff_c]6%[/color]."
+  },
+  "HST00159": {
+    "Name": "Lane Domination",
+    "Desc": "When participating in killing the opposing Hero, gain [buff_c]200%[/color] EXP."
+  },
+  "HST00160": {
+    "Name": "Lane Bounty",
+    "Desc": "Gain [buff_c]75[/color] extra Gold when participating in a kill of your lane opponent."
+  },
+  "HST00161": {
+    "Name": "Field Strike",
+    "Desc": "Gain an additional [buff_c]180[/color] gold when killing a Hero through a Field attack."
+  },
+  "HST00162": {
+    "Name": "Dominant Suppression",
+    "Desc": "While your HP percentage is higher than your lane opponent's, gain [buff_c]5%[/color] Farming Efficiency each Turn (up to [key_c]25%[/color]). Lasts until your HP percentage falls below your lane opponent's."
+  },
+  "HST00163": {
+    "Name": "Assassin's Contract",
+    "Desc": "Gain [buff_c]1[/color] level at the start of the first action phase.\nAfter initiating a Fight with this Athlete's card and participating in [key_c]3[/color] kills, gain an additional [buff_c]2[/color] levels."
+  },
+  "HST00164": {
+    "Name": "Coordinated Attack",
+    "Desc": "Only effective for non-JUG Athletes. Each time you initiate a Fight and participate in killing a hero from another lane, gain [buff_c]6%[/color] Offensive Scaling."
+  },
+  "HST00165": {
+    "Name": "Coordinated Defense",
+    "Desc": "Only effective for non-JUG Athletes. Each time you initiate a Fight and participate in killing a hero from another lane, gain [buff_c]6%[/color] Defensive Scaling."
+  },
+  "HST00166": {
+    "Name": "Aggressive Laning",
+    "Desc": "Before [key_c]35[/color] Turns, increase DMG dealt to the opposing hero by [buff_c]8%[/color]."
+  },
+  "HST00167": {
+    "Name": "First Play Discount",
+    "Desc": "<skillDetail cards=\"@battle\">The first time this athlete's Initiate card is played, its cost is reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00168": {
+    "Name": "Kill Settlement",
+    "Desc": "At Turn [key_c]50[/color], gain [buff_c]100[/color]×number of kills participated by the Athlete gold."
+  },
+  "HST00169": {
+    "Name": "Level Settlement",
+    "Desc": "At Turn [key_c]50[/color], gain [buff_c]30[/color]×level gold."
+  },
+  "HST00170": {
+    "Name": "Performance Champion",
+    "Desc": "At Turn [key_c]50[/color], if this Athlete has the most gold in the game, gain [buff_c]20%[/color] Offensive and Defensive Scaling; otherwise, gain [buff_c]8%[/color]."
+  },
+  "HST00171": {
+    "Name": "Quick Reorganization",
+    "Desc": "When participating in an Objective Fight and surviving, recover [buff_c]100%[/color] Max HP and gain [buff_c]2%[/color] Defensive Scaling."
+  },
+  "HST00172": {
+    "Name": "Expand Space",
+    "Desc": "When this hero participates in an Objective Fight and wins for the first time, gain [buff_c]12%[/color] Farming Efficiency."
+  },
+  "HST00173": {
+    "Name": "Think Tank",
+    "Desc": "Only effective for SUP athletes. At the start of the game, spawn a [l_card:\"SC10015\"] and add it to the discard pile."
+  },
+  "HST00174": {
+    "Name": "Tactical Adjustment",
+    "Desc": "Upon the first kill, spawn [buff_c]2[/color] [l_card:\"TC10013\"] and add them to the draw pile."
+  },
+  "HST00175": {
+    "Name": "Fast-Paced Tactics",
+    "Desc": "After winning an Objective Fight, the next card of this Athlete costs [buff_c]1[/color] less."
+  },
+  "HST00176": {
+    "Name": "Precise Control",
+    "Desc": "All gold obtained during each action phase is multiplied by [buff_c]120%[/color]. Gain [buff_c]10[/color] gold at the start of each action phase."
+  },
+  "HST00177": {
+    "Name": "Showdown Plan",
+    "Desc": "In the next action phase after activating the [key_c]3[/color]rd equipment, search all Hero cards of this Athlete and add them to your hand."
+  },
+  "HST00178": {
+    "Name": "Offensive Preparation",
+    "Desc": "Each time equipment is activated, Offensive Scaling increases by [buff_c]3%[/color]. After activating the [key_c]3[/color]rd equipment, it increases by an additional [buff_c]3%[/color]."
+  },
+  "HST00179": {
+    "Name": "Defensive Preparation",
+    "Desc": "Each time equipment is activated, Defensive Scaling increases by [buff_c]3%[/color]. After activating the [key_c]3[/color]rd equipment, it increases by an additional [buff_c]3%[/color]."
+  },
+  "HST00180": {
+    "Name": "Elite Card",
+    "Desc": "When playing this Athlete's card, gain Cost ×[buff_c]5[/color] gold. If the cost is greater than [key_c]4[/color], gain Cost ×[buff_c]15[/color] gold instead."
+  },
+  "HST00181": {
+    "Desc": "Every [key_c]4[/color] times you play this Athlete's card, gain [buff_c]50%[/color] of the current level-up EXP required."
+  },
+  "HST00182": {
+    "Name": "Early Advantage",
+    "Desc": "Before Turn [key_c]30[/color], gain [buff_c]15%[/color] Farming Efficiency."
+  },
+  "HST00183": {
+    "Name": "Showdown Subsidy",
+    "Desc": "From Turn [key_c]65[/color], gain an additional [buff_c]25[/color] gold per turn (affected by Farming Efficiency)."
+  },
+  "HST00184": {
+    "Name": "Burst Tempo",
+    "Desc": "When participating in and winning the Dragon Fight for the first time, search for [buff_c]2[/color] cards of this Athlete and add them to your hand in the next action phase."
+  },
+  "HST00185": {
+    "Name": "Dragon Hunter's Reward",
+    "Desc": "When participating in and winning the Dragon Fight for the first time, increase [buff_c]1[/color] level."
+  },
+  "HST00186": {
+    "Name": "Dragon's Might",
+    "Desc": "Participate in and win a Dragon fight to increase [buff_c]15[/color] ATK, up to [key_c]45[/color]."
+  },
+  "HST00187": {
+    "Name": "Dragon Vitality",
+    "Desc": "Participate in and win a Dragon fight to gain [buff_c]150[/color] HP, up to [key_c]450[/color]."
+  },
+  "HST00188": {
+    "Name": "Herald Essence",
+    "Desc": "For each Herald or Colossus fight won, gain [buff_c]4%[/color] Offensive Scaling and [buff_c]4%[/color] Defensive Scaling."
+  },
+  "HST00189": {
+    "Name": "Dragon Bounty",
+    "Desc": "Win a Dragon Fight to gain [buff_c]350[/color] gold."
+  },
+  "HST00190": {
+    "Name": "Dragon Slayer",
+    "Desc": "Win [buff_c]2[/color] Dragon Fights to gain [buff_c]6%[/color] Offensive Scaling and [buff_c]6%[/color] Defensive Scaling."
+  },
+  "HST00191": {
+    "Name": "First Blood Bonus",
+    "Desc": "The Hero gains an additional [buff_c]75[/color] gold on first kill participation. If it's the first blood, gain an additional [buff_c]150[/color] gold."
+  },
+  "HST00192": {
+    "Name": "First Turret Bonus",
+    "Desc": "The Hero gains an additional [buff_c]75[/color] gold on first Turret destruction participation. If it's the first Turret, gain an additional [buff_c]150[/color] gold."
+  },
+  "HST00193": {
+    "Name": "Final Burst",
+    "Desc": "From Turn [key_c]70[/color], gain [buff_c]4[/color] ATK each Turn."
+  },
+  "HST00194": {
+    "Name": "Late Game Dominator",
+    "Desc": "From Turn [key_c]70[/color], gain [buff_c]40[/color] Max HP per Turn."
+  },
+  "HST00195": {
+    "Name": "Gold Growth",
+    "Desc": "Farming Efficiency reduced by [debuff_c]10%[/color], increases by [buff_c]10%[/color] at Turn [buff_c]25[/color]/[buff_c]50[/color] respectively."
+  },
+  "HST00196": {
+    "Name": "Lightweight",
+    "Desc": "If the total cost of equipment set is within [key_c]8000[/color], gain [buff_c]15%[/color] Farming Efficiency."
+  },
+  "HST00197": {
+    "Name": "Lucky Strike",
+    "Desc": "Increase [buff_c]35%[/color] Critical Chance."
+  },
+  "HST00198": {
+    "Name": "Evolved Stability",
+    "Desc": "Gain [buff_c]1[/color] additional Armor per level."
+  },
+  "HST00199": {
+    "Name": "Evolution Vitality",
+    "Desc": "Increases [buff_c]1[/color] presence.\nGrants an additional [buff_c]35[/color] Max HP per level."
+  },
+  "HST00200": {
+    "Name": "Gold Might",
+    "Desc": "Gain an additional [buff_c]0.2[/color] ATK for every [key_c]25[/color] gold."
+  },
+  "HST00201": {
+    "Name": "Gold Vitality",
+    "Desc": "Gain an additional [buff_c]3[/color] HP for every [key_c]25[/color] gold."
+  },
+  "HST00202": {
+    "Name": "Evolution Power",
+    "Desc": "Gain an additional [buff_c]4.5[/color] ATK per level."
+  },
+  "HST00203": {
+    "Name": "Explosive Evolution",
+    "Desc": "Gain [buff_c]1.5%[/color] Critical Chance per level."
+  },
+  "HST00204": {
+    "Name": "Eager",
+    "Desc": "At the start of the game, Energy Level increases by [buff_c]2[/color]."
+  },
+  "HST00205": {
+    "Name": "Might",
+    "Desc": "Increases [buff_c]10[/color] ATK."
+  },
+  "HST00206": {
+    "Name": "Vitality",
+    "Desc": "At level [key_c]6[/color], increases [buff_c]100[/color] Max HP."
+  },
+  "HST00207": {
+    "Name": "Stability",
+    "Desc": "At level [key_c]11[/color], increases [buff_c]3[/color] Armor."
+  },
+  "HST00208": {
+    "Name": "Management",
+    "Desc": "Increases Farming Efficiency by [buff_c]5%[/color]."
+  },
+  "HST00209": {
+    "Desc": "Upon reaching level [key_c]6[/color], gain [buff_c]100[/color] gold."
+  },
+  "HST00210": {
+    "Desc": "Gain [buff_c]1[/color] ATK per level."
+  },
+  "HST00211": {
+    "Desc": "Gain [buff_c]10[/color] Max HP per level."
+  },
+  "HST00212": {
+    "Name": "Survivor",
+    "Desc": "Increase [buff_c]8%[/color] Farming Efficiency. This effect is removed when the Hero dies."
+  },
+  "HST00213": {
+    "Name": "First Blood Bonus",
+    "Desc": "Upon first kill, gain [buff_c]8[/color] ATK and [buff_c]80[/color] Max HP."
+  },
+  "HST00214": {
+    "Name": "Explosion",
+    "Desc": "Increase [buff_c]5%[/color] Critical Chance."
+  },
+  "HST00215": {
+    "Name": "Asset Armor",
+    "Desc": "Gain [buff_c]1[/color] Armor for every [key_c]1000[/color] gold. If you have at least [key_c]8000[/color] gold, the effect is multiplied by [buff_c]2[/color]."
+  },
+  "HST00216": {
+    "Name": "Executioner",
+    "Desc": "Deal [debuff_c]8%[/color] more DMG when attacking enemy heroes with less than [key_c]40%[/color] Max HP."
+  },
+  "HST00217": {
+    "Name": "Bulletproof Vest",
+    "Desc": "Gain [buff_c]3[/color]/[buff_c]3[/color]/[buff_c]4[/color] Armor at [buff_c]6[/color]/[buff_c]11[/color]/[buff_c]16[/color] levels respectively."
+  },
+  "HST00218": {
+    "Name": "Blitz Assault",
+    "Desc": "In the first round of Fight, gains [buff_c]10%[/color] Critical Chance and [buff_c]20%[/color] Critical Damage."
+  },
+  "HST00219": {
+    "Name": "Donation",
+    "Desc": "At the start of the game, each of the other [buff_c]4[/color] teammates gains [buff_c]100[/color] gold."
+  },
+  "HST00220": {
+    "Name": "Card Training",
+    "Desc": "When playing the athlete's card, gain [buff_c]20%[/color] of the current required EXP for leveling up."
+  },
+  "HST00221": {
+    "Name": "Armorless Brute",
+    "Desc": "Gain [buff_c]15[/color] Penetration, but Armor is reduced by [debuff_c]10[/color]."
+  },
+  "HST00222": {
+    "Name": "First Blood Celebration",
+    "Desc": "When the athlete get the first kill, recover [buff_c]1[/color] SP."
+  },
+  "HST00223": {
+    "Name": "Half-Time Break",
+    "Desc": "At the end of the [key_c]5[/color]th round of Fight, recover [buff_c]20%[/color] of lost HP."
+  },
+  "HST00224": {
+    "Name": "Armor Plunder",
+    "Desc": "Gain [buff_c]1[/color] Armor each time you deal damage with a card attack on the Field. Maximum of [buff_c]15[/color]."
+  },
+  "HST00225": {
+    "Name": "Excellence",
+    "Desc": "Increases level cap by [buff_c]2[/color] (level cap cannot exceed [buff_c]25[/color]), and increases EXP gained by [buff_c]10%[/color]."
+  },
+  "HST00226": {
+    "Name": "Healthy Economy",
+    "Desc": "Only effective for non-JUG athletes. When HP is not lower than [key_c]70%[/color] of Max HP, gain [buff_c]30%[/color] Farming Efficiency."
+  },
+  "HST00227": {
+    "Name": "Demolition Bounty",
+    "Desc": "When dealing DMG to a Turret with a card, gain [buff_c]50[/color]×DMG dealt gold."
+  },
+  "HST00228": {
+    "Name": "Killer Instinct",
+    "Desc": "Search for [buff_c]1[/color] card of the Hero each time the athlete score a kill."
+  },
+  "HST00229": {
+    "Desc": "Gain [buff_c]50[/color] gold for every [key_c]10[/color] Creeps eliminated."
+  },
+  "HST00230": {
+    "Name": "Creep Essence",
+    "Desc": "When eliminating a Creep with a card, gain [buff_c]3[/color] ATK and [buff_c]30[/color] Max HP from each Creep."
+  },
+  "HST00231": {
+    "Name": "Support Might",
+    "Desc": "On the Field, when applying a shield to an allied hero, gain [buff_c]6[/color] ATK, up to [key_c]60[/color]."
+  },
+  "HST00232": {
+    "Name": "Support Vitality",
+    "Desc": "On the Field, when applying a shield to an allied hero, gain [buff_c]60[/color] Max HP. Up to [key_c]600[/color]."
+  },
+  "HST00233": {
+    "Name": "Medical Might",
+    "Desc": "On the Field, when healing allies, gain [buff_c]6[/color] ATK. Up to [key_c]60[/color]."
+  },
+  "HST00234": {
+    "Name": "Medical Vitality",
+    "Desc": "On the Field, when healing allies, gain [buff_c]60[/color] Max HP. Up to [key_c]600[/color]."
+  },
+  "HST00235": {
+    "Name": "Instant Might",
+    "Desc": "Upon entering the Fight, increase ATK by Level × [buff_c]8[/color], lasting until the first action ends."
+  },
+  "HST00236": {
+    "Name": "Dominator's Spoils",
+    "Desc": "Gain [buff_c]10%[/color] Farming Efficiency. If the Hero's kill count is the highest on the field and greater than or equal to [key_c]1[/color], gain an additional [buff_c]30%[/color] Farming Efficiency."
+  },
+  "HST00237": {
+    "Name": "Tactician",
+    "Desc": "<skillDetail cards=\"@hero-battle\">The Athlete's Hero Initiate card gains the keyword [key_c]Float[/color] before being played for the first time</skillDetail>, and is searched and added to the hand upon entering the action phase for the first time."
+  },
+  "HST00238": {
+    "Name": "Micro Teamfighter",
+    "Desc": "When entering a Fight, if the total number of participating Heroes does not exceed [key_c]3[/color], increases [buff_c]10%[/color] DMG and [buff_c]10%[/color] Fight hit rate."
+  },
+  "HST00239": {
+    "Name": "Field Combo",
+    "Desc": "For every Field DMG dealt by a Hero, the next Field DMG increases by [buff_c]5%[/color]. The stacking effect is cleared at the end of the turn."
+  },
+  "HST00240": {
+    "Name": "Make the Most of It",
+    "Desc": "When SP drops to [key_c]0[/color], gain [buff_c]150[/color] gold."
+  },
+  "HST00241": {
+    "Name": "War Scholar",
+    "Desc": "When you play this player's combat card, gain [buff_c]50%[/color] of the current required EXP for leveling up."
+  },
+  "HST00242": {
+    "Name": "Killing Rhythm",
+    "Desc": "When you get a kill, spawn [buff_c]1[/color] [l_card:\"TC10010\"] into your hand."
+  },
+  "HST00243": {
+    "Name": "Tempo Boost",
+    "Desc": "<skillDetail cards=\"@athlete\">This athlete's Athlete Cards cost [buff_c]1[/color] less the first time they are played.</skillDetail>"
+  },
+  "HST00244": {
+    "Name": "Brush and Play",
+    "Desc": "Upon getting a kill, spawn [buff_c]1[/color] Free, [key_c]Single-use[/color], [key_c]Perishable[/color] [l_card:\"TC10005\"] added to your hand."
+  },
+  "HST00245": {
+    "Name": "Advance",
+    "Desc": "When participating in a kill, spawn [buff_c]1[/color] Free, [key_c]Single-use[/color], [key_c]Perishable[/color] [l_card:\"TC10004\"] added to your hand."
+  },
+  "HST00246": {
+    "Name": "Free Play",
+    "Desc": "Increases [buff_c]35%[/color] Farming Efficiency. Each time entering the action phase, the Farming Efficiency bonus decreases by [debuff_c]5%[/color]."
+  },
+  "HST00247": {
+    "Name": "Stable Growth",
+    "Desc": "Farming Efficiency will not fall below [key_c]100%[/color]."
+  },
+  "HST00248": {
+    "Name": "Focused Thinking",
+    "Desc": "After the first Dragon team fight, generate [buff_c]1[/color] [l_card:\"TC10050\"] and add it to the draw pile."
+  },
+  "HST00249": {
+    "Name": "Blue Collar",
+    "Desc": "Each turn increases [buff_c]0.6%[/color] Farming Efficiency. If the Athlete's card is played, the stacked Farming Efficiency is removed."
+  },
+  "HST00250": {
+    "Name": "Popular Hobby",
+    "Desc": "Each time a Universal equipment is activated, gain [buff_c]4%[/color] Offensive and Defensive Scaling."
+  },
+  "HST00251": {
+    "Name": "Underworld Beacon",
+    "Desc": "<skillDetail cards=\"104\">When [l_card:\"104\"] is played, Wolfgang teleports to the target's position.</skillDetail>"
+  },
+  "HST00252": {
+    "Name": "United as One",
+    "Desc": "<skillDetail cards=\"91\">[l_card:\"91\"]: During the effect duration, the target transfers [buff_c]15%[/color] of the gold they gain to Niels.</skillDetail>"
+  },
+  "HST00253": {
+    "Name": "Winner Takes All",
+    "Desc": "<skillDetail cards=\"203\">If the number of surviving allies is [key_c]3[/color] or more than enemies, [l_card:\"203\"] will only affect allies.</skillDetail>"
+  },
+  "HST00254": {
+    "Name": "Heavy Bomb",
+    "Desc": "<skillDetail cards=\"34\">[l_card:\"34\"]: DMG increased by [buff_c]25%[/color] ATK of Deep Space.</skillDetail>"
+  },
+  "HST00255": {
+    "Name": "Civilian Preference",
+    "Desc": "For each [key_c]2[/color]-level or lower Hero skill equipped by this Hero, gain [buff_c]75[/color] gold at the start of the game."
+  },
+  "HST00256": {
+    "Name": "Sacred '3'",
+    "Desc": "If this Hero is equipped with exactly [key_c]3[/color] [key_c]3[/color]-level Hero skills: Upon reaching [key_c]3[/color] level, gain [buff_c]33[/color] ATK and [buff_c]333[/color] Max HP."
+  },
+  "HST00257": {
+    "Name": "Explosive Charge",
+    "Desc": "In a fight, each time an attack hits, increase [buff_c]6%[/color] Critical Damage, stacking up to [key_c]5[/color] times. Removed at the end of Fight."
+  },
+  "HST00258": {
+    "Name": "Explosive Armament",
+    "Desc": "For each equipment activated, gain [buff_c]5%[/color] Critical Damage. After activating [key_c]3[/color], gain an additional [buff_c]5%[/color] Critical Damage."
+  },
+  "HST00259": {
+    "Name": "Quick Response",
+    "Desc": "When entering the action phase for the first time, search [l_card:\"111\"] add to hand."
+  },
+  "HST00260": {
+    "Name": "Polymath",
+    "Desc": "If all Hero skills of this Hero are unique: gain [key_c]1[/color] level for every [key_c]2[/color] Hero skills when entering the action phase for the first time."
+  },
+  "HST00261": {
+    "Name": "Explosive Growth",
+    "Desc": "Gain [buff_c]0.8%[/color] Critical Damage per level. When reaching [key_c]15[/color] level, this effect is doubled."
+  },
+  "HST00262": {
+    "Name": "Cumulative Benefits",
+    "Desc": "The third equipped item's price is ×[key_c]80%[/color]."
+  },
+  "HST00263": {
+    "Name": "Veblen Effect",
+    "Desc": "For each equipment item activated with a price of at least [key_c]3000[/color] (after price adjustments), gain [buff_c]30[/color] ATK."
+  },
+  "HST00264": {
+    "Name": "Scholarship",
+    "Desc": "Upon reaching [key_c]10[/color] level, gain [buff_c]150[/color] gold. Upon reaching [key_c]15[/color] level, gain [buff_c]300[/color] gold. Upon reaching [key_c]20[/color] level, gain [buff_c]450[/color] gold."
+  },
+  "HST00265": {
+    "Name": "Explosive Shot",
+    "Desc": "Increases Critical Damage by [buff_c]20%[/color]."
+  },
+  "HST00266": {
+    "Name": "Initial Allowance",
+    "Desc": "If the price of the [key_c]3[/color]rd equipped item is [key_c]3300[/color] or higher (after price adjustments), gain [buff_c]300[/color] gold at the start of the game."
+  },
+  "HST00267": {
+    "Name": "Frost Blade",
+    "Desc": "<skillDetail statuses=\"Hero_057_1\">[l_status:\"Hero_057_1\"] changes: No longer dispels debuffs when gained. Each stack instead grants bonus ATK equal to [buff_c]33%[/color] of the Armor it provides.</skillDetail>"
+  },
+  "HST00268": {
+    "Name": "Slow Wave Sleep",
+    "Desc": "<skillDetail cards=\"89\">[l_card:\"89\"]: Hit rate becomes [buff_c]100%[/color], and gains [buff_c]3[/color] stacks of [l_status:\"Hero_045_2\"] when played.</skillDetail>"
+  },
+  "HST00269": {
+    "Name": "Battlefield Brothers",
+    "Desc": "During the Fight, for each ally melee unit added (excluding Matata), increase [buff_c]120[/color] Max HP and [key_c]1[/color] Presence. This effect lasts until the Fight ends."
+  },
+  "HST00270": {
+    "Name": "Big Data Scholar",
+    "Desc": "If a single attack deals at least [key_c]1024[/color] damage to one target in a fight (excluding bonus damage), gain [buff_c]25%[/color] of the EXP required for the current level-up."
+  },
+  "HST_PU075_1_1": {
+    "Name": "Fearless Soul",
+    "Desc": "<skillDetail statuses=\"Hero_075_1\">[l_status:\"Hero_075_1\"] cannot fall below [key_c]2[/color] stacks.</skillDetail>"
+  },
+  "HST_PU075_1_2": {
+    "Name": "Blood God's Might",
+    "Desc": "<skillDetail statuses=\"Hero_075_1\">Each stack of [l_status:\"Hero_075_1\"] increases additional DMG against enemy heroes by [debuff_c]0.3%[/color] of Max HP.</skillDetail>"
+  },
+  "HST_PU075_2_1": {
+    "Name": "War God's Arrival",
+    "Desc": "When entering a fight, gain [buff_c]1[/color] stack of [l_status:\"Hero_075_1\"].\nWhen entering an Objective Fight or the Showdown, gain an additional [buff_c]2[/color] stacks of [l_status:\"Hero_075_1\"]."
+  },
+  "HST_PU075_3_1": {
+    "Name": "Unbound Bloodlust",
+    "Desc": "<skillDetail cards=\"217\">The maximum cost of [l_card:\"217\"] becomes [key_c]2[/color].</skillDetail>"
+  },
+  "HST_PU075_3_2": {
+    "Name": "Sovereign Fury",
+    "Desc": "<skillDetail cards=\"218\">When playing [l_card:\"218\"], gain an additional [buff_c]3[/color] stacks of [l_status:\"Hero_075_1\"].</skillDetail>"
+  },
+  "HST_PU076_1_1": {
+    "Name": "Swift Enforcement",
+    "Desc": "<skillDetail cards=\"219\">When [l_status:\"Hero_076_2\"] reaches level [key_c]3[/color], reduce the cost of [l_card:\"219\"] by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU076_1_2": {
+    "Name": "City Lockdown",
+    "Desc": "<skillDetail statuses=\"Hero_076_2\">[l_status:\"Hero_076_2\"]</skillDetail>, <skillDetail statuses=\"Hero_076_3\">[l_status:\"Hero_076_3\"]</skillDetail>, <skillDetail statuses=\"Hero_076_4\">[l_status:\"Hero_076_4\"]</skillDetail>, and <skillDetail statuses=\"Hero_076_1\">[l_status:\"Hero_076_1\"]</skillDetail><skillDetail statuses=\"Hero_076_1,Hero_076_2,Hero_076_3,Hero_076_4\"> start at level [key_c]2[/color].</skillDetail>"
+  },
+  "HST_PU076_3_1": {
+    "Name": "Law's Long Reach",
+    "Desc": "<skillDetail statuses=\"Hero_076_1\">Increase the maximum level of [l_status:\"Hero_076_1\"] on the battlefield by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST_PU077_1_1": {
+    "Name": "Lone Pursuit",
+    "Desc": "<skillDetail cards=\"223\">[l_card:\"223\"] can be played without [l_status:\"Hero_077_1\"], but costs [debuff_c]3[/color] more.</skillDetail>"
+  },
+  "HST_PU077_2_1": {
+    "Name": "Deep Blue Command",
+    "Desc": "<skillDetail cards=\"222,224\">After playing </skillDetail><skillDetail cards=\"222\">[l_card:\"222\"]</skillDetail> or <skillDetail cards=\"224\">[l_card:\"224\"]</skillDetail><skillDetail cards=\"222,224\"> and completing the movement, all allied units within [key_c]1[/color] tile gain [buff_c]15%[/color] Critical Damage until their next fight ends.</skillDetail>"
+  },
+  "HST_PU077_2_2": {
+    "Name": "Cold Edge",
+    "Desc": "Increase Critical Damage by [buff_c]10%[/color]."
+  },
+  "HST_PU078_1_1": {
+    "Name": "Ace Opening",
+    "Desc": "During the first action phase, generate [buff_c]1[/color] [l_card:\"226\"] in your hand."
+  },
+  "HST_PU078_1_2": {
+    "Name": "Dragon Stakes",
+    "Desc": "After each Dragon teamfight, generate an additional [buff_c]1[/color] [l_card:\"226\"] in the Draw Pile."
+  },
+  "HST_PU078_2_1": {
+    "Name": "Death's Notice",
+    "Desc": "During the first action phase, search for [l_card:\"228\"] and add it to your hand."
+  },
+  "HST_PU078_3_1": {
+    "Name": "Winning Streak",
+    "Desc": "At the end of a fight, generate [buff_c]1[/color] [l_card:\"226\"] in your hand per [key_c]1[/color] stack of [l_status:\"Hero_078_1\"]."
+  },
+  "HST_PU078_3_2": {
+    "Name": "Head Hunter's Ace",
+    "Desc": "On a kill, generate [buff_c]1[/color] [l_card:\"226\"] in the Draw Pile. Limited to [key_c]1[/color] time per turn."
+  },
+  "HST_PU079_1_1": {
+    "Name": "Chaos Foretold",
+    "Desc": "<skillDetail cards=\"232\">Reduce the initial counter on [l_card:\"232\"] by [debuff_c]10[/color].</skillDetail>"
+  },
+  "HST_PU079_2_1": {
+    "Name": "Frenzied Incitement",
+    "Desc": "<skillDetail statuses=\"Hero_079_1\">Each stack of [l_status:\"Hero_079_1\"] grants an additional [buff_c]1%[/color] Attack.</skillDetail>"
+  },
+  "HST_PU079_2_2": {
+    "Name": "Frenzied Rift",
+    "Desc": "<skillDetail statuses=\"Hero_079_1\">Each stack of [l_status:\"Hero_079_1\"] grants an additional [buff_c]2%[/color] Vulnerability.</skillDetail>"
+  },
+  "HST_PU079_3_1": {
+    "Name": "Hallucinatory Spark",
+    "Desc": "<skillDetail cards=\"230,232\">After [l_card:\"230\"] is discarded, reduce the counter on [l_card:\"232\"] by [debuff_c]3[/color].</skillDetail>"
+  },
+  "HST_PU079_3_2": {
+    "Name": "Chaos Unleashed",
+    "Desc": "At the start of a fight, apply [buff_c]1[/color] additional stack of [l_status:\"Hero_079_1\"]."
+  },
+  "HST_PU080_1_1": {
+    "Name": "Kindled Spirit",
+    "Desc": "<skillDetail cards=\"234\">The initial cost of [l_card:\"234\"] becomes [key_c]0[/color].</skillDetail>"
+  },
+  "HST_PU080_2_1": {
+    "Name": "Opening Punch",
+    "Desc": "Increase <hero/>'s first attack DMG by [buff_c]7%[/color]."
+  },
+  "HST_PU080_2_2": {
+    "Name": "Ring Spotlight",
+    "Desc": "<skillDetail cards=\"235\">[l_card:\"235\"] gains [buff_c]2[/color] initial counters.</skillDetail>\nIncrease Attack by [buff_c]12[/color]."
+  },
+  "HST_PU080_3_1": {
+    "Name": "Glory Overtime",
+    "Desc": "<skillDetail cards=\"233\">The first time [l_card:\"233\"] is played, the fight lasts [key_c]1[/color] additional round.</skillDetail>"
+  },
+  "HST_PU080_3_2": {
+    "Name": "Grand Finale",
+    "Desc": "<skillDetail cards=\"233\">Fights started by [l_card:\"233\"] last [key_c]1[/color] additional round. Increase its cost by [debuff_c]1[/color].</skillDetail>"
+  },
+  "HST00285": {
+    "Name": "Corrosive Thorns",
+    "Desc": "During combat, whenever Bart deals counterattack damage to an enemy hero through his hero ability, apply [buff_c]5[/color] stacks of [l_status:\"Trait_HST00285_1\"] to that hero until the end of this fight. Stacks add together."
+  },
+  "HST00399": {
+    "Name": "Bone-deep Fracture",
+    "Desc": "The [l_status:\"Hero_Utility_5\"] applied by special attacks lasts until death."
+  },
+  "HST00271": {
+    "Name": "Restless Meditation",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"159\"] to the Hero Deck.\n<skillDetail cards=\"159\">[l_card:\"159\"] costs [buff_c]1[/color] less.</skillDetail>"
+  },
+  "HST00272": {
+    "Name": "Unbridled Fury",
+    "Desc": "After transforming, every [key_c]10[/color] battlefield Turns adds [buff_c]1[/color] extra attack dealing [buff_c]30%[/color] damage to each subsequent action. Extra attacks stack until the end of the game."
+  },
+  "HST00273": {
+    "Name": "Ascetic Training",
+    "Desc": "<skillDetail cards=\"159\">For each [key_c]1[/color] play of [l_card:\"159\"], accumulate [buff_c]25[/color] ATK. This takes effect after transforming and lasts until the end of the game.</skillDetail>"
+  },
+  "HST00274": {
+    "Name": "Enlightenment",
+    "Desc": "When transforming, [l_card:\"0\"] and [l_card:\"2\"] that would be generated in the Draw Pile are added to your hand instead and gain [key_c]Float[/color]."
+  },
+  "HST00275": {
+    "Name": "Relentless Pursuit",
+    "Desc": "<skillDetail cards=\"2\">Attacks initiated by [l_card:\"2\"] [buff_c]always hit[/color].</skillDetail>"
+  },
+  "HST00276": {
+    "Name": "Resonant Fury",
+    "Desc": "<skillDetail cards=\"0\">[l_card:\"0\"] now affects all allied heroes.</skillDetail>"
+  },
+  "HST00277": {
+    "Name": "Diamond Guardian",
+    "Desc": "<skillDetail cards=\"3\">[l_card:\"3\"] can also target other allied heroes.</skillDetail>"
+  },
+  "HST00278": {
+    "Name": "Tempered Immortality",
+    "Desc": "Each time a buff or debuff is applied to this hero, gain [buff_c]20[/color] Max HP until the end of the game."
+  },
+  "HST00279": {
+    "Name": "Wake-up Call",
+    "Desc": "<skillDetail cards=\"5\">[l_card:\"5\"] gains: Search for [buff_c]1[/color] [l_card:\"4\"] and add it to your hand.</skillDetail>"
+  },
+  "HST00280": {
+    "Name": "Skyward Momentum",
+    "Desc": "<skillDetail cards=\"3,4\">[l_card:\"3\"] gains: The next [l_card:\"4\"] costs [buff_c]1[/color] less to play. Stacks.</skillDetail>"
+  },
+  "HST00281": {
+    "Name": "Siegebreaker Combo",
+    "Desc": "<skillDetail cards=\"149\">[l_card:\"149\"] gains: Search for [buff_c]1[/color] [l_card:\"6\"], add it to your hand, and reduce its next play cost by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00282": {
+    "Name": "Unyielding Bulwark",
+    "Desc": "<skillDetail cards=\"7\">[l_card:\"7\"] gains: The target is immune to bonus critical damage until their Shield is broken.</skillDetail>"
+  },
+  "HST00283": {
+    "Name": "Backlash",
+    "Desc": "Counterattack damage from the hero's ability counts as an attack."
+  },
+  "HST00284": {
+    "Name": "Tempered Steel",
+    "Desc": "<skillDetail cards=\"7\">[l_card:\"7\"] costs [debuff_c]1[/color] more.\nGains: Bart gains [buff_c]10[/color] Armor until the end of the game.</skillDetail>"
+  },
+  "HST00286": {
+    "Name": "Steadfast Retaliation",
+    "Desc": "In fights, at the end of each Round, increase the hero ability's counterattack damage by [buff_c]15%[/color]. Stacks until the fight ends."
+  },
+  "HST00287": {
+    "Name": "Kindling Reserve",
+    "Desc": "At the start of the game, search for [buff_c]1[/color] [l_card:\"131\"] and add it to your hand."
+  },
+  "HST00288": {
+    "Name": "Spreading Wildfire",
+    "Desc": "<skillDetail cards=\"8\">In fights initiated by [l_card:\"8\"], if at least [key_c]3[/color] enemy heroes participate, Aurelio gains an additional [buff_c]3[/color] stacks of [l_status:\"Hero_004_2\"] at the start of the fight.</skillDetail>"
+  },
+  "HST00289": {
+    "Name": "Declaration of Battle",
+    "Desc": "<skillDetail cards=\"8\">While affected by [l_status:\"Card_HC00009_1\"], [l_card:\"8\"] costs [buff_c]1[/color] less.</skillDetail>"
+  },
+  "HST00290": {
+    "Name": "Flame Edge",
+    "Desc": "<skillDetail cards=\"8\">In fights initiated by [l_card:\"8\"], Aurelio gains [buff_c]20%[/color] ATK while he has at least [key_c]4[/color] stacks of [l_status:\"Hero_004_2\"].</skillDetail>"
+  },
+  "HST00291": {
+    "Name": "Seize the Advantage",
+    "Desc": "<skillDetail cards=\"10\">While Bariel has a Shield, [l_card:\"10\"] costs [buff_c]1[/color] less.</skillDetail>"
+  },
+  "HST00292": {
+    "Name": "Overload",
+    "Desc": "<skillDetail cards=\"10\">When [l_card:\"10\"] initiates a fight, Bariel gains ATK equal to [buff_c]25%[/color] of his current Shield until the fight ends.</skillDetail>"
+  },
+  "HST00293": {
+    "Name": "Heavy Artillery",
+    "Desc": "In fights, gain [buff_c]20%[/color] bonus Critical Damage while Shielded."
+  },
+  "HST00294": {
+    "Name": "Firepower Reserve",
+    "Desc": "At the start of the first action phase, search for [buff_c]1[/color] [l_card:\"10\"] and add it to your hand."
+  },
+  "HST00295": {
+    "Name": "First Thunder",
+    "Desc": "When Peiniang Zhu applies [l_status:\"Hero_006_1\"] to a target without [l_status:\"Hero_006_1\"], double the stacks applied."
+  },
+  "HST00296": {
+    "Name": "Gathering Charge",
+    "Desc": "<skillDetail cards=\"13\">[l_card:\"13\"] costs [debuff_c]1[/color] more. At the start of the next fight that the target of [l_card:\"13\"] participates in, double that target's [l_status:\"Hero_006_1\"] stacks.</skillDetail>"
+  },
+  "HST00297": {
+    "Name": "Thunderstorm",
+    "Desc": "<skillDetail cards=\"179\">At the start of Round [key_c]3[/color] of each fight, [l_card:\"179\"] also applies [l_status:\"Hero_006_1\"] to all enemy units equal to the number of Thundercloud stacks.</skillDetail>"
+  },
+  "HST00298": {
+    "Name": "Spreading Mischief",
+    "Desc": "<skillDetail cards=\"14\">[l_card:\"14\"] gains [buff_c]2[/color] Range and costs [debuff_c]1[/color] more.</skillDetail>"
+  },
+  "HST00299": {
+    "Name": "Burst of Inspiration",
+    "Desc": "<skillDetail cards=\"15\">[l_card:\"15\"] draws [buff_c]2[/color] more cards, but no longer reduces costs.</skillDetail>"
+  },
+  "HST00300": {
+    "Name": "Isolated Preemption",
+    "Desc": "At the start of a fight, if only [key_c]1[/color] enemy unit participates, apply [l_status:\"Hero_007_5\"] to it."
+  },
+  "HST00301": {
+    "Name": "Contempt of Court",
+    "Desc": "<skillDetail statuses=\"Hero_008_1\">When [l_status:\"Hero_008_1\"] triggers a follow-up attack because the target attacks another unit, gain [buff_c]25[/color] ATK until the fight ends.</skillDetail>"
+  },
+  "HST00302": {
+    "Name": "Paid Pardon",
+    "Desc": "<skillDetail cards=\"17\">[l_card:\"17\"] grants the target and Kid [buff_c]100%[/color] more bonus Gold, but deals [buff_c]100%[/color] more damage to the target.</skillDetail>"
+  },
+  "HST00303": {
+    "Name": "Lightning Conduit",
+    "Desc": "<skillDetail cards=\"19\">[l_card:\"19\"] costs [buff_c]3[/color] less, but [debuff_c]no longer always hits[/color].</skillDetail>"
+  },
+  "HST00304": {
+    "Name": "Skyshaking Thunder",
+    "Desc": "<skillDetail cards=\"18\">[l_card:\"18\"] no longer damages Turrets, but its attacks [buff_c]always hit[/color].</skillDetail>"
+  },
+  "HST00305": {
+    "Name": "Charged Bombardment",
+    "Desc": "<skillDetail cards=\"19\">[l_card:\"19\"] gains: If the target already has [l_status:\"Hero_009_1\"], apply [buff_c]2[/color] additional stacks of [l_status:\"Hero_009_1\"] to it.</skillDetail>"
+  },
+  "HST00306": {
+    "Name": "Crushing Thunder",
+    "Desc": "In fights, attacking a target with at least [key_c]5[/color] stacks of [l_status:\"Hero_009_1\"] applied by this hero grants [buff_c]25%[/color] Critical Damage for that attack."
+  },
+  "HST00307": {
+    "Name": "Unerring Opening",
+    "Desc": "<skillDetail cards=\"20\">[l_card:\"20\"] gains: Its first attack [buff_c]always hits[/color].</skillDetail>"
+  },
+  "HST00308": {
+    "Name": "Overclocked Stacking",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"170\"] to the Hero Deck.\n<skillDetail cards=\"170\">Each [l_card:\"170\"] in hand guarantees [buff_c]1[/color] additional attack [buff_c]always hits[/color]; </skillDetail><skillDetail cards=\"20\">the attack count of [l_card:\"20\"]</skillDetail> and <skillDetail cards=\"21\">the bonus Turret damage of [l_card:\"21\"]</skillDetail><skillDetail cards=\"20,21\"> can stack.</skillDetail><skillDetail cards=\"20\">[l_card:\"20\"] loses a fixed [debuff_c]5%[/color] Accuracy after each attack.</skillDetail>"
+  },
+  "HST00309": {
+    "Name": "Emergency Repairs",
+    "Desc": "<skillDetail cards=\"25\">[l_card:\"25\"] restores double the amount, but its attacks [debuff_c]no longer always hit[/color].</skillDetail>"
+  },
+  "HST00310": {
+    "Name": "Practice Makes Power",
+    "Desc": "At the end of each action, the designated target gains ATK equal to the number of [l_status:\"Hero_012_1\"] stacks until the fight ends."
+  },
+  "HST00311": {
+    "Name": "Beloved Treasure",
+    "Desc": "<skillDetail cards=\"124\">[l_card:\"124\"] gains: The retrieved card costs [buff_c]1[/color] less the next time it is played, until the end of the action phase.</skillDetail>"
+  },
+  "HST00312": {
+    "Name": "Pursuing Fist",
+    "Desc": "<skillDetail cards=\"26\">When [l_card:\"26\"] hits an enemy hero without critically striking, also search for [l_card:\"27\"] and add it to your hand.</skillDetail>"
+  },
+  "HST00313": {
+    "Name": "Wealth Within",
+    "Desc": "<skillDetail cards=\"27\">When a [l_card:\"27\"] has granted a total of [key_c]500[/color] Gold, gain [buff_c]10%[/color] Critical Damage until the end of the game. Each card triggers only [key_c]1[/color] time.</skillDetail>"
+  },
+  "HST00314": {
+    "Name": "Cresting Tide",
+    "Desc": "<skillDetail cards=\"28\">[l_card:\"28\"] gains: This attack [buff_c]can critically strike[/color].</skillDetail>"
+  },
+  "HST00315": {
+    "Name": "Deep Undercurrent",
+    "Desc": "<skillDetail cards=\"125\">[l_card:\"125\"] gains: Gain additional Critical Damage equal to counters × [buff_c]1%[/color] during this fight.</skillDetail>"
+  },
+  "HST00316": {
+    "Name": "Bitter Cold",
+    "Desc": "<skillDetail cards=\"30\">All [l_status:\"Hero_015_1\"] stacks applied by [l_card:\"30\"] increase by [buff_c]1[/color], but it costs [debuff_c]1[/color] more.</skillDetail>"
+  },
+  "HST00317": {
+    "Name": "Frost Accumulation",
+    "Desc": "At the start of Round [key_c]4[/color] of a fight, apply [buff_c]1[/color] stack of <heroAbility key=\"15\" con=\"15_0\">[l_status:\"Hero_015_1\"]</heroAbility><heroAbility key=\"15\" con=\"15_1\">[l_status:\"Hero_015_2\"]</heroAbility><heroAbility key=\"15\" con=\"15_2\">[l_status:\"Hero_015_3\"]</heroAbility> to all enemy units."
+  },
+  "HST00318": {
+    "Name": "Glacial Echo",
+    "Desc": "<skillDetail cards=\"30\">[l_card:\"30\"] costs [buff_c]3[/color] less and loses [debuff_c]1[/color] tile of Range.</skillDetail>"
+  },
+  "HST00319": {
+    "Name": "Discard Momentum",
+    "Desc": "<skillDetail cards=\"32\">[l_card:\"32\"] now discards all cards to its right. For each [key_c]1[/color] card discarded this way, Kamaitachi gains [buff_c]25%[/color] Damage Dealt until his next battlefield attack hits.</skillDetail>"
+  },
+  "HST00320": {
+    "Name": "Returning Bloodlust",
+    "Desc": "<skillDetail cards=\"151\">[l_card:\"151\"] gains: Gain [buff_c]1[/color] Charge after participating in an enemy hero kill.</skillDetail>"
+  },
+  "HST00321": {
+    "Name": "Close Pursuit",
+    "Desc": "<skillDetail statuses=\"Hero_016_2\">Attacks triggered by [l_status:\"Hero_016_2\"] [buff_c]always hit[/color].</skillDetail>"
+  },
+  "HST00322": {
+    "Name": "No Turning Back",
+    "Desc": "<skillDetail cards=\"31\">[l_card:\"31\"] no longer returns Kamaitachi to his original position at the end of this action phase. Discard and draw [buff_c]1[/color] more card.</skillDetail>"
+  },
+  "HST00323": {
+    "Name": "Lethal Trample",
+    "Desc": "Special Attacks gain [buff_c]30%[/color] Critical Damage."
+  },
+  "HST00324": {
+    "Name": "Lance into Shield",
+    "Desc": "<skillDetail cards=\"133\">[l_card:\"133\"]'s ratio increases from [buff_c]250%[/color] to [buff_c]300%[/color], and it grants a Shield instead of restoring HP.</skillDetail>"
+  },
+  "HST00325": {
+    "Name": "Charge the Lines",
+    "Desc": "<skillDetail cards=\"120\">After confirming the fight initiated by [l_card:\"120\"], but before it begins, deal damage to the target equal to distance moved × [buff_c]20%[/color] of Reinhardt's ATK.</skillDetail>"
+  },
+  "HST00326": {
+    "Name": "Ride Together",
+    "Desc": "<skillDetail cards=\"33\">[l_card:\"33\"] gains: Reinhardt moves to the target's destination.</skillDetail>"
+  },
+  "HST00327": {
+    "Name": "Lone Blood Drinker",
+    "Desc": "<skillDetail cards=\"215\">At the start of a fight initiated by [l_card:\"215\"], if Ares is the only ally, gain [buff_c]10%[/color] Lifesteal per [key_c]1[/color] enemy unit until the fight ends.</skillDetail>"
+  },
+  "HST00328": {
+    "Name": "Solitary Path",
+    "Desc": "<skillDetail cards=\"218\">[l_card:\"218\"] gains: When discarding at least [key_c]3[/color] cards, gain [buff_c]3[/color] additional stacks of [l_status:\"Hero_075_1\"].</skillDetail>"
+  },
+  "HST00329": {
+    "Name": "Seize Initiative",
+    "Desc": "At the start of the first action phase, search for [l_card:\"218\"] and add it to your hand."
+  },
+  "HST00330": {
+    "Name": "Growing Bloodlust",
+    "Desc": "<skillDetail cards=\"215\">[l_card:\"215\"] gains: Costs [buff_c]1[/color] less when the fight lasts at least [key_c]4[/color] Rounds.</skillDetail>"
+  },
+  "HST00331": {
+    "Name": "Widen the Trap",
+    "Desc": "<skillDetail cards=\"216\">[l_card:\"216\"] gains [buff_c]1[/color] targeting Range.</skillDetail>"
+  },
+  "HST00332": {
+    "Name": "Discard to Endure",
+    "Desc": "<skillDetail cards=\"215,218\">For each [key_c]1[/color] card discarded by [l_card:\"218\"], [l_card:\"215\"]'s fight lasts [key_c]1[/color] additional Round this Turn.</skillDetail>"
+  },
+  "HST00333": {
+    "Name": "First Offense Penalty",
+    "Desc": "<skillDetail cards=\"219\">[l_card:\"219\"] gains: The first time its attack hits each enemy hero this game, gain [buff_c]100[/color] additional Gold.</skillDetail>"
+  },
+  "HST00334": {
+    "Name": "Enforce the Ban",
+    "Desc": "<skillDetail cards=\"219\">When [l_card:\"219\"] hits, consume all [l_status:\"Card_221_1\"] on the target and add damage to this attack equal to the stacks actually consumed.</skillDetail>"
+  },
+  "HST00335": {
+    "Name": "Critical Enforcement",
+    "Desc": "<skillDetail cards=\"219\">[l_card:\"219\"] gains: Its attacks [buff_c]can critically strike[/color] with [buff_c]25%[/color] Critical Chance.</skillDetail>"
+  },
+  "HST00336": {
+    "Name": "Wartime Ban",
+    "Desc": "<skillDetail cards=\"221\">[l_card:\"221\"] applies half as many [l_status:\"Card_221_1\"] stacks, but they are now removed after the fight ends.</skillDetail>"
+  },
+  "HST00337": {
+    "Name": "Permanent Martial Law",
+    "Desc": "<skillDetail statuses=\"Hero_076_1\">After all four Martial Law levels have each been reset from at least level [key_c]3[/color] to zero, [l_status:\"Hero_076_1\"]'s minimum level becomes [key_c]1[/color].</skillDetail>"
+  },
+  "HST00338": {
+    "Name": "Dual Enforcement",
+    "Desc": "Damage type becomes Hybrid."
+  },
+  "HST00339": {
+    "Name": "Hidden Pursuit",
+    "Desc": "<skillDetail cards=\"223\">While you have at least [key_c]2[/color] stacks of [l_status:\"Hero_077_1\"], [l_card:\"223\"]'s fight lasts [key_c]1[/color] additional Round.</skillDetail>"
+  },
+  "HST00340": {
+    "Name": "Lone Shadow Ambush",
+    "Desc": "After moving via a card to a position with exactly [key_c]1[/color] enemy hero within [key_c]1[/color] tile, attack that enemy hero. If the target is the hero with the lowest current HP, the attack always critically strikes."
+  },
+  "HST00341": {
+    "Name": "Sniper Preparation",
+    "Desc": "After moving via a card to a position with exactly [key_c]1[/color] enemy hero within [key_c]1[/color] tile, search for [l_card:\"225\"] and add it to your hand."
+  },
+  "HST00342": {
+    "Name": "Lightweight Snipe",
+    "Desc": "<skillDetail cards=\"225\">[l_card:\"225\"] costs [buff_c]1[/color] less.</skillDetail>"
+  },
+  "HST00343": {
+    "Name": "All-in Assassination",
+    "Desc": "<skillDetail cards=\"225\">[l_card:\"225\"] gains: Consume all [l_status:\"Hero_077_1\"]. Each [key_c]1[/color] stack consumed grants [debuff_c]50%[/color] Critical Damage for this attack.</skillDetail>"
+  },
+  "HST00344": {
+    "Name": "Swift Hunt",
+    "Desc": "<skillDetail cards=\"223\">[l_card:\"223\"] costs [buff_c]2[/color] less, and its fight lasts [key_c]1[/color] fewer Round.</skillDetail>"
+  },
+  "HST00345": {
+    "Name": "Deep Dive Reinforcements",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"224\"] and [buff_c]1[/color] [l_card:\"222\"]."
+  },
+  "HST00346": {
+    "Name": "Prey Priority",
+    "Desc": "<skillDetail statuses=\"Hero_078_1\">[l_status:\"Hero_078_1\"] now prioritizes attacking heroes with [l_status:\"Card_228_1\"].</skillDetail>"
+  },
+  "HST00347": {
+    "Name": "Risky Execution",
+    "Desc": "<skillDetail cards=\"227\">[l_card:\"227\"] costs [buff_c]1[/color] less, but [debuff_c]no longer always hits[/color].</skillDetail>"
+  },
+  "HST00348": {
+    "Name": "Double the Odds",
+    "Desc": "When <hero/> reaches [key_c]2000[/color] Gold, generate [buff_c]1[/color] [l_card:\"226\"] in your hand. Each time this occurs, double the Gold threshold and increase the number generated next time by [buff_c]1[/color]."
+  },
+  "HST00349": {
+    "Name": "Winning Frenzy",
+    "Desc": "At the start of a fight, gain [buff_c]1[/color] stack of [l_status:\"Hero_078_1\"] per [key_c]4[/color] [l_card:\"226\"] you own that have not been Excluded."
+  },
+  "HST00350": {
+    "Name": "Headhunter's Dividend",
+    "Desc": "<skillDetail cards=\"228\">[l_card:\"228\"] no longer generates [l_card:\"226\"].</skillDetail>\n<skillDetail statuses=\"Card_228_1\">When a hero with [l_status:\"Card_228_1\"] is killed, generate [buff_c]4[/color] [l_card:\"226\"] in the Draw Pile and generate [buff_c]4[/color] more in the Discard Pile.</skillDetail>"
+  },
+  "HST00351": {
+    "Name": "Conflict Intimidation",
+    "Desc": "<skillDetail cards=\"231\">At the start of fights initiated by [l_card:\"231\"], Mara applies [l_status:\"Hero_Utility_1\"] for [key_c]1[/color] Round to heroes with fewer than [key_c]8[/color] stacks of [l_status:\"Hero_079_1\"].</skillDetail>"
+  },
+  "HST00352": {
+    "Name": "Mad Bounty",
+    "Desc": "<skillDetail statuses=\"Hero_079_1\">When a hero with [l_status:\"Hero_079_1\"] dies, Mara gains Gold equal to their [l_status:\"Hero_079_1\"] stacks × [buff_c]5[/color].</skillDetail>"
+  },
+  "HST00353": {
+    "Name": "Hallucinatory Catalyst",
+    "Desc": "<skillDetail cards=\"230,232\">[l_card:\"230\"] gains: At the end of the Turn, each copy reduces [l_card:\"232\"]'s counters by [debuff_c]1[/color]. Each card triggers independently without needing to be discarded.</skillDetail>"
+  },
+  "HST00354": {
+    "Name": "Bloodthirst Elixir",
+    "Desc": "<skillDetail cards=\"230\">[l_card:\"230\"] grants [buff_c]15%[/color] Lifesteal instead of a Shield. Stacks until the next fight ends.</skillDetail>"
+  },
+  "HST00355": {
+    "Name": "Whispered Assistance",
+    "Desc": "<skillDetail cards=\"229\">[l_card:\"229\"] gains: If the target is an allied hero, the Hero Card searched for costs [buff_c]1[/color] less the next time it is played.</skillDetail>"
+  },
+  "HST00356": {
+    "Name": "Crushing Admonition",
+    "Desc": "<skillDetail cards=\"229\">[l_card:\"229\"] gains: If the target is an enemy hero, Mara attacks them after applying [l_status:\"Hero_079_1\"]. This attack [buff_c]always hits[/color].</skillDetail>"
+  },
+  "HST00357": {
+    "Name": "Deadly Catalyst",
+    "Desc": "<skillDetail cards=\"232\">[l_card:\"232\"] gains: Costs [buff_c]1[/color] less per [key_c]2[/color] kill participations.</skillDetail>"
+  },
+  "HST00358": {
+    "Name": "Growing Valor",
+    "Desc": "<skillDetail cards=\"233\">At the start of fights initiated by [l_card:\"233\"], gain [buff_c]5%[/color] Damage Dealt per [key_c]1[/color] fight Round until the fight ends.</skillDetail>"
+  },
+  "HST00359": {
+    "Name": "Fighting Reinforcements",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"234\"]."
+  },
+  "HST00360": {
+    "Name": "Indiscriminate Show",
+    "Desc": "<skillDetail cards=\"235\">[l_card:\"235\"] costs [buff_c]1[/color] less and can be played regardless of counter count, but includes the user among heroes it attacks.</skillDetail>"
+  },
+  "HST00361": {
+    "Name": "Solo Invitation",
+    "Desc": "<skillDetail cards=\"234\">[l_card:\"234\"] gains: Search for [l_card:\"235\"] and add it to your hand.</skillDetail>"
+  },
+  "HST00362": {
+    "Name": "Heavy Fist Finale",
+    "Desc": "<skillDetail cards=\"235\">[l_card:\"235\"] gains: Each [key_c]1[/color] counter consumed increases the second attack animation's damage multiplier by [buff_c]2%[/color]. Stacks until the end of the game.</skillDetail>"
+  },
+  "HST00363": {
+    "Name": "Mountain's Burden",
+    "Desc": "<skillDetail cards=\"7\">[l_card:\"7\"] gains: Apply [buff_c]1[/color] stack of [l_status:\"Trait_HST00363_1\"] to the target.\nIn fights, Bart takes all damage from the next hit instead, removing [key_c]1[/color] stack. Triggers only while Bart is also present.</skillDetail>"
+  },
+  "HST00364": {
+    "Name": "Prolonged Blaze",
+    "Desc": "<skillDetail cards=\"8\">[l_card:\"8\"]'s fight lasts [key_c]1[/color] additional Round, but it costs [debuff_c]1[/color] more.</skillDetail>"
+  },
+  "HST00365": {
+    "Name": "Focused Flames",
+    "Desc": "<skillDetail statuses=\"Hero_004_2\">Each [l_status:\"Hero_004_2\"] stack grants [debuff_c]5%[/color] less Critical Chance and [buff_c]5%[/color] more Critical Damage.</skillDetail>"
+  },
+  "HST00366": {
+    "Name": "Lone Wildfire",
+    "Desc": "<skillDetail cards=\"131\">[l_card:\"131\"] gains: When exactly [key_c]1[/color] enemy hero is within attack Range, attacks [buff_c]always hit[/color] and [buff_c]can critically strike[/color].</skillDetail>"
+  },
+  "HST00367": {
+    "Name": "Life from Flames",
+    "Desc": "Gain [buff_c]7.5%[/color] Lifesteal."
+  },
+  "HST00368": {
+    "Name": "Stationary Charge",
+    "Desc": "<skillDetail cards=\"11\">[l_card:\"11\"] no longer moves, but grants [buff_c]150[/color] more Shield.</skillDetail>"
+  },
+  "HST00369": {
+    "Name": "Shieldburn Bombardment",
+    "Desc": "<skillDetail cards=\"10\">[l_card:\"10\"] gains: Consume [debuff_c]50%[/color] of the current Shield and add damage to attacks equal to the Shield consumed.</skillDetail>"
+  },
+  "HST00370": {
+    "Name": "Brief Assault",
+    "Desc": "<skillDetail cards=\"10\">[l_card:\"10\"] costs [buff_c]1[/color] less, but its fight lasts [key_c]1[/color] fewer Round.</skillDetail>"
+  },
+  "HST00371": {
+    "Name": "Thunder Mark Detonation",
+    "Desc": "<skillDetail statuses=\"Hero_006_1\">[l_status:\"Hero_006_1\"] deals double damage, but is removed after triggering.</skillDetail>"
+  },
+  "HST00372": {
+    "Name": "Evidence Lock",
+    "Desc": "At the start of a fight, Kid applies [l_status:\"Hero_008_1\"] to enemy heroes with [l_status:\"Card_HC00016_1\"]."
+  },
+  "HST00373": {
+    "Name": "Heavy Judgment",
+    "Desc": "<skillDetail statuses=\"Hero_008_1\">Follow-up attacks triggered by [l_status:\"Hero_008_1\"] deal [buff_c]50%[/color] more damage</skillDetail>, but Kid's attacks during normal actions deal [debuff_c]25%[/color] less damage."
+  },
+  "HST00374": {
+    "Name": "Pardon's Proceeds",
+    "Desc": "<skillDetail cards=\"17\">[l_card:\"17\"] gives Kid's original share of the Gold to the target instead.</skillDetail>"
+  },
+  "HST00375": {
+    "Name": "Focused Rapid Fire",
+    "Desc": "<skillDetail cards=\"20\">[l_card:\"20\"] now selects [key_c]1[/color] valid target within Range, and all subsequent attacks keep targeting it.</skillDetail>"
+  },
+  "HST00376": {
+    "Name": "Offensive Retrofit",
+    "Desc": "<skillDetail cards=\"22\">[l_card:\"22\"] grants [buff_c]60%[/color] more ATK, but [debuff_c]50%[/color] less Max HP.</skillDetail>"
+  },
+  "HST00377": {
+    "Name": "Armored Retrofit",
+    "Desc": "<skillDetail cards=\"22\">[l_card:\"22\"] grants [buff_c]60%[/color] more Max HP, but [debuff_c]50%[/color] less ATK.</skillDetail>"
+  },
+  "HST00378": {
+    "Name": "Double Designation",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"23\"] to the Hero Deck.\n<skillDetail cards=\"22\">[l_card:\"22\"]'s effects are reduced by [debuff_c]50%[/color].</skillDetail>"
+  },
+  "HST00379": {
+    "Name": "Tactical Cash-Out",
+    "Desc": "<skillDetail cards=\"27\">[l_card:\"27\"]'s base Gold per trigger becomes the actual Strategy Points spent on the card played × [buff_c]25[/color].</skillDetail>"
+  },
+  "HST00380": {
+    "Name": "Stockpiled Punch",
+    "Desc": "<skillDetail cards=\"26\">[l_card:\"26\"] gains: For every [key_c]1[/color] [l_card:\"27\"] in hand, [l_card:\"26\"] deals [buff_c]25%[/color] more damage.</skillDetail>"
+  },
+  "HST00381": {
+    "Name": "Critical Demolition",
+    "Desc": "<skillDetail cards=\"26\">[l_card:\"26\"] gains: Damage to Turrets [buff_c]can critically strike[/color].</skillDetail>"
+  },
+  "HST00382": {
+    "Name": "Trade-In",
+    "Desc": "<skillDetail cards=\"124\">[l_card:\"124\"] gains: Discard all [l_card:\"27\"] in hand. For each [key_c]1[/color] discarded, choose [key_c]1[/color] additional card from the Discard Pile and add it to your hand.</skillDetail>"
+  },
+  "HST00383": {
+    "Name": "Surging Undercurrent",
+    "Desc": "<skillDetail cards=\"125\">Each [l_card:\"125\"] counter grants [buff_c]4%[/color] more ATK bonus, but the fight lasts [key_c]1[/color] fewer Round.</skillDetail>"
+  },
+  "HST00384": {
+    "Name": "Lone Tide Assault",
+    "Desc": "<skillDetail cards=\"125,28\">[l_card:\"28\"] gains: If only Manta participates in the attack, add [buff_c]4[/color] extra counters to [l_card:\"125\"].</skillDetail>"
+  },
+  "HST00385": {
+    "Name": "Endless Cold",
+    "Desc": "<skillDetail statuses=\"Hero_015_1,Hero_015_2,Hero_015_3\"><heroAbility key=\"15\" con=\"15_0\">[l_status:\"Hero_015_1\"]</heroAbility><heroAbility key=\"15\" con=\"15_1\">[l_status:\"Hero_015_2\"]</heroAbility><heroAbility key=\"15\" con=\"15_2\">[l_status:\"Hero_015_3\"]</heroAbility> no longer has a stack limit.</skillDetail>"
+  },
+  "HST00386": {
+    "Name": "Waking Pursuit",
+    "Desc": "<skillDetail cards=\"145\">[l_card:\"145\"] gains: Apply [l_status:\"Trait_HST00386_1\"] to the target.\nIn fights, Gillis's first attack after [l_status:\"Hero_021_1\"] ends prioritizes that unit. Lasts until the fight ends.</skillDetail>"
+  },
+  "HST00387": {
+    "Name": "Hasty Tribute",
+    "Desc": "<skillDetail cards=\"41\">[l_card:\"41\"] lasts [key_c]2[/color] fewer Turns and copies [buff_c]50%[/color] more of the target's income.</skillDetail>"
+  },
+  "HST00388": {
+    "Name": "Stationary Charm",
+    "Desc": "<skillDetail cards=\"42\">After [l_card:\"42\"]'s fight ends, participating allied heroes no longer move to Gillis's position because of this card.</skillDetail>"
+  },
+  "HST00389": {
+    "Name": "Discarded Payload",
+    "Desc": "<skillDetail cards=\"34\">At the start of a fight, discard all [l_card:\"34\"] in hand. For each [key_c]1[/color] discarded, gain [buff_c]1[/color] stack of <heroAbility key=\"18\" con=\"18_0\">[l_status:\"Hero_018_1\"]</heroAbility><heroAbility key=\"18\" con=\"18_1\">[l_status:\"Hero_018_5\"]</heroAbility><heroAbility key=\"18\" con=\"18_2\">[l_status:\"Hero_018_1\"]</heroAbility>.</skillDetail>"
+  },
+  "HST00390": {
+    "Name": "Armor-Fueled Salvo",
+    "Desc": "<skillDetail cards=\"35\">[l_card:\"35\"] gains: Before using [l_card:\"34\"], consume all [l_status:\"Hero_018_4\"]. All [l_card:\"34\"] played by this [l_card:\"35\"] deal bonus damage equal to the stacks consumed.</skillDetail>"
+  },
+  "HST00391": {
+    "Name": "Missile Preload",
+    "Desc": "At the start of the first action phase, generate [buff_c]2[/color] [l_card:\"34\"] in your hand."
+  },
+  "HST00392": {
+    "Name": "Salvo Preparation",
+    "Desc": "At the start of the first action phase, search for [l_card:\"35\"] and add it to your hand."
+  },
+  "HST00393": {
+    "Name": "Targeted Salvo",
+    "Desc": "<skillDetail cards=\"35\">[l_card:\"35\"] gains: The first [buff_c]3[/color] [l_card:\"34\"] prioritize attacking targets previously attacked by [l_card:\"126\"].</skillDetail>"
+  },
+  "HST00394": {
+    "Name": "Duel Initiative",
+    "Desc": "<skillDetail cards=\"36\">In fights initiated by [l_card:\"36\"], [buff_c]do not skip your action[/color] in Round [key_c]1[/color].</skillDetail>"
+  },
+  "HST00395": {
+    "Name": "Life on the Edge",
+    "Desc": "<skillDetail cards=\"36\">In fights initiated by [l_card:\"36\"], both sides gain [buff_c]10%[/color] Damage Dealt at the start of each Round.</skillDetail>"
+  },
+  "HST00396": {
+    "Name": "Mind's Eye Lock",
+    "Desc": "After a Special Attack hits, apply [l_status:\"Trait_HST00396_1\"] to the target: Lubos prioritizes attacking this unit until his next attack hits it."
+  },
+  "HST00397": {
+    "Name": "All-in Blade",
+    "Desc": "Special Attacks deal [buff_c]100%[/color] more damage, but also skip your action in Round [key_c]2[/color]."
+  },
+  "HST00398": {
+    "Name": "Duel Pact",
+    "Desc": "<skillDetail cards=\"37\">[l_card:\"37\"] costs [debuff_c]1[/color] more.</skillDetail>\n<skillDetail cards=\"36\">[l_card:\"36\"] gains: Allied heroes with [l_status:\"Card_HC00037_1\"] join the fight.</skillDetail>"
+  },
+  "HST00400": {
+    "Name": "Shieldbreaking Slash",
+    "Desc": "Before a Special Attack hits, destroy [key_c]50%[/color] of the target's current Shield."
+  },
+  "HST00401": {
+    "Name": "Return with the Hound",
+    "Desc": "<skillDetail cards=\"165\">[l_card:\"165\"] gains: Before recalling the Stone Hound, Kaka moves to its position.</skillDetail>"
+  },
+  "HST00402": {
+    "Name": "Blood Trail",
+    "Desc": "<skillDetail cards=\"38\">After [l_card:\"38\"] hits an enemy hero, apply [l_status:\"Trait_HST00402_1\"] to them: The Stone Hound prioritizes attacking units with this status until they die.</skillDetail>"
+  },
+  "HST00403": {
+    "Name": "Extended Hunt",
+    "Desc": "<skillDetail cards=\"39\">[l_card:\"39\"] gains: If [l_status:\"Hero_020_1\"], the fight lasts [key_c]1[/color] additional Round.</skillDetail>"
+  },
+  "HST00404": {
+    "Name": "Double Stone Curse",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"40\"]."
+  },
+  "HST00405": {
+    "Name": "Lone Hound's Might",
+    "Desc": "<skillDetail cards=\"39\">In fights initiated by [l_card:\"39\"], if the Stone Hound is the only ally, it gains [buff_c]100%[/color] Critical Chance until the fight ends.</skillDetail>"
+  },
+  "HST00406": {
+    "Name": "Lurking Curse",
+    "Desc": "<skillDetail cards=\"166\">[l_card:\"166\"] gains: Search for [buff_c]1[/color] [l_card:\"40\"] and add it to your hand.</skillDetail>"
+  },
+  "HST00407": {
+    "Name": "Armor-Rending Fangs",
+    "Desc": "After the Stone Hound hits an enemy unit with [l_status:\"Hero_Utility_5\"], it gains ATK equal to the target's total Armor Break stacks until the fight ends."
+  },
+  "HST00408": {
+    "Name": "Death Premium",
+    "Desc": "<skillDetail cards=\"44\">In fights initiated by [l_card:\"44\"], whenever a hero dies, surviving enemy heroes gain [l_status:\"Rule_00001_1\"] equal to the dead hero's Bounty stacks × [buff_c]50%[/color].</skillDetail>"
+  },
+  "HST00409": {
+    "Name": "Ranged Bounty",
+    "Desc": "In fights, when first attacked by a ranged hero, give that attacker [buff_c]50[/color] stacks of [l_status:\"Rule_00001_1\"]."
+  },
+  "HST00410": {
+    "Name": "Most Wanted",
+    "Desc": "<skillDetail cards=\"127\">[l_card:\"127\"] no longer grants a Bounty reward. Instead, it applies [l_status:\"Trait_HST00410_1\"] to the target: Mo earns double Bounty for killing this unit. Lasts until the target dies or the action phase ends.</skillDetail>"
+  },
+  "HST00411": {
+    "Name": "Bounty Reaping",
+    "Desc": "At the end of each Round, if able to act, take an extra action to execute all enemy heroes whose current HP is below their own [l_status:\"Rule_00001_1\"] stacks."
+  },
+  "HST00412": {
+    "Name": "Backup Frequency",
+    "Desc": "<skillDetail cards=\"142\">[l_card:\"142\"] gains [buff_c]1[/color] initial Charge. Charges remain unlimited.</skillDetail>"
+  },
+  "HST00413": {
+    "Name": "Targeted Maintenance",
+    "Desc": "<skillDetail cards=\"45\">[l_card:\"45\"] grants its target a Shield equal to [buff_c]25%[/color] of Blocker's Max HP instead of restoring HP.</skillDetail>"
+  },
+  "HST00414": {
+    "Name": "Preloaded Signal",
+    "Desc": "<skillDetail cards=\"142\">[l_card:\"142\"] gains [buff_c]2[/color] initial Charges. Charges remain unlimited, but no longer accumulate each Turn.</skillDetail>"
+  },
+  "HST00415": {
+    "Name": "Opening Escort",
+    "Desc": "<skillDetail statuses=\"Card_HC00045_1\">At the start of a fight, grant [l_status:\"Card_HC00045_1\"] a Shield equal to [buff_c]20[/color] × Blocker's level.</skillDetail>"
+  },
+  "HST00416": {
+    "Name": "Triple Signal",
+    "Desc": "<skillDetail cards=\"46\">[l_card:\"46\"] now reduces the cost of [l_status:\"Card_HC00045_1\"]'s next [buff_c]3[/color] cards by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00417": {
+    "Name": "Favored Protection",
+    "Desc": "When an action generates Shields, [key_c]50%[/color] goes first to the unit with the lowest current HP percentage among the original recipients, split equally in a tie. The remaining [key_c]50%[/color] is split equally as usual."
+  },
+  "HST00418": {
+    "Name": "Overlapping Shields",
+    "Desc": "<skillDetail cards=\"47\">[l_card:\"47\"] grants targets that already have a Shield an additional Shield equal to [buff_c]50%[/color] of Palulu's ATK.</skillDetail>"
+  },
+  "HST00419": {
+    "Name": "Borrowed Combo",
+    "Desc": "<skillDetail cards=\"47\">[l_card:\"47\"] makes the target attack [buff_c]1[/color] more time, but grants [debuff_c]50%[/color] less Shield.</skillDetail>"
+  },
+  "HST00420": {
+    "Name": "Shared Umbrella",
+    "Desc": "<skillDetail cards=\"48\">[l_card:\"48\"]'s extra Shield originally granted to Palulu is split equally among other allied heroes instead.</skillDetail>"
+  },
+  "HST00421": {
+    "Name": "Travel Light",
+    "Desc": "<skillDetail cards=\"143\">[l_card:\"143\"] grants [debuff_c]50%[/color] less Shield when cast, but </skillDetail><skillDetail cards=\"143\" statuses=\"Card_HC00143_1\">[l_status:\"Card_HC00143_1\"] grants [buff_c]15%[/color] more Farming Efficiency.</skillDetail>"
+  },
+  "HST00422": {
+    "Name": "Metabolic Return",
+    "Desc": "<skillDetail cards=\"51\">[l_card:\"51\"] gains: Search for [l_card:\"50\"] and [l_card:\"49\"] and add them to your hand.</skillDetail>"
+  },
+  "HST00423": {
+    "Name": "Differentiation Research",
+    "Desc": "<skillDetail cards=\"49,50\">After the first time each action phase you play </skillDetail><skillDetail cards=\"49\">[l_card:\"49\"]</skillDetail> or <skillDetail cards=\"50\">[l_card:\"50\"]</skillDetail><skillDetail cards=\"49,50\">, draw [buff_c]1[/color] card.</skillDetail>"
+  },
+  "HST00424": {
+    "Name": "Sacrificial Strength",
+    "Desc": "<skillDetail cards=\"49\">[l_card:\"49\"]'s current HP loss increases from [buff_c]40%[/color] to [buff_c]60%[/color]. Stat gains are based on actual HP lost.</skillDetail>"
+  },
+  "HST00425": {
+    "Name": "Sacrificial Growth",
+    "Desc": "<skillDetail cards=\"50\">[l_card:\"50\"]'s current HP loss increases from [buff_c]25%[/color] to [buff_c]45%[/color]. Stat gains are based on actual HP lost.</skillDetail>"
+  },
+  "HST00426": {
+    "Name": "Stable Differentiation",
+    "Desc": "<skillDetail cards=\"50\">[l_card:\"50\"] no longer transforms into [l_card:\"49\"].</skillDetail>"
+  },
+  "HST00427": {
+    "Name": "Midfight Evolution",
+    "Desc": "At the start of Round [key_c]4[/color] of a fight, gain [l_status:\"Hero_027_1\"] / [l_status:\"Hero_027_4\"] stacks equal to your [l_status:\"Hero_027_3\"] stacks."
+  },
+  "HST00428": {
+    "Name": "Forceful Challenge",
+    "Desc": "<skillDetail cards=\"52\">[l_card:\"52\"] gains: Search for [l_card:\"53\"] and add it to your hand.</skillDetail>"
+  },
+  "HST00429": {
+    "Name": "Swift Plunder",
+    "Desc": "<skillDetail cards=\"53\">[l_card:\"53\"]'s fight lasts [key_c]1[/color] fewer Round, but each kill grants [buff_c]1[/color] additional [l_card:\"160\"].</skillDetail>"
+  },
+  "HST00430": {
+    "Name": "Plundering Shockwave",
+    "Desc": "<skillDetail cards=\"160\">[l_card:\"160\"] gains: Deal damage equal to [buff_c]7%[/color] of each enemy hero's Max HP to enemy heroes within [key_c]1[/color] tile of the target.</skillDetail>"
+  },
+  "HST00431": {
+    "Name": "Warm Invitation",
+    "Desc": "<skillDetail cards=\"54\">[l_card:\"54\"] gains: Search for [buff_c]1[/color] [l_card:\"55\"] and add it to your hand.</skillDetail>"
+  },
+  "HST00432": {
+    "Name": "Colossal Body",
+    "Desc": "When Frank's Max HP exceeds [key_c]8000[/color], gain [buff_c]3[/color] Presence."
+  },
+  "HST00433": {
+    "Name": "Double the Thrill",
+    "Desc": "<skillDetail cards=\"54\">[l_card:\"54\"] restores [buff_c]1[/color] more Strategy Point and attacks [buff_c]1[/color] more time.</skillDetail>"
+  },
+  "HST00434": {
+    "Name": "Dogged Assault",
+    "Desc": "<skillDetail cards=\"55\">[l_card:\"55\"] grants both sides [buff_c]2[/color] more attacks.</skillDetail>"
+  },
+  "HST00435": {
+    "Name": "Thief's Follow-Up",
+    "Desc": "In each fight, after the first attack that successfully steals a buff or Shield ends, if the fight is still ongoing and the target is alive, make [buff_c]1[/color] extra attack against it dealing [buff_c]50%[/color] damage."
+  },
+  "HST00436": {
+    "Name": "Critical Shadowblade",
+    "Desc": "<skillDetail cards=\"56\">[l_card:\"56\"] gains: This attack [buff_c]can critically strike[/color].</skillDetail>"
+  },
+  "HST00437": {
+    "Name": "Focused Imitation",
+    "Desc": "<skillDetail cards=\"57\">[l_card:\"57\"] now lets you choose [key_c]1[/color] of the target's ATK, Max HP, or Armor, gaining only [buff_c]50%[/color] of that stat.</skillDetail>"
+  },
+  "HST00438": {
+    "Name": "Throat Slit",
+    "Desc": "<skillDetail cards=\"58\">[l_card:\"58\"] gains: In the first Round of the fight, Hass makes an extra attack against the target.</skillDetail>"
+  },
+  "HST00439": {
+    "Name": "Shadowblade Chain",
+    "Desc": "<skillDetail cards=\"58\">[l_card:\"58\"] gains: Restore [buff_c]2[/color] Strategy Points after killing the designated target.</skillDetail>"
+  },
+  "HST00440": {
+    "Name": "Early Chicken",
+    "Desc": "At level [key_c]6[/color], generate [buff_c]1[/color] [l_card:\"61\"] in your hand."
+  },
+  "HST00441": {
+    "Name": "Chicken Momentum",
+    "Desc": "<skillDetail cards=\"61\">[l_card:\"61\"] restores [buff_c]1[/color] more Strategy Point, but draws [buff_c]1[/color] fewer card.</skillDetail>"
+  },
+  "HST00442": {
+    "Name": "Chicken Strategy",
+    "Desc": "<skillDetail cards=\"61\">[l_card:\"61\"] draws [buff_c]2[/color] more cards, but restores [buff_c]1[/color] fewer Strategy Point.</skillDetail>"
+  },
+  "HST00443": {
+    "Name": "Chicken Reinforcement",
+    "Desc": "<skillDetail cards=\"60\">[l_card:\"60\"] gains: At the start of the fight, trigger Miki's fight ability [key_c]1[/color] time.</skillDetail>"
+  },
+  "HST00444": {
+    "Name": "Chicken Choice",
+    "Desc": "<skillDetail cards=\"61\">[l_card:\"61\"]'s base effect now lets you choose between restoring Strategy Points and drawing cards. Restore [buff_c]2[/color] more Strategy Points or draw [buff_c]2[/color] more cards.</skillDetail>"
+  },
+  "HST00445": {
+    "Name": "Double Reaction",
+    "Desc": "<skillDetail cards=\"62\">[l_card:\"62\"] now applies [l_status:\"Trait_HST00445_1\"]: Reduce damage from each of the next [debuff_c]2[/color] attacks received by [debuff_c]60%[/color].</skillDetail>"
+  },
+  "HST00446": {
+    "Name": "Full Armor",
+    "Desc": "<skillDetail cards=\"62\">[l_card:\"62\"] gains: Peter also gains [l_status:\"Card_HC00062_1\"].</skillDetail>"
+  },
+  "HST00447": {
+    "Name": "Overflow Retaliation",
+    "Desc": "<skillDetail cards=\"128\">[l_card:\"128\"] restores [buff_c]50%[/color] less, but the overhealing-to-damage ratio increases by [buff_c]100%[/color].</skillDetail>"
+  },
+  "HST00448": {
+    "Name": "Advancing Judgment",
+    "Desc": "<skillDetail cards=\"64\">[l_card:\"64\"] costs [buff_c]1[/color] less.\nAfter playing it, this card</skillDetail> and the hero ability<skillDetail cards=\"64\"> gain [buff_c]2.5[/color] percentage points to their execution thresholds. Stacks until the end of the game.</skillDetail>"
+  },
+  "HST00449": {
+    "Name": "Refined Execution",
+    "Desc": "<skillDetail cards=\"64\">After the hero ability successfully executes an enemy unit, </skillDetail>that ability and <skillDetail cards=\"64\">[l_card:\"64\"] gain [buff_c]2.5[/color] percentage points to their execution thresholds. Stacks until the end of the game.</skillDetail>"
+  },
+  "HST00450": {
+    "Name": "Justice Preparation",
+    "Desc": "<skillDetail cards=\"65\">[l_card:\"65\"] grants [buff_c]2[/color] extra stacks of [l_status:\"Hero_035_2\"], but costs [debuff_c]1[/color] more.</skillDetail>"
+  },
+  "HST00451": {
+    "Name": "Justice's Protection",
+    "Desc": "<skillDetail statuses=\"Hero_035_2\">When [l_status:\"Hero_035_2\"] rises from below [key_c]4[/color] stacks to [key_c]4[/color], gain a Shield equal to [buff_c]15%[/color] of Max HP. Can trigger again after stacks are cleared.</skillDetail>"
+  },
+  "HST00452": {
+    "Name": "Judgment Search",
+    "Desc": "<skillDetail cards=\"65\">[l_card:\"65\"] gains: Search for [l_card:\"64\"] and add it to your hand.</skillDetail>"
+  },
+  "HST00453": {
+    "Name": "Justice Renewed",
+    "Desc": "After the hero ability's extra execution action ends, gain [l_status:\"Trait_HST00453_1\"]: During this fight, the next normal attack that deals damage grants [buff_c]1[/color] extra stack of [l_status:\"Hero_035_2\"], then removes this status."
+  },
+  "HST00454": {
+    "Name": "Solo Spotlight",
+    "Desc": "<skillDetail cards=\"67\">If exactly [key_c]1[/color] enemy hero is within [l_card:\"67\"]'s Range, deal [buff_c]50%[/color] more damage. If that hero is at the center, deal a further [buff_c]25%[/color] more damage.</skillDetail>"
+  },
+  "HST00455": {
+    "Name": "Encore Applause",
+    "Desc": "<skillDetail cards=\"67\">[l_card:\"67\"] gains: Before attacking, consume all [l_status:\"Hero_036_1\"]. Each [key_c]1[/color] stack consumed increases attack damage by [debuff_c]15%[/color].</skillDetail>"
+  },
+  "HST00456": {
+    "Name": "Stunning Momentum",
+    "Desc": "<skillDetail cards=\"68\">[l_card:\"68\"] grants [buff_c]3[/color] extra stacks of [l_status:\"Hero_036_1\"], but no longer grants Gold.</skillDetail>\nAdd [buff_c]2[/color] [l_card:\"68\"] to the Hero Deck."
+  },
+  "HST00457": {
+    "Name": "Irresistible Charisma",
+    "Desc": "<skillDetail statuses=\"Hero_036_1\">At the start of a fight, if you have at least [key_c]6[/color] stacks of [l_status:\"Hero_036_1\"], gain [buff_c]15[/color] Armor Penetration until the fight ends.</skillDetail>"
+  },
+  "HST00458": {
+    "Name": "Grand Encore",
+    "Desc": "<skillDetail cards=\"67\">[l_card:\"67\"] gains: If it actually hits at least [key_c]3[/color] different enemy heroes, search for [l_card:\"130\"] and add it to your hand.</skillDetail>"
+  },
+  "HST00459": {
+    "Name": "Floating Entrance",
+    "Desc": "<skillDetail cards=\"66\">[l_card:\"66\"] gains [key_c]Float[/color].</skillDetail>"
+  },
+  "HST00460": {
+    "Name": "Royal Tower Deployment",
+    "Desc": "<skillDetail cards=\"70\">The special Turret created by [l_card:\"70\"] gains ATK equal to [buff_c]50%[/color] of Digo's ATK, but the fight lasts [key_c]1[/color] fewer Round.</skillDetail>"
+  },
+  "HST00461": {
+    "Name": "Unbroken Royal Might",
+    "Desc": "<skillDetail cards=\"69\">[l_card:\"69\"] gains: If the target is an allied Turret at full HP, this attack deals [buff_c]50%[/color] more damage to enemy heroes.</skillDetail>"
+  },
+  "HST00462": {
+    "Name": "Colossus Decree",
+    "Desc": "After winning a Colossus teamfight, generate [buff_c]1[/color] [l_card:\"71\"] in your hand."
+  },
+  "HST00463": {
+    "Name": "Lingering Sovereignty",
+    "Desc": "<skillDetail cards=\"69,71\">Each time a special Turret created by [l_card:\"71\"] is destroyed, [l_card:\"69\"] gains [buff_c]1[/color] tile of Range for attacking nearby enemy heroes. Stacks until the end of the game.</skillDetail>"
+  },
+  "HST00437_Choice0": {
+    "Name": "ATK",
+    "Desc": "Gain [buff_c]50%[/color] of the target's ATK."
+  },
+  "HST00437_Choice1": {
+    "Name": "Max HP",
+    "Desc": "Gain [buff_c]50%[/color] of the target's Max HP."
+  },
+  "HST00437_Choice2": {
+    "Name": "Armor",
+    "Desc": "Gain [buff_c]50%[/color] of the target's Armor."
+  },
+  "HST00444_Choice0": {
+    "Name": "Strategy Points",
+    "Desc": "Restore [buff_c]{0}[/color] Strategy Points."
+  },
+  "HST00444_Choice1": {
+    "Name": "Draw Cards",
+    "Desc": "Draw [buff_c]{0}[/color] cards."
+  },
+  "HST00464": {
+    "Name": "Soul Search",
+    "Desc": "<skillDetail cards=\"72\">[l_card:\"72\"]'s effect that adds counters to other cards now lets you choose [l_card:\"74\"] or [l_card:\"73\"], search for [buff_c]1[/color] and add it to your hand, then give it as many counters as [l_card:\"72\"].</skillDetail>"
+  },
+  "HST00465": {
+    "Name": "Weightless Haunting",
+    "Desc": "<skillDetail cards=\"72\">[l_card:\"72\"] gains [key_c]Float[/color].</skillDetail>"
+  },
+  "HST00466": {
+    "Name": "Long-Range Extraction",
+    "Desc": "<skillDetail cards=\"73\">For every [key_c]5[/color] counters on [l_card:\"73\"], its targeting distance increases by [buff_c]1[/color] tile.</skillDetail>"
+  },
+  "HST00467": {
+    "Name": "Overflowing Souls",
+    "Desc": "<skillDetail cards=\"74\">[l_card:\"74\"] gains: When joining a fight through this card, each [key_c]1[/color] counter above its participation requirement adds hero ability bonus damage equal to [buff_c]0.5%[/color] of the target's current HP until the fight ends.</skillDetail>"
+  },
+  "HST00468": {
+    "Name": "Accumulated Memories",
+    "Desc": "Add [buff_c]2[/color] [l_card:\"77\"]."
+  },
+  "HST00469": {
+    "Name": "Revisiting the Past",
+    "Desc": "At the start of the first action phase, search for all [l_card:\"77\"] and add them to your hand."
+  },
+  "HST00470": {
+    "Name": "Sever the Past",
+    "Desc": "<skillDetail cards=\"77\">When [l_card:\"77\"] is discarded by a card effect, gain [buff_c]1[/color] extra stack of the corresponding [l_status:\"Hero_039_1\"], then move that [l_card:\"77\"] to the Exile Pile.</skillDetail>"
+  },
+  "HST00471": {
+    "Name": "Shadow Duel",
+    "Desc": "<skillDetail cards=\"76\">In fights initiated by [l_card:\"76\"], attacks deal bonus damage equal to [buff_c]15%[/color] of the target's missing HP.</skillDetail>"
+  },
+  "HST00472": {
+    "Name": "Memories Like Blades",
+    "Desc": "<skillDetail cards=\"76\">While Xiangxi Ke has at least [key_c]5[/color] stacks of [l_status:\"Hero_039_1\"], [l_card:\"76\"] costs [buff_c]1[/color] less.</skillDetail>"
+  },
+  "HST00473": {
+    "Name": "Shared Medicine",
+    "Desc": "<skillDetail cards=\"78\">When [l_card:\"78\"] targets another allied hero, double the ATK granted to them, but Dylan no longer gains ATK alongside them.</skillDetail>"
+  },
+  "HST00474": {
+    "Name": "Concentrated Formula",
+    "Desc": "<skillDetail cards=\"78\">[l_card:\"78\"] gains: After being played, this copy costs [debuff_c]1[/color] more and gains an additional [buff_c]100%[/color] of its base effect. Stacks until the end of the game.</skillDetail>"
+  },
+  "HST00475": {
+    "Name": "Emergency Medicine",
+    "Desc": "<skillDetail cards=\"79\">[l_card:\"79\"] gains: Restore [buff_c]100%[/color] more HP to targets below [key_c]50%[/color] of Max HP.</skillDetail>"
+  },
+  "HST00476": {
+    "Name": "Medicine Kit",
+    "Desc": "At the start of the first action phase, search for [key_c]1[/color] each of [l_card:\"78\"], [l_card:\"79\"], and [l_card:\"80\"] and add them to your hand."
+  },
+  "HST00477": {
+    "Name": "Running Tab",
+    "Desc": "<skillDetail cards=\"78\">[l_card:\"78\"]</skillDetail>, <skillDetail cards=\"79\">[l_card:\"79\"]</skillDetail>, and <skillDetail cards=\"80\">[l_card:\"80\"]</skillDetail><skillDetail cards=\"78,79,80\"> have [buff_c]50%[/color] stronger effects, but cost [debuff_c]100[/color] more Gold.</skillDetail>"
+  },
+  "HST00478": {
+    "Name": "Efficient Feeding",
+    "Desc": "<skillDetail cards=\"85\">[l_card:\"85\"]'s bonus Gold and EXP increase from [buff_c]50%[/color] to [buff_c]100%[/color].</skillDetail>"
+  },
+  "HST00479": {
+    "Name": "Devouring Momentum",
+    "Desc": "<skillDetail cards=\"85\">[l_card:\"85\"] gains: Each [key_c]1[/color] monster killed adds [buff_c]1[/color] counter.\nAt the start of a fight, consume all [l_card:\"85\"] counters. Gain [buff_c]5%[/color] Damage Dealt per [key_c]1[/color] counter consumed until the fight ends.</skillDetail>"
+  },
+  "HST00480": {
+    "Name": "Forceful Assimilation",
+    "Desc": "<skillDetail cards=\"86\">[l_card:\"86\"] gains: If Zealot's current HP percentage is above [key_c]50%[/color], attack [buff_c]2[/color] more times, but hits no longer restore HP.</skillDetail>"
+  },
+  "HST00481": {
+    "Name": "Group Ambush",
+    "Desc": "<skillDetail cards=\"84\">[l_card:\"84\"] summons [buff_c]2[/color] extra Clones at the start of the fight, but costs [debuff_c]1[/color] more.</skillDetail>"
+  },
+  "HST00482": {
+    "Name": "Explosive Replication",
+    "Desc": "When summoned, Clones copy Zealot's Critical Chance and Critical Damage, but no longer copy Armor."
+  },
+  "HST00483": {
+    "Name": "Overflowing Dark Fire",
+    "Desc": "<skillDetail cards=\"169\">[l_card:\"169\"] gains: After transferring [l_status:\"Hero_044_1\"], deal damage equal to stacks exceeding the limit × [buff_c]30%[/color] of Lady Deadfire's ATK to the target. Deals no such damage if [l_status:\"Hero_044_1\"] has no stack limit.</skillDetail>"
+  },
+  "HST00484": {
+    "Name": "Lingering Embers",
+    "Desc": "<skillDetail cards=\"169\">[l_card:\"169\"] gains: Leave [buff_c]1[/color] stack of [l_status:\"Hero_044_1\"] behind when transferring it. (If there is only [key_c]1[/color] stack of [l_status:\"Hero_044_1\"], do not transfer it.)</skillDetail>"
+  },
+  "HST00485": {
+    "Name": "Soulburn Steps",
+    "Desc": "<skillDetail statuses=\"Hero_044_1\">When card movement causes [l_status:\"Hero_044_1\"] to be applied to an enemy hero, the stacks applied equal the number of tiles moved.</skillDetail>"
+  },
+  "HST00486": {
+    "Name": "Endless Dark Fire",
+    "Desc": "<skillDetail statuses=\"Hero_044_1\">[l_status:\"Hero_044_1\"] no longer has a stack limit, but its effect is [debuff_c]25%[/color] weaker.</skillDetail>"
+  },
+  "HST00487": {
+    "Name": "Golden Dream",
+    "Desc": "<skillDetail cards=\"88\">[l_card:\"88\"] gains: When removing at least [key_c]10[/color] stacks of [l_status:\"Hero_045_2\"], grant [buff_c]150[/color] extra Gold.</skillDetail>"
+  },
+  "HST00488": {
+    "Name": "Distant Deep Dreams",
+    "Desc": "<skillDetail cards=\"89\">[l_card:\"89\"] can target beyond [key_c]2[/color] tiles, but doing so consumes [debuff_c]3[/color] extra stacks of [l_status:\"Hero_045_2\"] when played. Distant targets cannot be chosen with fewer than [key_c]3[/color] stacks. The attack must still hit.</skillDetail>"
+  },
+  "HST00489": {
+    "Name": "One More Dream",
+    "Desc": "<skillDetail statuses=\"Hero_045_1\">At the start of a fight, if you have at least [key_c]5[/color] stacks of [l_status:\"Hero_045_2\"], consume [debuff_c]5[/color] to extend [l_status:\"Hero_045_1\"] by [debuff_c]1[/color] Round.</skillDetail>"
+  },
+  "HST00490": {
+    "Name": "Area Punishment",
+    "Desc": "<skillDetail cards=\"90\">[l_card:\"90\"] now targets a tile within [key_c]2[/color] tiles of Niels. Each of its [buff_c]5[/color] attacks randomly selects a valid enemy target on that tile.</skillDetail>"
+  },
+  "HST00491": {
+    "Name": "Waking Fury",
+    "Desc": "When [l_status:\"Hero_Utility_1\"] ends, gain [buff_c]30%[/color] Damage Dealt. Stacks until the fight ends."
+  },
+  "HST00492": {
+    "Name": "Advanced Protection",
+    "Desc": "After reaching level [key_c]16[/color], gain [buff_c]500[/color] Shield at the start of each fight."
+  },
+  "HST00493": {
+    "Name": "Ferry Fare",
+    "Desc": "<skillDetail cards=\"93\">[l_card:\"93\"] grants [buff_c]50[/color] more Gold, but also gives the target [buff_c]50[/color] more stacks of [l_status:\"Rule_00001_1\"].</skillDetail>"
+  },
+  "HST00494": {
+    "Name": "Styx Ferry",
+    "Desc": "<skillDetail cards=\"144\">When [l_card:\"144\"] targets an allied hero, restore [buff_c]2[/color] Strategy Points.</skillDetail>"
+  },
+  "HST00495": {
+    "Name": "Death's Guidance",
+    "Desc": "<skillDetail statuses=\"Card_HC00094_1\">When an enemy hero with [l_status:\"Card_HC00094_1\"] applied by this hero dies, search for [l_card:\"94\"], add it to your hand, and reduce its next play cost by [buff_c]2[/color].</skillDetail>"
+  },
+  "HST00496": {
+    "Name": "Double Intimidation",
+    "Desc": "<skillDetail statuses=\"Hero_049_3\">In fights, when [l_status:\"Hero_049_3\"] reaches [key_c]4[/color] stacks, the extra attack becomes [buff_c]2[/color] attacks dealing [buff_c]60%[/color] damage each.</skillDetail>"
+  },
+  "HST00497": {
+    "Name": "Heavy Prison Lock",
+    "Desc": "<skillDetail cards=\"95\">[l_card:\"95\"] gains: If its counters reach the limit, the fight lasts [key_c]1[/color] additional Round.</skillDetail>"
+  },
+  "HST00498": {
+    "Name": "Deep Prison Walls",
+    "Desc": "<skillDetail cards=\"95\">[l_card:\"95\"] gains [buff_c]5[/color] maximum counters, but costs [debuff_c]4[/color] more.</skillDetail>"
+  },
+  "HST00499": {
+    "Name": "Close Intimidation",
+    "Desc": "<skillDetail cards=\"96\">[l_card:\"96\"] gains: Hitting an enemy hero on Merisi's tile grants [debuff_c]1[/color] extra [l_card:\"95\"] counter.</skillDetail>"
+  },
+  "HST00500": {
+    "Name": "Submission",
+    "Desc": "<skillDetail cards=\"96\">[l_card:\"96\"] gains: Hitting at least [key_c]2[/color] different enemy heroes grants [debuff_c]1[/color] extra [l_card:\"95\"] counter.</skillDetail>"
+  },
+  "HST00501": {
+    "Name": "Notorious",
+    "Desc": "<skillDetail cards=\"96\">[l_card:\"96\"] gains: Grant [buff_c]100[/color] extra Gold, but give Merisi [buff_c]150[/color] stacks of [l_status:\"Rule_00001_1\"].</skillDetail>"
+  },
+  "HST00502": {
+    "Name": "Establish Dominance",
+    "Desc": "<skillDetail cards=\"97\">[l_card:\"97\"] gains: Each enemy hero hit grants [debuff_c]1[/color] extra [l_card:\"95\"] counter.</skillDetail>"
+  },
+  "HST00503": {
+    "Name": "Strength in Enemies",
+    "Desc": "<skillDetail cards=\"95\">In fights initiated by [l_card:\"95\"], each [key_c]1[/color] enemy hero increases the damage multiplier of each extra attack triggered by [l_status:\"Hero_049_3\"] by [buff_c]10%[/color].</skillDetail>"
+  },
+  "HST00504": {
+    "Name": "Relieve the Afflicted",
+    "Desc": "Prioritize healing and dispelling the allied unit with the most debuffs. Compare the number of distinct statuses, not their stacks."
+  },
+  "HST00505": {
+    "Name": "Timely Relief",
+    "Desc": "<skillDetail cards=\"98\">[l_card:\"98\"] gains: Restore [buff_c]50%[/color] more HP to targets below [key_c]50%[/color] of Max HP.</skillDetail>"
+  },
+  "HST00506": {
+    "Name": "Lingering Dew",
+    "Desc": "<skillDetail cards=\"98\">[l_card:\"98\"] gains: After actually dispelling at least [key_c]1[/color] debuff, gain [buff_c]1[/color] extra counter.</skillDetail>"
+  },
+  "HST00507": {
+    "Name": "Compassion",
+    "Desc": "<skillDetail cards=\"98\">[l_card:\"98\"]'s shared counters rising from below [key_c]6[/color] to at least [key_c]6[/color] generates [buff_c]1[/color] [l_card:\"150\"] in your hand. Can trigger again after counters fall below [key_c]6[/color].</skillDetail>"
+  },
+  "HST00508": {
+    "Name": "Timely Rain",
+    "Desc": "<skillDetail cards=\"150\">[l_card:\"150\"] gains [key_c]Float[/color].</skillDetail>"
+  },
+  "HST00509": {
+    "Name": "Restorative Spring",
+    "Desc": "<skillDetail cards=\"121\">[l_card:\"121\"] gains: When a monster it respawns is killed by an allied hero, the killer restores HP equal to [buff_c]100%[/color] of Tivie's ATK.</skillDetail>"
+  },
+  "HST00510": {
+    "Name": "Unboxing Party",
+    "Desc": "When equipment in slot [key_c]1[/color] first activates, search for [l_card:\"99\"] and add it to your hand."
+  },
+  "HST00511": {
+    "Name": "Gift Invitation",
+    "Desc": "<skillDetail cards=\"100,99\">[l_card:\"100\"] gains: [l_card:\"99\"] costs [buff_c]1[/color] less the next time it is played. Stacks.</skillDetail>"
+  },
+  "HST00512": {
+    "Name": "Third-Slot Luxury",
+    "Desc": "Equipment in slot [buff_c]3[/color] gains [buff_c]50%[/color] base stats, but costs [debuff_c]30%[/color] more."
+  },
+  "HST00513": {
+    "Name": "Party Shuffle",
+    "Desc": "<skillDetail cards=\"99\">After Babe moves via a card, rerandomize participating units for all [l_card:\"99\"] in hand.</skillDetail>"
+  },
+  "HST00514": {
+    "Name": "Dressed to Dominate",
+    "Desc": "In fights, Babe deals [buff_c]30%[/color] more attack damage to enemy units with fewer pieces of equipment than herself."
+  },
+  "HST00515": {
+    "Name": "Peak Excitement",
+    "Desc": "<skillDetail statuses=\"Hero_051_1\">While [l_status:\"Hero_051_1\"] has at least [key_c]25[/color] stacks, gain [buff_c]25%[/color] Critical Chance.</skillDetail>"
+  },
+  "HST00464_Choice0": {
+    "Name": "Soul Projection",
+    "Desc": "Search for [buff_c]1[/color] [l_card:\"74\"], add it to your hand, and give it as many counters as [l_card:\"72\"]."
+  },
+  "HST00464_Choice1": {
+    "Name": "Soul Extraction",
+    "Desc": "Search for [buff_c]1[/color] [l_card:\"73\"], add it to your hand, and give it as many counters as [l_card:\"72\"]."
+  },
+  "HST00516": {
+    "Name": "Kill Lock",
+    "Desc": "<skillDetail cards=\"103\">In fights initiated by [l_card:\"103\"], Bond's first attack prioritizes the enemy hero attacked by this card.</skillDetail>"
+  },
+  "HST00517": {
+    "Name": "Finisher's Bounty",
+    "Desc": "<skillDetail cards=\"103\">When [l_card:\"103\"] kills, gain bonus Gold equal to [buff_c]50%[/color] of the victim's Bounty.</skillDetail>"
+  },
+  "HST00518": {
+    "Name": "Soul-Eating Revival",
+    "Desc": "<skillDetail cards=\"158\">For each [key_c]1[/color] different enemy hero hit by [l_card:\"158\"], restore an additional [buff_c]5%[/color] of Max HP.</skillDetail>"
+  },
+  "HST00519": {
+    "Name": "Soul Lock Efficiency",
+    "Desc": "<skillDetail cards=\"105\">[l_card:\"105\"] gains: With at least [key_c]6[/color] counters, Wolfgang steals from all enemy units [key_c]1[/color] time at the start of the fight.</skillDetail>"
+  },
+  "HST00520": {
+    "Name": "Prolonged Bone Feast",
+    "Desc": "<skillDetail cards=\"105\">At the start of Round [key_c]5[/color] of fights initiated by [l_card:\"105\"], gain [buff_c]25%[/color] Max HP, Armor, and ATK until the fight ends.</skillDetail>"
+  },
+  "HST00521": {
+    "Name": "Sated Bonecrusher",
+    "Desc": "Attacks deal [buff_c]30%[/color] more damage to units that have reached their maximum number of thefts suffered."
+  },
+  "HST00522": {
+    "Name": "Spreading Vengeance",
+    "Desc": "In fights, Crank prioritizes attacking units without [l_status:\"Hero_054_1\"]."
+  },
+  "HST00523": {
+    "Name": "Vengeance Blade",
+    "Desc": "<skillDetail statuses=\"Hero_054_1\">[l_status:\"Hero_054_1\"]'s damage counts as an attack that [buff_c]always hits[/color] and cannot critically strike.</skillDetail>"
+  },
+  "HST00524": {
+    "Name": "Annihilation Chain",
+    "Desc": "<skillDetail statuses=\"Hero_054_1\">When an enemy hero with [l_status:\"Hero_054_1\"] applied by this hero dies, search for [l_card:\"107\"], add it to your hand, and reduce its next play cost by [buff_c]2[/color].</skillDetail>"
+  },
+  "HST00525": {
+    "Name": "Spectral Blade Gift",
+    "Desc": "<skillDetail cards=\"106\">[l_card:\"106\"] gains: Grant the target [l_status:\"Card_HC00148_1\"] stacks equal to [buff_c]50%[/color] of Crank's ATK.</skillDetail>"
+  },
+  "HST00526": {
+    "Name": "Deep Sacrifice",
+    "Desc": "<skillDetail cards=\"108\">[l_card:\"108\"] discards [debuff_c]1[/color] extra card from hand and extends the bonus duration of Fight Cards in hand by [buff_c]1[/color] additional Round.</skillDetail>"
+  },
+  "HST00527": {
+    "Name": "Rune Reserve",
+    "Desc": "<skillDetail cards=\"109\">[l_card:\"109\"] gains: If the dead hero is an enemy, gain [buff_c]1[/color] extra Charge.</skillDetail>"
+  },
+  "HST00528": {
+    "Name": "Golden Grass Charm",
+    "Desc": "<skillDetail cards=\"110\">[l_card:\"110\"] grants the target a Shield equal to [buff_c]30%[/color] of Max HP instead of restoring HP.</skillDetail>"
+  },
+  "HST00529": {
+    "Name": "Triple Blessing",
+    "Desc": "Every [key_c]3[/color]rd hero ability trigger grants [buff_c]200%[/color] more stats. Trigger count carries across fights and persists through death."
+  },
+  "HST00530": {
+    "Name": "Discarded Edge",
+    "Desc": "For each [key_c]1[/color] card discarded by Paisai's card effects, that card's hero gains [buff_c]10[/color] ATK until the end of the game."
+  },
+  "HST00531": {
+    "Name": "Lasting Heat",
+    "Desc": "<skillDetail cards=\"171\">When [l_card:\"171\"] is Excluded after running out of Charges, gain [buff_c]25%[/color] Critical Damage. Stacks until the end of the game.</skillDetail>"
+  },
+  "HST00532": {
+    "Name": "Swift Deadly Shadow",
+    "Desc": "Gain [buff_c]50%[/color] Critical Chance, but lose [debuff_c]25%[/color] Critical Damage."
+  },
+  "HST00533": {
+    "Name": "Hot Blade Activation",
+    "Desc": "<skillDetail cards=\"171\">The status applied by [l_card:\"171\"], </skillDetail><skillDetail cards=\"171\" statuses=\"Card_171_1\">[l_status:\"Card_171_1\"], now grants [buff_c]50%[/color] Critical Damage.</skillDetail>"
+  },
+  "HST00534": {
+    "Name": "Sharpened Anticipation",
+    "Desc": "In fights, if Lan's attack does not critically strike, gain [buff_c]25%[/color] Critical Damage. Stacks until the next critical strike."
+  },
+  "HST00535": {
+    "Name": "Light Snow",
+    "Desc": "<skillDetail cards=\"114\">[l_card:\"114\"] applies [buff_c]3[/color] additional stacks of [l_status:\"Hero_057_1\"], but costs [debuff_c]1[/color] more.</skillDetail>"
+  },
+  "HST00536": {
+    "Name": "Level-Up Snowball",
+    "Desc": "<skillDetail cards=\"116\">[l_card:\"116\"] costs [buff_c]2[/color] less and gains [key_c]Single-use[/color].</skillDetail>\nWhen leveling up, generate [buff_c]1[/color] [l_card:\"116\"] in your hand."
+  },
+  "HST00537": {
+    "Name": "Snow Armor Rebound",
+    "Desc": "<skillDetail statuses=\"Hero_057_1\">When an attack hits [l_status:\"Hero_057_1\"], deal damage to the attacker equal to the total Armor granted by this status before stacks are removed × [buff_c]200%[/color]. This damage does not count as an attack.</skillDetail>"
+  },
+  "HST00538": {
+    "Name": "Watchful Coordination",
+    "Desc": "<skillDetail cards=\"118\">[l_card:\"118\"] gains: In fights, Wild Heart prioritizes attacking the unit last attacked by [l_status:\"Card_HC00118_1\"].</skillDetail>"
+  },
+  "HST00539": {
+    "Name": "Lone Wing's Valor",
+    "Desc": "Wild Heart's ATK is doubled in fights Omaha does not participate in."
+  },
+  "HST00540": {
+    "Name": "Hunter's Cry",
+    "Desc": "During a fight while Wild Heart is alive on the field, each time [key_c]1[/color] enemy hero dies, Wild Heart gains ATK equal to [buff_c]10%[/color] of Omaha's ATK. This can stack and lasts until the end of the game.\nPersists through death or resummoning."
+  },
+  "HST00541": {
+    "Name": "Eagle Eye Attunement",
+    "Desc": "Wild Heart's Critical Chance equals Omaha's current Critical Chance."
+  },
+  "HST00542": {
+    "Name": "Double Birthday",
+    "Desc": "<skillDetail cards=\"147\">[l_card:\"147\"] takes effect [buff_c]1[/color] more time, but costs [debuff_c]1[/color] more.</skillDetail>"
+  },
+  "HST00543": {
+    "Name": "Focused Celebration",
+    "Desc": "<skillDetail cards=\"147\">[l_card:\"147\"] loses [debuff_c]1[/color] Range and deals [buff_c]50%[/color] more attack damage.</skillDetail>"
+  },
+  "HST00544": {
+    "Name": "Indiscriminate Bombardment",
+    "Desc": "<skillDetail cards=\"135\">[l_card:\"135\"] costs [buff_c]2[/color] less, but also affects allied heroes that have been attacked.</skillDetail>"
+  },
+  "HST00545": {
+    "Name": "Final Curtain",
+    "Desc": "<skillDetail cards=\"135\">[l_card:\"135\"] attacks [buff_c]1[/color] more time, but immediately ends the action phase after being played.</skillDetail>"
+  },
+  "HST00546": {
+    "Name": "Shockblast Loadout",
+    "Desc": "At the start of the first action phase, search for [l_card:\"137\"] and add it to your hand."
+  },
+  "HST00547": {
+    "Name": "Shield Loadout",
+    "Desc": "At the start of the first action phase, search for [l_card:\"138\"] and add it to your hand."
+  },
+  "HST00548": {
+    "Name": "Combo Loadout",
+    "Desc": "At the start of the first action phase, search for [l_card:\"139\"] and add it to your hand."
+  },
+  "HST00549": {
+    "Name": "Emergency Shield",
+    "Desc": "<skillDetail cards=\"138\">[l_card:\"138\"] now grants a Shield equal to [buff_c]150%[/color] of Ada's ATK to the [key_c]1[/color] allied unit with the lowest current HP among the original recipients.</skillDetail>"
+  },
+  "HST00550": {
+    "Name": "VIP",
+    "Desc": "Equipment prices × [buff_c]90%[/color]."
+  },
+  "HST00551": {
+    "Name": "Focused Combo",
+    "Desc": "<skillDetail cards=\"139\">When [l_card:\"139\"] takes effect, if there is only [key_c]1[/color] valid enemy unit, attack it [buff_c]1[/color] additional time instead. Still consumes only [debuff_c]1[/color] [l_card:\"139\"].</skillDetail>"
+  },
+  "HST00552": {
+    "Name": "New Suspects",
+    "Desc": "The first attack of each hero ability trigger prioritizes attacking enemy units without [l_status:\"Hero_062_1\"]."
+  },
+  "HST00553": {
+    "Name": "Sole Suspect Inquiry",
+    "Desc": "<skillDetail statuses=\"Hero_062_1\">For the second attack of each hero ability trigger, if there is only [key_c]1[/color] valid target, calculate damage using double the Suspect stacks. Actual stacks are unchanged.</skillDetail>"
+  },
+  "HST00554": {
+    "Name": "Face-to-Face Evidence",
+    "Desc": "<skillDetail cards=\"163\">[l_card:\"163\"] gains: If the target has at least [key_c]2[/color] stacks of [l_status:\"Hero_062_1\"], replace the original movement effect with moving the target to Qube's position.</skillDetail>"
+  },
+  "HST00555": {
+    "Name": "Confrontation Preparation",
+    "Desc": "<skillDetail cards=\"164\">[l_card:\"164\"] gains: If exactly [key_c]1[/color] enemy hero is within Range and has [l_status:\"Hero_062_1\"], cost is reduced by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00556": {
+    "Name": "Warp Overcharge",
+    "Desc": "<skillDetail cards=\"172\">When Energy Level is exactly [key_c]4[/color], [l_card:\"172\"] costs [buff_c]2[/color] less.</skillDetail>"
+  },
+  "HST00557": {
+    "Name": "Warp Supply",
+    "Desc": "<skillDetail cards=\"173\">[l_card:\"173\"] attacks [buff_c]1[/color] more time, but no longer grants a Shield.</skillDetail>"
+  },
+  "HST00558": {
+    "Name": "Assault Armor",
+    "Desc": "In fights, each time an attack hits a target, consume [debuff_c]15%[/color] of the current Shield and add that amount to this attack's damage. Misses do not consume Shield. Resolve each target separately."
+  },
+  "HST00559": {
+    "Name": "Tempered Warden",
+    "Desc": "<skillDetail cards=\"181\">[l_card:\"181\"] gains: Wardens gain [buff_c]400[/color] Max HP. Stacks until the end of the game.</skillDetail>"
+  },
+  "HST00560": {
+    "Name": "Fallen Shield's Protection",
+    "Desc": "When a Warden dies, grant all allied units in the fight a Shield equal to [buff_c]20%[/color] of that Warden's Max HP."
+  },
+  "HST00561": {
+    "Name": "Delayed Triumph",
+    "Desc": "Now select a target and apply [l_status:\"Hero_064_1\"] at the start of Round [key_c]2[/color] of a fight.\n<skillDetail statuses=\"Hero_064_2\">[l_status:\"Hero_064_2\"] grants additional ATK equal to [buff_c]20%[/color] of the dead unit's ATK.</skillDetail>"
+  },
+  "HST00562": {
+    "Name": "Absent Marshal's Shield",
+    "Desc": "When summoning Wardens, if Qin Hu is not participating in the fight, Wardens gain [buff_c]30%[/color] Max HP."
+  },
+  "HST00563": {
+    "Name": "Twin Shield Formation",
+    "Desc": "Summon [buff_c]1[/color] extra Warden, but all Wardens have half Max HP. Consume [debuff_c]1[/color] Charge only after all Wardens present die. The extra summon still applies in the Final Battle."
+  },
+  "HST00564": {
+    "Name": "Full Readiness",
+    "Desc": "<skillDetail cards=\"181\">[l_card:\"181\"] gains: If Warden Charges are full before playing this card, grant every allied hero an extra Shield equal to [buff_c]150%[/color] of Qin Hu's ATK.</skillDetail>"
+  },
+  "HST00565": {
+    "Name": "Deathmatch Edge",
+    "Desc": "<skillDetail cards=\"178\">[l_card:\"178\"] gains: If it has at least [key_c]3[/color] counters before being played, the fight lasts [key_c]1[/color] additional Round.</skillDetail>"
+  },
+  "HST00566": {
+    "Name": "Lone Blade",
+    "Desc": "<skillDetail cards=\"176\">If only [key_c]1[/color] enemy hero is within [l_card:\"176\"]'s Range, attack damage increases by [buff_c]50%[/color].</skillDetail>"
+  },
+  "HST00567": {
+    "Name": "Lone Hunt Reward",
+    "Desc": "<skillDetail cards=\"176\">If only [key_c]1[/color] monster is within [l_card:\"176\"]'s Range, Gold granted by the monster increases by [buff_c]50%[/color].</skillDetail>"
+  },
+  "HST00568": {
+    "Name": "Another Slash",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"176\"]."
+  },
+  "HST00569": {
+    "Name": "Exploit Weakness",
+    "Desc": "Prioritize attacking targets whose Armor is below this hero's Armor Penetration."
+  },
+  "HST00570": {
+    "Name": "Lethal Penetration",
+    "Desc": "Each [key_c]1[/color] point of Armor Penetration exceeding the target's Armor grants [buff_c]1%[/color] Critical Damage for this attack."
+  },
+  "HST00571": {
+    "Name": "Returning Feather Turn",
+    "Desc": "<skillDetail cards=\"183\">[l_card:\"183\"] gains: After movement and the original feather attacks end, rotate the current feather direction clockwise by [key_c]1[/color] position.</skillDetail>"
+  },
+  "HST00572": {
+    "Name": "Last Feather",
+    "Desc": "All feathers are now restored only after every feather is consumed. When feathers run out, gain [buff_c]3[/color] extra stacks of [l_status:\"Hero_066_1\"]."
+  },
+  "HST00573": {
+    "Name": "Night Wings Renewed",
+    "Desc": "Add [buff_c]1[/color] [l_card:\"183\"]."
+  },
+  "HST00574": {
+    "Name": "Lone Guest Greeting",
+    "Desc": "<skillDetail cards=\"187\">[l_card:\"187\"] gains: If no other enemy heroes are within [key_c]1[/color] tile of the target, this attack deals [buff_c]30%[/color] more damage.</skillDetail>"
+  },
+  "HST00575": {
+    "Name": "Lethal Morning",
+    "Desc": "<skillDetail cards=\"187\">[l_card:\"187\"] gains: Attacks [buff_c]can critically strike[/color].</skillDetail>"
+  },
+  "HST00576": {
+    "Name": "Tea-Infused Edge",
+    "Desc": "<skillDetail cards=\"186\">[l_card:\"186\"] gains: </skillDetail><skillDetail cards=\"186\" statuses=\"Card_HC00186_1\">Each [l_status:\"Card_HC00186_1\"] stack grants [buff_c]0.5%[/color] Critical Damage.</skillDetail>"
+  },
+  "HST00577": {
+    "Name": "Black Guard, Red Edge",
+    "Desc": "In Black state, attack animations deal [debuff_c]20%[/color] less damage.\nIn Red state, gain [buff_c]20%[/color] Critical Damage."
+  },
+  "HST00578": {
+    "Name": "Stargate Preparation",
+    "Desc": "At the start of the first action phase, search for [l_card:\"190\"] and add it to your hand."
+  },
+  "HST00579": {
+    "Name": "Libra Preparation",
+    "Desc": "At the start of the first action phase, search for [l_card:\"191\"] and add it to your hand."
+  },
+  "HST00580": {
+    "Name": "Illusion-Piercing Stars",
+    "Desc": "Deal [buff_c]30%[/color] more damage to summons, but attack [buff_c]1[/color] fewer enemy hero."
+  },
+  "HST00581": {
+    "Name": "Lasting Libra",
+    "Desc": "<skillDetail cards=\"191\">[l_card:\"191\"] loses [key_c]Single-use[/color], but each time it is played, that copy costs [debuff_c]1[/color] more until the end of the game.</skillDetail>"
+  },
+  "HST00582": {
+    "Name": "Libra's Afterglow",
+    "Desc": "<skillDetail cards=\"191\">[l_card:\"191\"] gains: At the end of the fight, transfer all remaining Shield from the selected allied hero to Foso.</skillDetail>"
+  },
+  "HST00583": {
+    "Name": "Momentum Pursuit",
+    "Desc": "<skillDetail cards=\"192\">[l_card:\"192\"] gains: Matata also moves to the target's knockback destination.</skillDetail>"
+  },
+  "HST00584": {
+    "Name": "Rhythm Amplification",
+    "Desc": "<skillDetail statuses=\"Hero_069_2\">[l_status:\"Hero_069_2\"]'s stack limit increases by [buff_c]1[/color].</skillDetail>"
+  },
+  "HST00585": {
+    "Name": "Unerring Rhythm",
+    "Desc": "In fights, attacks made at maximum Combat Rhythm stacks [buff_c]always hit[/color]."
+  },
+  "HST00586": {
+    "Name": "Final Battle Intimidation",
+    "Desc": "At the start of the Final Battle, Matata applies [debuff_c]1[/color] stack of [l_status:\"Hero_069_2\"] to all enemy units with lower current HP than herself."
+  },
+  "HST00587": {
+    "Name": "Divided Bouquet",
+    "Desc": "<skillDetail cards=\"195\">When [l_card:\"195\"] generates [key_c]3[/color] flower cards, choose [key_c]1[/color] to add to your hand and put the other [buff_c]2[/color] in the Draw Pile.</skillDetail>"
+  },
+  "HST00588": {
+    "Name": "Group Trial",
+    "Desc": "<skillDetail cards=\"198\">[l_card:\"198\"] gains: At the start of the fight, apply [l_status:\"Hero_070_2\"] to all enemy heroes.</skillDetail>"
+  },
+  "HST00589": {
+    "Name": "Swift Datura Bloom",
+    "Desc": "<skillDetail cards=\"198\">[l_card:\"198\"] costs [buff_c]3[/color] less, but its fight lasts [key_c]2[/color] fewer Rounds.</skillDetail>"
+  },
+  "HST00590": {
+    "Name": "Fragrant Armor",
+    "Desc": "<skillDetail cards=\"196,197,198\" statuses=\"Hero_070_1\">Each time you play </skillDetail><skillDetail cards=\"198\" statuses=\"Hero_070_1\">[l_card:\"198\"]</skillDetail><skillDetail statuses=\"Hero_070_1\">, </skillDetail><skillDetail cards=\"197\" statuses=\"Hero_070_1\">[l_card:\"197\"]</skillDetail><skillDetail statuses=\"Hero_070_1\">or </skillDetail><skillDetail cards=\"196\" statuses=\"Hero_070_1\">[l_card:\"196\"]</skillDetail><skillDetail cards=\"196,197,198\" statuses=\"Hero_070_1\">, [l_status:\"Hero_070_1\"] applied by this hero grants [buff_c]5[/color] extra Armor. Stacks until the end of the game.</skillDetail>"
+  },
+  "HST00591": {
+    "Name": "Brand Echo",
+    "Desc": "<skillDetail cards=\"199\">[l_card:\"199\"] gains: Search for [l_card:\"200\"] and add it to your hand.</skillDetail>"
+  },
+  "HST00592": {
+    "Name": "Repeated Brands",
+    "Desc": "<skillDetail cards=\"199\">[l_card:\"199\"]</skillDetail> gains [buff_c]2[/color] copies, but <skillDetail cards=\"199\">costs [debuff_c]1[/color] more.</skillDetail>"
+  },
+  "HST00593": {
+    "Name": "Death's Momentum",
+    "Desc": "<skillDetail cards=\"144\">[l_card:\"144\"] gains: If the target has [l_status:\"Card_HC00094_1\"], restore [buff_c]1[/color] Strategy Point.</skillDetail>"
+  },
+  "HST00594": {
+    "Name": "Ferryman's Debt",
+    "Desc": "<skillDetail cards=\"93\">[l_card:\"93\"] now gives its added [l_status:\"Rule_00001_1\"] to Charon instead.</skillDetail>"
+  },
+  "HST00595": {
+    "Name": "Deepening Death",
+    "Desc": "<skillDetail statuses=\"Card_HC00094_1\">For each [key_c]1[/color] hero that dies with [l_status:\"Card_HC00094_1\"] applied by this hero, [l_status:\"Card_HC00094_1\"] gains an additional [buff_c]15%[/color] of its base effect. Stacks until the end of the game.</skillDetail>"
+  },
+  "HST00596": {
+    "Name": "Comrade's Lifeline",
+    "Desc": "<skillDetail statuses=\"Hero_047_2\">[l_status:\"Hero_047_2\"] now triggers the first time an allied hero is about to die in a fight.</skillDetail>"
+  },
+  "HST00597": {
+    "Name": "Double Collection",
+    "Desc": "<skillDetail cards=\"212\">[l_card:\"212\"] now selects [key_c]2[/color] different Hero Cards from the same enemy hero and generates [buff_c]1[/color] copy of each. Each copy starts with [debuff_c]1[/color] fewer use.</skillDetail>"
+  },
+  "HST00598": {
+    "Name": "Long Voyage Reserve",
+    "Desc": "<skillDetail cards=\"206\" statuses=\"Hero_072_3\">After holding [l_status:\"Hero_072_3\"] for at least [key_c]5[/color] consecutive Turns, Special Attacks that consume it deal [debuff_c]25%[/color] more total damage.</skillDetail>"
+  },
+  "HST00599": {
+    "Name": "Plunder Again",
+    "Desc": "<skillDetail cards=\"203,205\">After playing [l_card:\"203\"], the next [l_card:\"205\"] costs [buff_c]2[/color] less.</skillDetail>"
+  },
+  "HST00600": {
+    "Name": "Ready to Raid",
+    "Desc": "<skillDetail cards=\"205\">When equipment activates, search for [l_card:\"205\"] and add it to your hand.</skillDetail>"
+  },
+  "HST00601": {
+    "Name": "Expedition Supplies",
+    "Desc": "<skillDetail cards=\"206\" statuses=\"Hero_072_3\">[l_card:\"206\"] applies [buff_c]1[/color] more stack of [l_status:\"Hero_072_3\"], but costs +[key_c]2[/color].</skillDetail>"
+  },
+  "HST00602": {
+    "Name": "All-in Cannon",
+    "Desc": "<skillDetail statuses=\"Hero_072_1\">Special Attacks deal [buff_c]50%[/color] more total damage, but after a Special Attack ends, lose [debuff_c]25%[/color] of the [l_status:\"Hero_072_1\"] held before it began.</skillDetail>"
+  },
+  "HST00603": {
+    "Name": "Steady Progress",
+    "Desc": "<skillDetail cards=\"210\">Add [buff_c]1[/color] [l_card:\"210\"].</skillDetail>"
+  },
+  "HST00604": {
+    "Name": "Winding Path",
+    "Desc": "<skillDetail cards=\"210\">[l_card:\"210\"] moves +[key_c]1[/color] tile.</skillDetail>"
+  },
+  "HST00605": {
+    "Name": "Cleansing Reward",
+    "Desc": "<skillDetail cards=\"208\">[l_card:\"208\"] gains: If at least [key_c]2[/color] types of debuff are dispelled, restore [buff_c]2[/color] Strategy Points.</skillDetail>"
+  },
+  "HST00606": {
+    "Name": "Twin Prayers of Fortune",
+    "Desc": "<skillDetail cards=\"208\">[l_card:\"208\"] no longer dispels buffs and attacks +[key_c]1[/color] time, but costs +[key_c]1[/color].</skillDetail>"
+  },
+  "HST00607": {
+    "Name": "Illusion for Two",
+    "Desc": "<skillDetail cards=\"209\">[l_card:\"209\"] gains: When initiating a fight, if exactly [key_c]1[/color] hero on each side participates, extend the fight by [buff_c]3[/color] Rounds.</skillDetail>"
+  },
+  "HST00608": {
+    "Name": "Happiness Shelter",
+    "Desc": "<skillDetail statuses=\"Hero_073_1\">Felicity takes [buff_c]15%[/color] less damage from attacks by units with [l_status:\"Hero_073_1\"].</skillDetail>"
+  },
+  "HST00609": {
+    "Name": "Measured Enforcement",
+    "Desc": "<skillDetail statuses=\"Hero_076_1\">Automatic poke hits no longer reset [l_status:\"Hero_076_1\"], but automatic pokes no longer benefit from its Attack bonus.</skillDetail>"
+  }
+}

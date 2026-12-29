@@ -1,0 +1,44 @@
+{
+  "Break_00001": {
+    "Desc": "Gain {value} kill."
+  },
+  "Break_00002": {
+    "Desc": "Participate in killing for {value} times."
+  },
+  "Break_00003": {
+    "Desc": "Gain {value} Gold."
+  },
+  "Break_00004": {
+    "Desc": "Achieve solo kill for {value} times."
+  },
+  "Break_00005": {
+    "Desc": "Play cards of this athlete for {value} times."
+  },
+  "Break_00006": {
+    "Desc": "Participate in destroying {value} turrets."
+  },
+  "Break_00007": {
+    "Desc": "Participate in and win Dragon teamfight for {value} times."
+  },
+  "Break_00008": {
+    "Desc": "Win {value} games."
+  },
+  "Break_00009": {
+    "Desc": "Participate in First Blood for {value} times."
+  },
+  "Break_00010": {
+    "Desc": "Win a game when achieve {value} Gold Diff. of opponent."
+  },
+  "Break_00011": {
+    "Desc": "Win games before 60 turns {value} times."
+  },
+  "Break_00012": {
+    "Desc": "Gain kill before 45 turns {value} times."
+  },
+  "Break_00013": {
+    "Desc": "Participate in killing before 45 turns {value} times."
+  },
+  "Break_00014": {
+    "Desc": "In {value} matches, remain deathless through the end of turn 60. If a match ends earlier, check at the end of that match."
+  }
+}

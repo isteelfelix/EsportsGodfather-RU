@@ -1,0 +1,645 @@
+{
+  "10001_1": {
+    "Name": "Lucky One",
+    "Prefix": "Lucky One",
+    "Suffix": "Lucky One",
+    "Desc": "Easier to search for high-potential athletes."
+  },
+  "10001_2": {
+    "Name": "Lucky One",
+    "Prefix": "Lucky One",
+    "Suffix": "Lucky One",
+    "Desc": "Easier to search for high-potential and top-potential athletes."
+  },
+  "10001_3": {
+    "Name": "Lucky One",
+    "Prefix": "Lucky One",
+    "Suffix": "Lucky One",
+    "Desc": "Easier to search for high-potential and top-potential athletes."
+  },
+  "10002_1": {
+    "Name": "Social Butterfly",
+    "Prefix": "Social Butterfly",
+    "Suffix": "Social Butterfly",
+    "Desc": "Generate an additional large search node."
+  },
+  "10002_2": {
+    "Name": "Social Butterfly",
+    "Prefix": "Social Butterfly",
+    "Suffix": "Social Butterfly",
+    "Desc": "Generate an additional large search node, with a +20% bonus to acquisition probability."
+  },
+  "10002_3": {
+    "Name": "Social Butterfly",
+    "Prefix": "Social Butterfly",
+    "Suffix": "Social Butterfly",
+    "Desc": "Generate an additional large search node, with a +40% bonus to acquisition probability."
+  },
+  "10003_1": {
+    "Name": "Offense Enthusiast",
+    "Prefix": "Offense Enthusiast",
+    "Suffix": "Offense Enthusiast",
+    "Desc": "The searched athletes gain +4 in Offense."
+  },
+  "10003_2": {
+    "Name": "Offense Enthusiast",
+    "Prefix": "Offense Enthusiast",
+    "Suffix": "Offense Enthusiast",
+    "Desc": "The searched athletes gain +6 in Offense."
+  },
+  "10003_3": {
+    "Name": "Offense Enthusiast",
+    "Prefix": "Offense Enthusiast",
+    "Suffix": "Offense Enthusiast",
+    "Desc": "The searched athletes gain +7 in Offense and at least B-level Offense potential."
+  },
+  "10004_1": {
+    "Name": "Defense Enthusiast",
+    "Prefix": "Defense Enthusiast",
+    "Suffix": "Defense Enthusiast",
+    "Desc": "The searched athletes gain +4 in Defense."
+  },
+  "10004_2": {
+    "Name": "Defense Enthusiast",
+    "Prefix": "Defense Enthusiast",
+    "Suffix": "Defense Enthusiast",
+    "Desc": "The searched athletes gain +6 in Defense."
+  },
+  "10004_3": {
+    "Name": "Defense Enthusiast",
+    "Prefix": "Defense Enthusiast",
+    "Suffix": "Defense Enthusiast",
+    "Desc": "The searched athletes gain +7 in Defense and at least B-level Defense potential."
+  },
+  "10005_1": {
+    "Name": "Mechanics Enthusiast",
+    "Prefix": "Mechanics Enthusiast",
+    "Suffix": "Mechanics Enthusiast",
+    "Desc": "The searched athletes gain +4 in Mechanics."
+  },
+  "10005_2": {
+    "Name": "Mechanics Enthusiast",
+    "Prefix": "Mechanics Enthusiast",
+    "Suffix": "Mechanics Enthusiast",
+    "Desc": "The searched athletes gain +6 in Mechanics."
+  },
+  "10005_3": {
+    "Name": "Mechanics Enthusiast",
+    "Prefix": "Mechanics Enthusiast",
+    "Suffix": "Mechanics Enthusiast",
+    "Desc": "The searched athletes gain +7 in Mechanics and at least B-level Mechanics potential."
+  },
+  "10006_1": {
+    "Name": "Reflex Enthusiast",
+    "Prefix": "Reflex Enthusiast",
+    "Suffix": "Reflex Enthusiast",
+    "Desc": "The searched athletes gain +4 in Reflex."
+  },
+  "10006_2": {
+    "Name": "Reflex Enthusiast",
+    "Prefix": "Reflex Enthusiast",
+    "Suffix": "Reflex Enthusiast",
+    "Desc": "The searched athletes gain +6 in Reflex."
+  },
+  "10006_3": {
+    "Name": "Reflex Enthusiast",
+    "Prefix": "Reflex Enthusiast",
+    "Suffix": "Reflex Enthusiast",
+    "Desc": "The searched athletes gain +7 in Reflex and at least B-level Reflex potential."
+  },
+  "10007_1": {
+    "Name": "Farming Enthusiast",
+    "Prefix": "Farming Enthusiast",
+    "Suffix": "Farming Enthusiast",
+    "Desc": "The searched athletes gain +4 in Farming."
+  },
+  "10007_2": {
+    "Name": "Farming Enthusiast",
+    "Prefix": "Farming Enthusiast",
+    "Suffix": "Farming Enthusiast",
+    "Desc": "The searched athletes gain +6 in Farming."
+  },
+  "10007_3": {
+    "Name": "Farming Enthusiast",
+    "Prefix": "Farming Enthusiast",
+    "Suffix": "Farming Enthusiast",
+    "Desc": "The searched athletes gain +7 in Farming and at least B-level Farming potential."
+  },
+  "10008_1": {
+    "Name": "Fight Enthusiast",
+    "Prefix": "Fight Enthusiast",
+    "Suffix": "Fight Enthusiast",
+    "Desc": "The searched athletes' hero pool is more likely to have fighter heroes, with the fighter adaptation level +1."
+  },
+  "10008_2": {
+    "Name": "Mage Enthusiast",
+    "Prefix": "Mage Enthusiast",
+    "Suffix": "Mage Enthusiast",
+    "Desc": "The searched athletes' hero pool is more likely to have mage heroes, with the mage adaptation level +1."
+  },
+  "10008_3": {
+    "Name": "Tank Enthusiast",
+    "Prefix": "Tank Enthusiast",
+    "Suffix": "Tank Enthusiast",
+    "Desc": "The searched athletes' hero pool is more likely to have tank heroes, with the tank adaptation level +1."
+  },
+  "10008_4": {
+    "Name": "Assassin Enthusiast",
+    "Prefix": "Assassin Enthusiast",
+    "Suffix": "Assassin Enthusiast",
+    "Desc": "The searched athletes' hero pool is more likely to have assassin heroes, with the assassin adaptation level +1."
+  },
+  "10008_5": {
+    "Name": "Marksman Enthusiast",
+    "Prefix": "Marksman Enthusiast",
+    "Suffix": "Marksman Enthusiast",
+    "Desc": "The searched athletes' hero pool is more likely to have marksman heroes, with the marksman adaptation level +1."
+  },
+  "10008_6": {
+    "Name": "Support Enthusiast",
+    "Prefix": "Support Enthusiast",
+    "Suffix": "Support Enthusiast",
+    "Desc": "The searched athletes' hero pool is more likely to have support heroes, with the support adaptation level +1."
+  },
+  "10008_7": {
+    "Name": "Gladiator Enthusiast",
+    "Prefix": "Gladiator Enthusiast",
+    "Suffix": "Gladiator Enthusiast",
+    "Desc": "The searched athletes' hero pool is more likely to have gladiator heroes, with the gladiator adaptation level +1."
+  },
+  "10009_1": {
+    "Name": "All-rounder",
+    "Prefix": "All-rounder",
+    "Suffix": "All-rounder",
+    "Desc": "The searched athletes will have 1 more skill."
+  },
+  "10009_2": {
+    "Name": "All-rounder",
+    "Prefix": "All-rounder",
+    "Suffix": "All-rounder",
+    "Desc": "The searched athletes will have 1 more skill, with the first 2 skills' levels +1."
+  },
+  "10009_3": {
+    "Name": "All-rounder",
+    "Prefix": "All-rounder",
+    "Suffix": "All-rounder",
+    "Desc": "The searched athletes will have 1 more skill, with the first 2 skills' levels +2."
+  },
+  "10010_2": {
+    "Name": "Versatile",
+    "Prefix": "Versatile",
+    "Suffix": "Versatile",
+    "Desc": "The first 3 athletes found each week gain +1 Versatility."
+  },
+  "10010_3": {
+    "Name": "Versatile",
+    "Prefix": "Versatile",
+    "Suffix": "Versatile",
+    "Desc": "The first 3 athletes found each week gain +2 Versatility."
+  },
+  "10011_1": {
+    "Prefix": "Veteran",
+    "Suffix": "Veteran",
+    "Desc": "At the start of each season, receive 2 Influence Coins: +10, removed at the end of the season."
+  },
+  "10011_2": {
+    "Prefix": "Veteran",
+    "Suffix": "Veteran",
+    "Desc": "At the start of each season, receive 2 Influence Coins: +20, removed at the end of the season."
+  },
+  "10011_3": {
+    "Prefix": "Veteran",
+    "Suffix": "Veteran",
+    "Desc": "At the start of each season, receive 2 Influence Coins: +40, removed at the end of the season."
+  },
+  "10012_1": {
+    "Prefix": "Influencer",
+    "Suffix": "Influencer",
+    "Desc": "1 Influence Coin each month: +15, removed after 1 week."
+  },
+  "10012_2": {
+    "Prefix": "Influencer",
+    "Suffix": "Influencer",
+    "Desc": "1 Influence Coin each month: +30, removed after 1 week."
+  },
+  "10012_3": {
+    "Prefix": "Influencer",
+    "Suffix": "Influencer",
+    "Desc": "1 Influence Coin each month: +60, removed after 1 week."
+  },
+  "10013_1": {
+    "Prefix": "Salesperson",
+    "Suffix": "Salesperson",
+    "Desc": "At the start of each season, receive 2 Influence Coins: +5 per week for the target athlete until signed."
+  },
+  "10013_2": {
+    "Prefix": "Salesperson",
+    "Suffix": "Salesperson",
+    "Desc": "At the start of each season, receive 2 Influence Coins: +10 per week for the target athlete until signed."
+  },
+  "10013_3": {
+    "Prefix": "Salesperson",
+    "Suffix": "Salesperson",
+    "Desc": "At the start of each season, receive 2 Influence Coins: +20 per week for the target athlete until signed."
+  },
+  "10014_1": {
+    "Prefix": "Academy Enthusiast",
+    "Suffix": "Academy Enthusiast",
+    "Desc": "At the start of each season, receive 2 Influence Coins: +15, can only be used for academy athletes, removed at the end of the season."
+  },
+  "10014_2": {
+    "Prefix": "Academy Enthusiast",
+    "Suffix": "Academy Enthusiast",
+    "Desc": "At the start of each season, receive 2 Influence Coins: +30, can only be used for academy athletes, removed at the end of the season."
+  },
+  "10014_3": {
+    "Prefix": "Academy Enthusiast",
+    "Suffix": "Academy Enthusiast",
+    "Desc": "At the start of each season, receive 2 Influence Coins: +60, can only be used for academy athletes, removed at the end of the season."
+  },
+  "10015_2": {
+    "Prefix": "Public Opinion Attacker",
+    "Suffix": "Public Opinion Attacker",
+    "Desc": "At the start of each season, receive 1 Influence Coin: fix the influence growth of the team with the highest influence for the target athlete to -20 this week."
+  },
+  "10016_1": {
+    "Prefix": "Hypnotist",
+    "Suffix": "Hypnotist",
+    "Desc": "At the start of each season, receive 1 Influence Coin: +10 and no influence growth for other teams this week."
+  },
+  "10016_2": {
+    "Prefix": "Hypnotist",
+    "Suffix": "Hypnotist",
+    "Desc": "At the start of each season, receive 1 Influence Coin: +20 and no influence growth for other teams this week."
+  },
+  "10016_3": {
+    "Prefix": "Hypnotist",
+    "Suffix": "Hypnotist",
+    "Desc": "At the start of each season, receive 1 Influence Coin: +40 and no influence growth for other teams this week."
+  },
+  "10017_1": {
+    "Prefix": "Efficiency Enthusiast",
+    "Suffix": "Efficiency Enthusiast",
+    "Desc": "At the start of each season, receive 1 Influence Coin: +10 and sign with the highest influence club immediately after this week, removed at the end of the season."
+  },
+  "10017_2": {
+    "Prefix": "Efficiency Enthusiast",
+    "Suffix": "Efficiency Enthusiast",
+    "Desc": "At the start of each season, receive 1 Influence Coin: +20 and sign with the highest influence club immediately after this week, removed at the end of the season."
+  },
+  "10017_3": {
+    "Prefix": "Efficiency Enthusiast",
+    "Suffix": "Efficiency Enthusiast",
+    "Desc": "At the start of each season, receive 1 Influence Coin: +40 and sign with the highest influence club immediately after this week, removed at the end of the season."
+  },
+  "10018_2": {
+    "Prefix": "Planner",
+    "Suffix": "Planner",
+    "Desc": "At the start of each season, receive 1 Influence Coin: Double the influence applied to the target athlete."
+  },
+  "10019_1": {
+    "Prefix": "Tactician",
+    "Suffix": "Tactician",
+    "Desc": "At the start of each season, receive 1 Influence Coin: +15 if you're not the highest influence club, removed at the end of the season."
+  },
+  "10019_2": {
+    "Prefix": "Tactician",
+    "Suffix": "Tactician",
+    "Desc": "At the start of each season, receive 1 Influence Coin: +30 if you're not the highest influence club, removed at the end of the season."
+  },
+  "10019_3": {
+    "Prefix": "Tactician",
+    "Suffix": "Tactician",
+    "Desc": "At the start of each season, receive 1 Influence Coin: +60 if you're not the highest influence club, removed at the end of the season."
+  },
+  "10020_1": {
+    "Prefix": "Veteran",
+    "Suffix": "Veteran",
+    "Desc": "1 Influence Coin each month: +10, removed at the end of the season."
+  },
+  "10020_2": {
+    "Prefix": "Veteran",
+    "Suffix": "Veteran",
+    "Desc": "1 Influence Coin each month: +20, removed at the end of the season."
+  },
+  "10020_3": {
+    "Prefix": "Veteran",
+    "Suffix": "Veteran",
+    "Desc": "1 Influence Coin each month: +40, removed at the end of the season."
+  },
+  "10021_3": {
+    "Prefix": "Expert",
+    "Suffix": "Expert",
+    "Desc": "Attribute Focus raises to S-level."
+  },
+  "10022_3": {
+    "Prefix": "Expert",
+    "Suffix": "Expert",
+    "Desc": "Hero Pool Focus raises to S-level."
+  },
+  "10023_3": {
+    "Prefix": "Expert",
+    "Suffix": "Expert",
+    "Desc": "Skill Focus raises to S-level."
+  },
+  "10024_3": {
+    "Prefix": "Expert",
+    "Suffix": "Expert",
+    "Desc": "Potential Focus raises to S-level."
+  },
+  "10025_1": {
+    "Prefix": "Workaholic",
+    "Suffix": "Workaholic",
+    "Desc": "Gain 1 green coin if there are only 2 search themes at the start of the search."
+  },
+  "10025_2": {
+    "Prefix": "Workaholic",
+    "Suffix": "Workaholic",
+    "Desc": "Gain 1 purple coin if there are only 2 search themes at the start of the search."
+  },
+  "10025_3": {
+    "Prefix": "Workaholic",
+    "Suffix": "Workaholic",
+    "Desc": "Gain 1 yellow coin if there are only 2 search themes at the start of the search."
+  },
+  "10026_1": {
+    "Prefix": "Chosen Worker",
+    "Suffix": "Chosen Worker",
+    "Desc": "If there are only 2 search themes at the start of the search, the cost of search conditions is reduced by 10%."
+  },
+  "10026_2": {
+    "Prefix": "Chosen Worker",
+    "Suffix": "Chosen Worker",
+    "Desc": "If there are only 2 search themes at the start of the search, the cost of search conditions is reduced by 25%."
+  },
+  "10026_3": {
+    "Prefix": "Chosen Worker",
+    "Suffix": "Chosen Worker",
+    "Desc": "If there are only 2 search themes at the start of the search, the cost of search conditions is reduced by 40%."
+  },
+  "10027_1": {
+    "Prefix": "Health Expert",
+    "Suffix": "Health Expert",
+    "Desc": "The searched athletes' career life +10."
+  },
+  "10027_2": {
+    "Prefix": "Health Expert",
+    "Suffix": "Health Expert",
+    "Desc": "The searched athletes' career life +20."
+  },
+  "10027_3": {
+    "Prefix": "Health Expert",
+    "Suffix": "Health Expert",
+    "Desc": "The searched athletes' career life +30."
+  },
+  "10028_1": {
+    "Prefix": "Chosen Worker",
+    "Suffix": "Chosen Worker",
+    "Desc": "If at least 3 conditions are selected at the start of the search, the cost of search conditions is reduced by 10%."
+  },
+  "10028_2": {
+    "Prefix": "Chosen Worker",
+    "Suffix": "Chosen Worker",
+    "Desc": "If at least 3 conditions are selected at the start of the search, the cost of search conditions is reduced by 25%."
+  },
+  "10028_3": {
+    "Prefix": "Chosen Worker",
+    "Suffix": "Chosen Worker",
+    "Desc": "If at least 3 conditions are selected at the start of the search, the cost of search conditions is reduced by 40%."
+  },
+  "10029_1": {
+    "Prefix": "Radical",
+    "Suffix": "Radical",
+    "Desc": "The searched athletes gain an additional 3 influence points."
+  },
+  "10029_2": {
+    "Prefix": "Radical",
+    "Suffix": "Radical",
+    "Desc": "The searched athletes gain an additional 8 influence points."
+  },
+  "10029_3": {
+    "Prefix": "Radical",
+    "Suffix": "Radical",
+    "Desc": "The searched athletes gain an additional 15 influence points."
+  },
+  "10030_1": {
+    "Prefix": "Ranked Scout",
+    "Suffix": "Ranked Scout",
+    "Desc": "When the search in Ranked, the free reroll count increases by 1."
+  },
+  "10030_2": {
+    "Prefix": "Ranked Scout",
+    "Suffix": "Ranked Scout",
+    "Desc": "When the search in Ranked, the free reroll count increases by 2."
+  },
+  "10030_3": {
+    "Prefix": "Ranked Scout",
+    "Suffix": "Ranked Scout",
+    "Desc": "When the search in Ranked, the free reroll count increases by 3."
+  },
+  "10031_1": {
+    "Prefix": "Community Scout",
+    "Suffix": "Community Scout",
+    "Desc": "When the search in Community, the searched athlete gains an additional 8 influence points."
+  },
+  "10031_2": {
+    "Prefix": "Community Scout",
+    "Suffix": "Community Scout",
+    "Desc": "When the search in Community, the searched athlete gains an additional 15 influence points."
+  },
+  "10031_3": {
+    "Prefix": "Community Scout",
+    "Suffix": "Community Scout",
+    "Desc": "When the search in Community, the searched athlete gains an additional 30 influence points."
+  },
+  "10032_1": {
+    "Prefix": "League Scout",
+    "Suffix": "League Scout",
+    "Desc": "When the search in Lower League, the searched athlete’s signing fee and salary are reduced by 10%."
+  },
+  "10032_2": {
+    "Prefix": "League Scout",
+    "Suffix": "League Scout",
+    "Desc": "When the search in Lower League, the searched athlete’s signing fee and salary are reduced by 15%."
+  },
+  "10032_3": {
+    "Prefix": "League Scout",
+    "Suffix": "League Scout",
+    "Desc": "When the search in Lower League, the searched athlete’s signing fee and salary are reduced by 20%."
+  },
+  "10033_1": {
+    "Prefix": "Operations",
+    "Suffix": "Operations",
+    "Desc": "The searched athlete gains an additional 1000 fans."
+  },
+  "10033_2": {
+    "Prefix": "Operations",
+    "Suffix": "Operations",
+    "Desc": "The searched athlete gains an additional 2500 fans."
+  },
+  "10033_3": {
+    "Prefix": "Operations",
+    "Suffix": "Operations",
+    "Desc": "The searched athlete gains an additional 5000 fans."
+  },
+  "10034_1": {
+    "Prefix": "Smuggler",
+    "Suffix": "Smuggler",
+    "Desc": "The price of gaining coins from trade requests is reduced by 25%."
+  },
+  "10034_3": {
+    "Prefix": "Smuggler",
+    "Suffix": "Smuggler",
+    "Desc": "The price of gaining coins from trade requests is reduced by 50%."
+  },
+  "10035_1": {
+    "Prefix": "Academy Bargainer",
+    "Suffix": "Academy Bargainer",
+    "Desc": "The signing fee and salary for academy athletes joining the trial are reduced by 10%."
+  },
+  "10035_2": {
+    "Prefix": "Academy Bargainer",
+    "Suffix": "Academy Bargainer",
+    "Desc": "The signing fee and salary for academy athletes joining the trial are reduced by 15%."
+  },
+  "10035_3": {
+    "Prefix": "Academy Bargainer",
+    "Suffix": "Academy Bargainer",
+    "Desc": "The signing fee and salary for academy athletes joining the trial are reduced by 20%."
+  },
+  "10036_1": {
+    "Prefix": "Bargainer",
+    "Suffix": "Bargainer",
+    "Desc": "The signing fee and salary for athletes joining the trial are reduced by 5%."
+  },
+  "10036_2": {
+    "Prefix": "Bargainer",
+    "Suffix": "Bargainer",
+    "Desc": "The signing fee and salary for athletes joining the trial are reduced by 7%."
+  },
+  "10036_3": {
+    "Prefix": "Bargainer",
+    "Suffix": "Bargainer",
+    "Desc": "The signing fee and salary for athletes joining the trial are reduced by 10%."
+  },
+  "10037_1": {
+    "Prefix": "Persuader",
+    "Suffix": "Persuader",
+    "Desc": "Each time coins are invested, an additional 1 influence point is gained."
+  },
+  "10037_2": {
+    "Prefix": "Persuader",
+    "Suffix": "Persuader",
+    "Desc": "Each time coins are invested, an additional 3 influence points are gained."
+  },
+  "10037_3": {
+    "Prefix": "Persuader",
+    "Suffix": "Persuader",
+    "Desc": "Each time coins are invested, an additional 5 influence points are gained."
+  },
+  "10038_1": {
+    "Prefix": "Magician",
+    "Suffix": "Magician",
+    "Desc": "Each green coin adds +3 influence points."
+  },
+  "10038_2": {
+    "Prefix": "Magician",
+    "Suffix": "Magician",
+    "Desc": "Each green coin adds +5 influence points."
+  },
+  "10038_3": {
+    "Prefix": "Magician",
+    "Suffix": "Magician",
+    "Desc": "Each green coin adds +10 influence points."
+  },
+  "10039_2": {
+    "Prefix": "Committee Member",
+    "Suffix": "Committee Member",
+    "Desc": "coins gained from league rankings are guaranteed to be large, but these coins will decay after 1 week."
+  },
+  "10040_1": {
+    "Prefix": "Realist",
+    "Suffix": "Realist",
+    "Desc": "When ranked 1st in the league, the coins gained from league rankings increase by 3 points."
+  },
+  "10040_2": {
+    "Prefix": "Realist",
+    "Suffix": "Realist",
+    "Desc": "When ranked 1st in the league, the coins gained from league rankings increase by 5 points."
+  },
+  "10040_3": {
+    "Prefix": "Realist",
+    "Suffix": "Realist",
+    "Desc": "When ranked 1st in the league, the coins gained from league rankings increase by 10 points."
+  },
+  "10041_1": {
+    "Prefix": "Purchasing Agent",
+    "Suffix": "Purchasing Agent",
+    "Desc": "The refresh cycle for coins gained from trade requests is changed to 1 week, and the coins gained increase by 3 points."
+  },
+  "10041_2": {
+    "Prefix": "Purchasing Agent",
+    "Suffix": "Purchasing Agent",
+    "Desc": "The refresh cycle for coins gained from trade requests is changed to 1 week, and the coins gained increase by 5 points."
+  },
+  "10041_3": {
+    "Prefix": "Purchasing Agent",
+    "Suffix": "Purchasing Agent",
+    "Desc": "The refresh cycle for coins gained from trade requests is changed to 1 week, and the coins gained increase by 10 points."
+  },
+  "10042_2": {
+    "Prefix": "Show-off",
+    "Suffix": "Show-off",
+    "Desc": "If influence is applied to a athlete for the first time, the influence gained is multiplied by 1.4."
+  },
+  "10043_2": {
+    "Prefix": "Procrastinator",
+    "Suffix": "Procrastinator",
+    "Desc": "If a athlete reaches the final week in the athlete market, the influence applied to them is multiplied by 1.6."
+  },
+  "10044_1": {
+    "Prefix": "Early Bird",
+    "Suffix": "Early Bird",
+    "Desc": "The influence points applied in the first week of each month are +3."
+  },
+  "10044_2": {
+    "Prefix": "Early Bird",
+    "Suffix": "Early Bird",
+    "Desc": "The influence points applied in the first week of each month are +5."
+  },
+  "10044_3": {
+    "Prefix": "Early Bird",
+    "Suffix": "Early Bird",
+    "Desc": "The influence points applied in the first week of each month are +10."
+  },
+  "10045_1": {
+    "Prefix": "Old Hand",
+    "Suffix": "Old Hand",
+    "Desc": "Influence points applied to academy athletes increase by 3."
+  },
+  "10045_2": {
+    "Prefix": "Old Hand",
+    "Suffix": "Old Hand",
+    "Desc": "Influence points applied to academy athletes increase by 5."
+  },
+  "10045_3": {
+    "Prefix": "Old Hand",
+    "Suffix": "Old Hand",
+    "Desc": "Influence points applied to academy athletes increase by 10."
+  },
+  "10046_1": {
+    "Prefix": "Documentary Director",
+    "Suffix": "Documentary Director",
+    "Desc": "The influence from coins gained from highlight increases by 3."
+  },
+  "10046_2": {
+    "Prefix": "Documentary Director",
+    "Suffix": "Documentary Director",
+    "Desc": "The influence from coins gained from highlight increases by 5."
+  },
+  "10046_3": {
+    "Prefix": "Documentary Director",
+    "Suffix": "Documentary Director",
+    "Desc": "The influence from coins gained from highlight increases by 10."
+  }
+}

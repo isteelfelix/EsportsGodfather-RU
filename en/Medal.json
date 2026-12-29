@@ -1,0 +1,402 @@
+{
+  "MD00000": {
+    "Desc": "Double Kill",
+    "Condition": "Athlete scores a Double Kill."
+  },
+  "MD00001": {
+    "Desc": "Triple Kill",
+    "Condition": "Athlete scores a Triple Kill."
+  },
+  "MD00002": {
+    "Desc": "Killing Spree",
+    "Condition": "Athlete gets 3 kill streak."
+  },
+  "MD00003": {
+    "Desc": "Dominating",
+    "Condition": "Athlete gets 4 kill streak."
+  },
+  "MD00004": {
+    "Desc": "Rampage",
+    "Condition": "Athlete gets 5 kill streak."
+  },
+  "MD00005": {
+    "Desc": "Turret Assisting",
+    "Condition": "Athlete participates in destroying a turret."
+  },
+  "MD00006_1": {
+    "Desc": "Roaming Master",
+    "Condition": "Athlete achieves a kill participation rate of at least 60%."
+  },
+  "MD00006_2": {
+    "Desc": "Roaming Master",
+    "Condition": "Athlete achieves a kill participation rate of at least 60%."
+  },
+  "MD00007": {
+    "Desc": "DPS Role",
+    "Condition": "Athlete's damage contribution is at least 40% of the team's total."
+  },
+  "MD00008": {
+    "Desc": "Quick Turret Destruction",
+    "Condition": "Destroy an enemy Turret within 45 Turns."
+  },
+  "MD00009": {
+    "Desc": "Consistent High Damage",
+    "Condition": "Athlete averages at least 100 damage per turn."
+  },
+  "MD00010": {
+    "Desc": "Undying Overlord",
+    "Condition": "Athlete wins without being killed."
+  },
+  "MD00011": {
+    "Desc": "Level Advantage",
+    "Condition": "Athlete is at least 3 levels ahead of their lane opponent at any point in the game."
+  },
+  "MD00012": {
+    "Desc": "Gold Miner",
+    "Condition": "Athlete accumulates over 10000 in gold during the game."
+  },
+  "MD00013": {
+    "Desc": "Impressive KDA",
+    "Condition": "Athlete's KDA is greater than 1."
+  },
+  "MD00014_1": {
+    "Desc": "Perfect KDA",
+    "Condition": "Athlete's KDA is greater than 3."
+  },
+  "MD00014_2": {
+    "Desc": "Perfect KDA",
+    "Condition": "Athlete's KDA is greater than 3."
+  },
+  "MD00015": {
+    "Desc": "Economic Lead",
+    "Condition": "At the end of the game, the athlete has a Gold lead of at least 20% over their lane opponent."
+  },
+  "MD00016": {
+    "Desc": "First Blood Participation",
+    "Condition": "Participates in the First Blood."
+  },
+  "MD00017": {
+    "Desc": "First Turret Participation",
+    "Condition": "Participates in destroying the first turret."
+  },
+  "MD00018": {
+    "Desc": "Early Prosperity",
+    "Condition": "Earn 2000 gold within the first 30 turns."
+  },
+  "MD00019_1": {
+    "Desc": "Richer Than You",
+    "Condition": "On Turn 45, the athlete has a Gold lead of at least 1000 over their lane opponent."
+  },
+  "MD00019_2": {
+    "Desc": "Richer Than You",
+    "Condition": "On Turn 45, the athlete has a Gold lead of at least 1000 over their lane opponent."
+  },
+  "MD00020": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00021": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00022": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00023": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00024": {
+    "Desc": "Solo Kill!",
+    "Condition": "Athlete secures a Solo Kill."
+  },
+  "MD00025": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00026": {
+    "Desc": "Turret Demolisher",
+    "Condition": "Athlete deals more than 10 points of damage to turrets."
+  },
+  "MD00027": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00028": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00029": {
+    "Desc": "Divine Gear Complete",
+    "Condition": "Athlete unlocks three equipments in a single game."
+  },
+  "MD00030": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00031": {
+    "Desc": "3 Kills",
+    "Condition": "Kills ≥ 3"
+  },
+  "MD00032": {
+    "Desc": "First Battle Victory",
+    "Condition": "Win the first Dragon teamfight."
+  },
+  "MD00033": {
+    "Desc": "Homesick",
+    "Condition": "Athlete does not recall to base throughout a single game."
+  },
+  "MD00034": {
+    "Desc": "Most Kills",
+    "Condition": "Become the athlete with the most kills in a single game."
+  },
+  "MD00035": {
+    "Desc": "Highest Economy",
+    "Condition": "Become the athlete with the highest economy in a single game."
+  },
+  "MD00036": {
+    "Desc": "Highest Damage",
+    "Condition": "Become the athlete with the highest damage output in a single game."
+  },
+  "MD00037": {
+    "Desc": "Most Damage Taken",
+    "Condition": "Become the athlete with the highest damage taken in a single game."
+  },
+  "MD00038": {
+    "Desc": "Utterly Drained",
+    "Condition": "Cost the most Strategy Points in a single game."
+  },
+  "MD00039": {
+    "Desc": "Rhythm Master",
+    "Condition": "Uses the most cards in a single game."
+  },
+  "MD00040": {
+    "Desc": "Most Assists",
+    "Condition": "Achieves the most assists in a single game."
+  },
+  "MD00041": {
+    "Desc": "Highest Teamfight Participation",
+    "Condition": "Have the highest teamfight participation rate in a single game."
+  },
+  "MD00042": {
+    "Desc": "Highest Damage Conversion",
+    "Condition": "Have the highest damage/gold in a single game."
+  },
+  "MD00043": {
+    "Desc": "Highest Farming Efficiency",
+    "Condition": "Have the highest farming efficiency in a single game."
+  },
+  "MD00044": {
+    "Desc": "Highest Offensive Scaling",
+    "Condition": "At the end of the match, have ATK at least as high as every other hero on either team (ties count)."
+  },
+  "MD00045": {
+    "Desc": "Highest Defensive Scaling",
+    "Condition": "Have the highest HP in a single game."
+  },
+  "MD00046": {
+    "Desc": "Ready for Battle",
+    "Condition": "Is the first athlete to activate an equipment in a single game."
+  },
+  "MD00047": {
+    "Desc": "First Blood",
+    "Condition": "Is the athlete who achieves First Blood."
+  },
+  "MD00048": {
+    "Desc": "First Turret",
+    "Condition": "Is the athlete who contributes to the first turret destruction."
+  },
+  "MD00049": {
+    "Desc": "First to Divine Gear",
+    "Condition": "Is the first athlete to activate three equipment."
+  },
+  "MD00050": {
+    "Desc": "Shared Prosperity",
+    "Condition": "The team accumulates 40000 gold in total."
+  },
+  "MD00051": {
+    "Desc": "Blitzkrieg",
+    "Condition": "Win the game before turn 60."
+  },
+  "MD00052": {
+    "Desc": "Bloodbath",
+    "Condition": "The team accumulates 10 kills."
+  },
+  "MD00053": {
+    "Desc": "Dragon Dominance",
+    "Condition": "Secures victory in all Dragon team fights."
+  },
+  "MD00054": {
+    "Desc": "Vanguard Control",
+    "Condition": "Secures victory in all Herald team fights."
+  },
+  "MD00055": {
+    "Desc": "Total Demolition",
+    "Condition": "The team destroys all enemy turrets."
+  },
+  "MD00056": {
+    "Desc": "Monster Contract",
+    "Condition": "The team slays more monsters than the enemy."
+  },
+  "MD00057": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00058": {
+    "Desc": "Now's the Time!",
+    "Condition": "The team plays 7 cards in a single turn."
+  },
+  "MD00059": {
+    "Desc": "My Turf",
+    "Condition": "The team occupies all enemy jungle areas."
+  },
+  "MD00060": {
+    "Desc": "Final Stage",
+    "Condition": "Win the game while your Nexus is damaged."
+  },
+  "MD00061": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00062": {
+    "Desc": "Kills Aren't Everything",
+    "Condition": "Win the game with fewer kills than deaths."
+  },
+  "MD00063": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00064": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00065": {
+    "Desc": "Flawless Victory",
+    "Condition": "Win without the enemy scoring any kills, destroying any turrets, or winning any resource battles."
+  },
+  "MD00066": {
+    "Desc": "Quick Push",
+    "Condition": "Deal damage to the enemy Nexus before turn 40."
+  },
+  "MD00067": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00068": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00069": {
+    "Desc": "Lightning First Turret",
+    "Condition": "Take down the first turret before turn 25."
+  },
+  "MD00070": {
+    "Desc": "Lightning First Blood",
+    "Condition": "Achieve First Blood before turn 20."
+  },
+  "MD00071": {
+    "Desc": "Three-Lane Push",
+    "Condition": "Destroy all of the enemy's outer turrets before turn 50."
+  },
+  "MD00072": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00073": {
+    "Desc": "",
+    "Condition": ""
+  },
+  "MD00074": {
+    "Desc": "Double Kill in Fight",
+    "Condition": "In fight, kill two enemy heroes in a single round."
+  },
+  "MD00075": {
+    "Desc": "Triple Kill in Fight",
+    "Condition": "In fight, kill three enemy heroes in a single round."
+  },
+  "MD00076": {
+    "Desc": "MVP",
+    "Condition": "Earn the MVP of the game."
+  },
+  "MD00077": {
+    "Desc": "Maintain the Lead",
+    "Condition": "Economic lead the opponent throughout the whole game."
+  },
+  "MD00078": {
+    "Desc": "Team Lead Maintenance",
+    "Condition": "Team maintains an economic lead throughout the whole game."
+  },
+  "MD00079": {
+    "Desc": "4 kills",
+    "Condition": "Achieve at least 4 kills."
+  },
+  "MD00080": {
+    "Desc": "5 kills",
+    "Condition": "Achieve at least 5 kills."
+  },
+  "MD00081": {
+    "Desc": "2 kills Half Game",
+    "Condition": "Achieve at least 2 kills before turn 45."
+  },
+  "MD00082": {
+    "Desc": "3 kills Half Game",
+    "Condition": "Achieve at least 3 kills before turn 45."
+  },
+  "MD00083": {
+    "Desc": "Penta Kill!",
+    "Condition": "Achieve Penta Kill."
+  },
+  "MD00084": {
+    "Desc": "Extreme KDA",
+    "Condition": "Athlete's KDA ≥ 7."
+  },
+  "MD00085": {
+    "Desc": "Economic Lead",
+    "Condition": "The athlete has a Gold lead of at least 2000 over their lane opponent at the end of the game."
+  },
+  "MD00086": {
+    "Desc": "Richer Than You 2",
+    "Condition": "The athlete has a Gold lead of at least 1500 over their lane opponent on Turn 45."
+  },
+  "MD00087": {
+    "Desc": "Economic Lead 2",
+    "Condition": "The athlete has a Gold lead of at least 3000 over their lane opponent at the end of the game."
+  },
+  "MD00088": {
+    "Desc": "Blitzkrieg2",
+    "Condition": "Win the game before turn 50."
+  },
+  "MD00089": {
+    "Desc": "7 kills",
+    "Condition": "Achieve at least 7 kills."
+  },
+  "MD00090": {
+    "Desc": "Richer Than You 3",
+    "Condition": "The athlete has a Gold lead of at least 2000 over their lane opponent on Turn 45."
+  },
+  "ME00000": {
+    "Desc": "\"?\"",
+    "Condition": "Win this game, then send a \"?\" to the opponent at the moment of victory."
+  },
+  "ME00001": {
+    "Desc": "Upset Victory",
+    "Condition": "Win this game. Prove who should win with strength rather than the number of fans."
+  },
+  "ME00002": {
+    "Desc": "Victory Declaration",
+    "Condition": "Win this game. This game is a must win!"
+  },
+  "MR00001": {
+    "Desc": "Quick Termination",
+    "Condition": "In BO3, win the game 2-0"
+  },
+  "MR00002": {
+    "Desc": "Quick Termination",
+    "Condition": "In BO5, win the game 3-0"
+  },
+  "MR00003": {
+    "Desc": "Quick Termination",
+    "Condition": "In BO5, win the game 3-1"
+  }
+}

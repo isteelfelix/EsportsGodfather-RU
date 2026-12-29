@@ -1,0 +1,53 @@
+{
+  "0": {
+    "Text": "First Blood"
+  },
+  "1": {
+    "Text": "Slay"
+  },
+  "2": {
+    "Text": "Double Kill"
+  },
+  "3": {
+    "Text": "Triple Kill"
+  },
+  "4": {
+    "Text": "Quadra Kill"
+  },
+  "5": {
+    "Text": "Penta Kill"
+  },
+  "6": {
+    "Text": "Killing Spree"
+  },
+  "7": {
+    "Text": "Dominating"
+  },
+  "8": {
+    "Text": "Rampage"
+  },
+  "9": {
+    "Text": "Unstoppable"
+  },
+  "10": {
+    "Text": "Godlike"
+  },
+  "11": {
+    "Text": "Legendary"
+  },
+  "12": {
+    "Text": "{0} takes {1}"
+  },
+  "13": {
+    "Text": "{0} takes {1}"
+  },
+  "14": {
+    "Text": "{0} takes {1}"
+  },
+  "15": {
+    "Text": "First Blood Turret"
+  },
+  "16": {
+    "Text": "Destroy Turret"
+  }
+}

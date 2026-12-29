@@ -1,0 +1,3190 @@
+{
+  "Card_003_1": {
+    "ShowName": "Indestructible",
+    "Description": "Increase Max HP by [buff_c]{Layer}[/color].",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_044_1": {
+    "ShowName": "Compass of Death",
+    "Description": "Take extra [debuff_c]30%[/color] damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Increases damage taken by [debuff_c]30%[/color], until the end of this fight."
+  },
+  "Card_057_1": {
+    "ShowName": "Shadow Imitator",
+    "Description": "Obtained bonus attributes: [buff_c]{p1}[/color] ATK, [buff_c]{p2}[/color] Max HP, [buff_c]{p3}[/color] Armor.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_058_1": {
+    "ShowName": "Hunt in Shadow",
+    "Description": "{sourceHero} deals [buff_c]{p1}%[/color] more damage to {hero}.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Card_079_1": {
+    "ShowName": "Green Bottle",
+    "Description": "Increase [buff_c]{p1}[/color] Max HP.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_095_1": {
+    "ShowName": "Fight in The Prison",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_101_1": {
+    "ShowName": "Invitation",
+    "Description": "{hero} is invited to [l_card:\"99\"].\nOnly [key_c]1[/color] [l_status:\"Card_101_1\"] can exist on the battlefield at a time.",
+    "Remain": "",
+    "DefaultDescription": "This hero is invited to [l_card:\"99\"].\nOnly [key_c]1[/color] [l_status:\"Card_101_1\"] can exist on the battlefield at a time."
+  },
+  "Card_101_2": {
+    "ShowName": "The Mission Must Reach",
+    "Description": "At the end of the current action phase, {hero} returns to their original position.",
+    "Remain": "Until the end of the current action phase",
+    "DefaultDescription": "At the end of the current action phase, <hero/> returns to their original position."
+  },
+  "Card_171_1": {
+    "ShowName": "Reboot",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Chance.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": "Increase Critical Chance by [buff_c]50%[/color] for [key_c]3[/color] Turns."
+  },
+  "Card_179_1": {
+    "ShowName": "Thundercloud",
+    "Description": "When entering fights, inflict [buff_c]{Layer}[/color] stack(s) of [l_status:\"Hero_006_1\"] to all enemy units.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "At the start of a fight, apply [buff_c]1[/color] stack of [l_status:\"Hero_006_1\"] to all enemy units."
+  },
+  "Card_HC00000_1": {
+    "ShowName": "Wrath",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": "Gain ATK equal to [buff_c]30%[/color] of <hero/>'s ATK for [key_c]5[/color] Turns."
+  },
+  "Card_HC00009_1": {
+    "ShowName": "Protagonist",
+    "Description": "Upon entering fight, immediately gain [buff_c]{Layer}[/color] stacks of [l_status:\"Hero_004_2\"].",
+    "Remain": "Until the start of the next fight",
+    "DefaultDescription": "Upon entering fight, immediately gain [buff_c]2[/color] stacks of [l_status:\"Hero_004_2\"]."
+  },
+  "Card_HC00012_1": {
+    "ShowName": "Thunder Finger",
+    "Description": "On the battlefield, when another allied hero is attacked, {hero} also takes the same amount of damage, then this effect is removed.",
+    "Remain": "",
+    "DefaultDescription": "On the battlefield, when another allied hero is attacked, this hero also takes equal damage, then remove this effect."
+  },
+  "Card_HC00014_1": {
+    "ShowName": "Prank Strike",
+    "Description": "Cannot participate in fights.\nThis effect would not be applied for Special Teamfights.",
+    "Remain": "Until the end of the current action phase",
+    "DefaultDescription": "Unable to participate in fights, lasts until the end of the action phase.\nThis effect would not be applied for Special Teamfights."
+  },
+  "Card_HC00015_1": {
+    "ShowName": "Whimsical",
+    "Description": "[debuff_c]Cannot draw cards[/color].",
+    "Remain": "Until the end of the current action phase",
+    "DefaultDescription": ""
+  },
+  "Card_HC00016_1": {
+    "ShowName": "Conviction",
+    "Description": "Next time when taking damage, additionally receive [debuff_c]{p1}[/color] damage, then remove this effect.",
+    "Remain": "Until next time when taking damage",
+    "DefaultDescription": "The next time damage is taken, take additional damage equal to the current Bounty (up to [key_c]1000[/color]), then remove this effect."
+  },
+  "Card_HC00022_1": {
+    "ShowName": "Renovation",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.\nIncrease [buff_c]{p2}[/color] Max HP.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00023_1": {
+    "ShowName": "Designated",
+    "Description": "Designated target of {sourceHero}.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "Beverly's Target"
+  },
+  "Card_HC00027_1": {
+    "ShowName": "Cache",
+    "Description": "For every [key_c]1[/color] card your team plays, {hero} gains [buff_c]{p1}[/color] Gold.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00031_1": {
+    "ShowName": "Hayate",
+    "Description": "At the end of the current action phase, {hero} returns to their starting position.",
+    "Remain": "Until the end of the current action phase",
+    "DefaultDescription": ""
+  },
+  "Card_HC00036_1": {
+    "ShowName": "Duel",
+    "Description": "The duel ends when {hero} dies.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Card_HC00037_1": {
+    "ShowName": "Knight's Oath",
+    "Description": "When {hero} joins a fight, Lubos also joins that fight.\nThis effect does not apply to special teamfights.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": "If this hero joins a fight without <hero/>, <hero/> also joins that fight. Does not apply to special teamfights. Lasts [key_c]6[/color] turns."
+  },
+  "Card_HC00040_1": {
+    "ShowName": "Stone Curse",
+    "Description": "Stone Hound gains [buff_c]{p1}[/color] Max HP.\nStone Hound gains [buff_c]{p2}[/color] ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "Stone Hound is enhanced, gaining [buff_c]300[/color] Max HP and [buff_c]80[/color] ATK."
+  },
+  "Card_HC00041_1": {
+    "ShowName": "Charm",
+    "Description": "Whenever {hero} gains Gold, Gillis gains the same amount.\nGillis has gained [buff_c]{Layer}[/color] Gold.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": "<hero/> will receive an amount of gold equal to what the target hero gains, for [key_c]5[/color] turns."
+  },
+  "Card_HC00043_1": {
+    "ShowName": "Slayer's Intuition",
+    "Description": "{hero} will participate in every fight.",
+    "Remain": "Until the end of the current action phase",
+    "DefaultDescription": ""
+  },
+  "Card_HC00045_1": {
+    "ShowName": "Interference Field",
+    "Description": "{hero} is the designated target of Blocker's abilities.",
+    "Remain": "",
+    "DefaultDescription": "The designated target of <hero/>'s abilities."
+  },
+  "Card_HC00049_1": {
+    "ShowName": "Differentiation-a",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00050_1": {
+    "ShowName": "Differentiation-b",
+    "Description": "Increase [buff_c]{p1}[/color] Max HP.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00055_3": {
+    "ShowName": "Masochism",
+    "Description": "Increase [buff_c]{Layer}[/color] Max HP.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00062_1": {
+    "ShowName": "Reactive Armor",
+    "Description": "The next time the affected hero is attacked, reduce damage taken by [buff_c]90%[/color], then remove this effect.",
+    "Remain": "Until the end of the next fight",
+    "DefaultDescription": "The next time the target is attacked, reduce the damage by [debuff_c]90%[/color], then remove this effect. Lasts until the end of next fight."
+  },
+  "Card_HC00065_1": {
+    "ShowName": "\"I am Justice!\"",
+    "Description": "Gain [buff_c]{p2}[/color] ATK.",
+    "Remain": "Until the end of the next fight",
+    "DefaultDescription": "Increases [buff_c]30%[/color] ATK until the end of the next fight."
+  },
+  "Card_HC00074_1": {
+    "ShowName": "Avatar",
+    "Description": "While ally initiating a fight, <hero/> will also join the fight.",
+    "Remain": "",
+    "DefaultDescription": "While ally initiating a fight, <hero/> will also join the fight."
+  },
+  "Card_HC00078_1": {
+    "ShowName": "Red Powder",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00080_1": {
+    "ShowName": "Blue Pill",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "Until death",
+    "DefaultDescription": "Increases Farming Efficiency by [buff_c]20%[/color]. Removed upon death."
+  },
+  "Card_HC00081_1": {
+    "ShowName": "Balance",
+    "Description": "{hero}'s hero cards cost no Gold.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00087_1": {
+    "ShowName": "Eurika",
+    "Description": "Cost of next played card is reduced by [buff_c]{p1}[/color].",
+    "Remain": "Until the next card is played",
+    "DefaultDescription": ""
+  },
+  "Card_HC00089_1": {
+    "ShowName": "Good Night",
+    "Description": "Cannot participate in fights.",
+    "Remain": "Until the end of the current action phase",
+    "DefaultDescription": "Cannot participate in fight, until the end of the action phase."
+  },
+  "Card_HC00091_1": {
+    "ShowName": "Bound",
+    "Description": "When Niels participates in a fight, {hero} also participates in the fight.\n This effect would not be applied for Special Teamfights.",
+    "Remain": "Until the end of the next fight involving Niels",
+    "DefaultDescription": "When Niels joins a fight, this hero also joins. Lasts until the end of the next fight involving <hero/>.\nThis effect does not apply to special teamfights."
+  },
+  "Card_HC00092_1": {
+    "ShowName": "Revelation",
+    "Description": "When any allied hero's attack hits and deals damage, {hero} immediately attacks the same target, dealing [buff_c]50%[/color] damage.",
+    "Remain": "Until the source leaves your hand",
+    "DefaultDescription": ""
+  },
+  "Card_HC00094_1": {
+    "ShowName": "Death Finger",
+    "Description": "Take extra [buff_c]{p1}%[/color] damage.\nEffects from the same or different sources [debuff_c]do not stack[/color]. Reapplying this effect replaces the existing effect.",
+    "Remain": "Until death",
+    "DefaultDescription": "Increases damage taken by [buff_c]33%[/color], until the hero's death.\nEffects from the same or different sources [debuff_c]do not stack[/color]. Reapplying this effect replaces the existing effect."
+  },
+  "Card_HC00099_1": {
+    "ShowName": "Free for All",
+    "Description": "Designated as the target of [l_card:\"99\"].",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00111_1": {
+    "ShowName": "Mission Target",
+    "Description": "{hero} is the target of [l_card:\"112\"].",
+    "Remain": "",
+    "DefaultDescription": "The target of [l_card:\"112\"]."
+  },
+  "Card_HC00111_2": {
+    "ShowName": "Prepare to Act",
+    "Description": "[l_card:\"111\"] is complete. At the next action phase, generate [l_card:\"112\"] in your hand.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00112_1": {
+    "ShowName": "Mission Target",
+    "Description": "During this fight, Lan will complete [l_card:\"112\"] if this hero is slain.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00112_2": {
+    "ShowName": "Upgrade Equip",
+    "Description": "[l_card:\"112\"] is complete. At the next action phase, generate [l_card:\"113\"] in your hand.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00113_1": {
+    "ShowName": "High-frequency Blade",
+    "Description": "Gain an additional [buff_c]50%[/color] Critical Chance on the first hit in a fight.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00113_2": {
+    "ShowName": "Quick Recharge Device",
+    "Description": "When you play [l_card:\"111\"], immediately spawn [l_card:\"112\"] into your hand.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00113_3": {
+    "ShowName": "Laser Bolts",
+    "Description": "When you play [l_card:\"111\"], attack the target hero, and this attack [buff_c]can critically strike[/color].",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00113_4": {
+    "ShowName": "Fully Equipped",
+    "Description": "All upgrades completed, Increase [buff_c]50%[/color] Critical Damage.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00118_1": {
+    "ShowName": "Sentinel",
+    "Description": "When {hero} enters a fight, Wild Heart also joins the fight.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": "When this hero participates in fight, <hero/>'s Wild Heart also joins the fight, for [key_c]5[/color] turns."
+  },
+  "Card_HC00119_1": {
+    "ShowName": "Frostbite",
+    "Description": "When hit by an attack, take [debuff_c]{p1}[/color] additional damage.",
+    "Remain": "Until the next attack received",
+    "DefaultDescription": "The next time the affected hero is attacked, take additional damage equal to [debuff_c]10%[/color] of <hero/>'s Max HP."
+  },
+  "Card_HC00120_1": {
+    "ShowName": "Cavalry Charge",
+    "Description": "special attack deals extra [buff_c]{p1}%[/color] damage.",
+    "Remain": "Until next action phase",
+    "DefaultDescription": ""
+  },
+  "Card_HC00125_1": {
+    "ShowName": "Undercurrent",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00137_1": {
+    "ShowName": "Concussion Grenade",
+    "Description": "In a fight, {hero}'s first attack stuns the target for [key_c]1[/color] Round.",
+    "Remain": "",
+    "DefaultDescription": "In a fight, the first attack stuns the target for [key_c]1[/color] Round."
+  },
+  "Card_HC00138_1": {
+    "ShowName": "Shield Generator",
+    "Description": "In combat, {hero}'s first attack applies a shield equal to [buff_c]33%[/color] of {hero}'s Attack to all allied units.",
+    "Remain": "",
+    "DefaultDescription": "In combat, the first attack applies a shield equal to [buff_c]33%[/color] of <hero/>'s Attack to all allied units."
+  },
+  "Card_HC00139_1": {
+    "ShowName": "Multiple Shot",
+    "Description": "In a fight, {hero}'s first attack attacks [buff_c]1[/color] additional target.",
+    "Remain": "",
+    "DefaultDescription": "In a fight, the first attack attacks [buff_c]1[/color] additional target."
+  },
+  "Card_HC00137_2": {
+    "ShowName": "Concussion Grenade",
+    "Description": "In a fight, {hero}'s first attack stuns the target for [key_c]1[/color] Round.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00138_2": {
+    "ShowName": "Shield Generator",
+    "Description": "In combat, {hero}'s first attack applies a shield equal to [buff_c]33%[/color] of {hero}'s Attack to all allied units.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00139_2": {
+    "ShowName": "Multiple Shot",
+    "Description": "In a fight, {hero}'s first attack attacks [buff_c]1[/color] additional target.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00137_3": {
+    "ShowName": "Concussion Grenade",
+    "Description": "In a fight, {hero}'s first attack stuns the target for [key_c]1[/color] Round.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00138_3": {
+    "ShowName": "Shield Generator",
+    "Description": "In combat, {hero}'s first attack applies a shield equal to [buff_c]33%[/color] of {hero}'s Attack to all allied units.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00139_3": {
+    "ShowName": "Multiple Shot",
+    "Description": "In a fight, {hero}'s first attack attacks [buff_c]1[/color] additional target.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_HC00143_1": {
+    "ShowName": "Traveler's Blessing",
+    "Description": "Increase damage dealt by [buff_c]{p1}%[/color].\nIncrease Farming Efficiency by [buff_c]{p2}%[/color].\nRestore [buff_c]{p3}%[/color] Max HP each Turn.\nAfter each fight, gain Shield equal to [buff_c]{p0}%[/color] of {sourceHero}'s ATK.\nEffects from the same or different sources [debuff_c]do not stack[/color]. Reapplying this effect replaces the existing effect.",
+    "Remain": "Until shield is depleted.",
+    "DefaultDescription": "Increase damage dealt by [buff_c]30%[/color].\nIncrease Farming Efficiency by [buff_c]30%[/color].\nRestore [buff_c]5%[/color] Max HP each Turn.\nAfter each fight, gain Shield equal to [buff_c]200%[/color] of <hero/>'s ATK.\nLasts until the Shield is depleted.\nEffects from the same or different sources [debuff_c]do not stack[/color]. Reapplying this effect replaces the existing effect."
+  },
+  "Card_HC00146_1": {
+    "ShowName": "Double Trouble",
+    "Description": "Gain [buff_c]{Layer}[/color] ATK.\nWhen an attack hits and deals damage, apply [l_status:\"Hero_Utility_1\"] to the target. This can affect each enemy unit at most [key_c]1[/color] time.",
+    "Remain": "Until the end of the next fight",
+    "DefaultDescription": "Gain ATK equal to [buff_c]10[/color] × <hero/>'s level.\nWhen an attack hits and deals damage, apply [l_status:\"Hero_Utility_1\"] to the target. This can affect each enemy unit at most [key_c]1[/color] time.\nLasts until the end of the next fight."
+  },
+  "Card_HC00148_1": {
+    "ShowName": "Spectral Weapon",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining\nUntil the next damage dealt or first action",
+    "DefaultDescription": "Gain ATK equal to [buff_c]100%[/color] of <hero/>'s ATK. Lasts [key_c]10[/color] Turns, until the next battlefield attack hits, or until the first action in a fight."
+  },
+  "Card_HC00186_1": {
+    "ShowName": "Tea Time",
+    "Description": "Increase [buff_c]{p0:0.#}%[/color] Critical Chance.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "Increase [buff_c]1%[/color] Critical Chance."
+  },
+  "Card_HC00187_1": {
+    "ShowName": "Morning Greetings",
+    "Description": "Gain [buff_c]1[/color] stack of [l_status:\"Hero_067_2\"] when entering fights.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00187_2": {
+    "ShowName": "Morning Greetings",
+    "Description": "If killed during this turn, Quinn's team restores Strategy Points.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_HC00197_1": {
+    "ShowName": "Flame Orchid",
+    "Description": "The first attack in a fight gains [buff_c]{p0}[/color] Armor Penetration.",
+    "Remain": "",
+    "DefaultDescription": "The first attack in a fight gains [buff_c]15[/color] Armor Penetration."
+  },
+  "Card_SC10007_1": {
+    "ShowName": "Resource Stealing",
+    "Description": "Reduce Farming Efficiency by [debuff_c]20%[/color].",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_SC10013_1": {
+    "ShowName": "Farming Style",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_SC10017_1": {
+    "ShowName": "Gold Rush",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_SC10019_1": {
+    "ShowName": "One-Carry",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_SC10019_2": {
+    "ShowName": "One-Carry",
+    "Description": "Reduce [debuff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_SC10020_1": {
+    "ShowName": "Resource Sacrifice",
+    "Description": "Adjust Farming Efficiency by [buff_c]{p1}%[/color].",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_SC10022_2": {
+    "ShowName": "Hot Hands",
+    "Description": "Increase Offensive Scaling by [buff_c]{p1}%[/color] ([buff_c]{p1:ProvideAtk}[/color] ATK).\nIncrease Defensive Scaling by [buff_c]{p1}%[/color] ([buff_c]{p1:ProvideHp}[/color] HP).\nIncrease Farming Efficiency by [buff_c]{p2}%[/color].",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_TC10005_1": {
+    "ShowName": "Farming Style",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10007_1": {
+    "ShowName": "Jungle Raid",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10007_2": {
+    "ShowName": "Jungle Raid",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10008_1": {
+    "ShowName": "Energy Boost",
+    "Description": "Increase Field Hit by [buff_c]{p1}%[/color].",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10009_1": {
+    "ShowName": "Perfect Tempo",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "Until next action phase",
+    "DefaultDescription": ""
+  },
+  "Card_TC10010_1": {
+    "ShowName": "Warm-up",
+    "Description": "Increase Offensive Scaling by [buff_c]{p1}%[/color] ([buff_c]{p1:ProvideAtk}[/color] ATK).\nIncrease Defensive Scaling by [buff_c]{p1}%[/color] ([buff_c]{p1:ProvideHp}[/color] HP).",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_TC10017_1": {
+    "ShowName": "Offer",
+    "Description": "Transfer [buff_c]{p2}%[/color] of Gold gained.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10017_2": {
+    "ShowName": "Offered",
+    "Description": "[buff_c]{p2}%[/color] of the Gold gained by {sourceHero} is transferred to this hero.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10018_1": {
+    "ShowName": "Leeched",
+    "Description": "{sourceHero} gains extra Gold and EXP equal to [key_c]35%[/color] of this hero's per-turn Gold and EXP. This hero loses no Farming Efficiency or EXP.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10018_2": {
+    "ShowName": "Leeching",
+    "Description": "Gain additional gold and experience equal to [buff_c]{p1}%[/color] of what allied heroes on the chosen lane earn each turn.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10021_1": {
+    "ShowName": "Aggressive Laning",
+    "Description": "Increase Field Hit by [buff_c]20%[/color]. Each time automatic harassment hits, recover [buff_c]1[/color] Strategy Point.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10022_1": {
+    "ShowName": "Demolition",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10023_1": {
+    "ShowName": "Jungler Defeated",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10023_2": {
+    "ShowName": "Jungler Invasion",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10023_3": {
+    "ShowName": "Jungler Respawn",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10034_1": {
+    "ShowName": "Watch This!",
+    "Description": "The next time your team kills an enemy hero, recover [buff_c]{p0}[/color] Strategy Points and generate [buff_c]1[/color] [l_card:\"TC10019\"] in your hand.",
+    "Remain": "Until the end of this turn.",
+    "DefaultDescription": ""
+  },
+  "Card_TC10038_1": {
+    "ShowName": "Passive Farming",
+    "Description": "Cannot automatically harass. Increase Farming Efficiency by [buff_c]{p1}%[/color].",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10039_1": {
+    "ShowName": "Farm Command",
+    "Description": "Increase Farming Efficiency by [buff_c]35%[/color].",
+    "Remain": "Until death",
+    "DefaultDescription": ""
+  },
+  "Card_TC10042_2": {
+    "ShowName": "Cooperative Assault",
+    "Description": "If {sourceHero} participates in a fight initiated by ally team, {hero} also participates in this fight.",
+    "Remain": "Until the end of this turn.",
+    "DefaultDescription": ""
+  },
+  "Card_TC10044_1": {
+    "ShowName": "Overwatch",
+    "Description": "When this hero joins a fight, {sourceHero} also joins that fight.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10048_1": {
+    "ShowName": "Careful Budgeting",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10049_2": {
+    "ShowName": "Aggressive",
+    "Description": "Increase Field Hit by [buff_c]{p1}%[/color].",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_TC10050_1": {
+    "ShowName": "Focused Thinking",
+    "Description": "Reduce [debuff_c]{p1}%[/color] Field Hit and Field Evade.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10055_1": {
+    "ShowName": "Turtle",
+    "Description": "Increase [buff_c]{p0}%[/color] Farming Efficiency.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10055_2": {
+    "ShowName": "Turtle",
+    "Description": "Stay at this hex.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_TC10056_1": {
+    "ShowName": "PVE Jungle",
+    "Description": "Increase Farming Efficiency by [buff_c]25%[/color].",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Card_TC10061_1": {
+    "ShowName": "Poacher",
+    "Description": "Gain extra [buff_c]{p1}%[/color] gold by eliminating monsters.",
+    "Remain": "Until the end of this turn.",
+    "DefaultDescription": ""
+  },
+  "Card_TC10064_1": {
+    "ShowName": "Forceful",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10066_1": {
+    "ShowName": "Suppression",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10067_1": {
+    "ShowName": "Flank Protection",
+    "Description": "Stay at this position. When an allied hero within [key_c]3[/color] tiles is pulled into a fight, also join that fight.",
+    "Remain": "Until next action phase",
+    "DefaultDescription": ""
+  },
+  "Card_TC10067_2": {
+    "ShowName": "Flank Protection",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10069_1": {
+    "ShowName": "Farming Training",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Card_Utility_1": {
+    "ShowName": "Increase Wave Clear",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_Utility_2": {
+    "ShowName": "Increase Wave Clear Multiplier",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_Utility_3": {
+    "ShowName": "Increase Attack",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_Utility_4": {
+    "ShowName": "Increase Gold from Non-Hero Units",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_Utility_5": {
+    "ShowName": "Increase DMG to Non-Hero Units",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_Utility_6": {
+    "ShowName": "Increase EXP from Non-Hero Units",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_Utility_7": {
+    "ShowName": "Delayed Teleport",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_Utility_8": {
+    "ShowName": "Increase Gold Income Rate (Turns)",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Debug_DE00001_1": {
+    "ShowName": "HP Lock",
+    "Description": "I'm fucking invincible！",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Debug_DE00002_1": {
+    "ShowName": "Instant Kill",
+    "Description": "One hit, one kill!",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Debug_DE00003_1": {
+    "ShowName": "Guaranteed Poke Hit",
+    "Description": "This poke simply cannot miss!",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Debug_DE00004_1": {
+    "ShowName": "Guaranteed Fight Hit",
+    "Description": "Tactical visor activated!",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Debug_DE00005_1": {
+    "ShowName": "Guaranteed Critical Hit",
+    "Description": "Massive warrior damage! Tenfold flames, every strike a crit!",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_000_1": {
+    "ShowName": "Lifesaver",
+    "Description": "When this hero's HP drops to [key_c]0[/color] for the first time, restore [buff_c]500[/color] HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_001_1": {
+    "ShowName": "Psionic Glove",
+    "Description": "Gain [buff_c]50[/color] shield when dealing damage.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_001_2": {
+    "ShowName": "Psionic Glove",
+    "Description": "Deprecated",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_002_1": {
+    "ShowName": "Height Detector",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.\nIncrease [buff_c]{p2}[/color] Max HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_003_1": {
+    "ShowName": "Mutual Aid Medal",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_004_1": {
+    "ShowName": "Energy Storage Chamber",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_005_1": {
+    "ShowName": "Isabel",
+    "Description": "For the first [key_c]3[/color] attacks, increase Critical Chance by [buff_c]{p1}%[/color].",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_006_1": {
+    "ShowName": "Carnivore Medical Record",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Chance.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_007_1": {
+    "ShowName": "Unlimited Chip",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_008_1": {
+    "ShowName": "Secondary Reaction Reactor",
+    "Description": "Gain [buff_c]{p2}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_009_1": {
+    "ShowName": "Temporary Barrier",
+    "Description": "Increase [buff_c]{p1}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_010_1": {
+    "ShowName": "Sly Pistol",
+    "Description": "Deprecated",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_011_1": {
+    "ShowName": "Pierce Lance",
+    "Description": "Gain [buff_c]{p1}[/color] Armor Penetration.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_011_2": {
+    "ShowName": "Piercing Spear Ready",
+    "Description": "Deprecated",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_012_1": {
+    "ShowName": "Pet Sparrow",
+    "Description": "Reduce damage taken by [buff_c]{p1}%[/color].",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_015_1": {
+    "ShowName": "Mandragora Elixir",
+    "Description": "At the end of each turn, restore [buff_c]{p1}%[/color] Max HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_015_2": {
+    "ShowName": "Mandragora Elixir",
+    "Description": "At the end of each round, restore [buff_c]{p1}%[/color] Lost HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_016_1": {
+    "ShowName": "Dew",
+    "Description": "At the end of each turn, restore [buff_c]{p1}[/color] HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_016_2": {
+    "ShowName": "Dew",
+    "Description": "At the end of each round, restore [buff_c]{p1}[/color] HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_017_1": {
+    "ShowName": "Potion Bag",
+    "Description": "Deprecated",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_018_1": {
+    "ShowName": "Vampire Fangs",
+    "Description": "Within the first [buff_c]3[/color] rounds: Each time dealing damage, restore [buff_c]30%[/color] dealing damage. Excess restore is converted into shield.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_019_1": {
+    "ShowName": "Locust Swarm",
+    "Description": "When taking damage, take additional Magic Damage equal to [buff_c]6%[/color] of {sourceHero}'s ATK, then pass this status to another unit.\nInstances from the same item [debuff_c]do not stack[/color]. Reapplying it replaces that item's existing instance. Instances from different items take effect separately.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "When taking damage, take additional Magic Damage equal to [buff_c]6%[/color] of the applying hero's ATK, then pass this status to another unit.\nInstances from the same item [debuff_c]do not stack[/color]. Reapplying it replaces that item's existing instance. Instances from different items take effect separately."
+  },
+  "Equip_024_1": {
+    "ShowName": "Blue Monument",
+    "Description": "After an attack hits, if the enemy has less than [key_c]{p1}%[/color] Max HP, execute them immediately.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_025_1": {
+    "ShowName": "Hot Cocoa",
+    "Description": "Increase ATK by [buff_c]{p1}[/color].\nExpires after the first attack ends.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_026_1": {
+    "ShowName": "Dimension Stone",
+    "Description": "Generate [buff_c]1[/color] [l_card:\"RU00010\"] each action phase.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_028_1": {
+    "ShowName": "Isolated Penguin",
+    "Description": "When a hero equipped with Lonely Penguin attacks {hero}, damage dealt increases by [buff_c]25%[/color].",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "When attacked by a hero equipped with Lonely Penguin, that hero deals [buff_c]25%[/color] more damage."
+  },
+  "Equip_029_1": {
+    "ShowName": "Armor-piercing Bullet",
+    "Description": "Reduce [debuff_c]{p2}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_032_1": {
+    "ShowName": "Herb Immunity Pamphlet",
+    "Description": "Increase [buff_c]{p1}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_033_1": {
+    "ShowName": "Mechanical Arm",
+    "Description": "Increase [buff_c]{p1}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_034_1": {
+    "ShowName": "Concert Ticket",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_036_1": {
+    "ShowName": "Overdraft Pill",
+    "Description": "Increase [buff_c]{p1}%[/color] Critical Chance.\nIncrease [buff_c]{p2}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_037_1": {
+    "ShowName": "Dissonance",
+    "Description": "When this hero's HP drops to [key_c]0[/color] for the first time, immediately perform an extra attack: If it kills a unit, this hero is restored to [buff_c]{p1}%[/color] Max HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_038_2": {
+    "ShowName": "Red Envelope",
+    "Description": "Increase [buff_c]{p1}%[/color] Lifesteal.\nIncrease [buff_c]{p3}[/color] ATK.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Equip_039_1": {
+    "ShowName": "Noodles",
+    "Description": "Increase [buff_c]{p1}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_040_1": {
+    "ShowName": "Stimulant",
+    "Description": "Increase [buff_c]{p0}[/color] ATK.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Equip_041_1": {
+    "ShowName": "Laser Sword",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_043_1": {
+    "ShowName": "Handheld Telescope",
+    "Description": "",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_044_1": {
+    "ShowName": "Amulet",
+    "Description": "Per stack: [buff_c]{p0}[/color] Armor and [buff_c]{p1}[/color] Presence.\nCurrent stacks: [buff_c]{Layer}[/color].",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_045_1": {
+    "ShowName": "Imperial Seal",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.\nIncrease [buff_c]{p2}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_047_1": {
+    "ShowName": "Pocket Knife",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.\nIncrease [buff_c]{p2}%[/color] Critical Chance when [key_c]6[/color] stacks.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_051_1": {
+    "ShowName": "Horror Novel Collection",
+    "Description": "Reduce [debuff_c]{p1}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_051_2": {
+    "ShowName": "Horror Novel Collection",
+    "Description": "Reduce [debuff_c]{p1}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_054_1": {
+    "ShowName": "Connecting Wire",
+    "Description": "Increase [buff_c]{p1}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_057_1": {
+    "ShowName": "Gorgeous Shield",
+    "Description": "Increase [buff_c]{p1}[/color] Presence.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_059_1": {
+    "ShowName": "Bleeding",
+    "Description": "Take [debuff_c]{p1}[/color] damage at the end of this round.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_064_1": {
+    "ShowName": "Brain in a Jar",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_065_1": {
+    "ShowName": "Fragile Item Sticker",
+    "Description": "Take extra [debuff_c]{p1}%[/color] damage.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_066_1": {
+    "ShowName": "Timely Released Trash Game",
+    "Description": "Deal [buff_c]{p1}%[/color] damage during this round.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_067_1": {
+    "ShowName": "Self-Illuminating Sphere of Cubism",
+    "Description": "Increase [buff_c]{p0}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_070_1": {
+    "ShowName": "Sledgehammer",
+    "Description": "Increase [buff_c]{p0}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_071_1": {
+    "ShowName": "Heavy Dumbbell",
+    "Description": "When dealing damage, deal additional damage equal to [buff_c]{p0}%[/color] of current HP.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Each time damage is dealt, deal additional damage per stack equal to [buff_c]1.5%[/color] of the equipped hero's current HP."
+  },
+  "Equip_072_1": {
+    "ShowName": "Aftermath",
+    "Description": "Take [buff_c]{p0}[/color] damage at the end of the next action. Accumulated damage: [key_c]{Layer}[/color].\nRemoved after participating in an enemy hero kill or when accumulated damage reaches [key_c]0[/color].",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Take damage after each action.\nIf participate in killing or remain damage reduce to [key_c]0[/color], remove this effect."
+  },
+  "Equip_073_1": {
+    "ShowName": "Fearless Turban",
+    "Description": "Increase [buff_c]{p0}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_075_1": {
+    "ShowName": "Telescopic Sword",
+    "Description": "Increase [buff_c]{p1}[/color] ATK and [buff_c]{p0}[/color] Max HP.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Equip_084_0": {
+    "ShowName": "Iron Tire",
+    "Description": "Increase [buff_c]{Layer}[/color] Armor.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Equip_086_1": {
+    "ShowName": "Mask of Fury",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Equip_088_1": {
+    "ShowName": "Dragon Slayer",
+    "Description": "Increase [buff_c]{p0}[/color] ATK.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Equip_089_0": {
+    "ShowName": "Feather of Phenix",
+    "Description": "When this hero's HP drops to [key_c]0[/color] for the first time, restore [buff_c]500[/color] HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_093_0": {
+    "ShowName": "Corruption Power",
+    "Description": "In the fight, increase [buff_c]{p0}%[/color] of Dealing Damage, and the number of stacks will be reset to zero after the attack hits.\nOn the field, at the end of the turn, add [buff_c]1[/color] stack, max [key_c]{p2}[/color] stacks.\nWhen entering the final fight, increase to [buff_c]{p2}[/color] stacks.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "In the fight, increase the number of stacks × [buff_c]10%[/color] of Dealing Damage, and the number of stacks will be reset to zero after the attack hits.\nOn the field, at the end of the turn, add [buff_c]1[/color] stack, max [key_c]10[/color] stacks.\nWhen entering the final fight, increase to [buff_c]10[/color] stacks."
+  },
+  "Equip_094_0": {
+    "ShowName": "Nice Guy",
+    "Description": "Whenever entering a fight, gain Shield equal to [buff_c]80[/color] × level.",
+    "Remain": "",
+    "DefaultDescription": "Target gains [buff_c]80[/color]×target's level sheild when participating in a fight."
+  },
+  "Equip_099_0": {
+    "ShowName": "Rabbit Dagger",
+    "Description": "Gain [buff_c]{p0}%[/color] Lifesteal.",
+    "Remain": "[key_c]{Layer}[/color] Rounds remaining",
+    "DefaultDescription": "Gain [buff_c]10%[/color] Lifesteal, lasting for number of stack rounds."
+  },
+  "Equip_100_0": {
+    "ShowName": "Farmer's Bell",
+    "Description": "Increase [buff_c]{p0}%[/color] Farming Efficiency.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Equip_102_0": {
+    "ShowName": "Heroic",
+    "Description": "Gain [buff_c]{p0}%[/color] Lifesteal.",
+    "Remain": "Remaining [key_c]{Layer}[/color] stacks.",
+    "DefaultDescription": "Max [key_c]5[/color] stacks.\nDuring fights, gain [buff_c]3%[/color] per stack Lifesteal and remove [debuff_c]1[/color] stack when attacking."
+  },
+  "Equip_103_0": {
+    "ShowName": "Dawnlight Cloak",
+    "Description": "Gain [buff_c]{Layer}[/color] Armor Penetration.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Equip_104_1": {
+    "ShowName": "Military Flag",
+    "Description": "Reduce Armor by [debuff_c]{Layer}[/color].",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Reduce [debuff_c]10[/color] Armor, until the end of the fight."
+  },
+  "Equip_107_1": {
+    "ShowName": "Proof of Innocence",
+    "Description": "Gain [buff_c]{p1}%[/color] Lifesteal.\nIncrease [buff_c]{p2}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_108_1": {
+    "ShowName": "Confidential Briefcase",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Equip_111_1": {
+    "ShowName": "Physics Textbook",
+    "Description": "Increase [buff_c]{p0:0.#}%[/color] Critical Chance.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Equip_112_1": {
+    "ShowName": "Protein Powder",
+    "Description": "Increase [buff_c]{p0}[/color] Max HP.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Equip_115_1": {
+    "ShowName": "Acceleration Coil",
+    "Description": "Deal [buff_c]{p0}[/color] extra damage when hitting.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_001_1": {
+    "ShowName": "Serenity",
+    "Description": "When stacks reach [key_c]0[/color], remove [l_status:\"Hero_001_1\"] and <hero/> gains [l_status:\"Hero_001_3\"].",
+    "Remain": "Remaining [key_c]{Layer}[/color] stacks.",
+    "DefaultDescription": "When [l_status:\"Hero_001_1\"] stacks reach [key_c]0[/color], remove [l_status:\"Hero_001_1\"] and gain [l_status:\"Hero_001_3\"]."
+  },
+  "Hero_001_3": {
+    "ShowName": "Awaken <heroAbility key=\"1\" con=\"1_0\">I</heroAbility><heroAbility key=\"1\" con=\"1_1\">II</heroAbility><heroAbility key=\"1\" con=\"1_2\">III</heroAbility>",
+    "Description": "On the battlefield, gain [buff_c]{p3}[/color] stacking ATK at the start of each Turn.\nIn a fight, each action makes [buff_c]3[/color] attacks, dealing [buff_c]{p0}%[/color], [buff_c]{p1}%[/color], and [buff_c]{p2}%[/color] damage respectively.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "On gain, remove all [l_card:\"159\"] cards and generate [buff_c]1[/color] [l_card:\"0\"] and [key_c]1[/color] [l_card:\"2\"].\nGain <heroAbility key=\"1\" con=\"1_0\">[buff_c]8[/color]</heroAbility><heroAbility key=\"1\" con=\"1_1\">[buff_c]10[/color]</heroAbility><heroAbility key=\"1\" con=\"1_2\">[buff_c]3[/color]</heroAbility> Attack each turn.\nIn combat, replace each action with [buff_c]3[/color] attacks, dealing <heroAbility key=\"1\" con=\"1_0\">[buff_c]50%[/color], [buff_c]70%[/color], [buff_c]90%[/color]</heroAbility><heroAbility key=\"1\" con=\"1_1\">[buff_c]60%[/color], [buff_c]80%[/color], [buff_c]100%[/color]</heroAbility><heroAbility key=\"1\" con=\"1_2\">[buff_c]50%[/color], [buff_c]70%[/color], [buff_c]90%[/color]</heroAbility> damage respectively."
+  },
+  "Hero_001_4": {
+    "ShowName": "Fury And Fury",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_002_1": {
+    "ShowName": "Resistant Skin",
+    "Description": "Immune to any <img-Buff_Src>Buff and <img-Debuff_Src>Debuff.\nWhen inflicted by a <img-Debuff_Src>Debuff, it reflects this effect to all enemy units.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_002_2": {
+    "ShowName": "Resistant Skin",
+    "Description": "Immune to all <img-Buff_Src>buffs and <img-Debuff_Src>debuffs.\nWhen a <img-Debuff_Src>debuff is applied, reflect it to [key_c]1[/color] random enemy unit.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_003_1": {
+    "ShowName": "Spike Armor",
+    "Description": "Immune to the extra damage from critical hits.\nWhen taking Physical Damage, deal damage to the attacker equal to [buff_c]{p0}%[/color] of the attacker's ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_003_2": {
+    "ShowName": "Spike Armor",
+    "Description": "Immune to the extra damage from critical hits.\nWhen taking Physical Damage, deal damage to the attacker equal to [buff_c]{p0}%[/color] of the attacker's ATK. If the incoming damage is a critical hit, increase the damage dealt by [buff_c]50%[/color].",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_003_3": {
+    "ShowName": "Spike Armor",
+    "Description": "Immune to the extra damage from critical hits.\nWhen taking Physical Damage, deal damage to the attacker equal to [buff_c]{p0}%[/color] of the attacker's ATK.\nWhen taking Magic Damage, deal damage to the attacker equal to [buff_c]100%[/color] of <hero/>'s Armor.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_004_2": {
+    "ShowName": "Flame <heroAbility key=\"4\" con=\"4_0\">I</heroAbility><heroAbility key=\"4\" con=\"4_1\">II</heroAbility><heroAbility key=\"4\" con=\"4_2\">III</heroAbility>",
+    "Description": "Increases [buff_c]{p0}%[/color] Critical Chance and [buff_c]{p2}%[/color] Critical Damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Increases <heroAbility key=\"4\" con=\"4_0\">[buff_c]20%[/color]</heroAbility><heroAbility key=\"4\" con=\"4_1\">[buff_c]10%[/color]</heroAbility><heroAbility key=\"4\" con=\"4_2\">[buff_c]15%[/color]</heroAbility> Critical Chance and <heroAbility key=\"4\" con=\"4_0\">[buff_c]15%[/color]</heroAbility><heroAbility key=\"4\" con=\"4_1\">[buff_c]25%[/color]</heroAbility><heroAbility key=\"4\" con=\"4_2\">[buff_c]10%[/color]</heroAbility> Critical Damage per stack. Lasts until the end of the fight."
+  },
+  "Hero_006_1": {
+    "ShowName": "Lighting Mark <heroAbility key=\"6\" con=\"6_0\">I</heroAbility><heroAbility key=\"6\" con=\"6_1\">II</heroAbility><heroAbility key=\"6\" con=\"6_2\">III</heroAbility>",
+    "Description": "When taking damage, take [debuff_c]{p1}[/color] additional Magic Damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "When taking damage, take additional Magic Damage per stack equal to <heroAbility key=\"6\" con=\"6_0\">[debuff_c]2[/color] + Peiniang Zhu's level</heroAbility><heroAbility key=\"6\" con=\"6_1\">Peiniang Zhu's level</heroAbility><heroAbility key=\"6\" con=\"6_2\">[debuff_c]2%[/color] of Peiniang Zhu's ATK</heroAbility>. Lasts until the end of the fight."
+  },
+  "Hero_007_4": {
+    "ShowName": "Alert",
+    "Description": "{sourceHero} has applied [l_status:\"Hero_Utility_1\"] to this hero. {sourceHero} cannot apply [l_status:\"Hero_Utility_1\"] to this hero again during this fight.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_007_5": {
+    "ShowName": "Defenseless",
+    "Description": "Increase [debuff_c]{p0}%[/color] taken damage.",
+    "Remain": "Until the end of this Round",
+    "DefaultDescription": "Increase damage taken by [debuff_c]30%[/color] for [key_c]1[/color] Round."
+  },
+  "Hero_007_6": {
+    "ShowName": "Prepare to stun",
+    "Description": "When attacking, remove [debuff_c]1[/color] stack.\nWhen an attack hits and deals damage, apply [l_status:\"Hero_Utility_1\"] to the target.",
+    "Remain": "Remaining [key_c]{Layer}[/color] stacks.",
+    "DefaultDescription": ""
+  },
+  "Hero_008_1": {
+    "ShowName": "Eye of Judgement",
+    "Description": "{hero} is {sourceHero}'s target.\n{sourceHero} only attacks {hero}.\nWhen {hero} attacks a target other than {sourceHero}, {sourceHero} immediately attacks {hero} [buff_c]1[/color] time.",
+    "Remain": "Until {hero} dies or the fight ends",
+    "DefaultDescription": "<hero/> only attacks this unit.\nWhen this unit attacks a target other than <hero/>, <hero/> immediately attacks this unit [buff_c]1[/color] time."
+  },
+  "Hero_008_2": {
+    "ShowName": "Verdict <heroAbility key=\"8\" con=\"8_0\">I</heroAbility><heroAbility key=\"8\" con=\"8_1\">II</heroAbility><heroAbility key=\"8\" con=\"8_2\">III</heroAbility>",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.\nStacks: [key_c]{p0}[/color]",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "<heroAbility key=\"8\" con=\"8_0\">Increase [buff_c]15%[/color] of dead unit's ATK</heroAbility><heroAbility key=\"8\" con=\"8_1\">Increase [buff_c]2[/color] × battle turn ATK</heroAbility><heroAbility key=\"8\" con=\"8_2\">Increase [buff_c]15%[/color] ATK</heroAbility>, this effect is stackable. Last until the end of the fight."
+  },
+  "Hero_009_1": {
+    "ShowName": "Fragile <heroAbility key=\"9\" con=\"9_0\">I</heroAbility><heroAbility key=\"9\" con=\"9_1\">II</heroAbility><heroAbility key=\"9\" con=\"9_2\">II</heroAbility>",
+    "Description": "Take extra [debuff_c]{p1}%[/color] damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Increases damage taken by <heroAbility key=\"9\" con=\"9_0\">[debuff_c]15%[/color]</heroAbility><heroAbility key=\"9\" con=\"9_1\">[debuff_c]10%[/color]</heroAbility><heroAbility key=\"9\" con=\"9_2\">[debuff_c]10%[/color]</heroAbility>. Lasts until the end of fight."
+  },
+  "Hero_012_1": {
+    "ShowName": "Mech Mastery",
+    "Description": "Enhance {hero}'s [l_card:\"22\"].\nIt now grants [buff_c]{p1}[/color] ATK and [buff_c]{p2}[/color] Max HP.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "Enhance [l_card:\"22\"] based on the current stack count."
+  },
+  "Hero_012_3": {
+    "ShowName": "Renovation-T",
+    "Description": "Increase [buff_c]{p1}[/color] ATK and [buff_c]{p2}[/color] Max HP.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Increases ATK and Max HP refer to [l_status:\"Hero_012_1\"], lasting until the end of the fight."
+  },
+  "Hero_014_2": {
+    "ShowName": "So the hunt begins",
+    "Description": "There is only one foe... \nIncrease [buff_c]{p1}%[/color] Critical Chance.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_014_3": {
+    "ShowName": "Trophy",
+    "Description": "There is only one way to obtain it... \nIncrease [buff_c]{p0}%[/color] Critical Chance.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_014_4": {
+    "ShowName": "Uncontrol Urge",
+    "Description": "I can hunt more... \nDecrease [debuff_c]{p0}%[/color] Critical Chance.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_015_1": {
+    "ShowName": "Frozen Stiff I",
+    "Description": "Reduce ATK by [debuff_c]{p0}%[/color].\nWhen acting in a fight, if stacks have reached [key_c]{p2}[/color], take damage equal to [debuff_c]6%[/color] of current HP.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Reduce ATK by [debuff_c]5%[/color], stacking up to [key_c]5[/color] times.\nWhen acting in a fight, if stacks have reached [key_c]5[/color], take damage equal to [debuff_c]6%[/color] of current HP.\nLasts until the end of the fight."
+  },
+  "Hero_015_2": {
+    "ShowName": "Frozen Stiff II",
+    "Description": "Reduce ATK by [debuff_c]{p0}%[/color].\nWhen acting in a fight, if stacks have reached [key_c]{p2}[/color], take damage equal to [debuff_c]6%[/color] of Max HP.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Reduce ATK by [debuff_c]3%[/color], stacking up to [key_c]5[/color] times.\nWhen acting in a fight, if stacks have reached [key_c]5[/color], take damage equal to [debuff_c]6%[/color] of Max HP.\nLasts until the end of the fight."
+  },
+  "Hero_015_3": {
+    "ShowName": "Frozen Stiff III",
+    "Description": "Decrease [debuff_c]{p0}[/color] Armor.",
+    "Remain": "Until death",
+    "DefaultDescription": "Decrease [debuff_c]4[/color] Armor, up to a maximum of [key_c]8[/color] stacks.\nLasting until death."
+  },
+  "Hero_016_1": {
+    "ShowName": "Attack Counter",
+    "Description": "When [key_c]{p0}[/color] stacks, {hero} performs an attack, dealing [buff_c]{p1}%[/color] damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_016_2": {
+    "ShowName": "Card Counter",
+    "Description": "When [key_c]{p0}[/color] stacks, {hero} immediately attacks a random enemy hero within [key_c]1[/color] hex.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_018_1": {
+    "ShowName": "Full Firepower <heroAbility key=\"18\" con=\"18_0\">I</heroAbility><heroAbility key=\"18\" con=\"18_2\">III</heroAbility>",
+    "Description": "Gain [buff_c]{p0}[/color] ([buff_c]{p1}[/color] × [buff_c]{Layer}[/color]) ATK.\nRemove [debuff_c]1[/color] stack when taking damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Each stack grants ATK equal to <heroAbility key=\"18\" con=\"18_0\">[buff_c]2.5[/color]</heroAbility><heroAbility key=\"18\" con=\"18_2\">[buff_c]2[/color]</heroAbility> × the current game Turn number.\nRemove [debuff_c]1[/color] stack when taking damage.\nLasts until the end of the fight."
+  },
+  "Hero_018_2": {
+    "ShowName": "Extra Magazine",
+    "Description": "At the start of the next fight, {hero} gains [buff_c]{Layer}[/color] stacks of <heroAbility key=\"18\" con=\"18_0\">[l_status:\"Hero_018_1\"]</heroAbility><heroAbility key=\"18\" con=\"18_1\">[l_status:\"Hero_018_5\"]</heroAbility><heroAbility key=\"18\" con=\"18_2\">[l_status:\"Hero_018_1\"]</heroAbility>.",
+    "Remain": "Until the start of the next fight",
+    "DefaultDescription": "At the start of the next fight, <hero/> gains [buff_c]1[/color] stack of <heroAbility key=\"18\" con=\"18_0\">[l_status:\"Hero_018_1\"]</heroAbility><heroAbility key=\"18\" con=\"18_1\">[l_status:\"Hero_018_5\"]</heroAbility><heroAbility key=\"18\" con=\"18_2\">[l_status:\"Hero_018_1\"]</heroAbility>."
+  },
+  "Hero_018_4": {
+    "ShowName": "Fully Armed",
+    "Description": "At the start of the next fight, gain [buff_c]{Layer}[/color] Shield.",
+    "Remain": "Until the start of the next fight",
+    "DefaultDescription": "At the start of the next fight, gain a shield equal to the stack count."
+  },
+  "Hero_018_5": {
+    "ShowName": "Full Firepower II",
+    "Description": "Increase Attack by [buff_c]{p0}[/color] ([buff_c]{p1}[/color]×[buff_c]{Layer}[/color]).\nLose [debuff_c]1[/color] stack when taking damage.\nMaximum [key_c]5[/color] stacks.",
+    "Remain": "Until death",
+    "DefaultDescription": "Each stack grants ATK equal to [buff_c]2.5[/color] × the current game Turn number.\nRemove [debuff_c]1[/color] stack when taking damage.\nMaximum [key_c]5[/color] stacks.\nLasts until death."
+  },
+  "Hero_018_7": {
+    "ShowName": "Extra Magazine",
+    "Description": "At the start of the next fight, <hero/> gains [buff_c]{Layer}[/color] stacks of [l_status:\"Hero_018_1\"].",
+    "Remain": "Until the start of the next fight",
+    "DefaultDescription": "At the start of the next fight, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_018_1\"]."
+  },
+  "Hero_020_1": {
+    "ShowName": "Following Hound",
+    "Description": "The Hound is considered to occupy the same position as {hero}.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_020_2": {
+    "ShowName": "Growing Hound",
+    "Description": "{hero}'s Stone Hound is enhanced.\nStone Hound gains [buff_c]{p1}[/color] Max HP.\nStone Hound gains [buff_c]{p2}[/color] ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_021_1": {
+    "ShowName": "In the Mist",
+    "Description": "Reduce [debuff_c]{p0}%[/color] taking damage.",
+    "Remain": "[key_c]{Layer}[/color] Rounds remaining",
+    "DefaultDescription": ""
+  },
+  "Hero_021_2": {
+    "ShowName": "Accumulation",
+    "Description": "[buff_c]{Layer}[/color] charge stored. Converts into an Attack bonus when [l_status:\"Hero_021_1\"] ends.",
+    "Remain": "Activates when In the Mist ends; removed after the next attack resolves or on leaving combat",
+    "DefaultDescription": "In combat, when [l_status:\"Hero_021_1\"] ends, convert the stack count into an Attack bonus until the next attack resolves. Removed on leaving combat. Stored charge does not directly increase Attack."
+  },
+  "Hero_021_3": {
+    "ShowName": "Accumulation",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Removed after the next attack resolves or on leaving combat",
+    "DefaultDescription": ""
+  },
+  "Hero_021_4": {
+    "ShowName": "In the Mist",
+    "Description": "Reduce [debuff_c]{p0}%[/color] taking damage.",
+    "Remain": "[key_c]{Layer}[/color] Rounds remaining",
+    "DefaultDescription": ""
+  },
+  "Hero_021_5": {
+    "ShowName": "Enchantment",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Increase Layer ATK."
+  },
+  "Hero_022_1": {
+    "ShowName": "Soul Mark",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_027_1": {
+    "ShowName": "Drain the Life",
+    "Description": "Gain [buff_c]{p1}%[/color] ([buff_c]{p0}%[/color] × [buff_c]{Layer}[/color]) attack Lifesteal.\nGain [buff_c]{p3}[/color] ([buff_c]{p2}[/color] × [buff_c]{Layer}[/color]) Armor.\nGain [buff_c]1[/color] stack when an attack deals damage.\nLose [debuff_c]1[/color] stack when taking damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Each stack provides [buff_c]4%[/color] Lifesteal and [buff_c]8[/color] Armor.\nGain [buff_c]1[/color] stack when attack hitting and lose [debuff_c]1[/color] stack when taking damage.\nLasts until the end of the fight."
+  },
+  "Hero_027_3": {
+    "ShowName": "Evolution",
+    "Description": "At [key_c]{p0}[/color] stacks, the effects of [l_card:\"49\"] and [l_card:\"50\"] are doubled, including both existing effects and those applied by subsequent plays.",
+    "Remain": "",
+    "DefaultDescription": "Gain [buff_c]1[/color] stack each time [l_card:\"49\"] or [l_card:\"50\"] is played.\nAt [key_c]6[/color] stacks, the effects of [l_card:\"49\"] and [l_card:\"50\"] are doubled, including both existing effects and effects from subsequent plays."
+  },
+  "Hero_027_4": {
+    "ShowName": "Active Body",
+    "Description": "Gain [buff_c]{p3}[/color] ([buff_c]{p2}[/color]×[buff_c]{Layer}[/color])Armor. \nLose [debuff_c]1[/color] stack when taking damage.",
+    "Remain": "",
+    "DefaultDescription": "Each stack provides [buff_c]10[/color] Armor.\nLose [debuff_c]1[/color] stack when taking damage.\nLasts until the end of the fight."
+  },
+  "Hero_027_5": {
+    "ShowName": "Evolution",
+    "Description": "At [key_c]{p0}[/color] stacks, the effects of [l_card:\"49\"] and [l_card:\"50\"] are doubled, including both existing effects and those applied by subsequent plays.",
+    "Remain": "",
+    "DefaultDescription": "Gain [buff_c]1[/color] stack each time [l_card:\"49\"] or [l_card:\"50\"] is played.\nAt [key_c]6[/color] stacks, the effects of [l_card:\"49\"] and [l_card:\"50\"] are doubled, including both existing effects and effects from subsequent plays."
+  },
+  "Hero_027_6": {
+    "ShowName": "Evolution",
+    "Description": "At [key_c]{p0}[/color] stacks, the effects of [l_card:\"49\"] and [l_card:\"50\"] are doubled, including both existing effects and those applied by subsequent plays.",
+    "Remain": "",
+    "DefaultDescription": "Gain [buff_c]1[/color] stack each time [l_card:\"49\"] or [l_card:\"50\"] is played.\nAt [key_c]8[/color] stacks, the effects of [l_card:\"49\"] and [l_card:\"50\"] are doubled, including both existing effects and effects from subsequent plays."
+  },
+  "Hero_030_1": {
+    "ShowName": "Shadow Power",
+    "Description": "Increase [buff_c]{p0}%[/color]([buff_c]{p1}%[/color]×[buff_c]{Layer}[/color]) dealing damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_031_2": {
+    "ShowName": "Reinforce Objective Fights",
+    "Description": "{hero}'s hero feat allow him to participate in each Dragon or Herald fight.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_031_3": {
+    "ShowName": "Charge!",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_034_1": {
+    "ShowName": "Taunt I",
+    "Description": "{hero} is forced to be the attack target of enemy heroes.\n{hero} gains [buff_c]{p0}[/color] Armor.",
+    "Remain": "Remaining [key_c]{Layer}[/color] times\nUntil the end of this fight",
+    "DefaultDescription": "Gain Armor equal to <hero/>'s level × [buff_c]12[/color].\nEnemy attacks can only target this hero. Each time this hero is attacked, lose [debuff_c]1[/color] stack of [l_status:\"Hero_034_1\"].\nLasts until the end of the fight."
+  },
+  "Hero_034_2": {
+    "ShowName": "Taunt II",
+    "Description": "{hero} is forced to be the attack target of enemy heroes.\n{hero} gains [buff_c]{p0}[/color] Armor.",
+    "Remain": "Remaining [key_c]{Layer}[/color] times\nUntil the end of this round",
+    "DefaultDescription": "Gain Armor equal to <hero/>'s level × [buff_c]20[/color].\nEnemy attacks can only target this hero. Each time this hero is attacked, lose [debuff_c]1[/color] stack of [l_status:\"Hero_034_2\"].\nLasts until the end of the first Round."
+  },
+  "Hero_035_1": {
+    "ShowName": "Justice Execution (ready)",
+    "Description": "{hero} is ready to punish the unjust. If an enemy hero is below [key_c]25%[/color] Max HP, {hero} immediately kills that hero.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_035_2": {
+    "ShowName": "Sword of Justice",
+    "Description": "When [key_c]4[/color] stacks, {hero} will prepare to execute enemies whose HP is below [key_c]25%[/color] Max HP.",
+    "Remain": "",
+    "DefaultDescription": "At [key_c]4[/color] stacks, <hero/>'s related ability becomes available."
+  },
+  "Hero_035_5": {
+    "ShowName": "Execution Threshold",
+    "Description": "HP is below [key_c]25%[/color] Max HP, can be executed by Justice.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_035_6": {
+    "ShowName": "Execution Threshold",
+    "Description": "HP is below [key_c]18%[/color] Max HP, can be executed by Justice.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_036_1": {
+    "ShowName": "Charisma I",
+    "Description": "Attack [buff_c]{Layer}[/color] additional targets.\nEach time damage is dealt in a fight, remove [debuff_c]1[/color] stack.\nWhen taking attack damage on the battlefield or taking damage in a fight, remove [debuff_c]1[/color] stack.",
+    "Remain": "",
+    "DefaultDescription": "Attack additional targets equal to the stack count.\nEach time damage is dealt in a fight, remove [debuff_c]1[/color] stack.\nWhen taking attack damage on the battlefield or taking damage in a fight, remove [debuff_c]1[/color] stack."
+  },
+  "Hero_036_2": {
+    "ShowName": "Charisma II",
+    "Description": "Attack [buff_c]{Layer}[/color] additional targets and gain [buff_c]{p1}%[/color] Critical Chance.\nEach time damage is dealt in a fight, remove [debuff_c]1[/color] stack.\nWhen taking attack damage on the battlefield or taking damage in a fight, remove [debuff_c]2[/color] stacks.",
+    "Remain": "",
+    "DefaultDescription": "Attack additional targets equal to the stack count and gain [buff_c]2.5%[/color] Critical Chance per stack.\nEach time damage is dealt in a fight, remove [debuff_c]1[/color] stack.\nWhen taking attack damage on the battlefield or taking damage in a fight, remove [debuff_c]2[/color] stacks."
+  },
+  "Hero_037_1": {
+    "ShowName": "The King",
+    "Description": "Increase [buff_c]{p0}%[/color] ATK.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Increase ATK by the number of allied heroes alive in the current fight × [buff_c]15%[/color]."
+  },
+  "Hero_037_2": {
+    "ShowName": "Majesty",
+    "Description": "When there are other allied units still alive, {hero} will not be targeted, and is immune to damage and debuff effects.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_039_1": {
+    "ShowName": "The Reaper I",
+    "Description": "In a fight, if there is at least [key_c]1[/color] stack, prioritize attacking the enemy unit with the lowest HP and remove [key_c]1[/color] stack.\nAfter the fight, restore the stack count to its value at the start of the fight.",
+    "Remain": "Remaining [key_c]{Layer}[/color] stacks.",
+    "DefaultDescription": "In a fight, if there is at least [key_c]1[/color] stack, prioritize attacking the enemy unit with the lowest HP and remove [key_c]1[/color] stack.\nAfter the fight, restore the stack count to its value at the start of the fight."
+  },
+  "Hero_039_2": {
+    "ShowName": "The Reaper II",
+    "Description": "In a fight, increase damage dealt by [buff_c]{p1}%[/color] ([buff_c]{p2}%[/color] × [buff_c]{Layer}[/color]). If there is at least [key_c]1[/color] stack, prioritize attacking the enemy unit with the lowest HP and remove [key_c]1[/color] stack.\nAfter the fight, restore the stack count to its value at the start of the fight.",
+    "Remain": "Remaining [key_c]{Layer}[/color] stacks.",
+    "DefaultDescription": "In a fight, increase damage dealt by [buff_c]4%[/color] × the stack count. If there is at least [key_c]1[/color] stack, prioritize attacking the enemy unit with the lowest HP and remove [key_c]1[/color] stack.\nAfter the fight, restore the stack count to its value at the start of the fight."
+  },
+  "Hero_041_2": {
+    "ShowName": "Strengthening Potion <heroAbility key=\"41\" con=\"41_0\">I</heroAbility><heroAbility key=\"41\" con=\"41_1\">II</heroAbility>",
+    "Description": "{hero} is affected by Dylan's potion.\nGain [buff_c]{p1}[/color] ATK.\nGain [buff_c]{p2}%[/color] Critical Chance.\nGain [buff_c]{p3}%[/color] Critical Damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Gain <heroAbility key=\"41\" con=\"41_0\">[buff_c]20%[/color]</heroAbility><heroAbility key=\"41\" con=\"41_1\">[buff_c]15%[/color]</heroAbility> of <hero/>'s ATK, <heroAbility key=\"41\" con=\"41_0\">[buff_c]30%[/color]</heroAbility><heroAbility key=\"41\" con=\"41_1\">[buff_c]20%[/color]</heroAbility> Critical Chance, and <heroAbility key=\"41\" con=\"41_0\">[buff_c]30%[/color]</heroAbility><heroAbility key=\"41\" con=\"41_1\">[buff_c]20%[/color]</heroAbility> Critical Damage."
+  },
+  "Hero_043_4": {
+    "ShowName": "Clone of Zealot",
+    "Description": "This unit is clone of Zealot.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_044_1": {
+    "ShowName": "Dark Flame I",
+    "Description": "increases damage taken by [debuff_c]{p0}%[/color]([debuff_c]{p1}%[/color]×[debuff_c]{Layer}[/color]) in fights.",
+    "Remain": "Until taking damage in fights",
+    "DefaultDescription": "(Effective only in fights) Each stack increases damage taken by [debuff_c]20%[/color]. \nThis effect is removed after taking damage. \nThis effect can stack up to [key_c]8[/color] stacks."
+  },
+  "Hero_044_2": {
+    "ShowName": "Dark Flame II",
+    "Description": "When taking damage in a fight, take additional damage equal to Lady Deadfire's ATK × [debuff_c]{p0}%[/color] ([debuff_c]{p1}%[/color] × [debuff_c]{Layer}[/color]).",
+    "Remain": "Until taking damage in fights",
+    "DefaultDescription": "When taking damage in a fight, take additional damage equal to <hero/>'s ATK × [debuff_c]30%[/color] × the stack count.\nMaximum [key_c]6[/color] stacks.\nRemoved when taking damage in a fight."
+  },
+  "Hero_045_1": {
+    "ShowName": "Daydream",
+    "Description": "This unit is asleep.\n[buff_c]Cannot act[/color] or [debuff_c]be selected as an attack target[/color].",
+    "Remain": "Until the end of this Round",
+    "DefaultDescription": "[buff_c]Cannot take action[/color].\n[debuff_c]Cannot be attacked[/color].\nLasts for [key_c]1[/color] round."
+  },
+  "Hero_045_2": {
+    "ShowName": "Sleepiness",
+    "Description": "<heroAbility key=\"45\" con=\"45_0\">Gain [buff_c]1[/color] stack when playing [key_c]1[/color] card that does not belong to {sourceHero}.</heroAbility><heroAbility key=\"45\" con=\"45_1\">Gain [buff_c]1[/color] stack at the start of even-numbered turns.</heroAbility>\nEnhances the effects of {sourceHero}’s Hero Cards.",
+    "Remain": "",
+    "DefaultDescription": "Influence <hero/>'s effect."
+  },
+  "Hero_047_1": {
+    "ShowName": "Charon’s Coin",
+    "Description": "Increase [buff_c]{p0}[/color] ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_047_2": {
+    "ShowName": "Walking Dead <heroAbility key=\"47\" con=\"47_0\">I</heroAbility><heroAbility key=\"47\" con=\"47_1\">II</heroAbility>",
+    "Description": "{hero}'s HP cannot fall below [key_c]1[/color]<heroAbility key=\"47\" con=\"47_0\">, and ATK increases by [buff_c]{p0}%[/color]</heroAbility>.\nWhen an enemy unit dies, restore HP equal to Charon's level × [buff_c]50[/color].",
+    "Remain": "Until next action",
+    "DefaultDescription": "HP cannot be below [key_c]1[/color].\n<heroAbility key=\"47\" con=\"47_0\">Increase [buff_c]25%[/color] ATK.</heroAbility>\nRestore <hero/>'s level × [buff_c]50[/color] HP when any enemy unit dies.\nThis effect lasts until the end of next action."
+  },
+  "Hero_047_3": {
+    "ShowName": "Walking Dead(ready)",
+    "Description": "When an allied hero is about to die, apply [l_status:\"Hero_047_2\"] to allied units.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_049_1": {
+    "ShowName": "Revenge",
+    "Description": "{hero} has long been displeased with {hero:p0}, it's only a matter of time before {hero:p0} faces some hardships.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_049_2": {
+    "ShowName": "Enrage",
+    "Description": "If {hero} is attacked by {hero:p0}, immediately make a Special Attack against that unit.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_049_3": {
+    "ShowName": "Boss",
+    "Description": "At [key_c]4[/color] stacks on the battlefield, immediately remove all stacks, then search for [l_card:\"96\"] and add it to your hand in the next action phase.\nAt [key_c]4[/color] stacks in combat, <hero/> immediately makes [buff_c]1[/color] extra attack against the last unit that damaged them, {hero:p0}, then removes all stacks.",
+    "Remain": "Attacked recently by: [key_c]{hero:p0}[/color]",
+    "DefaultDescription": "At [key_c]4[/color] stacks, trigger <hero/>'s related ability."
+  },
+  "Hero_051_1": {
+    "ShowName": "Happy happy",
+    "Description": "Increase [buff_c]{ProvideAtk}[/color] ATK.\nIncrease [buff_c]{ProvideHp}[/color] Max HP.\nIncrease [buff_c]{ProvideArmor}[/color] Armor.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "Increase [buff_c]4[/color] ATK, [buff_c]25[/color] Max HP and [buff_c]0.5[/color] Armor for each stack, max [key_c]25[/color] stacks."
+  },
+  "Hero_052_1": {
+    "ShowName": "Oo-oo-ee-ee",
+    "Description": "Increase [buff_c]{p1}%[/color] Field Hit. In the next fight, first attack targets the enemy with the lowest percentage of HP.",
+    "Remain": "Until the end of the next fight",
+    "DefaultDescription": "Increases [buff_c]8%[/color] Field Hit. In the next fight, <hero/>'s first attack targets the enemy with the lowest percentage of HP, until the end of the next fight."
+  },
+  "Hero_052_3": {
+    "ShowName": "The Final Moment",
+    "Description": "Increase [buff_c]{p0}%[/color] Dealing Damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Each stack increases damage dealt by [buff_c]10%[/color]. Maximum [key_c]5[/color] stacks. Lasts until the end of the fight."
+  },
+  "Hero_053_1": {
+    "ShowName": "Cold Touch",
+    "Description": "Absorb [buff_c]{p1}[/color] ATK and [buff_c]{p2}[/color] Armor.",
+    "Remain": "Until the end of the fight or the end of this turn",
+    "DefaultDescription": "Steal ATK equal to [buff_c]10%[/color] of the target's ATK and [buff_c]15[/color] Armor."
+  },
+  "Hero_053_2": {
+    "ShowName": "Senescence",
+    "Description": "{hero} has [buff_c]{p1}[/color] Attack and [debuff_c]{p2}[/color] Armor stolen.\nCan be stolen from at most <heroAbility key=\"53\" con=\"53_0\">[key_c]5[/color]</heroAbility><heroAbility key=\"53\" con=\"53_1\">[key_c]4[/color]</heroAbility> times.",
+    "Remain": "Until the end of the fight or the end of this turn",
+    "DefaultDescription": "[debuff_c]10%[/color] Attack and [debuff_c]15[/color] Armor stolen.\nCan be stolen from at most <heroAbility key=\"53\" con=\"53_0\">[key_c]5[/color]</heroAbility><heroAbility key=\"53\" con=\"53_1\">[key_c]4[/color]</heroAbility> times."
+  },
+  "Hero_053_3": {
+    "ShowName": "Soul Fragments",
+    "Description": "Gain [buff_c]{p0}[/color] ATK.\nGain [buff_c]{p1}[/color] Max HP.<heroAbility key=\"53\" con=\"53_2\">\nGain [buff_c]{p2}[/color] Armor.</heroAbility>",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_054_1": {
+    "ShowName": "Endless Vengeance <heroAbility key=\"54\" con=\"54_0\">I</heroAbility><heroAbility key=\"54\" con=\"54_1\">II</heroAbility>",
+    "Description": "In a fight, take [debuff_c]{p1}[/color] damage at the end of each action.\nOn the battlefield, take [debuff_c]{p1}[/color] damage every [key_c]2[/color] Turns.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "During fights, after each action, take DMG equal to <heroAbility key=\"54\" con=\"54_0\">[key_c]20%[/color]</heroAbility><heroAbility key=\"54\" con=\"54_1\">[key_c]12%[/color]</heroAbility> of <hero/>'s Attack. On death, this effect spreads to all remaining allied units.\nOn the battlefield, every [key_c]2[/color] turns, take DMG equal to <heroAbility key=\"54\" con=\"54_0\">[key_c]20%[/color]</heroAbility><heroAbility key=\"54\" con=\"54_1\">[key_c]12%[/color]</heroAbility> of <hero/>'s Attack.\nLasts until the end of combat."
+  },
+  "Hero_055_2": {
+    "ShowName": "Voodoo",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Chance.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_055_3": {
+    "ShowName": "Voodoo",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_055_5": {
+    "ShowName": "Voodoo",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Hero_057_1": {
+    "ShowName": "Mini Snowman",
+    "Description": "Increase [buff_c]{p1}[/color] Armor.",
+    "Remain": "Remove [key_c]1[/color] stack when taking damage in a fight\nLasts until the end of the fight",
+    "DefaultDescription": "Each stack grants [buff_c]30[/color] Armor. Remove [debuff_c]1[/color] stack when taking damage.\nOn gaining this status, dispel all debuffs from yourself.\nLasts until the end of the fight."
+  },
+  "Hero_059_2": {
+    "ShowName": "Combustion",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "Each stack grants [buff_c]6[/color] ATK by default. Lasts until the end of the game."
+  },
+  "Hero_060_5": {
+    "ShowName": "Weakness Mark",
+    "Description": "Increase [debuff_c]{p0}%[/color] taken damage.",
+    "Remain": "Until the end of this Round",
+    "DefaultDescription": "Increase [debuff_c]35%[/color] taken damage, for [key_c]1[/color] round."
+  },
+  "Hero_062_1": {
+    "ShowName": "Suspect <heroAbility key=\"62\" con=\"62_0\">I</heroAbility><heroAbility key=\"62\" con=\"62_1\">II</heroAbility>",
+    "Description": "In a fight, {hero} becomes a target of Qube's additional attacks.\nMaximum [key_c]5[/color] stacks.",
+    "Remain": "<heroAbility key=\"62\" con=\"62_0\">Until the end of next fight with Qube</heroAbility><heroAbility key=\"62\" con=\"62_1\">Until death</heroAbility>",
+    "DefaultDescription": "In a fight, become a target of Qube's additional attacks.\nMaximum [key_c]5[/color] stacks.\n<heroAbility key=\"62\" con=\"62_0\">Lasts until the end of the next fight involving Qube.</heroAbility><heroAbility key=\"62\" con=\"62_1\">Lasts until death.</heroAbility>"
+  },
+  "Hero_063_1": {
+    "ShowName": "Energy",
+    "Description": "When Energy reaches [key_c]7[/color] or more, remove all Energy, gain [buff_c]1[/color] Energy Level, and generate [buff_c]1[/color] [l_card:\"175\"] in your hand.",
+    "Remain": "Current Energy Level: [key_c]{Layer}[/color]",
+    "DefaultDescription": ""
+  },
+  "Hero_064_1": {
+    "ShowName": "Tactical Target",
+    "Description": "Reduce [debuff_c]{p0}[/color] Armor.",
+    "Remain": "Until the end of the fight.",
+    "DefaultDescription": "Reduce [debuff_c]20[/color] Armor.\nUntil the end of the fight."
+  },
+  "Hero_064_2": {
+    "ShowName": "Victory Rush",
+    "Description": "Increase [buff_c]{p0}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": "Increase [buff_c]15%[/color] Tactical Target's ATK ATK."
+  },
+  "Hero_064_4": {
+    "ShowName": "Warden",
+    "Description": "If charged: summon a Warden when a fight start (even <hero/> does not participate).",
+    "Remain": "",
+    "DefaultDescription": "If charged: summon a Warden when a fight start (even <hero/> does not participate)."
+  },
+  "Hero_065_1": {
+    "ShowName": "Spectral Sword",
+    "Description": "When the HP percentage is not below [key_c]60%[/color], enter the Crimson form. Otherwise, enter the Azure form.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_065_2": {
+    "ShowName": "Ghost Cloak",
+    "Description": "Increase [buff_c]{p0}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": "Each stack grants [buff_c]10[/color] Armor. At the end of each Round, gain [buff_c]1[/color] more stack of [l_status:\"Hero_065_2\"], up to [key_c]5[/color] stacks. Lasts until the end of the fight."
+  },
+  "Hero_065_3": {
+    "ShowName": "Killing Intent",
+    "Description": "During fights, each stack provides [buff_c]{p0:0.#}[/color] point of Armor Penetration.",
+    "Remain": "",
+    "DefaultDescription": "During fights, each stack provides [buff_c]1[/color] point of Armor Penetration. At the end of the fight, restore [l_status:\"Hero_065_3\"] number of stacks × [buff_c]0.5%[/color] of Max HP, then remove all stacks of [l_status:\"Hero_065_3\"]."
+  },
+  "Hero_066_0": {
+    "ShowName": "Feather",
+    "Description": "After each move caused by a card effect, if an adjacent tile contains an enemy hero, consume the [l_status:\"Hero_066_0\"] in that direction and attack [key_c]1[/color] random enemy hero on that tile.\nOn consumption, gain [buff_c]1[/color] stack of [l_status:\"Hero_066_1\"].",
+    "Remain": "",
+    "DefaultDescription": "After each move caused by a card effect, if an adjacent tile contains an enemy hero, consume the [l_status:\"Hero_066_0\"] in that direction and attack [key_c]1[/color] random enemy hero on that tile.\nOn consumption, gain [buff_c]1[/color] stack of [l_status:\"Hero_066_1\"]."
+  },
+  "Hero_066_1": {
+    "ShowName": "Abyss",
+    "Description": "In a fight, gain [buff_c]{p0}[/color] Armor Penetration. Remove [debuff_c]1[/color] stack after each attack.",
+    "Remain": "",
+    "DefaultDescription": "In a fight, gain [buff_c]4[/color] Armor Penetration. Remove [debuff_c]1[/color] stack after each attack."
+  },
+  "Hero_067_1": {
+    "ShowName": "Roulette",
+    "Description": "Black: On a critical hit, change to Red and gain [buff_c]1[/color] stack of [l_status:\"Hero_067_2\"].\nRed: Attacks [buff_c]always hit[/color]. On a critical hit, apply the Critical Damage multiplier [buff_c]2[/color] times. After attacking, whether or not it critically hits, change to Black.",
+    "Remain": "",
+    "DefaultDescription": "Start in Black and change states through critical hits.\nBlack: On a critical hit, change to Red and gain [buff_c]1[/color] stack of [l_status:\"Hero_067_2\"].\nRed: Attacks [buff_c]always hit[/color]. On a critical hit, apply the Critical Damage multiplier [buff_c]2[/color] times. After attacking, whether or not it critically hits, change to Black."
+  },
+  "Hero_067_2": {
+    "ShowName": "Ante Up",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Damage.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Increase Critical Damage by [buff_c]10%[/color], up to [key_c]4[/color] stacks."
+  },
+  "Hero_067_3": {
+    "ShowName": "Blinds",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Damage.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": ""
+  },
+  "Hero_068_1": {
+    "ShowName": "Night Tomb",
+    "Description": "Increase [buff_c]{p0}[/color] Armor.\nIncrease [buff_c]{p1:0.#}%[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_069_0": {
+    "ShowName": "Combat Rhythm",
+    "Description": "The next hero card or attack during fights will trigger an additional Combat Rhythm effect, and after triggering, remove the stacks of [l_status:\"Hero_069_1\"].",
+    "Remain": "",
+    "DefaultDescription": "The next hero card or attack during fights will trigger an additional Combat Rhythm effect, and after triggering, remove the stacks of [l_status:\"Hero_069_1\"]."
+  },
+  "Hero_069_1": {
+    "ShowName": "Combat Rhythm",
+    "Description": "When reaching [key_c]{p0}[/color] stacks, the next hero card or attack during fights will trigger an additional Combat Rhythm effect, and after triggering, remove the stacks of [l_status:\"Hero_069_1\"].",
+    "Remain": "",
+    "DefaultDescription": "When reaching [key_c]3[/color] stacks, the next hero card or attack during fights will trigger an additional Combat Rhythm effect, and after triggering, remove the stacks of [l_status:\"Hero_069_1\"]."
+  },
+  "Hero_069_2": {
+    "ShowName": "Matata",
+    "Description": "When taking damage, {sourceHero} restores HP equal to [buff_c]{p0}%[/color] of the damage taken.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "When taking damage, Matata restores HP equal to the damage taken × [buff_c]7.5%[/color] × the stack count. Maximum [key_c]3[/color] stacks. Lasts until the end of the fight."
+  },
+  "Hero_070_1": {
+    "ShowName": "Fragrance<heroAbility key=\"70\" con=\"70_0\"> </heroAbility><heroAbility key=\"70\" con=\"70_2\"> II</heroAbility>",
+    "Description": "Increase [buff_c]{p0}[/color] Armor during first round of a fight.",
+    "Remain": "Until the end of this Round",
+    "DefaultDescription": "Gain <heroAbility key=\"70\" con=\"70_0\">[buff_c]40[/color]</heroAbility><heroAbility key=\"70\" con=\"70_2\">[buff_c]20[/color]</heroAbility> Armor during the first round of combat."
+  },
+  "Hero_070_2": {
+    "ShowName": "Trial before Awarding<heroAbility key=\"70\" con=\"70_0\"> </heroAbility><heroAbility key=\"70\" con=\"70_1\"> II</heroAbility><heroAbility key=\"70\" con=\"70_2\"> </heroAbility>",
+    "Description": "Lose [debuff_c]15[/color] Armor during the first round of this fight.\nThe allied hero who kills this target gains [buff_c]1[/color] stack of <heroAbility key=\"70\" con=\"70_0\">[l_status:\"Hero_070_3\"]</heroAbility><heroAbility key=\"70\" con=\"70_1\">[l_status:\"Hero_070_3_2\"]</heroAbility><heroAbility key=\"70\" con=\"70_2\">[l_status:\"Hero_070_3\"]</heroAbility>.",
+    "Remain": "",
+    "DefaultDescription": "Lose [debuff_c]15[/color] Armor during the first round of this fight.\nThe allied hero who kills this target gains [buff_c]1[/color] stack of <heroAbility key=\"70\" con=\"70_0\">[l_status:\"Hero_070_3\"]</heroAbility><heroAbility key=\"70\" con=\"70_1\">[l_status:\"Hero_070_3_2\"]</heroAbility><heroAbility key=\"70\" con=\"70_2\">[l_status:\"Hero_070_3\"]</heroAbility>."
+  },
+  "Hero_070_3": {
+    "ShowName": "Rosemary",
+    "Description": "During fights, Increase [buff_c]{p0}[/color] ATK.Removed on the first attack hit that deals damage In a fight.",
+    "Remain": "",
+    "DefaultDescription": "During fights, Increase [buff_c]45[/color] ATK. Removed on the first attack hit that deals damage In a fight."
+  },
+  "Hero_071_1": {
+    "ShowName": "Eternal Brand",
+    "Description": "When an attack from the applying hero deals damage on the battlefield or in a fight, gain [buff_c]1[/color] stack of this effect.\nWhen an attack from the applying hero hits on the battlefield or in a fight, if HP is below [key_c]{p0}%[/color], immediately execute this unit, grant the killer bonus Gold, then reset the stacks. All stacks also reset when the applying hero dies.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "When an attack from the applying hero deals damage on the battlefield or in a fight, gain [buff_c]1[/color] stack of this effect.\nWhen an attack from the applying hero hits on the battlefield or in a fight, if HP is below ([key_c]3[/color] × the stack count)%, immediately execute this unit, grant the killer ([buff_c]20[/color] × the stack count) bonus Gold, then reset the stacks. All stacks also reset when the applying hero dies."
+  },
+  "Hero_072_1": {
+    "ShowName": "Ship Coins",
+    "Description": "Current value: [key_c]{Layer}[/color]",
+    "Remain": "",
+    "DefaultDescription": "Influnce the effect of Hero Feat and specific cards."
+  },
+  "Hero_072_3": {
+    "ShowName": "Expedition Preparation",
+    "Description": "Can use a Special Attack in the next fight.",
+    "Remain": "",
+    "DefaultDescription": "Can use a Special Attack in the next fight."
+  },
+  "Hero_073_1": {
+    "ShowName": "Happiness",
+    "Description": "[buff_c]Cannot be dispelled[/color].\nWhile Felicity is alive, take damage equal to [debuff_c]{p0}%[/color] of your own ATK whenever acting or being dispelled. Each time damage is dealt, gain [buff_c]1[/color] stack of this effect.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "[buff_c]Cannot be dispelled[/color].\nWhile Felicity is alive, take damage per stack equal to [key_c]15%[/color] of the affected unit's ATK whenever acting or being dispelled. Each time damage is dealt, gain [buff_c]1[/color] stack of this effect."
+  },
+  "Hero_074_1": {
+    "ShowName": "Reshape<heroAbility key=\"74\" con=\"74_0\"> </heroAbility><heroAbility key=\"74\" con=\"74_1\"> II</heroAbility><heroAbility key=\"74\" con=\"74_2\"> III</heroAbility>",
+    "Description": "Increase [buff_c]{p0}[/color] ATK, [buff_c]{p1}[/color] Armor and [buff_c]{p2}%[/color] Lifesteal.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "<heroAbility key=\"74\" con=\"74_0\">Each stack grants [buff_c]8%[/color] Attack, [buff_c]5[/color] Armor, and [buff_c]5%[/color] Lifesteal.</heroAbility><heroAbility key=\"74\" con=\"74_1\">Each stack grants [buff_c]10%[/color] Attack, and [buff_c]8%[/color] Lifesteal.</heroAbility><heroAbility key=\"74\" con=\"74_2\">Each stack grants [buff_c]6%[/color] Attack, [buff_c]3[/color] Armor, and [buff_c]5%[/color] Lifesteal.</heroAbility>"
+  },
+  "Hero_074_2": {
+    "ShowName": "Reference<heroAbility key=\"74\" con=\"74_0\"> </heroAbility><heroAbility key=\"74\" con=\"74_1\"> II</heroAbility><heroAbility key=\"74\" con=\"74_2\"> III</heroAbility>",
+    "Description": "<heroAbility key=\"74\" con=\"74_0\">Fernan temporarily cannot gain [l_status:\"Hero_074_1\"] from this unit. When it dies, Fernan gains [buff_c]8%[/color] of its Attack until the end of the current game.</heroAbility><heroAbility key=\"74\" con=\"74_1\">Fernan temporarily cannot gain [l_status:\"Hero_074_1\"] from this unit. When it dies, Fernan gains [buff_c]10%[/color] of its Attack and [buff_c]2%[/color] Lifesteal until the end of the current game.</heroAbility><heroAbility key=\"74\" con=\"74_2\">Fernan temporarily cannot gain [l_status:\"Hero_074_1\"] from this unit. When it dies, Fernan gains [buff_c]6%[/color] of its Attack until the end of the current game.</heroAbility>",
+    "Remain": "",
+    "DefaultDescription": "<heroAbility key=\"74\" con=\"74_0\">Fernan temporarily cannot gain [l_status:\"Hero_074_1\"] from this unit. When it dies, Fernan gains [buff_c]8%[/color] of its Attack until the end of the current game.</heroAbility><heroAbility key=\"74\" con=\"74_1\">Fernan temporarily cannot gain [l_status:\"Hero_074_1\"] from this unit. When it dies, Fernan gains [buff_c]10%[/color] of its Attack and [buff_c]2%[/color] Lifesteal until the end of the current game.</heroAbility><heroAbility key=\"74\" con=\"74_2\">Fernan temporarily cannot gain [l_status:\"Hero_074_1\"] from this unit. When it dies, Fernan gains [buff_c]6%[/color] of its Attack until the end of the current game.</heroAbility>"
+  },
+  "Hero_074_3": {
+    "ShowName": "Improved Reference<heroAbility key=\"74\" con=\"74_0\"> </heroAbility><heroAbility key=\"74\" con=\"74_1\"> II</heroAbility><heroAbility key=\"74\" con=\"74_2\"> III</heroAbility>",
+    "Description": "<heroAbility key=\"74\" con=\"74_0\">Gain [buff_c]{p0}[/color] ATK.</heroAbility><heroAbility key=\"74\" con=\"74_1\">Gain [buff_c]{p0}[/color] ATK and [buff_c]{p1}%[/color] Lifesteal.</heroAbility><heroAbility key=\"74\" con=\"74_2\">Gain [buff_c]{p0}[/color] ATK.</heroAbility>",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Hero_Utility_1": {
+    "ShowName": "Stunned",
+    "Description": "Skip [key_c]1[/color] action.",
+    "Remain": "",
+    "DefaultDescription": "Skip [key_c]1[/color] action.\nUnits with a Shield cannot be affected by [l_status:\"Hero_Utility_1\"]."
+  },
+  "Hero_Utility_2": {
+    "ShowName": "Armor Reduction",
+    "Description": "Reduce Armor by [debuff_c]{Layer}[/color].",
+    "Remain": "[key_c]{p0}[/color] Rounds remaining",
+    "DefaultDescription": "Reduce number of stack Armor."
+  },
+  "Hero_Utility_3": {
+    "ShowName": "Armor Reduction",
+    "Description": "Reduce Armor by [debuff_c]{Layer}[/color].",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": "Reduce number of stack Armor."
+  },
+  "Hero_Utility_4": {
+    "ShowName": "Armor Reduction",
+    "Description": "Reduce Armor by [debuff_c]{Layer}[/color].",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Reduce number of stack Armor."
+  },
+  "Hero_Utility_5": {
+    "ShowName": "Armor Reduction",
+    "Description": "Reduce Armor by [debuff_c]{Layer}[/color].",
+    "Remain": "Until death",
+    "DefaultDescription": "Reduce number of stack Armor."
+  },
+  "Rule_00001_1": {
+    "ShowName": "Bounty",
+    "Description": "When this hero is slain, slayer can gain bonus [buff_c]{p1}[/color] gold.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Rule_00001_2": {
+    "ShowName": "Overtime(Frenzy)",
+    "Description": "Dealing damage is increased if fight round is above [key_c]10[/color], now [buff_c]{p1}%[/color].",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Rule_00001_4": {
+    "ShowName": "Overtime(Fatigue)",
+    "Description": "After a fight exceeds [key_c]30[/color] Rounds, take damage at the end of each action.\nCurrent damage: [debuff_c]{Layer}[/color]. The next damage increases by [buff_c]{p0}[/color].",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Rule_ADR1003": {
+    "ShowName": "Primal Roar",
+    "Description": "Increase [buff_c]{p1}[/color] ATK.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining",
+    "DefaultDescription": ""
+  },
+  "Rule_ADR1034": {
+    "ShowName": "Reinforce Dragon Fight",
+    "Description": "this hero will participate in next Dragon teamfight.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Rule_ADR1052": {
+    "ShowName": "Turret Counter",
+    "Description": "Increase [buff_c]{p0}[/color] ATK and [buff_c]{p1}[/color] Max HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Rule_1020": {
+    "ShowName": "Gold Device",
+    "Description": "Increase [buff_c]{p0}%[/color] Farming Efficiency. When hero is slain, this effect will move to killer hero.",
+    "Remain": "",
+    "DefaultDescription": "Increase [buff_c]5%[/color] Farming Efficiency per stack. When hero is slain, this effect will move to killer hero."
+  },
+  "Rule_1021": {
+    "ShowName": "Blood Money",
+    "Description": "Increase [buff_c]{p0}%[/color] Farming Efficiency. When score a kill gain additional [key_c]2[/color] stacks, when killed this effect will move to killer hero and they will gain additional [buff_c]3[/color] stacks.",
+    "Remain": "",
+    "DefaultDescription": "Increase [buff_c]3%[/color] Farming Efficiency. When score a kill gain additional [key_c]2[/color] stacks, when killed this effect will move to killer hero and they will gain additional [buff_c]3[/color] stacks."
+  },
+  "Rule_ADR1058_1": {
+    "ShowName": "Frenzy",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Increase number of stacks ATK. Until the end of the fight"
+  },
+  "ADR2007_1": {
+    "ShowName": "Madness",
+    "Description": "Increase [buff_c]{p0}%[/color] Dealing Damage.\nIncrease [buff_c]{p0}%[/color] Taking Damage.",
+    "Remain": "Until death",
+    "DefaultDescription": "Increase [buff_c]20%[/color] Dealing Damage.\nIncrease [buff_c]20%[/color] Taking Damage.\nUntil death."
+  },
+  "ADR2011_2": {
+    "ShowName": "Deadpool",
+    "Description": "When this hero is slain, slayer can gain bonus [buff_c]{Layer}[/color] gold.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "When this hero is slain, slayer can gain bonus Layer gold."
+  },
+  "ADR2012_1": {
+    "ShowName": "Golden Finger",
+    "Description": "When dealing damage, gain [buff_c]{p0}%[/color] dealt damage stacks of [l_status:\"ADR2012_2\"].",
+    "Remain": "",
+    "DefaultDescription": "When dealing damage, gain [buff_c]15%[/color] dealt damage stacks of [l_status:\"ADR2012_2\"], Until the end of this turn."
+  },
+  "ADR2012_2": {
+    "ShowName": "Gold Shards",
+    "Description": "{hero} gains [buff_c]{Layer}[/color] Gold when this status removed, max [key_c]500[/color] stacks.",
+    "Remain": "",
+    "DefaultDescription": "On removal, gain Gold equal to the stack count. Lasts until the end of this Turn. Maximum [key_c]500[/color] stacks."
+  },
+  "RUHerald002_0": {
+    "ShowName": "Power of Herald",
+    "Description": "Increase [buff_c]{p1}%[/color] Critical Chance.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "RUDragon003_0": {
+    "ShowName": "Dragon Scale",
+    "Description": "Increase [buff_c]{p0}[/color] Armor.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Trait_PT90009_2": {
+    "ShowName": "Sharer",
+    "Description": "Increase Offensive Scaling by [buff_c]{p1}%[/color] ([buff_c]{p1:ProvideAtk}[/color] ATK).\nIncrease Defensive Scaling by [buff_c]{p2}%[/color] ([buff_c]{p2:ProvideHp}[/color] HP).",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Trait_PT90105_1": {
+    "ShowName": "Victim",
+    "Description": "This poor victim has been killed with Serial Killer's participation.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Card_TC10027_1": {
+    "ShowName": "Advanced Transfer",
+    "Description": "Increase Offensive Scaling by [buff_c]{p0}%[/color] ([buff_c]{p0:ProvideAtk}[/color] ATK).\nIncrease Defensive Scaling by [buff_c]{p1}%[/color] ([buff_c]{p1:ProvideHp}[/color] HP).",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "PU021_4": {
+    "ShowName": "Love to Hatred",
+    "Description": "Prioritize attacking {sourceHero} in the fight.",
+    "Remain": "Until the end of the next fight",
+    "DefaultDescription": ""
+  },
+  "PU041_3": {
+    "ShowName": "Balance",
+    "Description": "Increase [buff_c]{p0:p1}[/color] Farming Efficiency.",
+    "Remain": "Current Stack: [key_c]{Layer}[/color]",
+    "DefaultDescription": ""
+  },
+  "RUDragon002_0": {
+    "ShowName": "Dragon Bless",
+    "Description": "Increase [buff_c]{p0}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "RUDragon006_0": {
+    "ShowName": "Dragon Bless",
+    "Description": "Increase [buff_c]{p0}[/color] ATK and [buff_c]{p1}[/color] Max HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "RUDragon009_0": {
+    "ShowName": "Dragon Bless",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Chance.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "RUDragon011_0": {
+    "ShowName": "Herald Bless",
+    "Description": "Increase [buff_c]{p0}[/color] ATK and [buff_c]{p1}[/color] Max HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "RUHerald009_0": {
+    "ShowName": "Herald Bless",
+    "Description": "Increase [buff_c]{p0}[/color] ATK.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "RUDragon012_0": {
+    "ShowName": "Dragon's Might",
+    "Description": "Increase Farming Efficiency by [buff_c]{p0}%[/color].",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "RUHerald013_0": {
+    "ShowName": "Herald's Might",
+    "Description": "Gain [buff_c]{p0}%[/color] Critical Damage.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Rule_ADR1061_0": {
+    "ShowName": "Extra Faming",
+    "Description": "Increase [buff_c]{p0}%[/color] Farming Efficiency.",
+    "Remain": "Until next action phase",
+    "DefaultDescription": "Increase [buff_c]5%[/color] Farming Efficiency, until next action phase."
+  },
+  "Rule_ADR1065_1": {
+    "ShowName": "Extra Faming",
+    "Description": "Increase [buff_c]{p0}%[/color] Farming Efficiency.",
+    "Remain": "Until the end of the game",
+    "DefaultDescription": "Increase [buff_c]1%[/color] Farming Efficiency."
+  },
+  "BP0012": {
+    "ShowName": "BP rule adjustment",
+    "Description": "Increase Farming Efficiency by [buff_c]{p0}%[/color]."
+  },
+  "Card_221_1": {
+    "ShowName": "Cease Fire",
+    "Description": "During a fight, Attack decreases by [debuff_c]{Layer}[/color].",
+    "Remain": "Until the next action",
+    "DefaultDescription": "During a fight, Attack decreases by the number of [l_card:\"221\"] stacks.\nRemoved after taking an action."
+  },
+  "Card_227_1": {
+    "ShowName": "Execution",
+    "Description": "If {hero} dies this turn, the killer's team recovers [buff_c]{Layer}[/color] Strategy Points.<heroAbility key=\"78\" con=\"78_0\"> Then move all [l_card:\"226\"] cards from the Draw Pile to the Exile Pile.</heroAbility>",
+    "Remain": "Until the end of this turn.",
+    "DefaultDescription": "If the affected hero dies this turn, the killer's team recovers [buff_c]4[/color] Strategy Points and moves all [l_card:\"226\"] cards from the Draw Pile to the Exile Pile."
+  },
+  "Card_227_2": {
+    "ShowName": "Execution - Completed",
+    "Description": "The Strategy Point recovery from [l_card:\"227\"] has already triggered.",
+    "Remain": "Until the end of this turn",
+    "DefaultDescription": "The Strategy Point recovery from [l_card:\"227\"] has already triggered."
+  },
+  "Card_228_1": {
+    "ShowName": "Prey",
+    "Description": "Marked by [l_card:\"228\"] and eligible as a target for [l_card:\"227\"].\nOn death, {sourceHero} gains Gold equal to [buff_c]1%[/color] of {hero}'s current Gold × the number of [l_card:\"226\"] cards.",
+    "Remain": "Until {hero} dies",
+    "DefaultDescription": "Marked by [l_card:\"228\"] and eligible as a target for [l_card:\"227\"].\nOn death, the hero who applied this gains Gold equal to [buff_c]1%[/color] of the slain hero's current Gold × the number of [l_card:\"226\"] cards, then this effect is removed."
+  },
+  "Equip_116_0": {
+    "ShowName": "One-Way Ticket",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Damage.",
+    "Remain": "Cap: [key_c]20%[/color]"
+  },
+  "Equip_118_0": {
+    "ShowName": "Map of Caligula Island",
+    "Description": "Fights initiated by {hero} last [key_c]1[/color] additional round.",
+    "Remain": "Remaining: [key_c]{Layer}[/color] fights"
+  },
+  "Equip_120_0": {
+    "ShowName": "Top Secret Files",
+    "Description": "In fights and on the battlefield, successful attacks deal [buff_c]{Layer}[/color] additional DMG.",
+    "DefaultDescription": "In fights and on the battlefield, successful attacks deal additional DMG equal to the number of stacks."
+  },
+  "Equip_121_1": {
+    "ShowName": "Reginald's Gate",
+    "Description": "Armor cannot fall below [key_c]{Layer}[/color].",
+    "Remain": "Until the end of the fight"
+  },
+  "Equip_122_1": {
+    "ShowName": "Infected Hand",
+    "Description": "Attacks ignore [buff_c]50%[/color] of the target's Armor.",
+    "Remain": "Until the end of the fight"
+  },
+  "Equip_123_1": {
+    "ShowName": "Riot Shield",
+    "Description": "[buff_c]30%[/color] of DMG dealt becomes a shield.",
+    "Remain": "Until the end of this Round"
+  },
+  "Equip_124_1": {
+    "ShowName": "Family Crest",
+    "Description": "Gain [buff_c]{Layer}[/color] Armor Penetration.",
+    "Remain": "Until the end of the fight"
+  },
+  "Equip_125_1": {
+    "ShowName": "Dragon Scale",
+    "Description": "Increase [buff_c]{Layer}[/color] Armor.",
+    "Remain": "Cap: [key_c]{p0}[/color]"
+  },
+  "Equip_126_1": {
+    "ShowName": "Brown Sugar Beer",
+    "Description": "Stats provided by this equipment increase by [buff_c]200%[/color]."
+  },
+  "Equip_129_1": {
+    "ShowName": "Overloaded Battery",
+    "Description": "Double Attack during the first round, but reduce Critical Chance by [debuff_c]100%[/color]."
+  },
+  "Equip_131_0": {
+    "ShowName": "Off-Center Weight",
+    "Description": "Consecutive attacks on the same enemy hero deal [debuff_c]30%[/color] more DMG starting from the second attack."
+  },
+  "Equip_132_1": {
+    "ShowName": "Weighted Insoles",
+    "Description": "Increase ATK by [buff_c]{p0}%[/color].",
+    "Remain": "Until the end of the fight"
+  },
+  "Equip_133_1": {
+    "ShowName": "Old Capacitor",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the end of the fight"
+  },
+  "Equip_138_0": {
+    "ShowName": "Half-Baked Dice",
+    "Description": "Reduce Critical Chance by [debuff_c]{p0}%[/color].\nIncrease Critical Damage by [buff_c]{p1}%[/color].",
+    "Remain": "Until the end of the fight"
+  },
+  "Equip_139_0": {
+    "ShowName": "Cheering Glow Stick",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Damage.",
+    "Remain": "Until the end of the fight"
+  },
+  "Equip_141_1": {
+    "ShowName": "Bandaged Gloves",
+    "Description": "Increase [buff_c]{Layer}[/color] Armor.",
+    "Remain": "Until the end of the fight"
+  },
+  "Equip_142_1": {
+    "ShowName": "Recovery Certificate",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the fight ends\nTotal HP recovered: [key_c]{p0}[/color]"
+  },
+  "Equip_143_0": {
+    "ShowName": "Fitness Assessment",
+    "Description": "Increase Lifesteal by [buff_c]{p0}%[/color].",
+    "Remain": "Until the end of the fight"
+  },
+  "Equip_145_0": {
+    "ShowName": "Tour Pass",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the end of the fight"
+  },
+  "Equip_146_1": {
+    "ShowName": "Relay Armband",
+    "Description": "Increase [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Until the next attack"
+  },
+  "Equip_149_1": {
+    "ShowName": "Triplicate Receipt",
+    "Description": "Every [key_c]3[/color]rd attack grants [buff_c]{p0}[/color] additional Attack until that attack ends."
+  },
+  "Hero_070_3_2": {
+    "ShowName": "Rosemary II",
+    "Description": "During the first round of a fight, gain [buff_c]{p0}[/color] Attack.",
+    "DefaultDescription": "During the first round of a fight, gain [buff_c]60[/color] + [buff_c]8[/color] × Hero Mastery Level Attack."
+  },
+  "Hero_075_1": {
+    "ShowName": "Fearless<heroAbility key=\"75\" con=\"75_0\"> </heroAbility><heroAbility key=\"75\" con=\"75_1\"> II</heroAbility>",
+    "Description": "Attacks deal additional DMG equal to [buff_c]{p0}%[/color] of the target's Max HP.<heroAbility key=\"75\" con=\"75_0\"> This bonus DMG [buff_c]ignores Armor[/color] and DMG Reduction only in Battle.</heroAbility>",
+    "Remain": "[key_c]{Layer}[/color] turns remaining",
+    "DefaultDescription": "Each stack causes attacks to deal additional DMG equal to <heroAbility key=\"75\" con=\"75_0\">[buff_c]1%[/color] </heroAbility><heroAbility key=\"75\" con=\"75_1\">[buff_c]2%[/color]</heroAbility> of the target's Max HP.<heroAbility key=\"75\" con=\"75_0\"> This bonus DMG [buff_c]ignores Armor[/color] and DMG Reduction only in Battle.</heroAbility>\nLose [debuff_c]1[/color] stack at the end of each turn."
+  },
+  "Hero_076_1": {
+    "ShowName": "Fair Agreement - Martial Law Level",
+    "Description": "{hero}'s Attack increases by [buff_c]{p0}%[/color].\nWhen {hero} attacks through a card, gain [buff_c]1[/color] level.\nWhen {hero} is attacked through a card, gain [buff_c]1[/color] level.\nDuring a fight, when {hero} is attacked, gain [buff_c]1[/color] level.\nOn a successful attack, the level resets to zero.\nDuring fights, the Martial Law Level can exceed its cap.",
+    "Remain": "Current level: [key_c]{Layer}[/color]",
+    "DefaultDescription": "At level [key_c]1[/color], increase Attack by [buff_c]25%[/color].\nAt level [key_c]2[/color], increase Attack by [buff_c]100%[/color].\nAt level [key_c]3[/color], increase Attack by [buff_c]225%[/color] (then an additional [buff_c]75%[/color] per level).\nWhen attacking through a card, gain [buff_c]1[/color] level.\nWhen attacked through a card, gain [buff_c]1[/color] level.\nDuring a fight, when attacked, gain [buff_c]1[/color] level.\nOn a successful attack, the level resets to zero.\nDuring fights, the Martial Law Level can exceed its cap."
+  },
+  "Hero_076_2": {
+    "ShowName": "Verbal Citation - Martial Law Level",
+    "Description": "Whenever another Martial Law level increases, gain [buff_c]1[/color] level.\nAt level [key_c]3[/color], search for [l_card:\"219\"] and add it to your hand.\nAfter playing [l_card:\"219\"], the level resets to zero.",
+    "Remain": "Current level: [key_c]{Layer}[/color]",
+    "DefaultDescription": "Whenever another Martial Law level increases, gain [buff_c]1[/color] level.\nAt level [key_c]3[/color], search for [l_card:\"219\"] and add it to your hand.\nAfter playing [l_card:\"219\"], the level resets to zero."
+  },
+  "Hero_076_3": {
+    "ShowName": "No Speeding - Martial Law Level",
+    "Description": "<heroAbility key=\"76\" con=\"76_0\">When any hero moves through a card effect</heroAbility><heroAbility key=\"76\" con=\"76_1\">When an allied hero moves through a card effect</heroAbility>, gain [buff_c]1[/color] level.\nAfter playing [l_card:\"220\"], the level resets to zero.",
+    "Remain": "Current level: [key_c]{Layer}[/color]",
+    "DefaultDescription": "<heroAbility key=\"76\" con=\"76_0\">When any hero moves through a card effect</heroAbility><heroAbility key=\"76\" con=\"76_1\">When an allied hero moves through a card effect</heroAbility>, gain [buff_c]1[/color] level.\nAfter playing [l_card:\"220\"], the level resets to zero."
+  },
+  "Hero_076_4": {
+    "ShowName": "Cease Fire - Martial Law Level",
+    "Description": "<heroAbility key=\"76\" con=\"76_0\">While [l_card:\"221\"] is in your hand, when any hero attacks through a card on the battlefield</heroAbility><heroAbility key=\"76\" con=\"76_1\">While [l_card:\"221\"] is in your hand, when an allied hero attacks through a card on the battlefield</heroAbility>, gain [buff_c]1[/color] level.\nAfter playing [l_card:\"221\"], the level resets to zero.",
+    "Remain": "Current level: [key_c]{Layer}[/color]",
+    "DefaultDescription": "<heroAbility key=\"76\" con=\"76_0\">While [l_card:\"221\"] is in your hand, when any hero attacks through a card on the battlefield</heroAbility><heroAbility key=\"76\" con=\"76_1\">While [l_card:\"221\"] is in your hand, when an allied hero attacks through a card on the battlefield</heroAbility>, gain [buff_c]1[/color] level.\nAfter playing [l_card:\"221\"], the level resets to zero."
+  },
+  "Hero_077_1": {
+    "ShowName": "Concealment",
+    "Description": "{hero} cannot be targeted by attacks.\n{hero} prioritizes the enemy hero with the lowest current HP.\nLose [debuff_c]1[/color] stack when taking DMG during a fight.\nLose [debuff_c]1[/color] stack at the end of each battlefield turn and each fight round.",
+    "Remain": "Battlefield: [key_c]{Layer}[/color] turns remaining; fight: [key_c]{Layer}[/color] rounds remaining",
+    "DefaultDescription": "Cannot be targeted by attacks.\nPrioritizes the enemy hero with the lowest current HP.\nLose [debuff_c]1[/color] stack when taking DMG during a fight.\nLose [debuff_c]1[/color] stack at the end of each battlefield turn and each fight round."
+  },
+  "Hero_078_1": {
+    "ShowName": "Arrogant",
+    "Description": "Gain [buff_c]{p0}[/color] Armor Penetration.\n{hero} prioritizes attacking the enemy hero with the lowest Armor.\nAfter attacking, lose [debuff_c]1[/color] stack.\nIf this status remains at the end of a fight, generate [buff_c]1[/color] [l_card:\"226\"] in the Discard Pile.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Each stack grants Armor Penetration equal to [buff_c]1%[/color] of current Gold.\nPrioritize attacking the enemy hero with the lowest Armor.\nAfter attacking, lose [debuff_c]1[/color] stack.\nIf this status remains at the end of a fight, generate [buff_c]1[/color] [l_card:\"226\"] in the Discard Pile."
+  },
+  "Hero_079_1": {
+    "ShowName": "Frenzy<heroAbility key=\"79\" con=\"79_0\"> </heroAbility><heroAbility key=\"79\" con=\"79_1\"> II</heroAbility>",
+    "Description": "Increase Attack by [buff_c]{p2}%[/color].\nIncrease Vulnerability by [buff_c]{p3}%[/color].\nLose [debuff_c]1[/color] stack when attacked.\nLose [debuff_c]1[/color] stack at the end of your action phase.",
+    "Remain": "Current stacks: [key_c]{Layer}[/color]\nLasts until death",
+    "DefaultDescription": "Each stack increases Attack by [buff_c]3%[/color].\nEach stack increases Vulnerability by <heroAbility key=\"79\" con=\"79_0\">[buff_c]6%[/color]</heroAbility><heroAbility key=\"79\" con=\"79_1\">[buff_c]3%[/color]</heroAbility>.\nLose [debuff_c]1[/color] stack when attacked.\nLose [debuff_c]1[/color] stack at the end of your action phase.\nLasts until death."
+  },
+  "Hero_080_2": {
+    "ShowName": "Rage<heroAbility key=\"80\" con=\"80_0\"></heroAbility><heroAbility key=\"80\" con=\"80_1\">II</heroAbility>",
+    "Description": "Attacks deal additional DMG equal to [buff_c]{p0}%[/color] of {hero}'s Attack, [buff_c]ignoring Armor[/color].\nAt the stack cap, the second attack [buff_c]ignores Armor[/color].",
+    "Remain": "Current stacks: [key_c]{Layer}[/color]\nCap: [key_c]{p2}[/color] stacks\nLasts until the end of combat",
+    "DefaultDescription": "Each stack adds <heroAbility key=\"80\" con=\"80_0\">[buff_c]25%[/color]</heroAbility><heroAbility key=\"80\" con=\"80_1\">[buff_c]20%[/color]</heroAbility> of <hero/>'s Attack as Armor-ignoring DMG.\nCapped at <heroAbility key=\"80\" con=\"80_0\">[key_c]5[/color]</heroAbility><heroAbility key=\"80\" con=\"80_1\">[key_c]6[/color]</heroAbility> stacks. At the cap, the second attack [buff_c]ignores Armor[/color].\nLasts until the end of combat."
+  },
+  "PU077_A": {
+    "ShowName": "Surging Tide",
+    "Description": "Increase [buff_c]{p0}%[/color] Critical Damage.",
+    "Remain": "Until the end of the next fight"
+  },
+  "Card_SC10007_2": {
+    "ShowName": "Resource Stealing",
+    "Description": "Increase Farming Efficiency by [buff_c]40%[/color].",
+    "Remain": "Until the next death"
+  },
+  "Card_TC10024_2": {
+    "ShowName": "Stealing Jungle",
+    "Description": "Gain [buff_c]{p1}%[/color] additional Gold from this jungle steal.",
+    "Remain": "Removed after this jungle steal"
+  },
+  "Card_TC10051_1": {
+    "ShowName": "Invade Jungle",
+    "Description": "Increase [buff_c]{p1}%[/color] Farming Efficiency.",
+    "Remain": "Until the end of the game"
+  },
+  "Card_TC10052_1": {
+    "ShowName": "Stacking Camps",
+    "Description": "Allied Monsters grant [buff_c]40%[/color] additional Gold.",
+    "Remain": "[key_c]{LifeTime}[/color] Turns remaining"
+  },
+  "Card_TC10052_2": {
+    "ShowName": "Stacking Camps",
+    "Description": "Allied Monsters grant [buff_c]10%[/color] additional Gold.",
+    "Remain": "Until the end of the game"
+  },
+  "Equip_150_1": {
+    "ShowName": "Wedge Hammer",
+    "Description": "Increase DMG dealt by [buff_c]{p0}%[/color].",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": ""
+  },
+  "Equip_152_1": {
+    "ShowName": "Starting Pistol",
+    "Description": "Has not acted this round.\nWhen attacked by a hero equipped with Starting Pistol, that attack by {sourceHero} gains [buff_c]20[/color] Armor Penetration.",
+    "Remain": "Removed after acting",
+    "DefaultDescription": ""
+  },
+  "Equip_151_1": {
+    "ShowName": "Reverse-Tooth Saw",
+    "Description": "Increase Attack by [buff_c]{p0}%[/color].",
+    "Remain": "Until the end of this Round",
+    "DefaultDescription": ""
+  },
+  "Equip_153_1": {
+    "ShowName": "Curtain Call Cannon",
+    "Description": "Increase DMG dealt by [buff_c]{p0}%[/color].",
+    "Remain": "Until the end of this Round",
+    "DefaultDescription": ""
+  },
+  "Equip_154_1": {
+    "ShowName": "Recycling Shotgun",
+    "Description": "The first hit of your next attack consumes the stored amount to deal [debuff_c]{p0}[/color] additional DMG, [buff_c]ignoring Armor[/color] and DMG Reduction.",
+    "Remain": "Until the next attack hits",
+    "DefaultDescription": ""
+  },
+  "Equip_155_1": {
+    "ShowName": "Residual Heat",
+    "Description": "When an attack hits, deal [buff_c]{p0}[/color] additional Magic DMG and remove all stacks.",
+    "Remain": "Until the next attack hits",
+    "DefaultDescription": "When an attack hits, deal additional Magic DMG equal to the stack count and remove all stacks."
+  },
+  "Equip_158_1": {
+    "ShowName": "Ratchet Reserve",
+    "Description": "At the start of your next fight, consume the healing stored before entering to recover [debuff_c]{p0}[/color] HP.",
+    "Remain": "",
+    "DefaultDescription": ""
+  },
+  "Equip_159_1": {
+    "ShowName": "Honeycomb Padding",
+    "Description": "Shields received this cycle: [buff_c]{Layer}[/color].\nFor every [key_c]2[/color] Shields received, the [key_c]2[/color]nd Shield's value increases by [buff_c]30%[/color].",
+    "Remain": "",
+    "DefaultDescription": "In a fight, for every [key_c]2[/color] Shields received, the [key_c]2[/color]nd Shield's value increases by [buff_c]30%[/color]."
+  },
+  "Equip_160_1": {
+    "ShowName": "Lead-Sealed Armor",
+    "Description": "Gain [buff_c]{p0}[/color] Armor.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "At the start of each round, consume [debuff_c]5%[/color] of current HP and gain [buff_c]25[/color] Armor. Stacks."
+  },
+  "Equip_154_2": {
+    "ShowName": "Recycling Shotgun",
+    "Description": "Records HP loss and excess DMG from this attack.",
+    "Remain": "Until the end of the fight",
+    "DefaultDescription": "Records HP loss and excess DMG from attacks. Provides no stat bonuses."
+  },
+  "Equip_162_1": {
+    "ShowName": "Relay Whistle",
+    "Description": "Increase Shield Strength by [buff_c]50%[/color].",
+    "Remain": "Until the end of this Round",
+    "DefaultDescription": "When entering a fight, gain [buff_c]50%[/color] Shield Strength until the current round ends."
+  },
+  "Trait_HST00285_1": {
+    "ShowName": "Corrosive Thorns",
+    "Description": "Reduce Armor by [debuff_c]{Layer}[/color].",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "Lose Armor equal to stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00407_2": {
+    "ShowName": "Stone Hound Armor Conversion",
+    "Description": "After Stone Hound's attack hits an enemy unit with Armor Break, gain ATK equal to the target's total Armor Break stacks until the end of the fight.",
+    "DefaultDescription": "After the Stone Hound hits an enemy unit with Armor Break, it gains ATK equal to the target's total Armor Break stacks until the fight ends."
+  },
+  "Trait_HST00272_1": {
+    "ShowName": "Unbridled Fury",
+    "Description": "Each action makes [buff_c]{Layer}[/color] extra attacks dealing [buff_c]30%[/color] damage.\nAfter transforming, every [key_c]10[/color] battlefield Turns adds [buff_c]1[/color] extra attack. [key_c]{p0}[/color] Turns have elapsed.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "After transforming, every [key_c]10[/color] battlefield Turns adds [buff_c]1[/color] extra attack dealing [buff_c]30%[/color] damage to each action. Extra attacks stack.\nLasts until the end of the game"
+  },
+  "Trait_HST00273_1": {
+    "ShowName": "Ascetic Training",
+    "Description": "After transforming, gain [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "After transforming, gain ATK equal to stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00278_1": {
+    "ShowName": "Tempered Immortality",
+    "Description": "Each time a buff or debuff is applied to this hero, gain [buff_c]20[/color] Max HP until the end of the game.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "Each time a buff or debuff is applied to this hero, gain [buff_c]20[/color] Max HP until the end of the game.\nLasts until the end of the game"
+  },
+  "Trait_HST00280_1": {
+    "ShowName": "Skyward Momentum",
+    "Description": "The next [l_card:\"4\"] costs [buff_c]{Layer}[/color] less to play.",
+    "Remain": "Removed after playing",
+    "DefaultDescription": "The next [l_card:\"4\"] costs less to play by stacks.\nRemoved after playing"
+  },
+  "Trait_HST00281_1": {
+    "ShowName": "Siegebreaker Combo",
+    "Description": "The next [l_card:\"6\"] costs [buff_c]1[/color] less to play.",
+    "Remain": "Removed after playing",
+    "DefaultDescription": "The next [l_card:\"6\"] costs [buff_c]1[/color] less to play.\nRemoved after playing"
+  },
+  "Trait_HST00282_1": {
+    "ShowName": "Unyielding Bulwark",
+    "Description": "Immune to bonus critical damage.",
+    "Remain": "Removed when the Shield is broken",
+    "DefaultDescription": "Immune to bonus critical damage.\nRemoved when the Shield is broken"
+  },
+  "Trait_HST00284_1": {
+    "ShowName": "Tempered Steel",
+    "Description": "Gain [buff_c]{Layer}[/color] Armor.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "Gain Armor equal to stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00286_1": {
+    "ShowName": "Steadfast Retaliation",
+    "Description": "The hero ability's counterattack damage increases by [buff_c]{p0}%[/color].\nAt the end of each Round, counterattack damage increases by another [buff_c]15%[/color].",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "At the end of each Round, increase the hero ability's counterattack damage by [buff_c]15%[/color]. Stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00288_1": {
+    "ShowName": "Spreading Wildfire",
+    "Description": "At the start of a fight initiated by [l_card:\"8\"], if at least [key_c]3[/color] enemy heroes participate, gain [buff_c]3[/color] stacks of [l_status:\"Hero_004_2\"].",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of a fight initiated by [l_card:\"8\"], if at least [key_c]3[/color] enemy heroes participate, gain [buff_c]3[/color] stacks of [l_status:\"Hero_004_2\"].\nRemoved after triggering"
+  },
+  "Trait_HST00290_1": {
+    "ShowName": "Flame Edge",
+    "Description": "During this fight initiated by [l_card:\"8\"], gain [buff_c]20%[/color] ATK while you have at least [key_c]4[/color] stacks of [l_status:\"Hero_004_2\"].",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "During this fight initiated by [l_card:\"8\"], gain [buff_c]20%[/color] ATK while you have at least [key_c]4[/color] stacks of [l_status:\"Hero_004_2\"].\nLasts until the fight ends"
+  },
+  "Trait_HST00292_2": {
+    "ShowName": "Overload",
+    "Description": "Gain [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "Gain ATK equal to stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00293_1": {
+    "ShowName": "Heavy Artillery",
+    "Description": "In fights, gain [buff_c]20%[/color] Critical Damage while Shielded.",
+    "DefaultDescription": "In fights, gain [buff_c]20%[/color] Critical Damage while Shielded."
+  },
+  "Trait_HST00294_1": {
+    "ShowName": "Firepower Reserve",
+    "Description": "At the start of the first action phase, search for [l_card:\"10\"] and add it to your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, search for [l_card:\"10\"] and add it to your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00296_1": {
+    "ShowName": "Gathering Charge",
+    "Description": "The next time you participate in a fight, double your [l_status:\"Hero_006_1\"] stacks.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "The next time you participate in a fight, double your [l_status:\"Hero_006_1\"] stacks.\nRemoved after triggering"
+  },
+  "Trait_HST00300_1": {
+    "ShowName": "Isolated Preemption",
+    "Description": "At the start of a fight, if only [key_c]1[/color] enemy unit participates, apply [l_status:\"Hero_007_5\"] to it.",
+    "DefaultDescription": "At the start of a fight, if only [key_c]1[/color] enemy unit participates, apply [l_status:\"Hero_007_5\"] to it."
+  },
+  "Trait_HST00301_1": {
+    "ShowName": "Contempt of Court",
+    "Description": "Gain [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "Gain ATK equal to stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00304_1": {
+    "ShowName": "Skyshaking Thunder",
+    "Description": "This [l_card:\"18\"]'s attack [buff_c]always hits[/color].",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "This [l_card:\"18\"]'s attack [buff_c]always hits[/color].\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00306_1": {
+    "ShowName": "Crushing Thunder",
+    "Description": "When attacking a target with at least [key_c]5[/color] stacks of [l_status:\"Hero_009_1\"] applied by this hero, gain [buff_c]25%[/color] Critical Damage for this attack.",
+    "DefaultDescription": "When attacking a target with at least [key_c]5[/color] stacks of [l_status:\"Hero_009_1\"] applied by this hero, gain [buff_c]25%[/color] Critical Damage for this attack."
+  },
+  "Trait_HST00307_1": {
+    "ShowName": "Unerring Opening",
+    "Description": "This [l_card:\"20\"]'s first attack [buff_c]always hits[/color].",
+    "Remain": "Removed after this attack ends",
+    "DefaultDescription": "This [l_card:\"20\"]'s first attack [buff_c]always hits[/color].\nRemoved after this attack ends"
+  },
+  "Trait_HST00308_1": {
+    "ShowName": "Overclocked Stacking",
+    "Description": "This card's next [buff_c]{Layer}[/color] attacks [buff_c]always hit[/color].",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "This card's next attacks, equal in number to stacks, [buff_c]always hit[/color].\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00310_1": {
+    "ShowName": "Practice Makes Power",
+    "Description": "At the end of each action, the designated target gains ATK equal to the number of [l_status:\"Hero_012_1\"] stacks until the fight ends.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "At the end of each action, the designated target gains ATK equal to the number of [l_status:\"Hero_012_1\"] stacks until the fight ends.\nLasts until the fight ends"
+  },
+  "Trait_HST00313_1": {
+    "ShowName": "Wealth Within",
+    "Description": "Gain [buff_c]10%[/color] Critical Damage.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "After the same [l_card:\"27\"] has granted a total of [buff_c]500[/color] Gold, gain [buff_c]10%[/color] Critical Damage.\nLasts until the end of the game"
+  },
+  "Trait_HST00314_1": {
+    "ShowName": "Cresting Tide",
+    "Description": "This [l_card:\"28\"]'s attack [buff_c]can critically strike[/color].",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "This [l_card:\"28\"]'s attack [buff_c]can critically strike[/color].\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00315_1": {
+    "ShowName": "Deep Undercurrent",
+    "Description": "Gain [buff_c]{Layer:G}[/color]% Critical Damage.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "For every [key_c]1[/color] counter on [l_card:\"125\"], gain [buff_c]1%[/color] Critical Damage in this fight.\nLasts until the fight ends"
+  },
+  "Trait_HST00317_1": {
+    "ShowName": "Frost Accumulation",
+    "Description": "At the start of Round [key_c]4[/color] of a fight, apply [buff_c]1[/color] stack of <heroAbility key=\"15\" con=\"15_0\">[l_status:\"Hero_015_1\"]</heroAbility><heroAbility key=\"15\" con=\"15_1\">[l_status:\"Hero_015_2\"]</heroAbility><heroAbility key=\"15\" con=\"15_2\">[l_status:\"Hero_015_3\"]</heroAbility> to all enemy units.",
+    "DefaultDescription": "At the start of Round [key_c]4[/color] of a fight, apply [buff_c]1[/color] stack of <heroAbility key=\"15\" con=\"15_0\">[l_status:\"Hero_015_1\"]</heroAbility><heroAbility key=\"15\" con=\"15_1\">[l_status:\"Hero_015_2\"]</heroAbility><heroAbility key=\"15\" con=\"15_2\">[l_status:\"Hero_015_3\"]</heroAbility> to all enemy units."
+  },
+  "Trait_HST00320_1": {
+    "ShowName": "Returning Bloodlust",
+    "Description": "After participating in an enemy hero kill, your [l_card:\"151\"] gains [buff_c]1[/color] Charge.",
+    "DefaultDescription": "After participating in an enemy hero kill, your [l_card:\"151\"] gains [buff_c]1[/color] Charge."
+  },
+  "Trait_HST00321_1": {
+    "ShowName": "Close Pursuit",
+    "Description": "This attack triggered by discarding [buff_c]always hits[/color].",
+    "Remain": "Removed after this attack ends",
+    "DefaultDescription": "This attack triggered by discarding [buff_c]always hits[/color].\nRemoved after this attack ends"
+  },
+  "Trait_HST00319_1": {
+    "ShowName": "Discard Momentum",
+    "Description": "Each stack grants [buff_c]25%[/color] Damage Dealt. Currently at [key_c]{Layer}[/color] stacks.",
+    "Remain": "Removed after the next direct battlefield attack hits and deals damage",
+    "DefaultDescription": "Each stack grants [buff_c]25%[/color] Damage Dealt.\nRemoved after the next direct battlefield attack hits and deals damage"
+  },
+  "Trait_HST00327_1": {
+    "ShowName": "Lone Blood Drinker",
+    "Description": "Gain [buff_c]{Layer:G}[/color]% Lifesteal.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "Gain Lifesteal equal to stacks%.\nLasts until the fight ends"
+  },
+  "Trait_HST00329_1": {
+    "ShowName": "Seize Initiative",
+    "Description": "At the start of the first action phase, search for [l_card:\"218\"] and add it to your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, search for [l_card:\"218\"] and add it to your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00332_1": {
+    "ShowName": "Discard to Endure",
+    "Description": "This Turn, [l_card:\"215\"]'s fight lasts [key_c]{Layer}[/color] additional Rounds.",
+    "Remain": "Lasts until the action phase ends",
+    "DefaultDescription": "This Turn, [l_card:\"215\"]'s fight gains Rounds equal to stacks.\nLasts until the action phase ends"
+  },
+  "Trait_HST00333_1": {
+    "ShowName": "First Offense Penalty",
+    "Description": "Already hit by {sourceHero}'s [l_card:\"219\"].",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "Already hit by [l_card:\"219\"] belonging to the hero who applied this status.\nLasts until the end of the game"
+  },
+  "Trait_HST00334_1": {
+    "ShowName": "Enforce the Ban",
+    "Description": "This attack deals [buff_c]{Layer}[/color] bonus damage.",
+    "Remain": "Removed after this attack ends",
+    "DefaultDescription": "This attack deals bonus damage equal to stacks.\nRemoved after this attack ends"
+  },
+  "Trait_HST00337_1": {
+    "ShowName": "Permanent Martial Law",
+    "Description": "After each of the four Martial Law levels has been reset to zero from at least level [key_c]3[/color], [l_status:\"Hero_076_1\"]'s minimum becomes [key_c]1[/color].",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "After each of the four Martial Law levels has been reset to zero from at least level [key_c]3[/color], [l_status:\"Hero_076_1\"]'s minimum becomes [key_c]1[/color].\nLasts until the end of the game"
+  },
+  "Trait_HST00338_1": {
+    "ShowName": "Dual Enforcement",
+    "Description": "Damage type becomes Hybrid.",
+    "DefaultDescription": "Damage type becomes Hybrid."
+  },
+  "Trait_HST00340_1": {
+    "ShowName": "Lone Shadow Ambush",
+    "Description": "After moving via a card, if only [key_c]1[/color] enemy hero is nearby, attack them [key_c]1[/color] time.",
+    "DefaultDescription": "After moving via a card, if only [key_c]1[/color] enemy hero is nearby, attack them [key_c]1[/color] time."
+  },
+  "Trait_HST00340_2": {
+    "ShowName": "Lone Shadow Ambush",
+    "Description": "This attack always critically strikes.",
+    "Remain": "Removed after this attack ends",
+    "DefaultDescription": "This attack always critically strikes.\nRemoved after this attack ends"
+  },
+  "Trait_HST00341_1": {
+    "ShowName": "Sniper Preparation",
+    "Description": "After moving via a card, search for [l_card:\"225\"] and add it to your hand.",
+    "DefaultDescription": "After moving via a card, search for [l_card:\"225\"] and add it to your hand."
+  },
+  "Trait_HST00343_1": {
+    "ShowName": "All-in Assassination",
+    "Description": "This [l_card:\"225\"]'s attack gains [buff_c]{Layer:G}[/color]% Critical Damage.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "This [l_card:\"225\"]'s attack gains Critical Damage equal to stacks%.\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00348_1": {
+    "ShowName": "Double the Odds",
+    "Description": "At [key_c]{Layer}[/color] Gold, generate [buff_c]{p0}[/color] [l_card:\"226\"] in your hand, then double the Gold threshold and increase the next generated amount by [buff_c]1[/color].",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "At [key_c]2000[/color]/[key_c]4000[/color]/[key_c]8000[/color]/[key_c]16000[/color] Gold, generate [buff_c]1[/color]/[buff_c]2[/color]/[buff_c]3[/color]/[buff_c]4[/color] [l_card:\"226\"] in your hand respectively. Subsequent thresholds keep doubling, with [buff_c]1[/color] more card per tier. Stacks indicate the next Gold threshold. Each tier can be claimed once per game."
+  },
+  "Trait_HST00349_1": {
+    "ShowName": "Winning Frenzy",
+    "Description": "At the start of a fight, gain [buff_c]1[/color] stack of [l_status:\"Hero_078_1\"] per [key_c]4[/color] [l_card:\"226\"] you own that have not been Excluded.",
+    "DefaultDescription": "At the start of a fight, gain [buff_c]1[/color] stack of [l_status:\"Hero_078_1\"] per [key_c]4[/color] [l_card:\"226\"] you own that have not been Excluded."
+  },
+  "Trait_HST00351_1": {
+    "ShowName": "Conflict Intimidation",
+    "Description": "At the start of a fight initiated by [l_card:\"231\"], apply [l_status:\"Hero_Utility_1\"] for [key_c]1[/color] Round to heroes with fewer than [key_c]8[/color] stacks of [l_status:\"Hero_079_1\"].",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "At the start of a fight initiated by [l_card:\"231\"], apply [l_status:\"Hero_Utility_1\"] for [key_c]1[/color] Round to heroes with fewer than [key_c]8[/color] stacks of [l_status:\"Hero_079_1\"].\nLasts until the fight ends"
+  },
+  "Trait_HST00354_1": {
+    "ShowName": "Bloodthirst Elixir",
+    "Description": "Gain [buff_c]{Layer:G}[/color]% Lifesteal.",
+    "Remain": "Lasts until the next fight ends",
+    "DefaultDescription": "Gain Lifesteal equal to stacks%.\nLasts until the next fight ends"
+  },
+  "Trait_HST00358_1": {
+    "ShowName": "Growing Valor",
+    "Description": "Gain [buff_c]{Layer:G}[/color]% Damage Dealt.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In fights initiated by [l_card:\"233\"], gain [buff_c]5%[/color] Damage Dealt each Round. Stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00362_1": {
+    "ShowName": "Heavy Fist Finale",
+    "Description": "The second attack animation's damage multiplier increases by [buff_c]{Layer:G}[/color]%.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "Each [key_c]1[/color] [l_card:\"235\"] counter consumed increases the second attack animation's damage multiplier by [buff_c]2%[/color]. Stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00366_1": {
+    "ShowName": "Lone Wildfire",
+    "Description": "This [l_card:\"131\"]'s attack [buff_c]always hits[/color] and [buff_c]can critically strike[/color].",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "This [l_card:\"131\"]'s attack [buff_c]always hits[/color] and [buff_c]can critically strike[/color].\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00367_1": {
+    "ShowName": "Life from Flames",
+    "Description": "Gain [buff_c]{Layer:G}[/color]% Lifesteal.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "Gain [buff_c]7.5%[/color] Lifesteal.\nLasts until the end of the game"
+  },
+  "Trait_HST00369_1": {
+    "ShowName": "Shieldburn Bombardment",
+    "Description": "Attacks deal [buff_c]{Layer}[/color] bonus damage.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "Attacks deal bonus damage equal to stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00372_1": {
+    "ShowName": "Evidence Lock",
+    "Description": "At the start of a fight, apply [l_status:\"Hero_008_1\"] to enemy heroes with [l_card:\"16\"]'s effect.",
+    "DefaultDescription": "At the start of a fight, apply [l_status:\"Hero_008_1\"] to enemy heroes with [l_card:\"16\"]'s effect."
+  },
+  "Trait_HST00373_1": {
+    "ShowName": "Heavy Judgment",
+    "Description": "Follow-up attacks triggered by [l_status:\"Hero_008_1\"] deal [buff_c]50%[/color] more damage. Attacks during normal actions deal [debuff_c]25%[/color] less damage.",
+    "DefaultDescription": "Follow-up attacks triggered by [l_status:\"Hero_008_1\"] deal [buff_c]50%[/color] more damage. Attacks during normal actions deal [debuff_c]25%[/color] less damage."
+  },
+  "Trait_HST00380_1": {
+    "ShowName": "Stockpiled Punch",
+    "Description": "For each [key_c]1[/color] [l_card:\"27\"] in hand, this [l_card:\"26\"] deals [buff_c]25%[/color] more damage.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "For each [key_c]1[/color] [l_card:\"27\"] in hand, this [l_card:\"26\"] deals [buff_c]25%[/color] more damage.\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00386_2": {
+    "ShowName": "Waking Pursuit",
+    "Description": "The first attack after [l_status:\"Hero_021_4\"] ends prioritizes attacking units with [l_status:\"Trait_HST00386_1\"] applied by this hero.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "The first attack after [l_status:\"Hero_021_4\"] ends prioritizes attacking units with [l_status:\"Trait_HST00386_1\"] applied by this hero.\nLasts until the fight ends"
+  },
+  "Trait_HST00389_1": {
+    "ShowName": "Discarded Payload",
+    "Description": "At the start of a fight, discard all [l_card:\"34\"] in hand. For each [key_c]1[/color] discarded, gain [buff_c]1[/color] stack of [l_status:\"Hero_018_5\"].",
+    "DefaultDescription": "At the start of a fight, discard all [l_card:\"34\"] in hand. For each [key_c]1[/color] discarded, gain [buff_c]1[/color] stack of [l_status:\"Hero_018_5\"]."
+  },
+  "Trait_HST00390_1": {
+    "ShowName": "Armor-Fueled Salvo",
+    "Description": "[l_card:\"34\"] played by this [l_card:\"35\"] deal [buff_c]{Layer}[/color] bonus damage.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "[l_card:\"34\"] played by this [l_card:\"35\"] deal bonus damage equal to stacks.\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00391_1": {
+    "ShowName": "Missile Preload",
+    "Description": "At the start of the first action phase, generate [buff_c]2[/color] [l_card:\"34\"] in your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, generate [buff_c]2[/color] [l_card:\"34\"] in your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00392_1": {
+    "ShowName": "Salvo Preparation",
+    "Description": "At the start of the first action phase, search for [l_card:\"35\"] and add it to your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, search for [l_card:\"35\"] and add it to your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00393_1": {
+    "ShowName": "Targeted Salvo",
+    "Description": "The first [key_c]3[/color] [l_card:\"34\"] played through [l_card:\"35\"] by the Deep Space who applied this status prioritize attacking this unit.",
+    "DefaultDescription": "The first [key_c]3[/color] [l_card:\"34\"] played through [l_card:\"35\"] by the Deep Space who applied this status prioritize attacking this unit."
+  },
+  "Trait_HST00394_1": {
+    "ShowName": "Duel Initiative",
+    "Description": "In this fight initiated by [l_card:\"36\"], [buff_c]do not skip your action[/color] in Round [key_c]1[/color].",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In this fight initiated by [l_card:\"36\"], [buff_c]do not skip your action[/color] in Round [key_c]1[/color].\nLasts until the fight ends"
+  },
+  "Trait_HST00395_1": {
+    "ShowName": "Life on the Edge",
+    "Description": "Gain [buff_c]{Layer:G}[/color]% Damage Dealt.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In fights initiated by [l_card:\"36\"], gain [buff_c]10%[/color] Damage Dealt at the start of each Round. Stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00397_1": {
+    "ShowName": "All-in Blade",
+    "Description": "In this fight initiated by [l_card:\"36\"], also skip your action in Round [key_c]2[/color].",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In this fight initiated by [l_card:\"36\"], also skip your action in Round [key_c]2[/color].\nLasts until the fight ends"
+  },
+  "Trait_HST00405_1": {
+    "ShowName": "Lone Hound's Might",
+    "Description": "Gain [buff_c]100%[/color] Critical Chance.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In fights initiated by [l_card:\"39\"], if the Stone Hound is the only ally, it gains [buff_c]100%[/color] Critical Chance.\nLasts until the fight ends"
+  },
+  "Trait_HST00407_1": {
+    "ShowName": "Armor-Rending Fangs",
+    "Description": "Gain [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "Gain ATK equal to stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00408_1": {
+    "ShowName": "Death Premium",
+    "Description": "In this fight initiated by [l_card:\"44\"], whenever a hero dies, surviving enemy heroes gain [l_status:\"Rule_00001_1\"] equal to [buff_c]50%[/color] of the dead hero's Bounty stacks.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In this fight initiated by [l_card:\"44\"], whenever a hero dies, surviving enemy heroes gain [l_status:\"Rule_00001_1\"] equal to [buff_c]50%[/color] of the dead hero's Bounty stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00409_1": {
+    "ShowName": "Ranged Bounty",
+    "Description": "In fights, when first attacked by a ranged hero, give that attacker [buff_c]50[/color] stacks of [l_status:\"Rule_00001_1\"].",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In fights, when first attacked by a ranged hero, give that attacker [buff_c]50[/color] stacks of [l_status:\"Rule_00001_1\"].\nLasts until the fight ends"
+  },
+  "Trait_HST00410_1": {
+    "ShowName": "Most Wanted",
+    "Description": "When the Mo who applied this status kills this unit, he gains double Bounty.",
+    "Remain": "Lasts until death or the action phase ends",
+    "DefaultDescription": "When the Mo who applied this status kills this unit, he gains double Bounty.\nLasts until death or the action phase ends"
+  },
+  "Trait_HST00411_1": {
+    "ShowName": "Bounty Reaping",
+    "Description": "At the end of each Round, if able to act, take an extra action to execute all enemy heroes whose current HP is below their own [l_status:\"Rule_00001_1\"] stacks.",
+    "DefaultDescription": "At the end of each Round, if able to act, take an extra action to execute all enemy heroes whose current HP is below their own [l_status:\"Rule_00001_1\"] stacks."
+  },
+  "Trait_HST00415_1": {
+    "ShowName": "Opening Escort",
+    "Description": "At the start of a fight, grant the protected target a Shield equal to [buff_c]20[/color] × level.",
+    "DefaultDescription": "At the start of a fight, grant the protected target a Shield equal to [buff_c]20[/color] × level."
+  },
+  "Trait_HST00416_1": {
+    "ShowName": "Triple Signal",
+    "Description": "The next [buff_c]{Layer}[/color] cards belonging to this hero cost [buff_c]1[/color] less.",
+    "Remain": "Removed when all uses are spent",
+    "DefaultDescription": "The next [buff_c]3[/color] cards belonging to this hero cost [buff_c]1[/color] less.\nRemoved when all uses are spent"
+  },
+  "Trait_HST00423_1": {
+    "ShowName": "Differentiation Research",
+    "Description": "After the first time each action phase you play [l_card:\"49\"] or [l_card:\"50\"], draw [buff_c]1[/color] card.",
+    "DefaultDescription": "After the first time each action phase you play [l_card:\"49\"] or [l_card:\"50\"], draw [buff_c]1[/color] card."
+  },
+  "Trait_HST00427_1": {
+    "ShowName": "Midfight Evolution",
+    "Description": "At the start of Round [key_c]4[/color] of a fight, gain [l_status:\"Hero_027_1\"] or [l_status:\"Hero_027_4\"] stacks equal to your [l_status:\"Hero_027_3\"] stacks.",
+    "DefaultDescription": "At the start of Round [key_c]4[/color] of a fight, gain [l_status:\"Hero_027_1\"] or [l_status:\"Hero_027_4\"] stacks equal to your [l_status:\"Hero_027_3\"] stacks."
+  },
+  "Trait_HST00432_1": {
+    "ShowName": "Colossal Body",
+    "Description": "While Max HP exceeds [key_c]8000[/color], gain [buff_c]3[/color] Presence.",
+    "DefaultDescription": "While Max HP exceeds [key_c]8000[/color], gain [buff_c]3[/color] Presence."
+  },
+  "Trait_HST00438_1": {
+    "ShowName": "Throat Slit",
+    "Description": "In this fight initiated by [l_card:\"58\"], make [buff_c]1[/color] extra attack against the designated target in the first Round.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In this fight initiated by [l_card:\"58\"], make [buff_c]1[/color] extra attack against the designated target in the first Round.\nLasts until the fight ends"
+  },
+  "Trait_HST00439_1": {
+    "ShowName": "Shadowblade Chain",
+    "Description": "In this fight initiated by [l_card:\"58\"], restore [buff_c]2[/color] Strategy Points after killing the designated target.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In this fight initiated by [l_card:\"58\"], restore [buff_c]2[/color] Strategy Points after killing the designated target.\nLasts until the fight ends"
+  },
+  "Trait_HST00440_1": {
+    "ShowName": "Early Chicken",
+    "Description": "Upon reaching level [key_c]6[/color], generate [buff_c]1[/color] [l_card:\"61\"] in your hand.",
+    "DefaultDescription": "Upon reaching level [key_c]6[/color], generate [buff_c]1[/color] [l_card:\"61\"] in your hand."
+  },
+  "Trait_HST00443_1": {
+    "ShowName": "Chicken Reinforcement",
+    "Description": "At the start of this fight initiated by [l_card:\"60\"], trigger the hero's fight ability [buff_c]1[/color] additional time.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "At the start of this fight initiated by [l_card:\"60\"], trigger the hero's fight ability [buff_c]1[/color] additional time.\nLasts until the fight ends"
+  },
+  "Trait_HST00445_1": {
+    "ShowName": "Double Reaction",
+    "Description": "Reduce damage from each of the next [debuff_c]{Layer}[/color] attacks received by [debuff_c]60%[/color].",
+    "Remain": "Removed when all uses are spent or the fight ends",
+    "DefaultDescription": "Reduce damage from each of the next [debuff_c]2[/color] attacks received by [debuff_c]60%[/color].\nRemoved when all uses are spent or the fight ends"
+  },
+  "Trait_HST00453_1": {
+    "ShowName": "Justice Renewed",
+    "Description": "The next normal attack that deals damage grants [buff_c]1[/color] extra stack of [l_status:\"Hero_035_2\"], then removes this status.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "The next normal attack that deals damage grants [buff_c]1[/color] extra stack of [l_status:\"Hero_035_2\"], then removes this status.\nLasts until the fight ends"
+  },
+  "Trait_HST00455_1": {
+    "ShowName": "Encore Applause",
+    "Description": "This [l_card:\"67\"] deals [buff_c]{Layer:G}[/color]% more attack damage.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "Each [key_c]1[/color] stack of Extraordinary Charisma consumed by this [l_card:\"67\"] increases attack damage by [buff_c]15%[/color].\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00457_1": {
+    "ShowName": "Irresistible Charisma",
+    "Description": "Gain [buff_c]15[/color] Armor Penetration.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "Gain [buff_c]15[/color] Armor Penetration.\nLasts until the fight ends"
+  },
+  "Trait_HST00462_1": {
+    "ShowName": "Colossus Decree",
+    "Description": "After winning a Colossus teamfight, generate [buff_c]1[/color] [l_card:\"71\"] in your hand.",
+    "DefaultDescription": "After winning a Colossus teamfight, generate [buff_c]1[/color] [l_card:\"71\"] in your hand."
+  },
+  "Trait_HST00435_1": {
+    "ShowName": "Thief's Follow-Up",
+    "Description": "In each fight, after the first attack that successfully steals a buff or Shield ends, if the fight is still ongoing and the target is alive, make [buff_c]1[/color] extra attack against it dealing [buff_c]50%[/color] damage.",
+    "DefaultDescription": "In each fight, after the first attack that successfully steals a buff or Shield ends, if the fight is still ongoing and the target is alive, make [buff_c]1[/color] extra attack against it dealing [buff_c]50%[/color] damage."
+  },
+  "Trait_HST00461_1": {
+    "ShowName": "Unbroken Royal Might",
+    "Description": "This [l_card:\"69\"] deals [buff_c]50%[/color] more attack damage to enemy heroes.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "This [l_card:\"69\"] deals [buff_c]50%[/color] more attack damage to enemy heroes.\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00448_1": {
+    "ShowName": "Advancing Judgment",
+    "Description": "The execution thresholds of [l_card:\"64\"] and the hero ability increase by [buff_c]{Layer:F1}[/color]%.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "After each play of [l_card:\"64\"], this card and the hero ability gain [buff_c]2.5[/color] percentage points to their execution thresholds. Stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00449_1": {
+    "ShowName": "Refined Execution",
+    "Description": "The execution thresholds of [l_card:\"64\"] and the hero ability increase by [buff_c]{Layer:F1}[/color]%.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "After the hero ability successfully executes an enemy unit, that ability and [l_card:\"64\"] gain [buff_c]2.5[/color] percentage points to their execution thresholds. Stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00451_1": {
+    "ShowName": "Justice's Protection",
+    "Description": "When [l_status:\"Hero_035_2\"] rises from below [key_c]4[/color] stacks to [key_c]4[/color], gain a Shield equal to [buff_c]15%[/color] of Max HP. Can trigger again after stacks are cleared.",
+    "DefaultDescription": "When [l_status:\"Hero_035_2\"] rises from below [key_c]4[/color] stacks to [key_c]4[/color], gain a Shield equal to [buff_c]15%[/color] of Max HP. Can trigger again after stacks are cleared."
+  },
+  "Trait_HST00454_1": {
+    "ShowName": "Solo Spotlight",
+    "Description": "If exactly [key_c]1[/color] enemy hero is within this [l_card:\"67\"]'s Range, deal [buff_c]50%[/color] more damage. If that hero is at the center, deal a further [buff_c]25%[/color] more damage.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "If exactly [key_c]1[/color] enemy hero is within this [l_card:\"67\"]'s Range, deal [buff_c]50%[/color] more damage. If that hero is at the center, deal a further [buff_c]25%[/color] more damage.\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00458_1": {
+    "ShowName": "Grand Encore",
+    "Description": "After this [l_card:\"67\"] hits at least [key_c]3[/color] different enemy heroes, search for [l_card:\"130\"] and add it to your hand.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "After this [l_card:\"67\"] hits at least [key_c]3[/color] different enemy heroes, search for [l_card:\"130\"] and add it to your hand.\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00463_1": {
+    "ShowName": "Lingering Sovereignty",
+    "Description": "[l_card:\"69\"] gains [buff_c]{Layer}[/color] tiles of Range for attacking nearby enemy heroes.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "Each time a special Turret created by [l_card:\"71\"] is destroyed, [l_card:\"69\"] gains [buff_c]1[/color] tile of Range for attacking nearby enemy heroes. Stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00469_1": {
+    "ShowName": "Opening Search",
+    "Description": "At the start of the first action phase, search for all [l_card:\"77\"] and add them to your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, search for all [l_card:\"77\"] and add them to your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00471_1": {
+    "ShowName": "Shadow Duel",
+    "Description": "Attacks deal bonus damage equal to [buff_c]15%[/color] of the target's missing HP.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "Attacks deal bonus damage equal to [buff_c]15%[/color] of the target's missing HP.\nLasts until the fight ends"
+  },
+  "Trait_HST00481_1": {
+    "ShowName": "Group Ambush",
+    "Description": "At the start of this fight initiated by [l_card:\"84\"], summon [buff_c]2[/color] extra Clones.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "At the start of this fight initiated by [l_card:\"84\"], summon [buff_c]2[/color] extra Clones.\nLasts until the fight ends"
+  },
+  "Trait_HST00482_1": {
+    "ShowName": "Explosive Replication",
+    "Description": "When summoned, copy Zealot's Critical Chance and Critical Damage.",
+    "DefaultDescription": "When Clones are summoned, they copy Zealot's Critical Chance and Critical Damage."
+  },
+  "Trait_HST00492_1": {
+    "ShowName": "Advanced Protection",
+    "Description": "After reaching level [key_c]16[/color], gain [buff_c]500[/color] Shield at the start of each fight.",
+    "DefaultDescription": "After reaching level [key_c]16[/color], gain [buff_c]500[/color] Shield at the start of each fight."
+  },
+  "Trait_HST00511_1": {
+    "ShowName": "Gift Invitation",
+    "Description": "The next [l_card:\"99\"] costs [buff_c]{Layer}[/color] less to play.",
+    "Remain": "Removed after playing",
+    "DefaultDescription": "The next [l_card:\"99\"] costs less to play by stacks.\nRemoved after playing"
+  },
+  "Trait_HST00467_1": {
+    "ShowName": "Overflowing Souls",
+    "Description": "The hero ability's bonus damage increases by [buff_c]{Layer:G}[/color]% of the target's current HP.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "When joining a fight through [l_card:\"74\"], each [key_c]1[/color] counter above its participation requirement adds hero ability bonus damage equal to [buff_c]0.5%[/color] of the target's current HP.\nLasts until the fight ends"
+  },
+  "Trait_HST00479_1": {
+    "ShowName": "Devouring Momentum",
+    "Description": "Gain [buff_c]{Layer:G}[/color]% Damage Dealt.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "At the start of a fight, gain [buff_c]5%[/color] Damage Dealt per [key_c]1[/color] [l_card:\"85\"] counter consumed.\nLasts until the fight ends"
+  },
+  "Trait_HST00503_1": {
+    "ShowName": "Strength in Enemies",
+    "Description": "In this fight initiated by [l_card:\"95\"], each [key_c]1[/color] enemy hero increases the damage multiplier of each extra attack triggered by [l_status:\"Hero_049_3\"] by [buff_c]10%[/color].",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In this fight initiated by [l_card:\"95\"], each [key_c]1[/color] enemy hero increases the damage multiplier of each extra attack triggered by [l_status:\"Hero_049_3\"] by [buff_c]10%[/color].\nLasts until the fight ends"
+  },
+  "Trait_HST00489_1": {
+    "ShowName": "One More Dream",
+    "Description": "At the start of a fight, if you have at least [key_c]5[/color] Drowsiness stacks, consume [debuff_c]5[/color] to extend Daydream by [debuff_c]1[/color] Round.",
+    "DefaultDescription": "At the start of a fight, if you have at least [key_c]5[/color] Drowsiness stacks, consume [debuff_c]5[/color] to extend Daydream by [debuff_c]1[/color] Round."
+  },
+  "Trait_HST00491_1": {
+    "ShowName": "Waking Fury",
+    "Description": "Gain [buff_c]{Layer:G}[/color]% Damage Dealt.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "When [l_status:\"Hero_Utility_1\"] ends, gain [buff_c]30%[/color] Damage Dealt. Stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00506_1": {
+    "ShowName": "Lingering Dew",
+    "Description": "After this [l_card:\"98\"] actually dispels at least [key_c]1[/color] debuff, gain [buff_c]1[/color] extra counter.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "After this [l_card:\"98\"] actually dispels at least [key_c]1[/color] debuff, gain [buff_c]1[/color] extra counter.\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00509_1": {
+    "ShowName": "Restorative Spring",
+    "Description": "When killed by an allied hero, the killer restores HP equal to [buff_c]100%[/color] of Tivie's ATK.",
+    "DefaultDescription": "When killed by an allied hero, the killer restores HP equal to [buff_c]100%[/color] of Tivie's ATK."
+  },
+  "Trait_HST00510_1": {
+    "ShowName": "Unboxing Party",
+    "Description": "When equipment in slot [key_c]1[/color] first activates, search for [l_card:\"99\"] and add it to your hand.",
+    "DefaultDescription": "When equipment in slot [key_c]1[/color] first activates, search for [l_card:\"99\"] and add it to your hand."
+  },
+  "Trait_HST00512_1": {
+    "ShowName": "Third-Slot Luxury",
+    "Description": "Equipment in slot [buff_c]3[/color] gains [buff_c]50%[/color] base stats and costs [debuff_c]30%[/color] more.",
+    "DefaultDescription": "Equipment in slot [buff_c]3[/color] gains [buff_c]50%[/color] base stats and costs [debuff_c]30%[/color] more."
+  },
+  "Trait_HST00513_1": {
+    "ShowName": "Party Shuffle",
+    "Description": "After moving via a card, rerandomize participating units for all [l_card:\"99\"] in hand.",
+    "DefaultDescription": "After moving via a card, rerandomize participating units for all [l_card:\"99\"] in hand."
+  },
+  "Trait_HST00514_1": {
+    "ShowName": "Dressed to Dominate",
+    "Description": "In fights, deal [buff_c]30%[/color] more attack damage to enemy units with fewer pieces of equipment than this unit.",
+    "DefaultDescription": "In fights, deal [buff_c]30%[/color] more attack damage to enemy units with fewer pieces of equipment than this unit."
+  },
+  "Trait_HST00515_1": {
+    "ShowName": "Peak Excitement",
+    "Description": "While Joyful Atmosphere has at least [key_c]25[/color] stacks, gain [buff_c]25%[/color] Critical Chance.",
+    "DefaultDescription": "While Joyful Atmosphere has at least [key_c]25[/color] stacks, gain [buff_c]25%[/color] Critical Chance."
+  },
+  "Trait_HST00516_1": {
+    "ShowName": "Kill Lock",
+    "Description": "In this fight initiated by [l_card:\"103\"], the first attack prioritizes the enemy hero attacked by this card.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In this fight initiated by [l_card:\"103\"], the first attack prioritizes the enemy hero attacked by this card.\nLasts until the fight ends"
+  },
+  "Trait_HST00517_1": {
+    "ShowName": "Finisher's Bounty",
+    "Description": "When [l_card:\"103\"] kills, gain bonus Gold equal to the victim's Bounty × [buff_c]50%[/color].",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "When [l_card:\"103\"] kills, gain bonus Gold equal to the victim's Bounty × [buff_c]50%[/color].\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00518_1": {
+    "ShowName": "Soul-Eating Revival",
+    "Description": "For each [key_c]1[/color] different enemy hero hit by this [l_card:\"158\"], restore an additional [buff_c]5%[/color] of Max HP.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "For each [key_c]1[/color] different enemy hero hit by this [l_card:\"158\"], restore an additional [buff_c]5%[/color] of Max HP.\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00519_1": {
+    "ShowName": "Soul Lock Efficiency",
+    "Description": "At the start of this fight initiated by [l_card:\"105\"], if this card has at least [key_c]6[/color] counters, steal from all enemy units [key_c]1[/color] time.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "At the start of this fight initiated by [l_card:\"105\"], if this card has at least [key_c]6[/color] counters, steal from all enemy units [key_c]1[/color] time.\nLasts until the fight ends"
+  },
+  "Trait_HST00520_1": {
+    "ShowName": "Prolonged Bone Feast",
+    "Description": "Gain [buff_c]{p0}[/color] Max HP.\nGain [buff_c]{p1}[/color] Armor.\nGain [buff_c]{p2}[/color] ATK.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "At the start of Round [key_c]5[/color] of fights initiated by [l_card:\"105\"], gain [buff_c]25%[/color] Max HP, Armor, and ATK.\nLasts until the fight ends"
+  },
+  "Trait_HST00521_1": {
+    "ShowName": "Sated Bonecrusher",
+    "Description": "Attacks deal [buff_c]30%[/color] more damage to units that have reached their maximum number of thefts suffered.",
+    "DefaultDescription": "Attacks deal [buff_c]30%[/color] more damage to units that have reached their maximum number of thefts suffered."
+  },
+  "Trait_HST00522_1": {
+    "ShowName": "Spreading Vengeance",
+    "Description": "In fights, prioritize attacking units without [l_status:\"Hero_054_1\"].",
+    "DefaultDescription": "In fights, prioritize attacking units without [l_status:\"Hero_054_1\"]."
+  },
+  "Trait_HST00529_1": {
+    "ShowName": "Triple Blessing",
+    "Description": "Every [key_c]3[/color]rd hero ability trigger grants [buff_c]200%[/color] more stats.\nCurrently triggered [key_c]{Layer}[/color] times.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "Every [key_c]3[/color]rd hero ability trigger grants [buff_c]200%[/color] more stats. Count carries across fights.\nLasts until the end of the game"
+  },
+  "Trait_HST00530_1": {
+    "ShowName": "Discarded Edge",
+    "Description": "For each [key_c]1[/color] card discarded by Paisai's card effects, that card's hero gains [buff_c]10[/color] ATK until the end of the game.",
+    "DefaultDescription": "For each [key_c]1[/color] card discarded by Paisai's card effects, that card's hero gains [buff_c]10[/color] ATK until the end of the game."
+  },
+  "Trait_HST00530_2": {
+    "ShowName": "Discarded Edge",
+    "Description": "Gain [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "Gain ATK equal to stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00531_1": {
+    "ShowName": "Lasting Heat",
+    "Description": "Gain [buff_c]{p0}%[/color] Critical Damage.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "When [l_card:\"171\"] is Excluded after running out of Charges, gain [buff_c]25%[/color] Critical Damage. Stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00532_1": {
+    "ShowName": "Swift Deadly Shadow",
+    "Description": "Gain [buff_c]50%[/color] Critical Chance.\nLose [debuff_c]25%[/color] Critical Damage.",
+    "DefaultDescription": "Gain [buff_c]50%[/color] Critical Chance.\nLose [debuff_c]25%[/color] Critical Damage."
+  },
+  "Trait_HST00534_1": {
+    "ShowName": "Sharpened Anticipation",
+    "Description": "Gain [buff_c]{Layer:G}[/color]% Critical Damage.",
+    "Remain": "Lasts until the next critical strike or the fight ends",
+    "DefaultDescription": "In fights, when an attack does not critically strike, gain [buff_c]25%[/color] Critical Damage. Stacks.\nLasts until the next critical strike or the fight ends"
+  },
+  "Trait_HST00536_1": {
+    "ShowName": "Level-Up Snowball",
+    "Description": "When leveling up, generate [buff_c]1[/color] [l_card:\"116\"] in your hand.",
+    "DefaultDescription": "When leveling up, generate [buff_c]1[/color] [l_card:\"116\"] in your hand."
+  },
+  "Trait_HST00540_1": {
+    "ShowName": "Hunter's Cry",
+    "Description": "Wild Heart gains [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "During a fight while Wild Heart is alive on the field, each time [key_c]1[/color] enemy hero dies, Wild Heart gains ATK equal to [buff_c]10%[/color] of Omaha's ATK. This can stack and lasts until the end of the game.\nPersists through death or resummoning."
+  },
+  "Trait_HST00546_1": {
+    "ShowName": "Opening Search",
+    "Description": "At the start of the first action phase, search for [l_card:\"137\"] and add it to your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, search for [l_card:\"137\"] and add it to your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00547_1": {
+    "ShowName": "Opening Search",
+    "Description": "At the start of the first action phase, search for [l_card:\"138\"] and add it to your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, search for [l_card:\"138\"] and add it to your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00548_1": {
+    "ShowName": "Opening Search",
+    "Description": "At the start of the first action phase, search for [l_card:\"139\"] and add it to your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, search for [l_card:\"139\"] and add it to your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00559_1": {
+    "ShowName": "Tempered Warden",
+    "Description": "Wardens gain [buff_c]{Layer}[/color] Max HP.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "After each play of [l_card:\"181\"], Wardens gain [buff_c]400[/color] Max HP. Stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00578_1": {
+    "ShowName": "Opening Search",
+    "Description": "At the start of the first action phase, search for [l_card:\"190\"] and add it to your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, search for [l_card:\"190\"] and add it to your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00579_1": {
+    "ShowName": "Opening Search",
+    "Description": "At the start of the first action phase, search for [l_card:\"191\"] and add it to your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, search for [l_card:\"191\"] and add it to your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00582_1": {
+    "ShowName": "Libra's Afterglow",
+    "Description": "At the end of this fight initiated by [l_card:\"191\"], transfer all remaining Shield to Foso.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "At the end of this fight initiated by [l_card:\"191\"], transfer all remaining Shield to Foso.\nLasts until the fight ends"
+  },
+  "Trait_HST00570_1": {
+    "ShowName": "Lethal Penetration",
+    "Description": "Gain [buff_c]{Layer:G}[/color]% Critical Damage for this attack.",
+    "Remain": "Removed after this attack ends",
+    "DefaultDescription": "Each [key_c]1[/color] point of Armor Penetration exceeding the target's Armor grants [buff_c]1%[/color] Critical Damage for this attack.\nRemoved after this attack ends"
+  },
+  "Trait_HST00588_1": {
+    "ShowName": "Group Trial",
+    "Description": "At the start of this fight initiated by [l_card:\"198\"], apply [l_status:\"Hero_070_2\"] to all enemy heroes.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "At the start of this fight initiated by [l_card:\"198\"], apply [l_status:\"Hero_070_2\"] to all enemy heroes.\nLasts until the fight ends"
+  },
+  "Trait_HST00590_1": {
+    "ShowName": "Fragrant Armor",
+    "Description": "[l_status:\"Hero_070_1\"] applied by this hero grants [buff_c]{Layer}[/color] extra Armor.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "After each play of [l_card:\"198\"][l_card:\"197\"] or [l_card:\"196\"], [l_status:\"Hero_070_1\"] applied by this hero grants [buff_c]5[/color] extra Armor. Stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00595_1": {
+    "ShowName": "Deepening Death",
+    "Description": "[l_status:\"Card_HC00094_1\"] applied by this hero gains an additional [buff_c]{Layer:G}[/color]% of its base effect.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "For each [key_c]1[/color] hero that dies with [l_status:\"Card_HC00094_1\"] applied by this hero, [l_status:\"Card_HC00094_1\"] gains an additional [buff_c]15%[/color] of its base effect. Stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00598_1": {
+    "ShowName": "Long Voyage Reserve",
+    "Description": "Internal resolution record."
+  },
+  "Trait_HST00602_1": {
+    "ShowName": "All-in Cannon",
+    "Description": "Internal resolution record."
+  },
+  "Trait_HST00599_1": {
+    "ShowName": "Plunder Again",
+    "Description": "The next Burn and Plunder costs [buff_c]{Layer}[/color] less."
+  },
+  "Trait_HST00278_2": {
+    "ShowName": "Tempered Immortality: HP",
+    "Description": "Gain [buff_c]{Layer}[/color] Max HP.",
+    "Remain": "Lasts until the end of the game",
+    "DefaultDescription": "Gain Max HP equal to stacks.\nLasts until the end of the game"
+  },
+  "Trait_HST00292_1": {
+    "ShowName": "Overload: Preparation",
+    "Description": "At the start of this fight initiated by [l_card:\"10\"], gain ATK equal to [buff_c]25%[/color] of current Shield until the fight ends.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of this fight initiated by [l_card:\"10\"], gain ATK equal to [buff_c]25%[/color] of current Shield until the fight ends.\nRemoved after triggering"
+  },
+  "Trait_HST00306_2": {
+    "ShowName": "Crushing Thunder: Crit DMG",
+    "Description": "Gain [buff_c]25%[/color] Critical Damage for this attack.",
+    "Remain": "Removed after this attack ends",
+    "DefaultDescription": "Gain [buff_c]25%[/color] Critical Damage for this attack.\nRemoved after this attack ends"
+  },
+  "Trait_HST00310_2": {
+    "ShowName": "Practice Makes Power: ATK",
+    "Description": "Gain [buff_c]{Layer}[/color] ATK.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "Gain ATK equal to stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00319_2": {
+    "ShowName": "Swift: Discard Record",
+    "Description": "When this [l_card:\"32\"] discards cards to its right, gain the corresponding [l_status:\"Trait_HST00319_1\"].",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "When this [l_card:\"32\"] discards cards to its right, gain the corresponding [l_status:\"Trait_HST00319_1\"].\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00363_1": {
+    "ShowName": "Shield Wall",
+    "Description": "In fights, the Bart who applied this status takes all damage that this unit would take next, and 1 stack is removed.\nTriggers only while Bart is also present.",
+    "DefaultDescription": "In fights, the Bart who applied this status takes all damage that this unit would take next, and 1 stack is removed.\nTriggers only while Bart is also present."
+  },
+  "Trait_HST00386_1": {
+    "ShowName": "Vulnerable",
+    "Description": "In fights, the Gillis who applied this status prioritizes attacking this unit with her first attack after [l_status:\"Hero_021_4\"] ends.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In fights, the Gillis who applied this status prioritizes attacking this unit with her first attack after [l_status:\"Hero_021_4\"] ends.\nLasts until the fight ends"
+  },
+  "Trait_HST00393_2": {
+    "ShowName": "Target Record",
+    "Description": "Already attacked by [l_card:\"126\"].",
+    "DefaultDescription": "Already attacked by [l_card:\"126\"]."
+  },
+  "Trait_HST00395_2": {
+    "ShowName": "Life on the Edge: Resolution",
+    "Description": "In this fight initiated by [l_card:\"36\"], both sides gain [buff_c]10%[/color] Damage Dealt at the start of each Round. Stacks.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In this fight initiated by [l_card:\"36\"], both sides gain [buff_c]10%[/color] Damage Dealt at the start of each Round. Stacks.\nLasts until the fight ends"
+  },
+  "Trait_HST00396_1": {
+    "ShowName": "Mind's Eye",
+    "Description": "The Lubos who applied this status prioritizes attacking this unit.",
+    "Remain": "Removed after this Lubos's next attack hits this unit",
+    "DefaultDescription": "The Lubos who applied this status prioritizes attacking this unit.\nRemoved after this Lubos's next attack hits this unit"
+  },
+  "Trait_HST00396_2": {
+    "ShowName": "Mind's Eye Pursuit",
+    "Description": "Prioritize attacking units with [l_status:\"Trait_HST00396_1\"] applied by this hero.",
+    "DefaultDescription": "Prioritize attacking units with [l_status:\"Trait_HST00396_1\"] applied by this hero."
+  },
+  "Trait_HST00402_1": {
+    "ShowName": "Pursuit",
+    "Description": "The Stone Hound summoned by the Kaka who applied this status prioritizes attacking this unit.",
+    "Remain": "Lasts until death",
+    "DefaultDescription": "The Stone Hound summoned by the Kaka who applied this status prioritizes attacking this unit.\nLasts until death"
+  },
+  "Trait_HST00402_2": {
+    "ShowName": "Hunting Guidance",
+    "Description": "The Stone Hound prioritizes attacking units with [l_status:\"Trait_HST00402_1\"] applied by this hero.",
+    "DefaultDescription": "The Stone Hound prioritizes attacking units with [l_status:\"Trait_HST00402_1\"] applied by this hero."
+  },
+  "Trait_HST00402_3": {
+    "ShowName": "Scent of Blood: Hit Record",
+    "Description": "After [l_card:\"38\"] hits an enemy hero, apply [l_status:\"Trait_HST00402_1\"] to them.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "After [l_card:\"38\"] hits an enemy hero, apply [l_status:\"Trait_HST00402_1\"] to them.\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00405_2": {
+    "ShowName": "Lone Hound's Might: Resolution",
+    "Description": "In this fight initiated by [l_card:\"39\"], if the Stone Hound is the only ally, it gains [buff_c]100%[/color] Critical Chance.",
+    "Remain": "Lasts until the fight ends",
+    "DefaultDescription": "In this fight initiated by [l_card:\"39\"], if the Stone Hound is the only ally, it gains [buff_c]100%[/color] Critical Chance.\nLasts until the fight ends"
+  },
+  "Trait_HST00463_2": {
+    "ShowName": "Decree Turret Source",
+    "Description": "This Turret was created by [l_card:\"71\"].",
+    "DefaultDescription": "This Turret was created by [l_card:\"71\"]."
+  },
+  "Trait_HST00476_1": {
+    "ShowName": "Opening Search",
+    "Description": "At the start of the first action phase, search for [key_c]1[/color] each of [l_card:\"78\"][l_card:\"79\"][l_card:\"80\"] and add them to your hand.",
+    "Remain": "Removed after triggering",
+    "DefaultDescription": "At the start of the first action phase, search for [key_c]1[/color] each of [l_card:\"78\"][l_card:\"79\"][l_card:\"80\"] and add them to your hand.\nRemoved after triggering"
+  },
+  "Trait_HST00499_1": {
+    "ShowName": "Intimidation: Hit Record",
+    "Description": "When this [l_card:\"96\"] hits an enemy hero on the same tile or at least [key_c]2[/color] different enemy heroes, add extra [l_card:\"95\"] counters according to learned skills.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "When this [l_card:\"96\"] hits an enemy hero on the same tile or at least [key_c]2[/color] different enemy heroes, add extra [l_card:\"95\"] counters according to learned skills.\nRemoved after this card's effect ends"
+  },
+  "Trait_HST00502_1": {
+    "ShowName": "Territorial Dominance",
+    "Description": "Each [key_c]1[/color] enemy hero hit by this [l_card:\"97\"] grants [debuff_c]1[/color] extra [l_card:\"95\"] counter.",
+    "Remain": "Removed after this card's effect ends",
+    "DefaultDescription": "Each [key_c]1[/color] enemy hero hit by this [l_card:\"97\"] grants [debuff_c]1[/color] extra [l_card:\"95\"] counter.\nRemoved after this card's effect ends"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "BOM00001": {
+    "ShowName": "Clean Sweep",
+    "Description": "Win with a 3:0 scoreline"
+  },
+  "BOM00002": {
+    "ShowName": "Victory",
+    "Description": "Win with a 3:1 scoreline"
+  },
+  "BOM00003": {
+    "ShowName": "Narrow Victory",
+    "Description": "Win with a 3:2 scoreline"
+  },
+  "BOM00004": {
+    "ShowName": "Gold Domination III",
+    "Description": "Avg. Gold Diff. of 10000"
+  },
+  "BOM00005": {
+    "ShowName": "Gold Domination II",
+    "Description": "Avg. Gold Diff. of 7500"
+  },
+  "BOM00006": {
+    "ShowName": "Gold Domination I",
+    "Description": "Avg. Gold Diff. of 5000"
+  },
+  "BOM00007": {
+    "ShowName": "Damage Domination III",
+    "Description": "Avg. damage Diff. of 10000"
+  },
+  "BOM00008": {
+    "ShowName": "Damage Domination II",
+    "Description": "Avg. damage Diff. of 7500"
+  },
+  "BOM00009": {
+    "ShowName": "Damage Domination I",
+    "Description": "Avg. damage Diff. of 5000"
+  },
+  "BOM00010": {
+    "ShowName": "Kill Count Domination III",
+    "Description": "Avg. kill Diff. of 10"
+  },
+  "BOM00011": {
+    "ShowName": "Kill Count Domination II",
+    "Description": "Avg. kill Diff. of 8"
+  },
+  "BOM00012": {
+    "ShowName": "Kill Count Domination I",
+    "Description": "Avg. kill Diff. of 6"
+  },
+  "BOM00013": {
+    "ShowName": "Resource Control III",
+    "Description": "Resource team win rate of 100%"
+  },
+  "BOM00014": {
+    "ShowName": "Resource Control II",
+    "Description": "Resource team win rate of 85%"
+  },
+  "BOM00015": {
+    "ShowName": "Resource Control I",
+    "Description": "Resource team win rate of 70%"
+  },
+  "BOM00016": {
+    "ShowName": "Swift Victory III",
+    "Description": "Avg. turns to victory under 50"
+  },
+  "BOM00017": {
+    "ShowName": "Swift Victory II",
+    "Description": "Avg. turns to victory under 60"
+  },
+  "BOM00018": {
+    "ShowName": "Swift Victory I",
+    "Description": "Avg. turns to victory under 70"
+  },
+  "BOM00019": {
+    "ShowName": "Undying Legion",
+    "Description": "Zero total deaths"
+  },
+  "BOM00020": {
+    "ShowName": "High-Efficiency Engage III",
+    "Description": "Avg. kill at engage of 2"
+  },
+  "BOM00021": {
+    "ShowName": "High-Efficiency Engage II",
+    "Description": "Avg. kill at engage of 1"
+  },
+  "BOM00022": {
+    "ShowName": "High-Efficiency Engage I",
+    "Description": "Avg. kill at engage of 0.5"
+  },
+  "BOM00023": {
+    "ShowName": "No One Spared III",
+    "Description": "Wipe out the opposing team 8 times"
+  },
+  "BOM00024": {
+    "ShowName": "No One Spared II",
+    "Description": "Wipe out the opposing team 6 times"
+  },
+  "BOM00025": {
+    "ShowName": "No One Spared I",
+    "Description": "Wipe out the opposing team 4 times"
+  },
+  "BOM00026": {
+    "ShowName": "Killing Spree Rhythm III",
+    "Description": "Avg. turn for kills under 5"
+  },
+  "BOM00027": {
+    "ShowName": "Killing Spree Rhythm II",
+    "Description": "Avg. turn for kills under 10"
+  },
+  "BOM00028": {
+    "ShowName": "Killing Spree Rhythm I",
+    "Description": "Avg. turn for kills under 15"
+  },
+  "BOM00029": {
+    "ShowName": "First Blood in a Flash III",
+    "Description": "Avg. turn for first blood under 20"
+  },
+  "BOM00030": {
+    "ShowName": "First Blood in a Flash II",
+    "Description": "Avg. turn for first blood under 30"
+  },
+  "BOM00031": {
+    "ShowName": "First Blood in a Flash I",
+    "Description": "Avg. turn for first blood under 40"
+  },
+  "BOM00032": {
+    "ShowName": "Quick First Turret III",
+    "Description": "Average first turret destruction turn is below 20."
+  },
+  "BOM00033": {
+    "ShowName": "Quick First Turret II",
+    "Description": "Average first turret destruction turn is below 30."
+  },
+  "BOM00034": {
+    "ShowName": "Quick First Turret I",
+    "Description": "Average first turret destruction turn is below 40."
+  },
+  "BOM00035": {
+    "ShowName": "Dominant Early Game III",
+    "Description": "Avg. total kills by turn 45 reaching 5"
+  },
+  "BOM00036": {
+    "ShowName": "Dominant Early Game II",
+    "Description": "Avg. total kills by turn 45 reaching 3"
+  },
+  "BOM00037": {
+    "ShowName": "Dominant Early Game I",
+    "Description": "Avg. total kills by turn 45 reaching 2"
+  },
+  "BOM00038": {
+    "ShowName": "Decisive Victory III",
+    "Description": "Final battle team win rate of 100%"
+  },
+  "BOM00039": {
+    "ShowName": "Decisive Victory II",
+    "Description": "Final battle team win rate of 85%"
+  },
+  "BOM00040": {
+    "ShowName": "Decisive Victory I",
+    "Description": "Final battle team win rate of 70%"
+  },
+  "BOM00041": {
+    "ShowName": "Clean Sweep",
+    "Description": "Win with a 2:0 scoreline"
+  },
+  "BOM00042": {
+    "ShowName": "Victory",
+    "Description": "Win with a 2:1 scoreline"
+  }
+}

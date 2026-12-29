@@ -1,0 +1,886 @@
+{
+  "ClubDevelopAI": {
+    "Title": "Attributes Growing of AI Club Athletes",
+    "Desc": "During the game, the attributes of AI Club Athletes will grow as the game progresses.",
+    "TextureUrl": "Texture/CustomOption/AI俱乐部是否能够成长.png",
+    "Item1": "Disabled",
+    "Item2": "Slow",
+    "Item3": "Medium",
+    "Item4": "Fast"
+  },
+  "AthleteAbilityBaseAI": {
+    "Title": "Initial attributes of AI Club Athletes",
+    "Desc": "The initial attribute levels of the athletes in the AI Club.",
+    "TextureUrl": "Texture/CustomOption/AI选手属性.png",
+    "Item1": "Low",
+    "Item2": "Medium",
+    "Item3": "High",
+    "Item4": "Very High"
+  },
+  "BpAI": {
+    "Title": "Difficulty (BP)",
+    "Desc": "Level of AI strategy during the Ban-pick phase.",
+    "TextureUrl": "Texture/CustomOption/BPAI难度.png",
+    "Item1": "Very Easy",
+    "Item2": "Easy",
+    "Item3": "Normal",
+    "Item4": "Hard",
+    "Item5": "Very Hard"
+  },
+  "CardAI": {
+    "Title": "Difficulty (Playing Card)",
+    "Desc": "Level of AI strategy during the game.",
+    "TextureUrl": "Texture/CustomOption/打牌AI难度.png",
+    "Item1": "Very Easy",
+    "Item2": "Easy",
+    "Item3": "Normal",
+    "Item4": "Hard",
+    "Item5": "Very Hard"
+  },
+  "HeroMasteryDevelop": {
+    "Title": "Difficulty in Hero Mastery Growing",
+    "Desc": "The higher the difficulty in developing Hero Mastery, the more EXP are required to increase the Hero Mastery level.\n\nHero Mastery: As the Hero Mastery level increases, the hero gains additional attributes or enhance hero feat.",
+    "TextureUrl": "Texture/CustomOption/英雄熟练度养成难度.png",
+    "Item1": "Low",
+    "Item2": "Medium",
+    "Item3": "High",
+    "Item4": "Very High"
+  },
+  "AthleteAbilityDevelop": {
+    "Title": "Difficulty in Attribute Growing",
+    "Desc": "The higher the difficulty in attribute development, the more EXP are required to increase the athlete's attribute level.\n\nAttribute: Determines the athlete's hit rate, evasion, and affects the attributes and Farming Efficiency of using heroes.",
+    "TextureUrl": "Texture/CustomOption/属性养成难度.png",
+    "Item1": "Low",
+    "Item2": "Medium",
+    "Item3": "High",
+    "Item4": "Very High"
+  },
+  "AthleteComprehend": {
+    "Title": "Difficulty in Enlightenment",
+    "Desc": "The higher the difficulty in enlightenment, the more time it takes for the athlete to reach enlightenment.\n\nEnlightenment: When the enlightenment progress is completed, the athlete can choose to replace their Athlete Card once.",
+    "TextureUrl": "Texture/CustomOption/选手领悟难度.png",
+    "Item1": "Low",
+    "Item2": "Medium",
+    "Item3": "High",
+    "Item4": "Very High"
+  },
+  "TrainPoint": {
+    "Title": "Difficulty in Gaining Training Point",
+    "Desc": "The higher the difficulty in obtaining Training Points, the fewer Training Points are obtained through various gameplay methods.\n(Training Points are a resource mainly used to improve athletes.)",
+    "TextureUrl": "Texture/CustomOption/训练点数获取难度.png",
+    "Item1": "Low",
+    "Item2": "Medium",
+    "Item3": "High"
+  },
+  "TransferBudget": {
+    "Title": "Budget in Transfer Window",
+    "Desc": "Transfer budget refers to the resources required to buy players during the transfer window.",
+    "TextureUrl": "Texture/CustomOption/转会期预算情况.png",
+    "Item1": "Rich",
+    "Item2": "Medium",
+    "Item3": "Tight"
+  },
+  "FanAdd": {
+    "Title": "Follower Increasing",
+    "Desc": "The faster the growth rate of followers, the quicker followers are obtained through various gameplay methods.",
+    "TextureUrl": "Texture/CustomOption/粉丝数增长速度.png",
+    "Item1": "High",
+    "Item2": "Medium",
+    "Item3": "Low",
+    "Item4": "Very Low"
+  },
+  "ClubUpgrade": {
+    "Title": "Reveal All Club Upgrade Items",
+    "Desc": "The reveal status of club upgrade item at the start of the game.",
+    "TextureUrl": "Texture/CustomOption/俱乐部升级是否全开.png",
+    "FalseDesc": "Classic gameplay mode, only the upgrade items that can currently be upgraded are revealed.",
+    "TrueDesc": "All upgrade projects are fully revealed at the beginning of the game, and upgrades ignore Coach Level restrictions."
+  },
+  "HeroMasteryDevelopAI": {
+    "Title": "Hero Mastery Growing of AI Club Athletes",
+    "Desc": "During the game, the AI Club athletes' Heroes Mastery level will increase as the game progresses.",
+    "TextureUrl": "Texture/CustomOption/AI俱乐部熟练度成长.png",
+    "Item1": "Slow",
+    "Item2": "Medium",
+    "Item3": "Fast",
+    "Item4": "Disabled"
+  },
+  "ClubCreate": {
+    "Title": "Custom Initial Athletes",
+    "Desc": "During the club creation at the beginning, you can customize players according to your preferences.",
+    "TextureUrl": "Texture/CustomOption/创建团队时是否完全自定义.png",
+    "FalseDesc": "Classic gameplay mode, choose from randomly generated players.",
+    "TrueDesc": "Create players using a point-buy rule, and fully customize their name, appearance, and age."
+  },
+  "AthleteReroll": {
+    "Title": "Reroll Times in Athletes Creation",
+    "Desc": "During the club creation, you can choose the number of times players can be re-generated.",
+    "TextureUrl": "Texture/CustomOption/创建团队时能够重roll选手次数.png",
+    "Item1": "3 Each Position",
+    "Item2": "5 Each Position",
+    "Item3": "15 in Total",
+    "Item4": "25 in Total",
+    "Item5": "Unlimited"
+  },
+  "HeroPoolMax": {
+    "Title": "Hero Pool Limit",
+    "Desc": "The maximum number of heroes an athlete can use simultaneously. When reaching this limit, the athlete cannot add more heroes to their hero pool.",
+    "TextureUrl": "Texture/CustomOption/选手英雄池上限.png",
+    "Item1": "12",
+    "Item2": "14",
+    "Item3": "16"
+  },
+  "HeroRole": {
+    "Title": "If Heroes Can Be in Any Position",
+    "Desc": "Select that if Heroes can be in any position.",
+    "TextureUrl": "Texture/CustomOption/英雄是否可以自由选择位置.png",
+    "FalseDesc": "Classic gameplay mode, heroes can only be learned and used by athletes in corresponding positions.",
+    "TrueDesc": "All athletes in every position can learn and use any hero."
+  },
+  "SpecialFight": {
+    "Title": "Participate in Objective Fight",
+    "Desc": "At the start of an Objective Fight (such as a Dragon or Herald fight), both the player and AI can choose not to participate. Choosing not to participate awards the opposing team the victory.",
+    "TextureUrl": "Texture/CustomOption/资源团是否可以不参加.png",
+    "FalseDesc": "Classic gameplay mode, participation in objective fights is mandatory.",
+    "TrueDesc": "Both player and AI can choose not to participate in an objective fight."
+  },
+  "AthleteSepcial": {
+    "Title": "Play Style",
+    "Desc": "In the case where this option is set to \"Yes\", players can configure the health threshold for their athletes to recall during matches, as well as the jungle routes for jungle athletes.",
+    "TextureUrl": "Texture/CustomOption/是否开启选手的风格2.png"
+  },
+  "AthleteSepcialAI": {
+    "Title": "Play Style (AI)",
+    "Desc": "In the scenario where this option is set to \"Yes,\" you can configure the health threshold for AI athletes to recall during matches and the jungle routes for jungle athletes.",
+    "TextureUrl": "Texture/CustomOption/AI选手是否开启风格2.png"
+  },
+  "HeroReturnAI": {
+    "Title": "HP Threshold of Recalling",
+    "Desc": "The HP threshold for AI athletes to automatically recall during matches. When their HP drops below this threshold, athletes will automatically recall during the current turn.",
+    "TextureUrl": "Texture/CustomOption/AI选手回城血量.png",
+    "Item1": "Custom",
+    "Item2": "50%",
+    "Item3": "30%"
+  },
+  "HitMiss": {
+    "Title": "Resolve Attack Miss",
+    "Desc": "The resolution method when an attack misses.",
+    "TextureUrl": "Texture/CustomOption/对战中的未命中时处理.png",
+    "Item1": "No Damage",
+    "Item2": "10% Damage",
+    "Item3": "20% Damage",
+    "Item4": "30% Damage",
+    "Item5": "50% Damage"
+  },
+  "ReturnCard": {
+    "Title": "Permanent Recall Card",
+    "Desc": "A special \"Recall\" card will permanently reside in the hand, allowing the player to choose an ally hero to immediately recall to base and restore all health, without being discarded.",
+    "TextureUrl": "Texture/CustomOption/是否回城卡常驻.png",
+    "Item1": "Disabled",
+    "Item2": "Cost 2",
+    "Item3": "Cost 3"
+  },
+  "ProtectLaneCard": {
+    "Title": "Defend Lane Card",
+    "Desc": "When a non-jungle hero dies, a special \"Defend Lane\" card is spawned and added to the hand. It allows the player to temporarily send a hero to the corresponding lane. The \"Defend Lane\" card is removed when the corresponding hero revives.",
+    "TextureUrl": "Texture/CustomOption/是否守线.png",
+    "Item1": "Disabled",
+    "Item2": "Cost 2",
+    "Item3": "Cost 3"
+  },
+  "AddBaseHeroToSpecialFight": {
+    "Title": "Heroes at Nexus Participate in Objective Fight",
+    "Desc": "Choose whether heroes at the Nexus hex can participate in Objective Fights.",
+    "TextureUrl": "Texture/CustomOption/处在基地的英雄是否参与资源团.png",
+    "FalseDesc": "Heroes located at the Nexus hex cannot participate in objective fights.",
+    "TrueDesc": "Classic gameplay mode, objective fights allow relevant heroes from any position to participate."
+  },
+  "GameRuleChange": {
+    "Title": "Mode of Changes to Minor Rules",
+    "Desc": "Select a minor rule changing mode.",
+    "TextureUrl": "Texture/CustomOption/玩法规则变更模式.png",
+    "Item1": "Gradual Addition",
+    "Item2": "Fixed",
+    "Item3": "Replacement",
+    "Item4": "Rotation",
+    "Item5": "Random Replacement",
+    "ChangeDesc": "Effective from next version"
+  },
+  "EnableGameRule": {
+    "Title": "Version Change",
+    "Desc": "Starting from the League 2, at the beginning of each season, a new version is introduced, changing the available equipment, major rules, and minor rules. Every other month, there are minor version updates to adjust the minor rules. If this option is set to \"No\", there are no version changes.",
+    "TextureUrl": "Texture/CustomOption/是否开启版本规则.png",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": ""
+  },
+  "EnableSurvey": {
+    "Title": "Survey of Version Rules",
+    "Desc": "In the case where this option is set to \"Yes\", before the version changes, a new survey is introduced. You can select several rules from it that you don't want to appear in the upcoming version changes.",
+    "TextureUrl": "Texture/CustomOption/是否会有版本前问卷事务.png",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": ""
+  },
+  "EquipmentCount": {
+    "Title": "Amount of Equipment per Version",
+    "Desc": "The number of equipment items available in the equipment pool each season.",
+    "TextureUrl": "Texture/CustomOption/装备数量.png",
+    "Item1": "Fewer",
+    "Item2": "Medium",
+    "Item3": "More",
+    "Item4": "Many",
+    "ChangeDesc": "Effective from next season"
+  },
+  "ExtraEquipment": {
+    "Title": "Equipment Added per Minor Version",
+    "Desc": "The number of new equipment added during the minor version update in the first week of each month.",
+    "TextureUrl": "Texture/CustomOption/新版本添加装备数量.png",
+    "Item1": "0",
+    "Item2": "2",
+    "Item3": "3",
+    "Item4": "",
+    "ChangeDesc": "Effective from next version"
+  },
+  "UnlockHeroFrequency": {
+    "Title": "Frequency of New Heroes Unlocking",
+    "Desc": "At the start of the game, only a portion of the heroes are available, with the remaining heroes gradually unlocked with each version change.",
+    "TextureUrl": "Texture/CustomOption/英雄解锁速度.png",
+    "Item1": "All Unlocked at The Start",
+    "Item2": "Each Month",
+    "Item3": "Each 2 Months",
+    "Item4": ""
+  },
+  "RegularMatch": {
+    "Title": "Format (Regular)",
+    "Desc": "Format of regular season. Single game in longer schedule makes growing slowlier because of amount of games increased.",
+    "TextureUrl": "Texture/CustomOption/常规赛赛制.png",
+    "Item1": "BO1",
+    "Item2": "BO3",
+    "Item3": "",
+    "Item4": "",
+    "ChangeDesc": "Effective from next season"
+  },
+  "PlayOffsMatch": {
+    "Title": "Format (Playoffs)",
+    "Desc": "Format of playoffs before this grand final. Single game in longer schedule makes growing slowlier because of amount of games increased.",
+    "TextureUrl": "Texture/CustomOption/季后赛赛制.png",
+    "Item1": "BO1",
+    "Item2": "BO3",
+    "Item3": "BO5",
+    "Item4": "",
+    "ChangeDesc": "Effective from next season"
+  },
+  "PlayOffsFinalMatch": {
+    "Title": "Format (Final of Playoffs)",
+    "Desc": "Format of playoffs grand final. Single game in longer schedule makes growing slowlier because of amount of games increased.",
+    "TextureUrl": "Texture/CustomOption/季后赛决赛赛制.png",
+    "Item1": "BO1",
+    "Item2": "BO3",
+    "Item3": "BO5",
+    "Item4": "",
+    "ChangeDesc": "Effective from next season"
+  },
+  "WorldTournamentGroupMatch": {
+    "Title": "Format of The Worlds (Group Stage)",
+    "Desc": "Format of the group stage in The Worlds. Single game in longer schedule makes growing slowlier because of amount of games increased.",
+    "TextureUrl": "Texture/CustomOption/世界赛小组赛赛制.png",
+    "Item1": "BO1",
+    "Item2": "BO3",
+    "Item3": "BO5",
+    "Item4": "",
+    "ChangeDesc": "Effective from next season"
+  },
+  "WorldTournamentKnockoutMatch": {
+    "Title": "Format of The Worlds (Eliminating Stage)",
+    "Desc": "Format of the eliminating stage before grand final in The Worlds. Single game in longer schedule makes growing slowlier because of amount of games increased.",
+    "TextureUrl": "Texture/CustomOption/世界赛淘汰赛赛制.png",
+    "Item1": "BO1",
+    "Item2": "BO3",
+    "Item3": "BO5",
+    "Item4": "",
+    "ChangeDesc": "Effective from next season"
+  },
+  "WorldTournamentFinalMatch": {
+    "Title": "Format of The Worlds (Grand Final)",
+    "Desc": "Format of the grand final in The Worlds. Single game in longer schedule makes growing slowlier because of amount of games increased.",
+    "TextureUrl": "Texture/CustomOption/世界赛决赛赛制.png",
+    "Item1": "BO1",
+    "Item2": "BO3",
+    "Item3": "BO5",
+    "Item4": "",
+    "ChangeDesc": "Effective from next season"
+  },
+  "TimeToBan3": {
+    "Title": "When to 3 Bans",
+    "Desc": "When the game progresses to the \"3 bans\" stage. \n\nNote: Once the game progresses to \"5 bans\", it cannot revert to 3 bans.",
+    "TextureUrl": "Texture/CustomOption/何时禁用数量到达3.png",
+    "Item1": "League 2",
+    "Item2": "League 1",
+    "Item3": "Premier League",
+    "ChangeDesc": "Effective from next season"
+  },
+  "TimeToBan5": {
+    "Title": "When to 5 Bans",
+    "Desc": "When the game progresses to the \"5 bans\" stage. \n\nNote: Once the game progresses to \"5 bans\", it cannot revert to 3 bans.",
+    "TextureUrl": "Texture/CustomOption/何时禁用数量到达5.png",
+    "Item1": "League 2",
+    "Item2": "League 1",
+    "Item3": "Premier League",
+    "ChangeDesc": "Effective from next season"
+  },
+  "PlayerRandomMatch": {
+    "Title": "Random Matchup",
+    "Desc": "Select generation mode of regular season matchups.",
+    "TextureUrl": "Texture/CustomOption/赛程是否随机.png",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "FalseDesc": "Classic gameplay mode, clubs are arranged in order from weak to strong in the regular season matchups.",
+    "TrueDesc": "In the regular season of the league, matchups are randomly scheduled.",
+    "ChangeDesc": "Effective from next season"
+  },
+  "EnableYouthTrain": {
+    "Title": "Youth Academy Athletes",
+    "Desc": "In the case where this option is set to \"Yes\", players can buy youth academy athletes during the transfer window and develop them in the league. Youth academy athletes cannot immediately participate in matches upon joining the club but instead become regular players after several seasons. The time for them to become regular players is at the beginning of the transfer window.",
+    "TextureUrl": "Texture/CustomOption/是否有青训.png",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": ""
+  },
+  "RetireAge": {
+    "Title": "Age of Retirement",
+    "Desc": "The retirement age for athletes, who permanently leave their club upon retirement. The retirement time is at the beginning of the transfer window.",
+    "TextureUrl": "Texture/CustomOption/退役年龄.png",
+    "Item1": "24 years old",
+    "Item2": "24-28",
+    "Item3": "28 years old",
+    "Item4": "Never"
+  },
+  "AthleteName": {
+    "Title": "Change ID Freely",
+    "Desc": "In the case where this option is set to \"Yes\", you can edit athletes by clicking on their ID in the Athlete interface.",
+    "TextureUrl": "Texture/CustomOption/选手姓名能否任意更改.png",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": ""
+  },
+  "ClubNameLogo": {
+    "Title": "Frequency of Changing Team Logo",
+    "Desc": "You can change your team's logo and name at specified times.",
+    "TextureUrl": "Texture/CustomOption/队名队徽更改周期.png",
+    "Item1": "Disabled",
+    "Item2": "Each Year",
+    "Item3": "Each Season",
+    "Item4": ""
+  },
+  "EnableCoachNote": {
+    "Title": "Coach Notes Remind",
+    "Desc": "In the case where this option is set to \"Yes\", Coach Notes is automatically opend after each game.\n\nThe Coach Notes allows you to record your understanding of hero counters, synergy relationships, hero ratings, and edit hero tags according to their own understanding. During the banning phase, players can quickly find the best BP choices based on the content of the Coach Notes.\n\nNote: Coach's Notes start in a blank state, and all content needs to be filled in by you.",
+    "TextureUrl": "Texture/CustomOption/是否关闭教练笔记.png",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": ""
+  },
+  "EquipMode": {
+    "Title": "Equipment Set among Different Athletes",
+    "Desc": "You can set a hero equipment configuration for each athlete.",
+    "TextureUrl": "Texture/CustomOption/不同选手之间是否共同英雄装备配置.png",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "FalseDesc": "Different athletes save the same equipment configuration for the same hero.",
+    "TrueDesc": "Different athletes save different equipment configurations for the same hero."
+  },
+  "PlayRuleFilter": {
+    "Title": "Minor Rules Filter",
+    "Desc": "Choose version rules that appear in the game.",
+    "TextureUrl": "Texture/CustomOption/玩法版本筛选.png",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": ""
+  },
+  "FightRuleFilter": {
+    "Title": "Major Rules Filter",
+    "Desc": "Choose version rules that appear in the game.",
+    "TextureUrl": "Texture/CustomOption/节奏版本筛选.png",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": ""
+  },
+  "PresenceValue": {
+    "Title": "Extra Presence for low HP units",
+    "Desc": "During fights, units below 30% Max HP gains additional Presence.",
+    "TextureUrl": "Texture/CustomOption/低生命值增加存在感.png",
+    "Item1": "No",
+    "Item2": "+2",
+    "Item3": "+4",
+    "Item4": "+6",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "FixedClubEnable": {
+    "Title": "Fixed Specific Athletes",
+    "Desc": "In the case where this option is set to \"Yes\", some specific athletes from certain clubs will not be listed or replaced."
+  },
+  "PreferentialModPortrait": {
+    "Title": "Prior Use Mod Appearance",
+    "Desc": "In the case where this option is set to \"Yes\", Athletes spawned will prior use appearance from Mods."
+  },
+  "AthleteNameLanguage": {
+    "Title": "Player ID Language",
+    "Desc": "The language used to generate each player's ID.",
+    "Item1": "Use Game Language",
+    "Item2": "Chinese",
+    "Item3": "English"
+  },
+  "RemoveEquipment": {
+    "Title": "Equipment Removed per Minor Version",
+    "Desc": "The number of old equipment removed during the minor version update in the first week of each month.\nRemoved amount cannot be more than added amount of equipment per Minor Version.",
+    "TextureUrl": "",
+    "Item1": "0",
+    "Item2": "1",
+    "Item3": "2",
+    "ChangeDesc": "Effective from next minor version"
+  },
+  "SkipInternetCafe": {
+    "Title": "Skip Challenger Series",
+    "Desc": "In the case where this option is set to \"Yes\", you will enter League 2 immediatly after creating club.\nNote: We don't recommend players to skip for the first time."
+  },
+  "EnableHardCore": {
+    "Title": "Enable Hardcore Mode",
+    "Desc": "",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "EnableMultipleCardBuild": {
+    "Title": "Enable Player Tactical Styles",
+    "Desc": "",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "EnablePersonality": {
+    "Title": "Enable Player Personalities",
+    "Desc": "When set to Yes, players generate 3 personality traits that affect their Ability caps.",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "PersonalityEffectMaxAbility": {
+    "Title": "Do Personalities Affect Player Potential?",
+    "Desc": "",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "AthleteRole": {
+    "Title": "Athlete Position Free",
+    "Desc": "In the case where this option is set to \"Yes\", Athletes can be changed into any position.",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "EnableHeroAbilityChange": {
+    "Title": "Hero Variant",
+    "Desc": "In the case where this option is set to \"Yes\", Hero Feat will be part of the version rules and will change with each update. A random selection of heroes will be adjusted in each version.",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "EnableHeroCardTupleChange": {
+    "Title": "Enable Hero Deck Changes",
+    "Desc": "When set to Yes, Hero Decks change with patches as part of the version rules.",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "HeroChangeStart": {
+    "Title": "When to Introduce Hero Variant",
+    "Desc": "When the game progresses to introduce hero variant update.",
+    "Item1": "League 2",
+    "Item2": "League 1",
+    "Item3": "Premier League",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "HeroChangeType": {
+    "Title": "Hero Variant Update Mode",
+    "Desc": "Update Mode of Hero Feat.",
+    "Item1": "Self-Adjustment",
+    "Item2": "Random",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "HeroAbilityChangeCountSeason": {
+    "Title": "Hero Variant Update (Major Ver.)",
+    "Desc": "The number of hero feats adjusted during the major update (Beginning of each season in CPL/LTE).",
+    "Item1": "3",
+    "Item2": "5",
+    "Item3": "10",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "HeroAbilityChangeCountMonth": {
+    "Title": "Hero Variant Update (Minor Ver.)",
+    "Desc": "The number of hero feats adjusted during the minor update (Beginning of each month in CPL/LTE).",
+    "Item1": "3",
+    "Item2": "5",
+    "Item3": "10",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "HeroCardTupleChangeCountSeason": {
+    "Title": "Hero Deck Changes at Season Start",
+    "Desc": "The number of Hero Decks adjusted by the patch at the start of a season.",
+    "Item1": "3",
+    "Item2": "5",
+    "Item3": "10",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "HeroCardTupleChangeCountMonth": {
+    "Title": "Monthly Hero Deck Changes",
+    "Desc": "The number of Hero Decks adjusted by the patch in the first week of each month.",
+    "Item1": "3",
+    "Item2": "5",
+    "Item3": "10",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "AIBPWaiting": {
+    "Title": "BP Phase Waiting",
+    "Desc": "In the case where this option is set to \"Yes\", there will be waiting time for the AI club during the BP phase.",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "CareerLifeCostMonth": {
+    "Title": "Career Life Decay (Base)",
+    "Desc": "At the end of each month, the athlete's career life will decay. When the career life reaches 0, the athlete will retire. This option determines the base decay value of the athlete's career life each month.",
+    "Item1": "No",
+    "Item2": "Low",
+    "Item3": "Middle",
+    "Item4": "High",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "CareerListCostAge": {
+    "Title": "Career Life Decay (Age)",
+    "Desc": "At the end of each month, the athlete's career life will decay. When the career life reaches 0, the athlete will retire. This option determines the extra decay value of the athlete's career life each month. This extra value is positively correlated with the athlete's age, meaning the older the athlete, the greater the extra decay value.",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "AbilityDecreaseAge": {
+    "Title": "Attribute Decay (Age)",
+    "Desc": "At the end of each season, the athlete will lose some attribute values, which is positively correlated with age (i.e., the older the athlete, the greater the decay value). This option determines the extent of the attribute value loss for the athlete.",
+    "Item1": "No",
+    "Item2": "Low",
+    "Item3": "Middle",
+    "Item4": "High",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "AbilityDecreaseAgeMax": {
+    "Title": "Max Value of Attribute Decay",
+    "Desc": "At the end of each season, the athlete will lose some attribute values, which is positively correlated with age (i.e., the older the athlete, the greater the decay value). This option determines the maximum amount of attribute value loss, meaning the athlete will not lose more than this value.",
+    "Item1": "4",
+    "Item2": "6",
+    "Item3": "8",
+    "Item4": "10",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "DisableOpTraits": {
+    "Title": "Forbid Powerful Traits",
+    "Desc": "In the case where this option is set to \"Yes\", the belowing traits will be forbidden to appear in the game.\n- Invoker",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "StartBudget": {
+    "Title": "Initial Funding",
+    "Desc": "You will gain Budget when Challenger Series is completed.",
+    "Item1": "5K",
+    "Item2": "50K",
+    "Item3": "200K",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "AthleteSignCost": {
+    "Title": "Sign Fee Level",
+    "Desc": "The cost of sign fee when signing contract with athletes.",
+    "Item1": "Free",
+    "Item2": "50%",
+    "Item3": "100%",
+    "Item4": "150%",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "AthleteSalary": {
+    "Title": "Salary Level",
+    "Desc": "The cost of salary when signing contract with athletes.",
+    "Item1": "Free",
+    "Item2": "50%",
+    "Item3": "100%",
+    "Item4": "150%",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "RandomHeroBatch": {
+    "Title": "Random Unlock Hero",
+    "Desc": "In the case where this option is set to \"Yes\", the initially unlocked heroes and the heroes unlocked later are randomly generated.",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "RandomBatchInit": {
+    "Title": "Initially Available Heroes",
+    "Desc": "Amount of initially available heroes.",
+    "Item1": "25",
+    "Item2": "30",
+    "Item3": "35",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "RandomBatchMin": {
+    "Title": "Unlock Heroes per Version (Min)",
+    "Desc": "Minimum number of heroes gradually unlocked with each version update.",
+    "Item1": "3",
+    "Item2": "4",
+    "Item3": "5",
+    "Item4": "6",
+    "Item5": "7",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "RandomBatchMax": {
+    "Title": "Unlock Heroes per Version (Max)",
+    "Desc": "Maximum number of heroes gradually unlocked with each version update.",
+    "Item1": "3",
+    "Item2": "4",
+    "Item3": "5",
+    "Item4": "6",
+    "Item5": "7",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "AbilityDecreasePotential": {
+    "Title": "Attribute Decay (Potential)",
+    "Desc": "At the end of each season, athletes lose some attribute values according to the potential of each attribute (higher potential levels mean less decay). Enabling this option makes athlete attributes decay according to potential."
+  },
+  "CardReplaceCost": {
+    "Title": "Tactic Training",
+    "Desc": "Upon reaching the Premier League, Intensive Training will unlock tactical training course. The course allows athletes to learn specific Athlete Cards indicated by player. This option will determine the cost of the tactical training course; if \"Not Available\" is selected, the course will not be unlocked.",
+    "Item1": "Not Available",
+    "Item2": "200 Training Points",
+    "Item3": "400 Training Points",
+    "Item4": "800 Training Points"
+  },
+  "FastBattle": {
+    "Title": "Quick Field Run",
+    "Desc": "Increase the speed of battlefield simulation.",
+    "Item1": "",
+    "Item2": "",
+    "Item3": "",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "GlobalBanpick": {
+    "Title": "Global BP",
+    "Desc": "This option determines when the Global BP mechanism is introduced in a match series.\n\nGlobal BP Rules for BO3/BO5 Matches:\nHero Removal: In a BO3/BO5 series, any hero picked by either team in a game will be banned for the remainder of that series.\nBO5 Special Rule (Game 5): If the match reaches Game 5 of a BO5, all previously removed heroes are reinstated. No BP phase occurs—both teams freely pick their compositions (It may result in mirror matchups).",
+    "Item1": "League 2",
+    "Item2": "League 1",
+    "Item3": "Premier League",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": "",
+    "WarningDesc": "Too few heroes may affect the experience"
+  },
+  "WorldsGameRuleResetCount": {
+    "Title": "Minor Rules Reroll (World Championship)",
+    "Desc": "During the World Championship, the number of times any play rule can be re-randomized each time the gameplay rules are changed.",
+    "TextureUrl": "",
+    "Item1": "0",
+    "Item2": "1",
+    "Item3": "2",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "BattleHitChanceBase": {
+    "Title": "Field Attack Hit Rate",
+    "Desc": "The base hit rate for field attacks (excluding harass) in the Conqueror Series.",
+    "Item1": "75% ",
+    "Item2": "85%",
+    "Item3": "95%",
+    "Item4": "100%"
+  },
+  "FightHitChanceBase": {
+    "Title": "Fight Hit Rate",
+    "Desc": "The base fight hit rate in the Conqueror Series.",
+    "Item1": "75% ",
+    "Item2": "85%",
+    "Item3": "95%",
+    "Item4": "100%"
+  },
+  "GainGoldRatioBase": {
+    "Title": "Gold from Farming",
+    "Desc": "This setting determines the amount of gold provided by economy sources affected by Farming Efficiency (such as salary, laning gold, and jungle creep gold) in the Conqueror Series.",
+    "Item1": "100% ",
+    "Item2": "110%",
+    "Item3": "120%"
+  },
+  "BanPickTimeLimit": {
+    "Title": "Countdown of Each BP Turn",
+    "Desc": "The time limit per ban/pick (BP) turn.",
+    "Item1": "60 seconds",
+    "Item2": "99 seconds",
+    "Item3": "Unlimited"
+  },
+  "VersionChangeRate": {
+    "Title": "Version Update (TCS)",
+    "Desc": "The frequency of update in the Conqueror Series.",
+    "Item1": "Normal",
+    "Item2": "Slow",
+    "Item3": "Very Slow"
+  },
+  "GlobalBanpickMode": {
+    "Title": "Global BP Mode",
+    "Desc": "Mode of Global BP.\nBilateral: If a hero is picked by either team, they will be removed from pool of both teams.\nUnilateral: If a hero is picked by one team, they will be removed from pool of the team.",
+    "TextureUrl": "",
+    "Item1": "No",
+    "Item2": "Bilateral",
+    "Item3": "Unilateral",
+    "Item4": "",
+    "Item5": "",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "ExtraTowerHp": {
+    "Title": "Turret bonus HP",
+    "Desc": "Increases base HP for all turrets (including the base), the added HP will apply to version rules.",
+    "TextureUrl": "",
+    "Item1": "0",
+    "Item2": "3",
+    "Item3": "5",
+    "Item4": "10",
+    "Item5": "15",
+    "FalseDesc": "",
+    "TrueDesc": "",
+    "ChangeDesc": ""
+  },
+  "SkipInternetCafe_FF": {
+    "Title": "Fast-Forward Affairs",
+    "Desc": "Automatically fast-forwards through affairs until the Season Preview.\nStops when an athlete’s Insight or a hero mastery upgrade offers multiple options to choose from."
+  }
+}

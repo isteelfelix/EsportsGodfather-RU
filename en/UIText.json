@@ -1,0 +1,602 @@
+{
+  "AthleteTrain_HeroPool": {
+    "Text": "Hero Pool Improved"
+  },
+  "AthleteTrain_HeroPool_Fail": {
+    "Text": "Success Rate for Next Try"
+  },
+  "AthleteTrain_NewSkill": {
+    "Text": "Select A New Skill Or Skip"
+  },
+  "AthleteTrain_MainAbility": {
+    "Text": "Major"
+  },
+  "AthleteTrain_MinorAbility": {
+    "Text": "Minor"
+  },
+  "AthleteTrain_SelectAbility": {
+    "Text": "Choose Training Attribute"
+  },
+  "AthleteTrain_OwnHero": {
+    "Text": "Learnt Hero"
+  },
+  "AthleteTrain_BreakTip": {
+    "Text": "Attributes has reached the limitation."
+  },
+  "AthleteTrain_UseCount": {
+    "Text": "Available Usable Times"
+  },
+  "AthleteTrain_Result": {
+    "Text": "Training Results"
+  },
+  "AthleteTrain_SuccessRate": {
+    "Text": "Success Rate"
+  },
+  "AthleteTrain_LearnNewHero": {
+    "Text": "Click to learn a new hero."
+  },
+  "SupportUs": {
+    "Text": "Support Us"
+  },
+  "Universe_None": {
+    "Text": "Unspecified"
+  },
+  "Universe_Poke": {
+    "Text": "Harassment"
+  },
+  "Universe_Move": {
+    "Text": "Movement"
+  },
+  "Universe_Fight": {
+    "Text": "Initiation"
+  },
+  "Universe_GetGold": {
+    "Text": "Gold Farming"
+  },
+  "Universe_Assistant": {
+    "Text": "SUP"
+  },
+  "Universe_GetExP": {
+    "Text": "EXP+{0}"
+  },
+  "Universe_Week": {
+    "Text": "Week"
+  },
+  "Universe_TrainPoint": {
+    "Text": "Training Point"
+  },
+  "Universe_CoachPoint": {
+    "Text": "Coach Point"
+  },
+  "Universe_Budget": {
+    "Text": "Budget"
+  },
+  "Universe_Fans": {
+    "Text": "Fans"
+  },
+  "Universe_Edit": {
+    "Text": "Edit"
+  },
+  "Universe_Hero": {
+    "Text": "Hero"
+  },
+  "Universe_Card": {
+    "Text": "Card"
+  },
+  "Universe_Trait": {
+    "Text": "Trait"
+  },
+  "Universe_Equip": {
+    "Text": "Equipment"
+  },
+  "Universe_Version": {
+    "Text": "Version"
+  },
+  "Universe_Rule": {
+    "Text": "Rule"
+  },
+  "Universe_Skill": {
+    "Text": "Skill"
+  },
+  "Universe_Archive": {
+    "Text": "Archive"
+  },
+  "Aggressive": {
+    "Text": "Offense"
+  },
+  "Defence": {
+    "Text": "Defense"
+  },
+  "Exercise": {
+    "Text": "Mechanics"
+  },
+  "Reflection": {
+    "Text": "Reflex"
+  },
+  "Farming": {
+    "Text": "Farming"
+  },
+  "AllAbility": {
+    "Text": "All"
+  },
+  "ReadyToGame_WeekIndex": {
+    "Text": "Round {0}"
+  },
+  "BP_Enemy_Pick": {
+    "Text": "Opponent Turn to Pick"
+  },
+  "BP_Enemy_Ban": {
+    "Text": "Opponent Turn to Ban"
+  },
+  "BP_Pick": {
+    "Text": "Your Turn to Pick {0}"
+  },
+  "BP_Ban": {
+    "Text": "Your Turn to Ban {0}"
+  },
+  "General_Title": {
+    "Text": "Tip"
+  },
+  "General_Age": {
+    "Text": "Age"
+  },
+  "General_Age_1": {
+    "Text": "years old"
+  },
+  "General_Fan": {
+    "Text": "Fans"
+  },
+  "General_AthleteEvasionFight": {
+    "Text": "Fight Evade"
+  },
+  "General_AthleteAccuracyBattle": {
+    "Text": "Field Hit"
+  },
+  "General_AthleteEvasionBattle": {
+    "Text": "Field Evade"
+  },
+  "General_AthleteAccuracyFight": {
+    "Text": "Fight Hit"
+  },
+  "General_AthleteEcoEfficiency": {
+    "Text": "Farming Efficiency"
+  },
+  "General_AthleteEcoTransferEfficiencyAttack": {
+    "Text": "Offensive Scaling"
+  },
+  "General_AthleteEcoTransferEfficiencyDefense": {
+    "Text": "Defensive Scaling"
+  },
+  "General_Harass": {
+    "Text": "Harass Rate"
+  },
+  "General_CardAttack": {
+    "Text": "Card Attack Rate"
+  },
+  "General_AthleteEvasionFight_Desc": {
+    "Text": "Reduce the chance of being hit when under attack during fight."
+  },
+  "General_AthleteAccuracyBattle_Desc": {
+    "Text": "Increase the chance of hitting when attacking or harassing in field."
+  },
+  "General_AthleteEvasionBattle_Desc": {
+    "Text": "Reduce the chance of being hit when under attack or harassed in field."
+  },
+  "General_AthleteAccuracyFight_Desc": {
+    "Text": "Increase the chance of hitting when attacking during fight."
+  },
+  "General_AthleteEcoEfficiency_Desc": {
+    "Text": "Increase gold gained from natural growth, laning and eliminating monsters."
+  },
+  "General_AthleteEcoTransferEfficiencyAttack_Desc": {
+    "Text": "Increase Attack Power provided by gold."
+  },
+  "General_AthleteEcoTransferEfficiencyDefense_Desc": {
+    "Text": "Increase Max HP provided by gold."
+  },
+  "General_Harass_Desc": {
+    "Text": "Hit rate of harass per turn."
+  },
+  "General_CardAttack_Desc": {
+    "Text": "Hit rate when using cards to attack the opposing lane hero on the field."
+  },
+  "General_RoundIndex": {
+    "Text": "Round {0}"
+  },
+  "HeroConfig_EquipTip": {
+    "Text": "Equipment is not Selected."
+  },
+  "MVP_CG": {
+    "Text": "Click to Continue"
+  },
+  "BattleData_Damage": {
+    "Text": "Damage"
+  },
+  "BattleData_TakeDamage": {
+    "Text": "Dmg Absorbed"
+  },
+  "BattleData_ECO": {
+    "Text": "Gold"
+  },
+  "BattleData_TeamECO": {
+    "Text": "Team Gold"
+  },
+  "BattleData_HeroECO": {
+    "Text": "Hero Gold"
+  },
+  "CountDown_Condition": {
+    "Text": "Winning Condition"
+  },
+  "CountDown_Reward": {
+    "Text": "Reward"
+  },
+  "CountDown_Colossus": {
+    "Text": "Colossus Fight Rule"
+  },
+  "BattleMessage_Reward": {
+    "Text": "Bounty changed, Current Bounty: {0}"
+  },
+  "BattleMessage_HeroDeath": {
+    "Text": "has been slain."
+  },
+  "BattleMessage_BreakTower": {
+    "Text": "Destroy a turret"
+  },
+  "BattleMessage_KillUnit": {
+    "Text": "Slay"
+  },
+  "BattleMessage_UseCard": {
+    "Text": "plays card"
+  },
+  "BattleMessage_GetCard": {
+    "Text": "spawns card"
+  },
+  "BattleMessage_UnlockEquip": {
+    "Text": "Activate"
+  },
+  "SelectCard_Discard": {
+    "Text": "Discard"
+  },
+  "SelectCard_Select": {
+    "Text": "Select Card"
+  },
+  "SelectTarget_Tip": {
+    "Text": "Choose Target {1}({0})"
+  },
+  "SelectTarget_Tip_1": {
+    "Text": "Choose Target {2}({0}-{1})"
+  },
+  "ReadyToFight_OverCondition": {
+    "Text": "End Condition"
+  },
+  "ReadyToFight_Text_All": {
+    "Text": "All"
+  },
+  "ReadyToFight_Text_CountDeath": {
+    "Text": "Death Count"
+  },
+  "ReadyToFight_Text_Team_Self": {
+    "Text": "Your Team"
+  },
+  "ReadyToFight_Text_Team_Enemy": {
+    "Text": "Opponent Team"
+  },
+  "ReadyToFight_Text_Team_Any": {
+    "Text": "Any Team"
+  },
+  "ReadyToFight_Text_Team_Round": {
+    "Text": "Fight Round"
+  },
+  "ReadyToFight_Text_FightTip": {
+    "Text": "Caution"
+  },
+  "ReadyToFight_Text_JoinFight": {
+    "Text": "Participates in fight"
+  },
+  "ReadyToFight_Text_Building_Self": {
+    "Text": "Your"
+  },
+  "ReadyToFight_Text_Building_Enemy": {
+    "Text": "Enemy's"
+  },
+  "ReadyToFight_Text_Building_Damage": {
+    "Text": "Damage"
+  },
+  "ReadyToFight_Text_Building_IncreaseDamage": {
+    "Text": "Increase Damage per Round"
+  },
+  "BattleMain_Energy_Tip": {
+    "Text": "Strategy Point"
+  },
+  "BattleMain_Energy_Des": {
+    "Text": "Spend Strategy Points to play card.\nEnter the Deployment Phase when you have {TargetEnergy} Strategy Points."
+  },
+  "BattleMain_Hero045_Tip": {
+    "Text": "Sleepiness"
+  },
+  "BattleMain_Hero045_Des": {
+    "Text": "Affects the effects of Acedia's hero cards."
+  },
+  "BattleMain_MonsterCount_Tip": {
+    "Text": "Eliminating Monster Counter"
+  },
+  "StatusMessage_Source": {
+    "Text": "Source"
+  },
+  "Fight_GainReward": {
+    "Text": "Gain"
+  },
+  "BattleMain_TurretCount_Tip": {
+    "Text": "Turret Counter"
+  },
+  "FightEndCondition_Card36": {
+    "Text": "Lubos or target hero dies."
+  },
+  "ArchiveSkillHeroTitle": {
+    "Text": "Hero Skills"
+  },
+  "ArchiveSkillAthleteTitle": {
+    "Text": "Player Skills"
+  },
+  "ArchiveSkillSearch": {
+    "Text": "Search skills…"
+  },
+  "ArchiveSkillEmpty": {
+    "Text": "No matching skills"
+  },
+  "ArchiveSkillLevel": {
+    "Text": "Lv. {0}"
+  },
+  "ArchiveAll": {
+    "Text": "All"
+  },
+  "ArchiveTabTraitCard": {
+    "Text": "Player"
+  },
+  "ArchiveTabStrategy": {
+    "Text": "Other"
+  },
+  "ArchiveBattleTrait": {
+    "Text": "Battle traits"
+  },
+  "ArchiveDevelopTrait": {
+    "Text": "Growth traits"
+  },
+  "ArchiveCollectionSearch": {
+    "Text": "Search name / effect"
+  },
+  "ArchiveUnlocked": {
+    "Text": "Unlocked"
+  },
+  "ArchiveLocked": {
+    "Text": "Locked"
+  },
+  "ArchiveRole": {
+    "Text": "Position"
+  },
+  "ArchiveCost": {
+    "Text": "Cost"
+  },
+  "ArchiveEmpty": {
+    "Text": "No matching results"
+  },
+  "ArchiveCardDetail": {
+    "Text": "Card details"
+  },
+  "ArchiveTraitDetail": {
+    "Text": "Trait details"
+  },
+  "ArchiveSortCostUp": {
+    "Text": "Cost ↑"
+  },
+  "ArchiveSortCostDown": {
+    "Text": "Cost ↓"
+  },
+  "ArchiveSortHero": {
+    "Text": "Hero ↑"
+  },
+  "ArchiveSortName": {
+    "Text": "Name ↑"
+  },
+  "ArchiveSortDefault": {
+    "Text": "Default"
+  },
+  "ArchiveSort": {
+    "Text": "Sort"
+  },
+  "ArchiveResultCount": {
+    "Text": "Results {0} / {1}"
+  },
+  "ArchiveNoSelection": {
+    "Text": "No available selection"
+  },
+  "ArchiveCommonCard": {
+    "Text": "Common card"
+  },
+  "ArchiveSelected": {
+    "Text": "Selected: {0}"
+  },
+  "ArchiveHeroList": {
+    "Text": "Heroes"
+  },
+  "ArchiveHeroSearch": {
+    "Text": "Search heroes"
+  },
+  "ArchiveReset": {
+    "Text": "Reset filters"
+  },
+  "ArchiveHeroLockNote": {
+    "Text": "Unlocked heroes first"
+  },
+  "ArchiveMastery": {
+    "Text": "Mastery tree"
+  },
+  "ArchiveViewDetail": {
+    "Text": "View details"
+  },
+  "ArchiveAbility": {
+    "Text": "Special ability"
+  },
+  "ArchiveAllVariants": {
+    "Text": "All variants"
+  },
+  "ArchiveHeroCards": {
+    "Text": "Hero cards"
+  },
+  "ArchiveClass": {
+    "Text": "Class"
+  },
+  "ArchiveDamage": {
+    "Text": "Damage"
+  },
+  "ArchiveDistance": {
+    "Text": "Range"
+  },
+  "ArchiveClose": {
+    "Text": "Close"
+  },
+  "ArchiveMasteryTab": {
+    "Text": "Mastery"
+  },
+  "ArchiveEquipmentList": {
+    "Text": "Equipment"
+  },
+  "ArchiveEquipmentDetail": {
+    "Text": "Equipment details"
+  },
+  "ArchiveAllEquipment": {
+    "Text": "All equipment"
+  },
+  "ArchiveCurrentVersion": {
+    "Text": "Current version"
+  },
+  "ArchiveOtherVersion": {
+    "Text": "Other versions"
+  },
+  "ArchivePriceUp": {
+    "Text": "Price ↑"
+  },
+  "ArchivePriceDown": {
+    "Text": "Price ↓"
+  },
+  "ArchivePrevious": {
+    "Text": "Previous item"
+  },
+  "ArchiveNext": {
+    "Text": "Next item"
+  },
+  "ArchiveReducedMotionOn": {
+    "Text": "Reduce motion: On"
+  },
+  "ArchiveReducedMotionOff": {
+    "Text": "Reduce motion: Off"
+  },
+  "CreditsGameTitle": {
+    "Text": "Esports Godfather"
+  },
+  "CreditsStudioName": {
+    "Text": "Asteroid Game Studio"
+  },
+  "CreditsHeading": {
+    "Text": "Credits"
+  },
+  "CreditsEnding": {
+    "Text": "Thanks for playing. We are the champions!"
+  },
+  "CreditsSkipHint": {
+    "Text": "Hold the left mouse button to speed up · Press ESC or click three times quickly to skip"
+  },
+  "CreditsAffairName": {
+    "Text": "Credits (Thanks for playing)"
+  },
+  "CreditsCommentatorPrefix": {
+    "Text": "Commentator "
+  },
+  "SimpleHeroPushing": {
+    "Text": "Pushing Power"
+  },
+  "SimpleHeroHarass": {
+    "Text": "Harass Accuracy"
+  },
+  "SimpleHeroEvasion": {
+    "Text": "Evasion"
+  },
+  "SimpleHeroGoldGain": {
+    "Text": "Gold Gain Rate"
+  },
+  "SimpleHeroCriticalChance": {
+    "Text": "Critical Chance"
+  },
+  "SimpleHeroCriticalDamage": {
+    "Text": "Critical Damage"
+  },
+  "SimpleHeroSpeed": {
+    "Text": "Speed"
+  },
+  "SimpleHeroAccuracy": {
+    "Text": "Accuracy"
+  },
+  "SimpleHeroPresence": {
+    "Text": "Presence"
+  },
+  "CurrentDate": {
+    "Text": "Current Date"
+  },
+  "WorldsHighlightScore": {
+    "Text": "Highlights this game +{0}"
+  },
+  "WorldsHighlightCap": {
+    "Text": "Reward cap reached for this game"
+  },
+  "ClubChangesRules": {
+    "Text": "{0} Changes the Rules"
+  },
+  "BlueTeamCoach": {
+    "Text": "Blue Team Coach"
+  },
+  "ArchiveNoContent": {
+    "Text": "No content available"
+  },
+  "CalendarMonth00": {
+    "Text": "Month 0"
+  },
+  "CalendarMonth01": {
+    "Text": "January"
+  },
+  "CalendarMonth02": {
+    "Text": "February"
+  },
+  "CalendarMonth03": {
+    "Text": "March"
+  },
+  "CalendarMonth04": {
+    "Text": "April"
+  },
+  "CalendarMonth05": {
+    "Text": "May"
+  },
+  "CalendarMonth06": {
+    "Text": "June"
+  },
+  "CalendarMonth07": {
+    "Text": "July"
+  },
+  "CalendarMonth08": {
+    "Text": "August"
+  },
+  "CalendarMonth09": {
+    "Text": "September"
+  },
+  "CalendarMonth10": {
+    "Text": "October"
+  },
+  "CalendarMonth11": {
+    "Text": "November"
+  },
+  "CalendarMonth12": {
+    "Text": "December"
+  },
+  "TeamManagementTitle": {
+    "Text": "Team Management"
+  }
+}

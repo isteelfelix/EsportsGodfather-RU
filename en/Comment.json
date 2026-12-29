@@ -1,0 +1,599 @@
+{
+  "PAC001_1": {
+    "Description": "Max hero pool"
+  },
+  "PAC001_2": {
+    "Description": "Good hero pool"
+  },
+  "PAC001_3": {
+    "Description": "Well-rounded hero pool"
+  },
+  "PAC002_1": {
+    "Description": "Best offense ability"
+  },
+  "PAC002_2": {
+    "Description": "Best defence ability"
+  },
+  "PAC002_3": {
+    "Description": "Best farming ability"
+  },
+  "PAC002_4": {
+    "Description": "Best reflex ability"
+  },
+  "PAC002_5": {
+    "Description": "Best mechanics ability"
+  },
+  "PAC003_1": {
+    "Description": "Top-tier offense ability"
+  },
+  "PAC003_2": {
+    "Description": "Top-tier defence ability"
+  },
+  "PAC003_3": {
+    "Description": "Top-tier farming ability"
+  },
+  "PAC003_4": {
+    "Description": "Top-tier reflex ability"
+  },
+  "PAC003_5": {
+    "Description": "Top-tier mechanics ability"
+  },
+  "PAC004_1": {
+    "Description": "Proficient in initiating team fights"
+  },
+  "PAC004_2": {
+    "Description": "Possesses unique farming techniques"
+  },
+  "PAC005": {
+    "Description": "Signature Pick ***"
+  },
+  "PAC006_1": {
+    "Description": "Consistently the MVP"
+  },
+  "PAC006_2": {
+    "Description": "Consistently the best player"
+  },
+  "PAC006_3": {
+    "Description": "Consistently the best lineup"
+  },
+  "PAC007_1": {
+    "Description": "Stronger offense ability"
+  },
+  "PAC007_2": {
+    "Description": "Stronger defence ability"
+  },
+  "PAC007_3": {
+    "Description": "Stronger farming ability"
+  },
+  "PAC007_4": {
+    "Description": "Stronger reflex ability"
+  },
+  "PAC007_5": {
+    "Description": "Stronger mechanics ability"
+  },
+  "PAC007_6": {
+    "Description": "Balanced abilities"
+  },
+  "PAC008_1": {
+    "Description": "Pentakill recently"
+  },
+  "PAC008_2": {
+    "Description": "Legendary recently"
+  },
+  "PAC008_3": {
+    "Description": "Pentakill recently"
+  },
+  "PAC008_4": {
+    "Description": "Legendary recently"
+  },
+  "PAC009_1": {
+    "Description": "Aggressive playstyle"
+  },
+  "PAC009_2": {
+    "Description": "Has the ability to withstand pressure"
+  },
+  "PAC009_3": {
+    "Description": "Efficient farming"
+  },
+  "PAC009_4": {
+    "Description": "High team fight survival rate"
+  },
+  "PAC009_5": {
+    "Description": "Consistent performance in team fights"
+  },
+  "PAC009_6": {
+    "Description": "Prefers tower pushing"
+  },
+  "PAC009_7": {
+    "Description": "Prefers tower defense"
+  },
+  "PAC009_8": {
+    "Description": "Stable gold income per turn"
+  },
+  "PAC009_9": {
+    "Description": "High evasion rate"
+  },
+  "PAC009_10": {
+    "Description": "High accuracy rate"
+  },
+  "PAC010_1": {
+    "Description": "Skilled in team coordination"
+  },
+  "PAC010_2": {
+    "Description": "Consistent performance"
+  },
+  "PAC010_3": {
+    "Description": "Acts decisively"
+  },
+  "PAC010_4": {
+    "Description": "Strong adaptability to the version rules"
+  },
+  "PAC010_5": {
+    "Description": "Stable mentality"
+  },
+  "PAC010_6": {
+    "Description": "Has pace controlling ability"
+  },
+  "PAC010_7": {
+    "Description": "Solid fundamental skills"
+  },
+  "NAC001_1": {
+    "Description": "The smallest hero pool"
+  },
+  "NAC001_2": {
+    "Description": "Limited hero pool"
+  },
+  "NAC001_3": {
+    "Description": "Imbalanced hero pool"
+  },
+  "NAC001_4": {
+    "Description": "Low skill hero pool"
+  },
+  "NAC001_5": {
+    "Description": "Narrow hero pool"
+  },
+  "NAC002_1": {
+    "Description": "Weak offense ability"
+  },
+  "NAC002_2": {
+    "Description": "Weak defence ability"
+  },
+  "NAC002_3": {
+    "Description": "Weak farming ability"
+  },
+  "NAC002_4": {
+    "Description": "Weak reflex ability"
+  },
+  "NAC002_5": {
+    "Description": "Weak mechanics ability"
+  },
+  "NAC003_1": {
+    "Description": "Overly aggressive playstyle"
+  },
+  "NAC003_2": {
+    "Description": "Overly conservative playstyle"
+  },
+  "NAC003_3": {
+    "Description": "Overly focused on farming"
+  },
+  "NAC003_4": {
+    "Description": "Occasionally distracted"
+  },
+  "NAC003_5": {
+    "Description": "Overly aggressive in team fights"
+  },
+  "NAC003_6": {
+    "Description": "Prone to being initiated upon"
+  },
+  "NAC003_7": {
+    "Description": "Lack of sense of pace"
+  },
+  "NAC003_8": {
+    "Description": "Low damage conversion"
+  },
+  "NAC003_9": {
+    "Description": "Extreme playstyle"
+  },
+  "NAC003_10": {
+    "Description": "Lone wolf playstyle"
+  },
+  "NAC004_1": {
+    "Description": "Low offense ability"
+  },
+  "NAC004_2": {
+    "Description": "Low defence ability"
+  },
+  "NAC004_3": {
+    "Description": "Low farming ability"
+  },
+  "NAC004_4": {
+    "Description": "Low reflex ability"
+  },
+  "NAC004_5": {
+    "Description": "Low mechanics ability"
+  },
+  "NAC004_6": {
+    "Description": "Lack of aggression"
+  },
+  "NAC004_7": {
+    "Description": "Weak laning phase"
+  },
+  "NAC004_8": {
+    "Description": "Lack of emphasis on farming"
+  },
+  "NAC004_9": {
+    "Description": "Occasional lapses in team fights"
+  },
+  "NAC004_10": {
+    "Description": "Prone to mistakes in team fights"
+  },
+  "PCC001_1": {
+    "Description": "Possessing the strongest offensive player"
+  },
+  "PCC001_2": {
+    "Description": "Possessing the strongest defensive player"
+  },
+  "PCC001_3": {
+    "Description": "Possessing the player with the strongest farming ability"
+  },
+  "PCC001_4": {
+    "Description": "Possessing the player with the strongest reactions"
+  },
+  "PCC001_5": {
+    "Description": "Possessing the player with the strongest mechanical skills"
+  },
+  "PCC001_6": {
+    "Description": "Possessing the player with the overall strongest abilities"
+  },
+  "PCC002_1": {
+    "Description": "Wide hero pool"
+  },
+  "PCC002_2": {
+    "Description": "High proficiency with heroes"
+  },
+  "PCC002_3": {
+    "Description": "Comprehensive hero synergies"
+  },
+  "PCC003_1": {
+    "Description": "Having the strongest top laner"
+  },
+  "PCC003_2": {
+    "Description": "Having the strongest jungler"
+  },
+  "PCC003_3": {
+    "Description": "Having the strongest mid laner"
+  },
+  "PCC003_4": {
+    "Description": "Having the strongest support"
+  },
+  "PCC003_5": {
+    "Description": "Having the strongest bot laner"
+  },
+  "PCC004_1": {
+    "Description": "Perfect Win record"
+  },
+  "PCC004_2": {
+    "Description": "Win rate above 80%"
+  },
+  "PCC004_3": {
+    "Description": "Win rate above 60%"
+  },
+  "PCC004_4": {
+    "Description": "Recent 2-game winning streak"
+  },
+  "PCC004_5": {
+    "Description": "Recent 3-game winning streak"
+  },
+  "PCC004_6": {
+    "Description": "Recent 4-game winning streak"
+  },
+  "PCC004_7": {
+    "Description": "Recent 5-game winning streak"
+  },
+  "PCC004_8": {
+    "Description": "Recent 6-game winning streak"
+  },
+  "PCC004_9": {
+    "Description": "Win rate above 80%"
+  },
+  "PCC004_10": {
+    "Description": "Win rate above 60%"
+  },
+  "PCC004_11": {
+    "Description": "Recent 2-game winning streak"
+  },
+  "PCC004_12": {
+    "Description": "Recent 3-game winning streak"
+  },
+  "PCC004_13": {
+    "Description": "Recent 4-game winning streak"
+  },
+  "PCC004_14": {
+    "Description": "Recent 5-game winning streak"
+  },
+  "PCC004_15": {
+    "Description": "Recent 6-game winning streak"
+  },
+  "PCC004_16": {
+    "Description": "Perfect Win record"
+  },
+  "PCC004_17": {
+    "Description": "Win rate above 80%"
+  },
+  "PCC004_18": {
+    "Description": "Win rate above 60%"
+  },
+  "PCC004_19": {
+    "Description": "Recent 2-game winning streak"
+  },
+  "PCC004_20": {
+    "Description": "Recent 3-game winning streak"
+  },
+  "PCC004_21": {
+    "Description": "Recent 4-game winning streak"
+  },
+  "PCC004_22": {
+    "Description": "Recent 5-game winning streak"
+  },
+  "PCC004_23": {
+    "Description": "Recent 6-game winning streak"
+  },
+  "PCC005_1": {
+    "Description": "Top lane is the core"
+  },
+  "PCC005_2": {
+    "Description": "Jungle is the core"
+  },
+  "PCC005_3": {
+    "Description": "Mid lane is the core"
+  },
+  "PCC005_4": {
+    "Description": "Support is the core"
+  },
+  "PCC005_5": {
+    "Description": "Bot lane is the core"
+  },
+  "PCC005_6": {
+    "Description": "Strong top lane"
+  },
+  "PCC005_7": {
+    "Description": "Strong jungle"
+  },
+  "PCC005_8": {
+    "Description": "Strong mid lane"
+  },
+  "PCC005_9": {
+    "Description": "Strong support"
+  },
+  "PCC005_10": {
+    "Description": "Strong bot lane"
+  },
+  "PCC006_1": {
+    "Description": "Frequently gets first blood"
+  },
+  "PCC006_2": {
+    "Description": "Frequently takes first turret"
+  },
+  "PCC006_3": {
+    "Description": "Frequently gets double kills"
+  },
+  "PCC006_4": {
+    "Description": "Frequently gets triple kills"
+  },
+  "PCC006_5": {
+    "Description": "Recent quadra kill\""
+  },
+  "PCC006_6": {
+    "Description": "Recent pentakill"
+  },
+  "PCC006_7": {
+    "Description": "Frequently gets first blood"
+  },
+  "PCC006_8": {
+    "Description": "Frequently takes first turret"
+  },
+  "PCC006_9": {
+    "Description": "Frequently gets double kills"
+  },
+  "PCC006_10": {
+    "Description": "Frequently gets triple kills"
+  },
+  "PCC006_11": {
+    "Description": "Recent quadra kill\""
+  },
+  "PCC006_12": {
+    "Description": "Recent pentakill"
+  },
+  "PCC007_1": {
+    "Description": "High win rate in the Dragon team fights"
+  },
+  "PCC007_2": {
+    "Description": "High win rate in team fights"
+  },
+  "PCC007_3": {
+    "Description": "High win rate in the Dragon team fights"
+  },
+  "PCC007_4": {
+    "Description": "High win rate in team fights"
+  },
+  "PCC008_1": {
+    "Description": "Produces top-tier players"
+  },
+  "PCC008_2": {
+    "Description": "Dominates with the best lineup"
+  },
+  "PCC009_1": {
+    "Description": "Proficient in studying patches/updates"
+  },
+  "PCC009_2": {
+    "Description": "Strong team cohesion"
+  },
+  "PCC009_3": {
+    "Description": "Strong adaptation to patches/updates"
+  },
+  "PCC009_4": {
+    "Description": "Excellent team coordination"
+  },
+  "PCC009_5": {
+    "Description": "Unified teamfight coordination"
+  },
+  "PCC009_6": {
+    "Description": "Logical allocation of tactical points"
+  },
+  "PCC009_7": {
+    "Description": "Good sense of initiation timing"
+  },
+  "PCC009_8": {
+    "Description": "Timely team support"
+  },
+  "PCC009_9": {
+    "Description": "Adequate preparation for objective fights"
+  },
+  "PCC009_10": {
+    "Description": "Multicore strategy"
+  },
+  "PCC009_11": {
+    "Description": "Consistently stable overall performance"
+  },
+  "PCC009_12": {
+    "Description": "Clear gameplay strategy"
+  },
+  "PCC009_13": {
+    "Description": "Proficient in playing from behind"
+  },
+  "PCC009_14": {
+    "Description": "Harmonious team relationships"
+  },
+  "PCC009_15": {
+    "Description": "Player maintains a stable mentality when behind"
+  },
+  "PCC009_16": {
+    "Description": "Tactical points are evenly distributed"
+  },
+  "PCC009_17": {
+    "Description": "Has unique insights into the version rules"
+  },
+  "PCC009_18": {
+    "Description": "Player has a positive mentality"
+  },
+  "PCC009_19": {
+    "Description": "Club provides good meals"
+  },
+  "PCC009_20": {
+    "Description": "Never surrenders"
+  },
+  "NCC001_1": {
+    "Description": "Win rate below 50%"
+  },
+  "NCC001_2": {
+    "Description": "Win rate below 50%"
+  },
+  "NCC002_1": {
+    "Description": "Weak early game"
+  },
+  "NCC002_2": {
+    "Description": "Weak late game"
+  },
+  "NCC003_1": {
+    "Description": "Top lane is weak within the team"
+  },
+  "NCC003_2": {
+    "Description": "Jungle is weak within the team"
+  },
+  "NCC003_3": {
+    "Description": "Mid lane is weak within the team"
+  },
+  "NCC003_4": {
+    "Description": "Support is weak within the team"
+  },
+  "NCC003_5": {
+    "Description": "Bot lane is weak within the team"
+  },
+  "NCC004_1": {
+    "Description": "Top lane is the weak link"
+  },
+  "NCC004_2": {
+    "Description": "Jungle is the weak link"
+  },
+  "NCC004_3": {
+    "Description": "Mid lane is the weak link"
+  },
+  "NCC004_4": {
+    "Description": "Support is the weak link"
+  },
+  "NCC004_5": {
+    "Description": "Bot lane is the weak link"
+  },
+  "NCC004_6": {
+    "Description": "Top lane is susceptible to becoming a vulnerability"
+  },
+  "NCC004_7": {
+    "Description": "Jungle is susceptible to becoming a vulnerability"
+  },
+  "NCC004_8": {
+    "Description": "Mid lane is susceptible to becoming a vulnerability"
+  },
+  "NCC004_9": {
+    "Description": "Support is susceptible to becoming a vulnerability"
+  },
+  "NCC004_10": {
+    "Description": "Bot lane is susceptible to becoming a vulnerability"
+  },
+  "NCC005_1": {
+    "Description": "Limited hero pool"
+  },
+  "NCC005_2": {
+    "Description": "Low proficiency with heroes"
+  },
+  "NCC005_3": {
+    "Description": "Limited hero combinations"
+  },
+  "NCC006_1": {
+    "Description": "can be more flexible in Ban&Pick"
+  },
+  "NCC006_2": {
+    "Description": "Gameplay can be more diverse"
+  },
+  "NCC006_3": {
+    "Description": "Hero composition can be more comprehensive"
+  },
+  "NCC006_4": {
+    "Description": "Preparation before team fights can be improved"
+  },
+  "NCC006_5": {
+    "Description": "Can try new team compositions"
+  },
+  "NCC006_6": {
+    "Description": "Drafting lacks flexibility"
+  },
+  "NCC006_7": {
+    "Description": "Lack of adaptation to the adjustabble rules"
+  },
+  "NCC006_8": {
+    "Description": "One-dimensional gameplay"
+  },
+  "NCC006_9": {
+    "Description": "Preparation before team fights is average"
+  },
+  "NCC006_10": {
+    "Description": "Imbalanced allocation of tactical points"
+  },
+  "NCC006_11": {
+    "Description": "Drafting phase is weak"
+  },
+  "NCC006_12": {
+    "Description": "Poor adaptation to the version rules"
+  },
+  "NCC006_13": {
+    "Description": "Overreliance on a single strategy"
+  },
+  "NCC006_14": {
+    "Description": "Poor preparation before team fights"
+  },
+  "NCC006_15": {
+    "Description": "Unreasonable allocation of tactical points"
+  },
+  "PAC005_1": {
+    "Description": "Skillful {hero}"
+  }
+}

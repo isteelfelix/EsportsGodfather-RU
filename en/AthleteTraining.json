@@ -1,0 +1,121 @@
+{
+  "AT1001": {
+    "Name": "Attribute Lv.1",
+    "Desc0": "Choose one of the following courses:\nOffense EXP +120, Mechanics EXP +40, Reflex EXP +40\nDefense EXP +120, Reflex EXP +40, Mechanics EXP +40\nFarming EXP +140, Defense EXP +60"
+  },
+  "AT1002": {
+    "Name": "Attribute Lv.2",
+    "Desc0": "Choose one of the following courses:\nOffense EXP +200, Mechanics EXP +65, Reflex EXP +65\nDefense EXP +200, Reflex EXP +65, Mechanics EXP +65\nFarming EXP +225, Defense EXP +100"
+  },
+  "AT1003": {
+    "Name": "Attribute Lv.3",
+    "Desc0": "Choose one of the following courses:\nOffense EXP +300, Mechanics EXP +100, Reflex EXP +100\nDefense EXP +300, Reflex EXP +100, Mechanics EXP +100\nFarming EXP +350, Defense EXP +150"
+  },
+  "AT1004": {
+    "Name": "Attribute Lv.4",
+    "Desc0": "Choose 2 attributes and gain 600 and 250 EXP respectively."
+  },
+  "AT1005": {
+    "Name": "Attribute Lv.5",
+    "Desc0": "Choose 1 attribute and gain 1000 EXP."
+  },
+  "AT1006": {
+    "Name": "Attribute Lv.6",
+    "Desc0": "Choose 1 attribute and gain 1500 EXP."
+  },
+  "AT1101": {
+    "Name": "Hero Mastery Lv.1",
+    "Desc0": "The athlete's heroes with mastery level of \"Beginner\" gain 1 EXP."
+  },
+  "AT1102": {
+    "Name": "Hero Mastery Lv.2",
+    "Desc0": "Choose 1 hero to gain 4 Mastery EXP each. If their mastery level does not exceed \"Intermediate\", gain an extra 2 Mastery EXP each."
+  },
+  "AT1103": {
+    "Name": "Hero Mastery Lv.3",
+    "Desc0": "Choose 1 hero to gain 6 Mastery EXP each. If their mastery level does not exceed \"Veteran\", gain an extra 3 Mastery EXP each."
+  },
+  "AT1104": {
+    "Name": "Hero Mastery Lv.4",
+    "Desc0": "Choose 2 heroes to gain 8 Mastery EXP each. If their mastery level does not exceed \"Expert\", gain an extra 5 Mastery EXP each."
+  },
+  "AT1105": {
+    "Name": "Hero Mastery Lv.5",
+    "Desc0": "Choose 2 heroes to gain 10 Mastery EXP each. If their mastery level does not exceed \"Master\", gain an extra 6 Mastery EXP each."
+  },
+  "AT1201": {
+    "Name": "Study Skill Lv.1"
+  },
+  "AT1202": {
+    "Name": "Study Skill Lv.2",
+    "Desc0": "Acquire a Skill once. Higher-tier Skills are more likely to appear."
+  },
+  "AT1203": {
+    "Name": "Study Skill Lv.3",
+    "Desc0": "Acquire a Skill once. Even higher-tier Skills are more likely to appear. You can select a Skill unlocked in the Collection to increase its chance of appearing."
+  },
+  "AT1204": {
+    "Name": "Study Skill Lv.4",
+    "Desc0": "Acquire a Skill once. Even higher-tier Skills are more likely to appear. You can select a Skill unlocked in the Collection to increase its chance of appearing."
+  },
+  "AT1301": {
+    "Name": "Study Tactics Lv.1",
+    "Desc0": "Gain 1 Insight progress. Choose a card category to guarantee at least 1 card of that category in the next Insight: Poke, Engage, Movement, Farming, or Support."
+  },
+  "AT1302": {
+    "Name": "Study Tactics Lv.2",
+    "Desc0": "Gain 3 Insight progress. Choose a card category to guarantee at least 2 cards of that category in the next Insight: Poke, Engage, Movement, Farming, or Support."
+  },
+  "AT1303": {
+    "Name": "Study Tactics Lv.3",
+    "Desc0": "Gain 5 Insight progress. Choose a card category to guarantee 3 cards of that category in the next Insight: Poke, Engage, Movement, Farming, or Support."
+  },
+  "AT1401": {
+    "Name": "Specialization Lv.1",
+    "Desc0": "Select 1 Ability to gain 400 EXP."
+  },
+  "AT1402": {
+    "Name": "Specialization Lv.2",
+    "Desc0": "Select 1 Ability to gain 600 EXP."
+  },
+  "AT1403": {
+    "Name": "Specialization Lv.3",
+    "Desc0": "Select 1 Ability to gain 800 EXP."
+  },
+  "AT1501": {
+    "Name": "Hero Retraining",
+    "Desc0": "Replace 1 hero in hero pool by a new hero, but the mastery level will decrease by 1."
+  },
+  "AT1601": {
+    "Name": "Hero Pool Expansion Lv.1",
+    "Desc0": "Expand the target athlete's hero pool by 1 (only available when their hero pool contains no more than 12 heroes)."
+  },
+  "AT1602": {
+    "Name": "Hero Pool Expansion Lv.2",
+    "Desc0": "Expand the target athlete's hero pool by 1 (only available when their hero pool contains no more than 14 heroes)."
+  },
+  "AT1603": {
+    "Name": "Hero Pool Expansion Lv.3",
+    "Desc0": "Expand the target athlete's hero pool by 1 (only available when their hero pool contains no more than 16 heroes)."
+  },
+  "AT1701": {
+    "Name": "Live Streaming",
+    "Desc0": "Gain Training Point and followers. This effect is refer to the amount of target athlete's followers."
+  },
+  "AT1801": {
+    "Name": "Mastery Retraining",
+    "Desc0": "Choose 1 hero and reset the mastery upgrade item."
+  },
+  "AT1901": {
+    "Name": "Sponsor Activity",
+    "Desc0": "Gain Budget and a small amount of followers. This effect is refer to the amount of target athlete's followers."
+  },
+  "AT1902": {
+    "Name": "Tactic Training",
+    "Desc0": "Choose a Tactical Card and replace it with a specified card."
+  },
+  "AT1903": {
+    "Name": "Quick Breakthrough",
+    "Desc0": "The athlete will complete Breakthrough task instantly. The budget spent is related to the athlete's market value."
+  }
+}

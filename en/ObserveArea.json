@@ -1,0 +1,119 @@
+{
+  "ObserveArea_0_1": {
+    "Name": "(S) Modest Area"
+  },
+  "ObserveArea_1_1": {
+    "Name": "(S) Modest Area"
+  },
+  "ObserveArea_1_2": {
+    "Name": "(S) Ordinary Area"
+  },
+  "ObserveArea_2_1": {
+    "Name": "(M) Modest Area"
+  },
+  "ObserveArea_2_2": {
+    "Name": "(S) Ordinary Area"
+  },
+  "ObserveArea_2_3": {
+    "Name": "(S) Ordinary Area"
+  },
+  "ObserveArea_3_1": {
+    "Name": "(M) Ordinary Area"
+  },
+  "ObserveArea_3_2": {
+    "Name": "(M) Ordinary Area"
+  },
+  "ObserveArea_4_1": {
+    "Name": "(L) Ordinary Area"
+  },
+  "ObserveArea_4_2": {
+    "Name": "(M) Elegant Area"
+  },
+  "ObserveArea_5_1": {
+    "Name": "(M) Elegant Area"
+  },
+  "ObserveArea_5_2": {
+    "Name": "(M) Elegant Area"
+  },
+  "ObserveArea_6_1": {
+    "Name": "(M) Ordinary Area"
+  },
+  "ObserveArea_6_2": {
+    "Name": "(M) Ordinary Area"
+  },
+  "ObserveArea_6_3": {
+    "Name": "(S) Elegant Area"
+  },
+  "ObserveArea_7_1": {
+    "Name": "(M) Ordinary Area"
+  },
+  "ObserveArea_7_2": {
+    "Name": "(M) Elegant Area"
+  },
+  "ObserveArea_7_3": {
+    "Name": "(M) Elegant Area"
+  },
+  "ObserveArea_7_4": {
+    "Name": "(S) Luxurious Area"
+  },
+  "ObserveArea_8_1": {
+    "Name": "(M) Elegant Area"
+  },
+  "ObserveArea_8_2": {
+    "Name": "(M) Elegant Area"
+  },
+  "ObserveArea_8_3": {
+    "Name": "(L) Luxurious Area"
+  },
+  "ObserveArea_9_1": {
+    "Name": "(M) Ordinary Area"
+  },
+  "ObserveArea_9_2": {
+    "Name": "(M) Luxurious Area"
+  },
+  "ObserveArea_9_3": {
+    "Name": "(M) Luxurious Area"
+  },
+  "ObserveArea_10_1": {
+    "Name": "(L) Ordinary Area"
+  },
+  "ObserveArea_10_2": {
+    "Name": "(M) Ordinary Area"
+  },
+  "ObserveArea_10_3": {
+    "Name": "(S) Elegant Area"
+  },
+  "ObserveArea_10_4": {
+    "Name": "(S) Luxurious Area"
+  },
+  "ObserveArea_11_1": {
+    "Name": "(L) Elegant Area"
+  },
+  "ObserveArea_11_2": {
+    "Name": "(M) Elegant Area"
+  },
+  "ObserveArea_11_3": {
+    "Name": "(M) Luxurious Area"
+  },
+  "ObserveArea_11_4": {
+    "Name": "(M) Luxurious Area"
+  },
+  "ObserveArea_11_5": {
+    "Name": "(S) Palatial Area"
+  },
+  "ObserveArea_12_1": {
+    "Name": "(M) Elegant Area"
+  },
+  "ObserveArea_12_2": {
+    "Name": "(M) Elegant Area"
+  },
+  "ObserveArea_12_3": {
+    "Name": "(M) Luxurious Area"
+  },
+  "ObserveArea_12_4": {
+    "Name": "(M) Luxurious Area"
+  },
+  "ObserveArea_12_5": {
+    "Name": "(M) Palatial Area"
+  }
+}

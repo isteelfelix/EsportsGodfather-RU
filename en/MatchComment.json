@@ -1,0 +1,179 @@
+{
+  "MC00000_0": {
+    "Description": "Exuberant Victory! There's no doubt that {OpponentClub} is no match for {Club}!"
+  },
+  "MC00000_1": {
+    "Description": "There's a clear gap between the teams! {Club} completely dominated {OpponentClub}!"
+  },
+  "MC00000_2": {
+    "Description": "Some teams are destined for higher leagues! That's right, I'm talking about—{Club}!!!"
+  },
+  "MC00000_3": {
+    "Description": "{OpponentClub} didn't stand a chance and simply became a stepping stone for {Club}."
+  },
+  "MC00001_0": {
+    "Description": "Despite a few setbacks, it didn't hinder {Club}'s progress at all!"
+  },
+  "MC00001_1": {
+    "Description": "I've always said {Club} would win. That one point was just {OpponentClub} struggling in its final moments."
+  },
+  "MC00001_2": {
+    "Description": "No surprises. {OpponentClub} was easily defeated with a score of three to one."
+  },
+  "MC00002_0": {
+    "Description": "A hard-fought victory! But as the victors, {Club} had the last laugh!"
+  },
+  "MC00002_1": {
+    "Description": "It's surprising how intense the game was! Luckily, {Club} pulled through and secured the win."
+  },
+  "MC00002_2": {
+    "Description": "An exhilarating series! I'm sure {Club}'s members must have felt quite thrilled, right?"
+  },
+  "MC00003_0": {
+    "Description": "What a surprise! No one expected this outcome!"
+  },
+  "MC00003_1": {
+    "Description": "It's hard to imagine my top pick, {Club}, losing three to zero! This season's biggest upset has occurred."
+  },
+  "MC00003_2": {
+    "Description": "Unexpectedly, I don't think anyone anticipated {Club} ending their postseason journey like this."
+  },
+  "MC00004_0": {
+    "Description": "I predicted a three to one score, but I certainly didn't expect {Club} to be the winning side."
+  },
+  "MC00004_1": {
+    "Description": "Don't lose heart! It's just a stroke of bad luck! Come on, {Club}! Come back stronger next year!"
+  },
+  "MC00004_2": {
+    "Description": "Although they lost the series with a score of 1-3, {Club} showed remarkable resilience. Failure doesn't mean it's the end; I believe they'll bounce back in future matches and display their strength once again! Keep going!"
+  },
+  "MC00004_3": {
+    "Description": "This 1-3 defeat is just a small part of their journey, not the whole story. This team has enough potential and strength, and I trust they'll shine again in the future!"
+  },
+  "MC00005_0": {
+    "Description": "Such a shame! It was a close call! I actually had high hopes for {Club}."
+  },
+  "MC00005_1": {
+    "Description": "Despite losing 2-3 in the match, the team showed admirable competitive prowess. Unfortunately, victory was just within grasp. Looking forward to them turning the tables next time and securing the win!"
+  },
+  "MC00005_2": {
+    "Description": "The 2-3 score is regrettable; the team's fighting spirit is admirable. Each game was so close to victory, but unfortunately, the final result fell slightly short. Keep pushing, victory will surely be theirs!"
+  },
+  "MC00005_3": {
+    "Description": "Although {Club} did not secure the final victory, their performance was still impressive and showed their strength."
+  },
+  "MC00006_0": {
+    "Description": "When it comes to money plays, {Club} is unmatched, with an average total gold significantly higher than {OpponentClub}."
+  },
+  "MC00006_1": {
+    "Description": "Compared to {OpponentClub}, {Club} demonstrates a clear advantage in money plays, with a substantial economic lead almost every match."
+  },
+  "MC00006_2": {
+    "Description": "The economic difference for {Club} in each match is extremely high, towering up like a three or four-story building!"
+  },
+  "MC00007_0": {
+    "Description": "Explosive gameplay! {Club} maximizes damage every round!"
+  },
+  "MC00007_1": {
+    "Description": "The damage stats at the match settlement point clearly favor {Club}, practically hitting {OpponentClub} in the face with the damage numbers!"
+  },
+  "MC00007_2": {
+    "Description": "A match with damage stats maxed out is truly satisfying to watch, albeit {OpponentClub} being the sole victim."
+  },
+  "MC00008_0": {
+    "Description": "The operational prowess of {Club} is evident, with meticulous preparations made before every resource team fight."
+  },
+  "MC00008_1": {
+    "Description": "Resource team fights have always been a strong suit for {Club}, as evident from {OpponentClub} failing to do their homework."
+  },
+  "MC00008_2": {
+    "Description": "In my opinion, the high win rate in resource team fights is the key to victory for {Club} in this series."
+  },
+  "MC00009_0": {
+    "Description": "{Club}'s flawless early performance immediately threw {OpponentClub} off balance, leading to quick victories."
+  },
+  "MC00009_1": {
+    "Description": "{Club}'s early game is truly dominant. If they can win early, they won't give {OpponentClub} a chance to drag it into the late game."
+  },
+  "MC00009_2": {
+    "Description": "Thanks to their strong early game, {Club} swiftly concludes each match, almost leaving me wanting more."
+  },
+  "MC00010_0": {
+    "Description": "Unbelievable! Not a single death for the entire team - in a professional setting, I can only say I am a dedicated fan of {Club} for a decade."
+  },
+  "MC00010_1": {
+    "Description": "The gap between {OpponentClub} and {Club} is significant, as the former couldn't secure a single takedown."
+  },
+  "MC00010_2": {
+    "Description": "{Club} doesn't even offer {OpponentClub} a window for a takedown - their dominance is unmatched!"
+  },
+  "MC00011_0": {
+    "Description": "Almost every engagement {Club} initiates is meticulously planned, leaving {OpponentClub} defenseless."
+  },
+  "MC00011_1": {
+    "Description": "The efficiency in engagements between {OpponentClub} and {Club} differs significantly, with {Club} reigning supreme."
+  },
+  "MC00011_2": {
+    "Description": "{Club} excels in team fights, making them truly a sight to behold - their team fights are like masterpieces."
+  },
+  "MC00012_0": {
+    "Description": "Quite brutal, as {Club} decimated {OpponentClub} several times - shredding them to pieces."
+  },
+  "MC00012_1": {
+    "Description": "From the number of team wipes, it's evident that {Club} annihilated {OpponentClub} without mercy."
+  },
+  "MC00012_2": {
+    "Description": "It seems like {Club} is fixated on decimating their opponents in this series - is there some vendetta against {OpponentClub}?"
+  },
+  "MC00013_0": {
+    "Description": "Is {Club} too aggressive? They secure kills from start to finish."
+  },
+  "MC00013_1": {
+    "Description": "Throughout the game, {Club} consistently maintained a stream of takedowns."
+  },
+  "MC00013_2": {
+    "Description": "Their aggressive playstyle makes it seem like {Club}'s players thrive on kills to develop their game."
+  },
+  "MC00014_0": {
+    "Description": "{Club} secures first blood quickly, showcasing their early game decision-making prowess."
+  },
+  "MC00015_0": {
+    "Description": "Beware of {Club}'s tower-pushing strategy, as they might easily take down a tower if not careful."
+  },
+  "MC00016_0": {
+    "Description": "Early on, {Club} displayed significant aggression, which clearly overwhelmed {OpponentClub}."
+  },
+  "MC00016_1": {
+    "Description": "In terms of early aggression, {Club} stands out as fierce and powerful, akin to a roaring tiger descending the mountain."
+  },
+  "MC00017_0": {
+    "Description": "The teamwork displayed by {Club} in decisive battles is remarkable, functioning as a cohesive unit."
+  },
+  "MC00017_1": {
+    "Description": "The high win rate in decisive battles signifies that {Club}'s overall strength surpasses {OpponentClub}."
+  },
+  "MC00017_2": {
+    "Description": "Every move by {Club} in the matches sets the stage for victory in decisive battles."
+  },
+  "MC00018_0": {
+    "Description": "Undoubtedly, {Club} showcased their full potential, leaving {OpponentClub} with much to work on."
+  },
+  "MC00018_1": {
+    "Description": "I have always believed in {Club}, and once again, they didn't disappoint!"
+  },
+  "MC00018_2": {
+    "Description": "{Club} clinched the series in a clean sweep!"
+  },
+  "MC00018_3": {
+    "Description": "My favorite episode yet - {Club} shut out their opponents!"
+  },
+  "MC00019_0": {
+    "Description": "Every time I watch {Club} compete, I feel a rush of excitement."
+  },
+  "MC00019_1": {
+    "Description": "{Club} only gave away a game out of courtesy. They'll still win the games that matter."
+  },
+  "MC00019_2": {
+    "Description": "Losing a match was unexpected; I genuinely thought {Club} would dominate the series."
+  }
+}

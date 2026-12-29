@@ -1,0 +1,104 @@
+{
+  "0": {
+    "Prediction": "1000Water",
+    "MVP": "1000Water",
+    "Sponsor": "1000Water",
+    "Desc": "Neutral chaos, the evaluation system is elusive."
+  },
+  "1": {
+    "Prediction": "G.Eagle",
+    "MVP": "G.Eagle",
+    "Sponsor": "G.Eagle",
+    "Desc": "Only gold concerns."
+  },
+  "2": {
+    "Prediction": "Mike",
+    "MVP": "Mike",
+    "Sponsor": "Mike",
+    "Desc": "An objective and truthful evaluation system is my goal."
+  },
+  "3": {
+    "Prediction": "Oabuser",
+    "MVP": "Oabuser",
+    "Sponsor": "Oabuser",
+    "Desc": "The absolutely fair justice is beautiful!"
+  },
+  "4": {
+    "Prediction": "Melon",
+    "MVP": "Melon",
+    "Sponsor": "Melon",
+    "Desc": "The on-field performance should be captivating enough to be the MVP"
+  },
+  "5": {
+    "Prediction": "hetianz",
+    "MVP": "hetianz",
+    "Sponsor": "hetianz",
+    "Desc": "Assists and kills are equally valued in my evaluation system"
+  },
+  "6": {
+    "Prediction": "Yakumo",
+    "MVP": "Yakumo",
+    "Sponsor": "Yakumo",
+    "Desc": "It is crucial for a player to have an economic lead in their matchup."
+  },
+  "7": {
+    "Prediction": "EZA",
+    "MVP": "EZA",
+    "Sponsor": "EZA",
+    "Desc": "I enjoy constantly initiating team fights, it's exhilarating!"
+  },
+  "8": {
+    "Prediction": "MOTO",
+    "MVP": "MOTO",
+    "Sponsor": "MOTO",
+    "Desc": "I'd say I'm quite moderate. I don't like things to be too extreme in either direction."
+  },
+  "9": {
+    "Prediction": "ZY",
+    "MVP": "ZY",
+    "Sponsor": "ZY",
+    "Desc": "I pay attention to those players who understatedly contribute to the team."
+  },
+  "10": {
+    "Prediction": "Xianyun",
+    "MVP": "Xianyun",
+    "Sponsor": "Xianyun",
+    "Desc": "I believe that the number of kills is positively correlated with the contributions to the team"
+  },
+  "11": {
+    "Prediction": "Yinyang",
+    "MVP": "Yinyang",
+    "Sponsor": "Yinyang",
+    "Desc": "I am very concerned about a player's damage statistics"
+  },
+  "13": {
+    "Prediction": "Jhin",
+    "MVP": "Jhin",
+    "Sponsor": "Jhin",
+    "Desc": "The outcome of a game is dominated by the first blood and the first blood turret."
+  },
+  "14": {
+    "Prediction": "KJ",
+    "MVP": "KJ",
+    "Sponsor": "KJ",
+    "Desc": "I like players who actively participate in team fights but hate PVE-farming style."
+  },
+  "15": {
+    "Prediction": "XiaoLin",
+    "MVP": "XiaoLin",
+    "Sponsor": "XiaoLin",
+    "Desc": "Like to give high scores."
+  },
+  "16": {
+    "Prediction": "XiaoPang",
+    "MVP": "XiaoPang",
+    "Sponsor": "XiaoPang",
+    "Desc": "Get a unique insight into the configuration of  equipment."
+  },
+  "20": {
+    "Prediction": "Commentator Xiang",
+    "MVP": "Xiang",
+    "Sponsor": "Sponsor Xiang",
+    "Desc": "Awards 1 extra point to every player with the lowest kills + deaths total in the match, including ties."
+  }
+}

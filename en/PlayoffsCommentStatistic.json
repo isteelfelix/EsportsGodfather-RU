@@ -1,0 +1,20 @@
+{
+  "AthleteAbility_All": {
+    "Des": "Overall Attributes"
+  },
+  "AthleteAbility_Aggressive": {
+    "Des": "Offense"
+  },
+  "AthleteAbility_Defence": {
+    "Des": "Defense"
+  },
+  "AthleteAbility_Exercise": {
+    "Des": "Mechanics"
+  },
+  "AthleteAbility_Reflection": {
+    "Des": "Reaction"
+  },
+  "AthleteAbility_Farming": {
+    "Des": "Farming"
+  }
+}

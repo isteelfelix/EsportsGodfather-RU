@@ -1,0 +1,62 @@
+{
+  "condition_1_1": {
+    "Name": "Prioritize Offense",
+    "Desc": "Players' stats favor Offense"
+  },
+  "condition_1_2": {
+    "Name": "Prioritize Defense",
+    "Desc": "Players' stats favor Defense"
+  },
+  "condition_1_3": {
+    "Name": "Prioritize Farming",
+    "Desc": "Players' stats favor Farming"
+  },
+  "condition_1_4": {
+    "Name": "No Stat Preference",
+    "Desc": "Players have balanced stats"
+  },
+  "condition_2_1": {
+    "Name": "Prioritize Top Lane",
+    "Desc": "May generate Top Lane players with higher Potential"
+  },
+  "condition_2_2": {
+    "Name": "Prioritize Jungle",
+    "Desc": "May generate Junglers with higher Potential"
+  },
+  "condition_2_3": {
+    "Name": "Prioritize Mid Lane",
+    "Desc": "May generate Mid Lane players with higher Potential"
+  },
+  "condition_2_4": {
+    "Name": "Prioritize Marksman",
+    "Desc": "May generate Marksman players with higher Potential"
+  },
+  "condition_2_5": {
+    "Name": "Prioritize Support",
+    "Desc": "May generate Support players with higher Potential"
+  },
+  "condition_2_6": {
+    "Name": "No Core Position",
+    "Desc": "All positions have an equal chance of producing high-Potential players"
+  },
+  "condition_3_1": {
+    "Name": "Potential Focus",
+    "Desc": "May generate players with higher Potential"
+  },
+  "condition_3_2": {
+    "Name": "Prioritize Ability",
+    "Desc": "May generate players with higher Abilities"
+  },
+  "condition_3_3": {
+    "Name": "Hero Pool Focus",
+    "Desc": "May generate players with better Hero Pools"
+  },
+  "condition_3_4": {
+    "Name": "Skill Focus",
+    "Desc": "May generate players with more Skills"
+  },
+  "condition_3_5": {
+    "Name": "No Ability Preference",
+    "Desc": "Players have balanced Abilities"
+  }
+}

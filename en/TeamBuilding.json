@@ -1,0 +1,134 @@
+{
+  "TeamManage_1": {
+    "Name": "Candlelight Dinner",
+    "Desc": "2 random athletes\n2 athlete improve 1 level relationship.",
+    "EventDes": "Went for a candlelight dinner together."
+  },
+  "TeamManage_2": {
+    "Name": "One-on-One Discussion",
+    "Desc": "1 random athlete\nimprove 1 level emotion .",
+    "EventDes": "Had a one-on-one meeting with the coach."
+  },
+  "TeamManage_3": {
+    "Name": "Candlelight Dinner · Corner Bistro",
+    "Desc": "2 random athletes\n2 athlete improve the relationship by 1 level, 20% by 2 levels.",
+    "EventDes": "Went to the corner bistro for a candlelight dinner together."
+  },
+  "TeamManage_4": {
+    "Name": "Coach talk",
+    "Desc": "1 random athlete\nImprove emotion by 1 level, or by 2 if the athlete is Crushed.",
+    "EventDes": "Had a duo meeting with the coach, relieving pressure."
+  },
+  "TeamManage_5": {
+    "Name": "Street Stall Meal",
+    "Desc": "2 athlete 60% improve level 1 emotion, 20% Improve level 2 emotion, 20% unchanged. \n(Refund expenses if unchanged)",
+    "EventDes": "Went to eat at a street food stall."
+  },
+  "TeamManage_6": {
+    "Name": "Candlelight Dinner · Fine Restaurant",
+    "Desc": "2 random athletes\n2 athlete improve 1 level, 30% improve 2 levels.",
+    "EventDes": "Went to the fine restaurant for a candlelight dinner together."
+  },
+  "TeamManage_7": {
+    "Name": "Two-Person Discussion",
+    "Desc": "2 random athletes improve their emotion by 1 level, or by 2 levels if they are Crushed. If they are Frustrated, there is a 40% chance to improve by 2 levels.",
+    "EventDes": "Had another duo meeting with the coach."
+  },
+  "TeamManage_8": {
+    "Name": "Restaurant gathering",
+    "Desc": "3 random athletes\n70% of 3 athlete improve level 1 emotion, 20% improve level 2 emotion. 10% unchanged.\n(Refund expenses if unchanged)",
+    "EventDes": "Went to a roadside eatery."
+  },
+  "TeamManage_9": {
+    "Name": "Emotional Release Training",
+    "Desc": "Choose up to 3 random athletes whose Emotion is below Disheartened. Improve their Emotion by 1 level, with a 30% chance to raise it to Neutral.",
+    "EventDes": "Participated in emotional release training."
+  },
+  "TeamManage_10": {
+    "Name": "Teamwork Training",
+    "Desc": "The athlete with the most hostile relationships in the club\nAll hostile relationships are improved by 1 level, and 30% are improveed to neutral.",
+    "EventDes": "Participated in teamwork training."
+  },
+  "TeamManage_11": {
+    "Name": "Team Building · Mountain Climbing",
+    "Desc": "3 random athletes\nThe athlete in the best emotion improves their relationship with the remaining 2 athlete by 1 level, and the remaining 2 athlete improve their emotion by 1 level.",
+    "EventDes": "Went hiking together."
+  },
+  "TeamManage_12": {
+    "Name": "Team Building · Camping",
+    "Desc": "3 random athletes\nThe person with the lowest emotion improves the emotion level 1, and the remaining 2 improve the relationship level 1.",
+    "EventDes": "Went outdoor camping together."
+  },
+  "TeamManage_13": {
+    "Name": "Candlelight Dinner · Luxury Restaurant",
+    "Desc": "2 random athletes\nImprove relationships by 1 level, 50% by 2 levels.",
+    "EventDes": "Went to the luxury restaurant for a candlelight dinner together."
+  },
+  "TeamManage_14": {
+    "Name": "Coach talk· Stress Relief",
+    "Desc": "2 random athletes\nImprove emotion by 1 level, if it is lower than slightly sad by 2 levels.",
+    "EventDes": "Had a meeting with the coach, relieving pressure."
+  },
+  "TeamManage_15": {
+    "Name": "Luxury hotel banquet",
+    "Desc": "4 random athletes\n60% improve emotion level 1, 40% improve emotion level 2.",
+    "EventDes": "Stayed at a luxury hotel."
+  },
+  "TeamManage_16": {
+    "Name": "Enhanced Emotional Release",
+    "Desc": "Choose up to 3 random athletes whose Emotion is below Neutral. Improve their Emotion by 1 level, with a 40% chance to raise it to Energized.",
+    "EventDes": "Participated in enhanced emotional release training."
+  },
+  "TeamManage_17": {
+    "Name": "Enhanced Teamwork Training",
+    "Desc": "The athlete with the most sub-neutral connections in the club\nAll of its relationships that are lower than neutral are imporved by 1 level, and 30% are imporved to neutral.",
+    "EventDes": "Participated in enhanced teamwork training."
+  },
+  "TeamManage_18": {
+    "Name": "Team Building · Hot Spring",
+    "Desc": "The athlete with the bestie in the club (Max. 2)\nImporve emotion to high.",
+    "EventDes": "Went to a hot spring together."
+  },
+  "TeamManage_19": {
+    "Name": "Empathy Training",
+    "Desc": "Choose a athlete whose emotions higher than energetic.\nDecline his level 2 emotion and imporve his level 1 relationship with the other starters.",
+    "EventDes": "Participated in empathy and understanding training."
+  },
+  "TeamManage_20": {
+    "Name": "Royal Banquet",
+    "Desc": "Choose a maximum of 5 athletes\nImprove emotion level 1.",
+    "EventDes": "Enjoyed a full banquet together."
+  },
+  "TeamManage_21": {
+    "Name": "Partnership Strengthening",
+    "Desc": "Choose a maximum of 5 athletes\nImporve the relationship with other athletes.",
+    "EventDes": "Engaged in partnership-strengthening training."
+  },
+  "TeamManage_22": {
+    "Name": "Contribute to Club · Club Points",
+    "Desc": "Choose 1 pair of bestie\nTheir relationship is declined to neutral and gains 200 Training Points.",
+    "EventDes": "Contributed to the club."
+  },
+  "TeamManage_23": {
+    "Name": "Contribute to Club · Coach Points",
+    "Desc": "Choose a athlete whose emotions higher than energetic.\nHis emotion decline to neutral and gains 200 Coach Points.",
+    "EventDes": "Contributed to the club."
+  },
+  "TeamManage_24": {
+    "Name": "Collective Mobilization",
+    "Desc": "All the starters are elevated to excitement.\n(Can only be used once per season)",
+    "EventDes": "Participated in a group motivational session with the coach."
+  },
+  "TeamManage_25": {
+    "Name": "Collective Honor Training",
+    "Desc": "1 random athlete\nImprove 1 level Team Spirit."
+  },
+  "TeamManage_26": {
+    "Name": "Enhanced Collective Honor",
+    "Desc": "2 random contestants\nImprove 1 level Team Spirit."
+  },
+  "TeamManage_27": {
+    "Name": "Elite Collective Honor Training",
+    "Desc": "Name 1 athlete\nImprove 1 level Team Spirit."
+  }
+}

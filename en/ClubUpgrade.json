@@ -1,0 +1,138 @@
+{
+  "UP0000": {
+    "Name": "Intensive Training",
+    "Desc": "Unlock Intensive Training. You can spend Training Points to train specific athletes every week."
+  },
+  "UP0001": {
+    "Name": "Routine Training Support Service 1",
+    "Desc": "Better Routine Training course, better growing for athletes."
+  },
+  "UP0002": {
+    "Name": "Coach Note",
+    "Desc": "You can use it to note counter relations among heroes."
+  },
+  "UP0003": {
+    "Name": "Hero Retraining",
+    "Desc": "A new Intensive Training course, which can replace a learnt hero in specific athlete's hero pool by a new hero."
+  },
+  "UP0004": {
+    "Name": "Routine Training Upgrade 2",
+    "Desc": "Better Routine Training course, better growing for athletes."
+  },
+  "UP0005": {
+    "Name": "Scrims",
+    "Desc": "Unlock Scrims and let your athletes hone their skills in practice!"
+  },
+  "UP0006": {
+    "Name": "Hero Pool Expansion",
+    "Desc": "A new Intensive Training course, which improves maximum limitation of specific athlete's hero pool."
+  },
+  "UP0007": {
+    "Name": "Routine Training Upgrade 3",
+    "Desc": "Better Routine Training course, better growing for athletes."
+  },
+  "UP0008": {
+    "Name": "Intensive Training: Basic Attributes",
+    "Desc": "A new Intensive Training course, which trains your athlete's attributes more effectively."
+  },
+  "UP0009": {
+    "Name": "Intensive Training: Basic Hero Mastery",
+    "Desc": "A new Intensive Training course, which trains your athlete's hero mastery more effectively."
+  },
+  "UP0010": {
+    "Name": "Intensive Training: Intermediate Attributes",
+    "Desc": "A new Intensive Training course, which trains your athlete's attributes more effectively."
+  },
+  "UP0011": {
+    "Name": "Intensive Training: Intermediate Hero Mastery",
+    "Desc": "A new Intensive Training course, which trains your athlete's hero mastery more effectively."
+  },
+  "UP0012": {
+    "Name": "Intensive Training: Advanced Attributes",
+    "Desc": "A new Intensive Training course, which trains your athlete's attributes more effectively."
+  },
+  "UP0013": {
+    "Name": "Intensive Training: Advanced Hero Mastery",
+    "Desc": "A new Intensive Training course, which trains your athlete's hero mastery more effectively."
+  },
+  "UP0014": {
+    "Name": "Study from Matches",
+    "Desc": "After each game, each athlete has a 10% chance to learn a new skill."
+  },
+  "UP0015": {
+    "Name": "Research Routine Training",
+    "Desc": "Unlock \"Research Routine Training\". You can spend Coach Points trying to gain new Routine Training course."
+  },
+  "UP0016": {
+    "Name": "More Match Experience",
+    "Desc": "EXP from match gains +50% and Mastery EXP from match gains +2."
+  },
+  "UP0017": {
+    "Name": "Study from Matches 2",
+    "Desc": "After each game, each athlete has a 15% chance to learn a new skill."
+  },
+  "UP0018": {
+    "Name": "Research Routine Training 2",
+    "Desc": "Research Routine Training can give you better training courses."
+  },
+  "UP0019": {
+    "Name": "Research Routine Training 3",
+    "Desc": "Research Routine Training can give you better training courses."
+  },
+  "UP0020": {
+    "Name": "Intensive Training +1",
+    "Desc": "Weekly Intensive Training uses +1."
+  },
+  "UP0021": {
+    "Name": "Intensive Training: Intermediate Hero Pool Expansion",
+    "Desc": "A new Intensive Training course, which improves maximum limitation of specific athlete's hero pool."
+  },
+  "UP0022": {
+    "Name": "Intensive Training: Expert Attributes",
+    "Desc": "A new Intensive Training course, which trains your athlete's attributes more effectively."
+  },
+  "UP0023": {
+    "Name": "Intensive Training: Expert Hero Mastery",
+    "Desc": "A new Intensive Training course, which trains your athlete's hero mastery more effectively."
+  },
+  "UP0024": {
+    "Name": "More Match Experience 2",
+    "Desc": "EXP from match gains +50% and Mastery EXP from match gains +1."
+  },
+  "UP0025": {
+    "Name": "Intensive Training +1",
+    "Desc": "Weekly Intensive Training uses +1."
+  },
+  "UP0026": {
+    "Name": "Research Routine Training 4",
+    "Desc": "Research Routine Training can give you better training courses."
+  },
+  "UP0027": {
+    "Name": "Study from Matches 3",
+    "Desc": "After each game, each athlete has a 18% chance to learn a new skill of at least level 2."
+  },
+  "UP0028": {
+    "Name": "Study from Matches 4",
+    "Desc": "After each game, each athlete has a 20% chance to learn a new skill of at least level 3."
+  },
+  "UP0029": {
+    "Name": "Intensive Training: Elite Attributes",
+    "Desc": "A new Intensive Training course, which trains your athlete's attributes more effectively."
+  },
+  "UP0030": {
+    "Name": "Intensive Training: Elite Hero Mastery",
+    "Desc": "A new Intensive Training course, which trains your athlete's hero mastery more effectively."
+  },
+  "UP0031": {
+    "Name": "Intensive Training: Advanced Hero Pool Expansion",
+    "Desc": "A new Intensive Training course, which improves maximum limitation of specific athlete's hero pool."
+  },
+  "UP0032": {
+    "Name": "Mastery Retraining",
+    "Desc": "A new Intensive Training course, which can reset a hero's mastery upgrade items."
+  },
+  "UP0038": {
+    "Name": "Reserve Athlete Card",
+    "Desc": "Unlock the slot of Reserve Athlete Card."
+  }
+}

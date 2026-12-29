@@ -1,0 +1,50 @@
+{
+  "0": {
+    "Name": "Assassin",
+    "Description": "Strong offensive attributes and weak defensive attributes."
+  },
+  "1": {
+    "Name": "Mage",
+    "Description": "A balanced class with slightly stronger offensive attributes."
+  },
+  "2": {
+    "Name": "Marksman",
+    "Description": "Strong offensive attributes and weak defensive attributes."
+  },
+  "3": {
+    "Name": "Support",
+    "Description": "A balanced class with slightly stronger offensive attributes."
+  },
+  "4": {
+    "Name": "Tank",
+    "Description": "Strong defensive attributes and weak offensive attributes."
+  },
+  "5": {
+    "Name": "Warrior",
+    "Description": "A balanced class with slightly stronger defensive attributes."
+  },
+  "6": {
+    "Name": "Magical",
+    "Description": "Deal magical damage, can use magical and general equipment."
+  },
+  "7": {
+    "Name": "Physical",
+    "Description": "Deal physical damage, can use physical and general equipment."
+  },
+  "8": {
+    "Name": "Hybrid",
+    "Description": "Deal 50% magical damage and 50% physical damage, can use any equipment."
+  },
+  "9": {
+    "Name": "Melee",
+    "Description": "Base Presence is 4. Gain additional 10 Armor than Ranged hero of the same class."
+  },
+  "10": {
+    "Name": "Ranged",
+    "Description": "Base Presence is 2."
+  },
+  "11": {
+    "Name": "Gladiator",
+    "Description": "Balanced hero class."
+  }
+}

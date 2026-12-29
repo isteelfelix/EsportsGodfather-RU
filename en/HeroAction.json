@@ -1,0 +1,328 @@
+{
+  "1": {
+    "Action": "Attack (Attack×3 after Awaken)",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "2": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "3": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "4": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "5": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "6": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "7": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "8": {
+    "Action": "Attack",
+    "SpecialAction": "Apply [l_status:\"Hero_008_1\"]/Extra Attack",
+    "SpecialActionSpeed": "90"
+  },
+  "9": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "11": {
+    "Action": "Attack×2",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "12": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "13": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "14": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "15": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "16": {
+    "Action": "Attack",
+    "SpecialAction": "Extra Attack",
+    "SpecialActionSpeed": "88"
+  },
+  "17": {
+    "Action": "Attack",
+    "SpecialAction": "Special Attack",
+    "SpecialActionSpeed": "20"
+  },
+  "18": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "19": {
+    "Action": "Attack",
+    "SpecialAction": "Special Attack",
+    "SpecialActionSpeed": "35"
+  },
+  "20": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "21": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "22": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "23": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "25": {
+    "Action": "Apply Shield",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "27": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "28": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "29": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "30": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "31": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "34": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "35": {
+    "Action": "Attack",
+    "SpecialAction": "Execution",
+    "SpecialActionSpeed": "999"
+  },
+  "36": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "37": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "38": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "39": {
+    "Action": "Attack",
+    "SpecialAction": "Extra Attack",
+    "SpecialActionSpeed": "88"
+  },
+  "41": {
+    "Action": "Attack",
+    "SpecialAction": "Apply [l_status:\"Hero_041_2\"]",
+    "SpecialActionSpeed": "40"
+  },
+  "43": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "44": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "45": {
+    "Action": "Attack",
+    "SpecialAction": "Apply [l_status:\"Hero_045_1\"]",
+    "SpecialActionSpeed": "25"
+  },
+  "46": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "47": {
+    "Action": "Attack",
+    "SpecialAction": "Apply [l_status:\"Hero_047_2\"]",
+    "SpecialActionSpeed": "99"
+  },
+  "49": {
+    "Action": "Attack",
+    "SpecialAction": "Counter Attack",
+    "SpecialActionSpeed": "40"
+  },
+  "50": {
+    "Action": "Restore HP",
+    "SpecialAction": ""
+  },
+  "51": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "52": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "53": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "54": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "55": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "56": {
+    "Action": "Attack",
+    "SpecialAction": "Extra Attack after the First Crit Hit",
+    "SpecialActionSpeed": "10"
+  },
+  "57": {
+    "Action": "Attack",
+    "SpecialAction": "Apply [l_status:\"Hero_057_1\"] at the Start",
+    "SpecialActionSpeed": "10"
+  },
+  "58": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "59": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "60": {
+    "Action": "Attack",
+    "SpecialAction": "Support Attack",
+    "SpecialActionSpeed": "11"
+  },
+  "62": {
+    "Action": "Attack×2",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "63": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "64": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "65": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "66": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "67": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "68": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "69": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "70": {
+    "Action": "Attack",
+    "SpecialAction": "Apply [l_status:\"Hero_070_2\"]",
+    "SpecialActionSpeed": "40"
+  },
+  "71": {
+    "Action": "Attack",
+    "SpecialAction": ""
+  },
+  "72": {
+    "Action": "Attack",
+    "SpecialAction": "Special Attack",
+    "SpecialActionSpeed": "20"
+  },
+  "73": {
+    "Action": "Attack"
+  },
+  "74": {
+    "Action": "Attack"
+  },
+  "58_1_1": {
+    "Action": "Attack"
+  },
+  "43_1_1": {
+    "Action": "Attack"
+  },
+  "20_1_1": {
+    "Action": "Attack"
+  },
+  "75": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "76": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "77": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "78": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "79": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  },
+  "80": {
+    "Action": "Attack",
+    "SpecialAction": "",
+    "SpecialActionSpeed": ""
+  }
+}

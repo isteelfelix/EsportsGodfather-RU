@@ -1,0 +1,2189 @@
+{
+  "0": {
+    "CardName": "Wrath",
+    "Description": "Added to the Draw Pile after <hero/> gains [l_status:\"Hero_001_3\"].\nChoose an allied hero and apply [l_status:\"Card_HC00000_1\"] to them.",
+    "TimeDescription": "Added to the Draw Pile after transformation",
+    "SpecialDes": ""
+  },
+  "2": {
+    "CardName": "Outburst",
+    "Description": "Added to the Draw Pile after <hero/> gains [l_status:\"Hero_001_3\"].\nChoose an enemy hero within [key_c]1[/color] tile. Attack: Deal [buff_c]50%[/color] damage. If the attack hits, attack again with an additional [buff_c]50%[/color] damage. Attack up to [key_c]3[/color] times.",
+    "TimeDescription": "Added to the Draw Pile after transformation",
+    "SpecialDes": ""
+  },
+  "3": {
+    "CardName": "Indestructible",
+    "Description": "Gain [buff_c]300[/color] Max HP.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "4": {
+    "CardName": "The Descent",
+    "Description": "Choose an enemy hero, <hero/> Move to the hex of target hero and Fight:\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "5": {
+    "CardName": "Skullcracker",
+    "Description": "Choose an enemy hero, Attack: If the attack hits, additionally apply [buff_c]25[/color] [l_status:\"Hero_Utility_3\"] to the target, for [key_c]10[/color] turns.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "6": {
+    "CardName": "Shielded Advance",
+    "Description": "Choose a lane, and the foremost allied hero on that lane Push [buff_c]3[/color] times.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "7": {
+    "CardName": "Shield Wall",
+    "Description": "Choose an allied hero, apply a shield for [buff_c]20%[/color] of <hero/>'s current HP to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "8": {
+    "CardName": "Flame Assault",
+    "Description": "Choose an enemy hero within [key_c]2[/color] hexes, Fight:\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of target and <hero/>\n<Img-R_Src> number of participants rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "9": {
+    "CardName": "Protagonist",
+    "Description": "<hero/> gains [l_status:\"Card_HC00009_1\"], until the next fight. Then Search for [l_card:\"8\"] and add it to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "10": {
+    "CardName": "Into the Breach",
+    "Description": "Choose [key_c]1[/color] enemy hero within [key_c]1[/color] tile and Fight.\nAfter the fight, generate [buff_c]1[/color] [l_card:\"140\"] in your hand and [buff_c]1[/color] [l_card:\"11\"] in the Draw Pile.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] tile of the target\n<Img-R_Src> [key_c]3[/color] Rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "11": {
+    "CardName": "Charge",
+    "Description": "Move [buff_c]1[/color] hex. Gain [buff_c]150[/color] shield.\n\nThen search for [l_card:\"10\"] and add it to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "12": {
+    "CardName": "Thunder Finger",
+    "Description": "Choose an enemy hero, attack: [buff_c]always hits[/color], and apply [l_status:\"Card_HC00012_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "13": {
+    "CardName": "Static Lightning",
+    "Description": "Choose an enemy hero, inflict [buff_c]2[/color] stacks of [l_status:\"Hero_006_1\"] to the target. Then draw [buff_c]1[/color] card.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "14": {
+    "CardName": "Prank Strike",
+    "Description": "Choose [key_c]1[/color] enemy hero within [key_c]1[/color] tile. Attack: If the attack hits, apply [l_status:\"Card_HC00014_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "15": {
+    "CardName": "Whimsy",
+    "Description": "Randomly retrieve [buff_c]3[/color] cards from the discard pile and add them to your hand. Reduce their costs by [buff_c]1[/color] until the end of the current action phase.\n[debuff_c]Cannot draw cards[/color] until the end of the current action phase.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "16": {
+    "CardName": "Conviction",
+    "Description": "Choose an enemy hero, apply the target <hero/> level x [debuff_c]30[/color] bounty, and apply [l_status:\"Card_HC00016_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": "Choose an enemy hero. Increase their bounty by <hero/> level ×[buff_c]30[/color] and apply [l_status:\"Card_HC00016_1\"]."
+  },
+  "17": {
+    "CardName": "Amnesty",
+    "Description": "Choose an allied hero, deal damage equal to [buff_c]200%[/color] of <hero/>'s ATK to them. Then, both the target and <hero/> gain <hero/>'s ATK gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "18": {
+    "CardName": "Piercing Lightning",
+    "Description": "Choose a lane, attack all enemy heroes on the target lane, and deal [buff_c]3[/color] damage to the outermost enemy turret.",
+    "TimeDescription": "Added to the Draw Pile at levels [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]",
+    "SpecialDes": ""
+  },
+  "19": {
+    "CardName": "Heaven Strike",
+    "Description": "Choose an enemy hero and attack (guaranteed hit, [buff_c]ignores Armor[/color]). Each hit applies [buff_c]2[/color] stacks of [l_status:\"Hero_009_1\"] to the target. Further hits can add more stacks.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "20": {
+    "CardName": "Rapid Shooting",
+    "Description": "Attack a random enemy hero or turret within [key_c]2[/color] hexes. If the attack hits, repeat the above effect but reduce [debuff_c]10%[/color] Field Hit. Max [key_c]4[/color] times. Deal additional [buff_c]1[/color] damage to turret.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "21": {
+    "CardName": "Crossfire",
+    "Description": "Can only be played when <hero/> is in a lane and on the same hex as an enemy hero.\n\nChoose [key_c]1[/color] enemy hero on the same hex and attack for [buff_c]50%[/color] of <hero/>'s Attack. On hit, push [buff_c]1[/color] time and attack again. Damage to turrets increases by [buff_c]1[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "22": {
+    "CardName": "Renovation",
+    "Description": "[l_status:\"Card_HC00023_1\"] gains [buff_c]5[/color]+[buff_c]3[/color]×[l_status:\"Hero_012_1\"] stack count Attack and [buff_c]50[/color]+[buff_c]30[/color]×[l_status:\"Hero_012_1\"] stack count Max HP.\n\nAfter playing this card, put it in the Draw Pile, then gain [buff_c]1[/color] stack of [l_status:\"Hero_012_1\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "23": {
+    "CardName": "Designation",
+    "Description": "Choose an allied hero to become <hero/>'s [l_status:\"Card_HC00023_1\"].\nSearch for [l_card:\"22\"] and add it to your hand.",
+    "TimeDescription": "Added to hand during the first action phase",
+    "SpecialDes": "Choose an allied hero to become [l_status:\"Card_HC00023_1\"]."
+  },
+  "24": {
+    "CardName": "Surge",
+    "Description": "Search for [buff_c]1[/color] card belonging to [l_status:\"Card_HC00023_1\"] and add it to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "25": {
+    "CardName": "Maintenance",
+    "Description": "Choose an ally turret, restore [buff_c]3[/color] HP to it. Then attack all enemy heroes, dealing [buff_c]66%[/color] × turret's ATK damage, [buff_c]always hits[/color] and [buff_c]ignores armor[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "26": {
+    "CardName": "Rocket Punch",
+    "Description": "Choose an enemy hero or turret within [key_c]3[/color] hexes, attack:\nHero: This attack [buff_c]can crit[/color]ical hit. If critical hits, search for [l_card:\"27\"] and add it to your hand.\nTurret: Deal [buff_c]4[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "27": {
+    "CardName": "Cache",
+    "Description": "While this card is in hand, each [key_c]1[/color] card played grants <hero/> [buff_c]25[/color] Gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "28": {
+    "CardName": "Wave Assault",
+    "Description": "Choose an enemy hero within [key_c]2[/color] hexes. <hero/> and all allied heroes within [key_c]1[/color] hex of the target each make [buff_c]1[/color] attack against it.\nWhen played, add [buff_c]4[/color] counters to [l_card:\"125\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "29": {
+    "CardName": "Trident of Radiance",
+    "Description": "Choose a direction. <hero/> attacks jungle monsters, enemy heroes, and turrets within [key_c]3[/color] hexes in that direction.\nHeroes: On hit, knock back the target [buff_c]1[/color] hex.\nTurrets: Deal [buff_c]2[/color] damage.\nIf at least [key_c]3[/color] targets are hit, recover [buff_c]2[/color] Strategy Points.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "30": {
+    "CardName": "Blizzard",
+    "Description": "Choose an enemy hero. Apply [buff_c]2[/color] stacks of <heroAbility key=\"15\" con=\"15_0\">[l_status:\"Hero_015_1\"]</heroAbility><heroAbility key=\"15\" con=\"15_1\">[l_status:\"Hero_015_2\"]</heroAbility><heroAbility key=\"15\" con=\"15_2\">[l_status:\"Hero_015_3\"]</heroAbility> to the target and enemy heroes within [key_c]1[/color] hex, lasting until the end of the next fight.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "31": {
+    "CardName": "Hayate",
+    "Description": "Choose an enemy hero. Move to their hex, then attack all enemy heroes within [key_c]1[/color] hex.\nDiscard the rightmost [debuff_c]2[/color] cards in your hand, then draw [buff_c]2[/color] cards.\nAt the end of this action phase, <hero/> returns to the original hex.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "32": {
+    "CardName": "Jin",
+    "Description": "Choose an enemy hero. Attack, then discard the rightmost [debuff_c]2[/color] cards in your hand.\nIf this triggers <hero/>'s hero ability, attack the target again.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "33": {
+    "CardName": "Supersonic",
+    "Description": "Choose an allied hero. The target moves [buff_c]2[/color] hexes and then search for a card of target (hero cards take priority) to add to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "34": {
+    "CardName": "Missile",
+    "Description": "Generate a copy in your hand every [key_c]6[/color] Turns.\nCannot be discarded by other cards or Traits.\n\nChoose an enemy hero. Attack all enemy heroes on the target's tile: Deal damage equal to [buff_c]25[/color] × <hero/>'s level. [buff_c]Always hits[/color] and [buff_c]ignores Armor[/color].\nGain [l_status:\"Hero_018_4\"] stacks equal to [buff_c]25[/color] × <hero/>'s level.\nOnly [key_c]1[/color] [l_card:\"34\"] can be played per Turn.",
+    "TimeDescription": "Added to your hand every [key_c]6[/color] turns.",
+    "SpecialDes": ""
+  },
+  "35": {
+    "CardName": "Volley",
+    "Description": "Generate [buff_c]2[/color] [l_card:\"34\"] in your hand, then remove all [l_card:\"34\"] from your hand.\nFor each [key_c]1[/color] [l_card:\"34\"] removed this way, resolve [l_card:\"34\"]'s effect on a random enemy hero.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "36": {
+    "CardName": "Duel",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hexes. Fight:\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and all heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> Until either <hero/> or the target hero dies.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "37": {
+    "CardName": "Knight's Oath",
+    "Description": "Choose an allied hero. Apply [l_status:\"Card_HC00037_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "38": {
+    "CardName": "Blood Scent",
+    "Description": "Choose an enemy hero or jungle monster within [key_c]2[/color] hexes of the Stone Hound. Place the Stone Hound on the target's hex, then attack enemy heroes and monsters within [key_c]1[/color] hex of it.\nHeroes: Guaranteed hit.\n\nAfter playing [l_card:\"38\"], transform it into [l_card:\"165\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "39": {
+    "CardName": "Wild Hunt",
+    "Description": "Choose an enemy hero within [key_c]2[/color] hexes of the Stone Hound, place the Stone Hound on the target's hex, and fight.\nIf [l_status:\"Hero_020_1\"] is active, <hero/> also joins the fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] rounds.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "40": {
+    "CardName": "Stone Curse",
+    "Description": "When [l_card:\"40\"] enters your hand, spend [debuff_c]2[/color] Strategy Points if possible, then the Stone Hound gains [buff_c]80[/color] Attack and [buff_c]300[/color] Max HP.\nIf [l_card:\"40\"] would enter the Discard Pile during the action phase, return it to the Draw Pile instead.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "41": {
+    "CardName": "Charm",
+    "Description": "Choose another hero, and apply the [l_status:\"Card_HC00041_1\"] effect to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "42": {
+    "CardName": "Enchanting Invasion",
+    "Description": "Fight, and after the fight, all heroes who participated in the fight move to the hex of <hero/>.\nTurrets do not participate in fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]2[/color] hex of <hero/>\n<Img-R_Src> [key_c]4[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "43": {
+    "CardName": "Slayer's Intuition",
+    "Description": "Until the end of this action phase, <hero/> participates in any fight without restrictions.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "44": {
+    "CardName": "Compass of Death",
+    "Description": "Choose an enemy hero within [key_c]2[/color] hexes, Fight, applying [l_status:\"Card_044_1\"] to all participating enemy heroes with bounties.\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and all heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "45": {
+    "CardName": "Interference Field",
+    "Description": "Choose another living allied hero (cannot target <hero/>). Apply [l_status:\"Card_HC00045_1\"] and restore [buff_c]20%[/color] of their Max HP.\nSearch for [key_c]1[/color] of their cards and add it to your hand.",
+    "TimeDescription": "Added to hand during the first action phase",
+    "SpecialDes": ""
+  },
+  "46": {
+    "CardName": "Signal Enhancement",
+    "Description": "[l_status:\"Card_HC00045_1\"]'s next card costs [buff_c]2[/color] less.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "47": {
+    "CardName": "Runic Shield",
+    "Description": "Choose an allied hero, grant the target a shield of <hero/>'s ATK, and make the target attack a random enemy hero within [key_c]1[/color] hex of the target.\nIf the target already has shield, gain [buff_c]1[/color] Strategy Point.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "48": {
+    "CardName": "Runic Ward",
+    "Description": "Apply shield of <hero/>'s ATK to all allied heroes (shield appiled to <hero/> doubles).",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "49": {
+    "CardName": "Differentiation-a",
+    "Description": "Lose [debuff_c]40%[/color] of current HP. Gain [buff_c]1[/color] Attack per [key_c]20[/color] HP lost, then attack all enemy heroes and turrets within [key_c]1[/color] hex.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "50": {
+    "CardName": "Differentiation-b",
+    "Description": "Lose [debuff_c]25%[/color] HP, gain [buff_c]1[/color] Max HP for every [key_c]2[/color] HP lost.\n\nIncrease the token by [buff_c]1[/color] each time this card is played. When the token reaches [key_c]5[/color], this card is replaced with [l_card:\"49\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "51": {
+    "CardName": "Accelerated Metabolism",
+    "Description": "Added to the Draw Pile when <hero/> gains [key_c]6[/color] stacks of [l_status:\"Hero_027_3\"].\nRestore HP equal to [buff_c]100%[/color] of Max HP, then search for [buff_c]1[/color] Hero Card belonging to this hero and add it to your hand.",
+    "TimeDescription": "Added to the Draw Pile at [key_c]6[/color] stacks of Evolution",
+    "SpecialDes": ""
+  },
+  "52": {
+    "CardName": "Furious Charge",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, then choose a direction. Move <hero/> and the target [buff_c]2[/color] hexes in the specified direction, then attack all enemy heroes and turrets within [key_c]1[/color] hex.\nHero: This attack deals additional [buff_c]10%[/color] target's Max HP damage. This damage [buff_c]ignores armor[/color].\nTurret: Deals [buff_c]1[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "53": {
+    "CardName": "Dominant Onslaught",
+    "Description": "Fight. For each [key_c]1[/color] enemy hero killed during the fight, generate [buff_c]1[/color] [l_card:\"160\"] in your hand after the fight.\nTurrets do not participate.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]3[/color] tiles of <hero/>\n<Img-R_Src> [key_c]5[/color] Rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "54": {
+    "CardName": "Painful Pleasure",
+    "Description": "Gain [buff_c]4[/color] Strategy Points.\n\nAll enemy heroes attack <hero/>: [buff_c]Always hit[/color].",
+    "TimeDescription": "Added to the Draw Pile at levels [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]",
+    "SpecialDes": ""
+  },
+  "55": {
+    "CardName": "Fisticuffs",
+    "Description": "<hero/> and each enemy hero within [key_c]1[/color] hex of <hero/> attack one another [buff_c]2[/color] times each. Enemy heroes' attacks [buff_c]always hit[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "56": {
+    "CardName": "Shadow Blade",
+    "Description": "Choose an enemy hero within [key_c]2[/color] hexes, attack: Deal [buff_c]150%[/color] damage, [buff_c]always hits[/color]. Then gain damage dealt gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "57": {
+    "CardName": "Shadow Imitator",
+    "Description": "Choose an enemy hero. <hero/> gains [buff_c]20%[/color] ATK, Max HP, and Armor of the target. If this effect is already active, playing [l_card:\"57\"] will remove the original effect first.",
+    "TimeDescription": "Added to the Draw Pile at level [key_c]6[/color]",
+    "SpecialDes": "Choose an enemy hero. <hero/> gains [buff_c]{value:p0}[/color] ATK, Max HP, and Armor of the target."
+  },
+  "58": {
+    "CardName": "Hunt in Shadow",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex. Fight. In this fight, <hero/> deals additional [buff_c]50%[/color] damage to the target.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]2[/color] hexes of the target\n<Img-R_Src> [key_c]5[/color] rounds or until a hero dies",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "59": {
+    "CardName": "Chicken Dash",
+    "Description": "Move [buff_c]2[/color] hexes, then apply [buff_c]10%[/color] of <hero/>'s Max HP shields to all allied heroes within [key_c]1[/color] hex.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "60": {
+    "CardName": "Chicken Charge",
+    "Description": "Choose an enemy hero within [key_c]3[/color] hexes, fight:\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and all heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]4[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "61": {
+    "CardName": "Seize the Initiative",
+    "Description": "Spawned into the hand at next action phase after winning a Dragon or Herald teamfight.\nGain [buff_c]2[/color] Strategy Points, draw [buff_c]3[/color] cards.",
+    "TimeDescription": "Win Dragon or Herald",
+    "SpecialDes": ""
+  },
+  "62": {
+    "CardName": "Reactive Armor",
+    "Description": "<hero/> restores [buff_c]30%[/color] of Max HP.\nChoose an allied hero within [key_c]3[/color] hexes and apply [l_status:\"Card_HC00062_1\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "63": {
+    "CardName": "Shield Impact",
+    "Description": "<hero/> restores [buff_c]50%[/color] Max HP, with excess healing converted into a shield. Then, fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]2[/color] hexes of <hero/>\n<Img-R_Src> [key_c]5[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "64": {
+    "CardName": "Justice Execute",
+    "Description": "Only played when <hero/> has [key_c]4[/color] stacks of [l_status:\"Hero_035_2\"].\n\nChoose an enemy hero or turret with less than [buff_c]25%[/color] Max HP: Remove all [l_status:\"Hero_035_2\"] and eliminate the target.",
+    "TimeDescription": "Added to the Draw Pile at level [key_c]6[/color]",
+    "SpecialDes": ""
+  },
+  "65": {
+    "CardName": "I am Justice!",
+    "Description": "Grant a [buff_c]20%[/color] of <hero/>'s Max HP shield, [buff_c]2[/color] stacks of [l_status:\"Hero_035_2\"] and [l_status:\"Card_HC00065_1\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "66": {
+    "CardName": "The Finale",
+    "Description": "While [l_card:\"66\"] is in hand, each card played adds [key_c]1[/color] counter. Can only be played with at least [key_c]5[/color] counters.\n\n<hero/> attacks [key_c]3[/color] random enemy heroes. Clear all counters after playing.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "67": {
+    "CardName": "Presence MAX",
+    "Description": "Choose a hex and attack all enemy heroes and monsters on it and within [key_c]1[/color] hex of it.\nAgainst heroes: If the target is not on the chosen hex, knock it back an additional [buff_c]1[/color] hex, but reduce the damage by [debuff_c]25%[/color].",
+    "TimeDescription": "Lv.[key_c]1[/color]/[key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]",
+    "SpecialDes": ""
+  },
+  "68": {
+    "CardName": "Stunning Teaser",
+    "Description": "Grant [buff_c]5[/color] stacks of <heroAbility key=\"36\" con=\"36_0\">[l_status:\"Hero_036_1\"]</heroAbility><heroAbility key=\"36\" con=\"36_1\">[l_status:\"Hero_036_2\"]</heroAbility>, gain <hero/> level × [buff_c]20[/color] gold, and bounties.",
+    "TimeDescription": "Added to the Draw Pile at levels [key_c]1[/color]/[key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]",
+    "SpecialDes": ""
+  },
+  "69": {
+    "CardName": "Eternal Throne",
+    "Description": "Choose a turret, <hero/> Attacks all enemy heroes within [key_c]2[/color] hexes around the target.\nThen, target restores [buff_c]2[/color] HP if ally turret, or deal [buff_c]2[/color] damage to the target if enemy turret.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "70": {
+    "CardName": "Dominance",
+    "Description": "Starts with [key_c]2[/color] <img-Ch_Src>Charges. Remove when <img-Ch_Src>Charges run out.\n\nChoose an enemy hero and Fight. Enemy Turrets do not participate in this fight. Summon a special Turret belonging to <hero/>, with ATK equal to [buff_c]100%[/color] of <hero/>'s ATK.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]2[/color] tiles of the target\n<Img-R_Src> [key_c]4[/color] Rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "71": {
+    "CardName": "Royal Decree",
+    "Description": "Added to your hand on turn [buff_c]60[/color].\nReplace each destroyed turret with <hero/>'s special turret.\n\nSpecial turret: \n[buff_c]100%[/color]<hero/> ATK and [buff_c]2[/color] Max HP ([buff_c]4[/color] Max HP if on Bot lane).\nWhen destroyed, <hero/> attacks all enemy heroes within [key_c]1[/color] hexes, [buff_c]Always hits[/color].",
+    "TimeDescription": "Added to your hand on turn [key_c]60[/color].",
+    "SpecialDes": ""
+  },
+  "72": {
+    "CardName": "Soul Flame",
+    "Description": "[l_card:\"72\"] costs less by the number of counters.\nRemove all counters when [l_card:\"72\"] enters the Discard Pile.\n\nAdd counters to [l_card:\"73\"] and [l_card:\"74\"] equal to the number of counters on [l_card:\"72\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "73": {
+    "CardName": "Drain the Soul",
+    "Description": "Choose an enemy hero within [key_c]1[/color] tile. Attack: If it hits, deal damage equal to ([buff_c]10[/color] + counters)% of the target's HP and restore HP to all allied heroes equal to [buff_c]50%[/color] of damage dealt. Overhealing becomes a Shield.\nRemove half the counters when entering the Discard Pile.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "74": {
+    "CardName": "Avatar",
+    "Description": "While [l_card:\"74\"] is in hand with at least [key_c]8[/color] counters, allied Fight Cards gain:\nCosts [debuff_c]1[/color] more.\n<hero/> always participates.\nWhen joining a fight through this effect, remove [key_c]8[/color] counters and discard [l_card:\"74\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "75": {
+    "CardName": "Instant Slash",
+    "Description": "Choose a hex within a maximum of [key_c]2[/color] hexes in any direction, discard [debuff_c]1[/color] card: <hero/> moves to the target location and attacks all enemy heroes and monsters within [key_c]1[/color] hex.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "76": {
+    "CardName": "Blitz",
+    "Description": "Choose a hex within a maximum of [key_c]2[/color] hexes in any direction, discard [debuff_c]1[/color] card: <hero/> moves to the target location and fights.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of <hero/>\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "77": {
+    "CardName": "Old Time",
+    "Description": "When entering the Discard Pile, <hero/> gains [buff_c]1[/color] stack of <heroAbility key=\"39\" con=\"39_0\">[l_status:\"Hero_039_1\"]</heroAbility><heroAbility key=\"39\" con=\"39_1\">[l_status:\"Hero_039_1\"]</heroAbility><heroAbility key=\"39\" con=\"39_2\">[l_status:\"Hero_039_2\"]</heroAbility>.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "78": {
+    "CardName": "Red Powder",
+    "Description": "Choose an allied hero. <hero/> spends [debuff_c]200[/color] Gold and the target gains [buff_c]20[/color] Attack.\n<hero/> gains [buff_c]20[/color] Attack.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "79": {
+    "CardName": "Green Bottle",
+    "Description": "Choose an allied hero. <hero/> spends [debuff_c]200[/color] Gold. The target gains [buff_c]250[/color] Max HP and restores [buff_c]500[/color] HP.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "80": {
+    "CardName": "Blue Pill",
+    "Description": "Choose an allied hero: Cost [debuff_c]200[/color] gold and apply [buff_c]1[/color] stack of [l_status:\"Card_HC00080_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "81": {
+    "CardName": "Balance",
+    "Description": "While in hand, <hero/>'s Hero Cards cost no Gold to play.\nWhen one of <hero/>'s Hero Cards is played, [l_card:\"81\"] moves to the far left of your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "82": {
+    "CardName": "Genie's Gift",
+    "Description": "无法打出。该牌在手中时，每打出一张牌，指示物+[key_c]1[/color]。当指示物到达[key_c]5[/color]时，选择一名我方英雄获得[key_c]200[/color]金钱并将该牌丢入弃牌堆。",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "83": {
+    "CardName": "Limited Wishes",
+    "Description": "本回合所有带有消耗，抽卡，增加清兵效率，增加金钱获取率，增加经验获取效果的卡牌获得双倍的效果。",
+    "TimeDescription": "[key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]加入手牌",
+    "SpecialDes": ""
+  },
+  "84": {
+    "CardName": "Code: Engage",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "85": {
+    "CardName": "Code: Devour",
+    "Description": "Move [buff_c]2[/color] hexes, then eliminate all the monsters within [key_c]1[/color] hex, gaining an extra [buff_c]50%[/color] gold and experience from monsters.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "86": {
+    "CardName": "Code: Assimilation",
+    "Description": "Choose an enemy hero or turret within [key_c]2[/color] hexes, then <hero/> move to the target's hex and perform [buff_c]3[/color] attacks. Each successful attack restores [buff_c]15%[/color] Max HP to <hero/>. Then, search for [l_card:\"84\"] and add it to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "87": {
+    "CardName": "Eurika",
+    "Description": "Remove up to [key_c]5[/color] stacks of [l_status:\"Hero_045_2\"]. The cost of next card played reduced by the number of removed stacks.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "88": {
+    "CardName": "Alarm Clock",
+    "Description": "Choose an allied hero: Remove all [l_status:\"Hero_045_2\"], and the target gains the number of removed stacks × [buff_c]35[/color] gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "89": {
+    "CardName": "Good Night",
+    "Description": "Choose an enemy hero within [key_c]2[/color] hexes, attack: no damage. If the attack hits, apply the [l_status:\"Card_HC00089_1\"] debuff effect to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "90": {
+    "CardName": "Smite",
+    "Description": "Perform [buff_c]5[/color] attacks: Each time, target a random enemy hero, turret, or monster.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "91": {
+    "CardName": "Bound",
+    "Description": "Choose another allied hero and apply [l_status:\"Card_HC00091_1\"].",
+    "TimeDescription": "Added to the Draw Pile at levels [key_c]1[/color]/[key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]",
+    "SpecialDes": ""
+  },
+  "92": {
+    "CardName": "Revelation",
+    "Description": "Cannot be played.\n\nWhile in your hand, if an allied hero's attack hits: <hero/> makes an additional attack against the same target, dealing [buff_c]50%[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "93": {
+    "CardName": "Value of Death",
+    "Description": "Whenever an allied hero dies, spawn [buff_c]1[/color] copy of this card into your hand at the start of the next action phase.\nChoose an allied hero: The target gains [buff_c]150[/color] gold and increases [buff_c]150[/color] bounty.",
+    "TimeDescription": "Added to your hand at the start of the next action phase after an allied hero dies.",
+    "SpecialDes": ""
+  },
+  "94": {
+    "CardName": "Death Finger",
+    "Description": "Choose an enemy hero and apply [l_status:\"Card_HC00094_1\"] and [buff_c]100[/color] bounty to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "95": {
+    "CardName": "Fight in the Prison",
+    "Description": "<hero/> gains counter count ×[buff_c]15[/color] Attack. This card can have at most [key_c]10[/color] counters.\nReduce this card's cost by the counter count.\nFight.\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and all enemy heroes within [key_c]1[/color] hex\n<Img-R_Src> [key_c]5[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "96": {
+    "CardName": "Intimidation",
+    "Description": "Gain [buff_c]25[/color] Gold.\nAttack all enemy heroes within [key_c]2[/color] hexes: Deal [buff_c]50%[/color] damage. Add [buff_c]1[/color] [l_card:\"95\"] token for each hit. Then Search [l_card:\"95\"] into the hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "97": {
+    "CardName": "My Hood",
+    "Description": "Attack all enemy heroes at the same hex: If the attack hits, Push [buff_c]1[/color] time. For each enemy hero hit, <hero/> gains an additional [debuff_c]1[/color] stack of [l_status:\"Hero_049_3\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "98": {
+    "CardName": "Rain of Life",
+    "Description": "All [l_card:\"98\"] tokens are shared.\n\nChoose an allied hero, restore [buff_c]200%[/color] of <hero/>'s ATK HP, and dispel debuffs. Gain [buff_c]1[/color] token.\n\nWhen the number of tokens reaches [key_c]4[/color], the target changes to all allied heroes.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "99": {
+    "CardName": "Free-for-all",
+    "Description": "Every time it enters the hand, randomly select [key_c]3[/color] enemy heroes and [key_c]2[/color] other allied heroes that are currently alive.\n\nFight. Increase [buff_c]1[/color] fight round if first play.\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and the selected heroes\n<Img-R_Src> [key_c]4[/color] rounds([key_c]5[/color] rounds at first play)",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "100": {
+    "CardName": "Gift Bundle",
+    "Description": "<hero/> gains [buff_c]5[/color] stacks of [l_status:\"Hero_051_1\"], and [l_card:\"100\"] moves to the leftmost position in your hand.\n\nAt the end of a Turn, if [l_card:\"100\"] is in hand, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_051_1\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "101": {
+    "CardName": "Home Delivery",
+    "Description": "Choose a hero. Move to target's hex and apply [l_status:\"Card_101_1\"] to target. Then grant [l_status:\"Hero_051_1\"] stack × [buff_c]10[/color] shield to all allied heroes within [key_c]1[/color] hex of the target. And dispel debuffs. <hero/> return to the original hex at the end of this action phase.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "102": {
+    "CardName": "Monkey See",
+    "Description": "Grant the [l_status:\"Hero_052_1\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "103": {
+    "CardName": "Monkey Do",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex and attack. If the attack hits, fight (cannot be canceled). If the attack misses, recover [buff_c]3[/color] Strategy Points.\n\nIf [l_card:\"103\"] scores a kill, return it to your hand and grant <hero/> [buff_c]400[/color] Gold.\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and all heroes on the target's hex\n<Img-R_Src> [key_c]2[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "104": {
+    "CardName": "Haunting Coil",
+    "Description": "Choose an enemy hero or monster within <hero/>'s [key_c]2[/color] hexes, attack.\nHero: When hitting, deal [buff_c]20%[/color] of the target's current HP damage and apply [key_c]2[/color] times Steal.\nMonster: Eliminate and gain an additional [buff_c]200%[/color] monster gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "105": {
+    "CardName": "Chain of War",
+    "Description": "Every [key_c]20[/color] turns, this card's token increases by [buff_c]1[/color].\n\nChoose an enemy hero within [key_c]1[/color] hex, fight.\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and the target hero\n<Img-R_Src> Number of Tokens rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "106": {
+    "CardName": "Swap",
+    "Description": "Choose an allied hero, and <hero/> swaps positions with them.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "107": {
+    "CardName": "Oblivion",
+    "Description": "Choose an enemy hero and apply [key_c]1[/color] stack of [l_status:\"Hero_054_1\"] to them.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "108": {
+    "CardName": "Sacrifice Rite",
+    "Description": "Discard [debuff_c]1[/color] card from your hand. Increase the duration of all [key_c]Initiate[/color] cards in your hand by [buff_c]1[/color] round. Until the end of this turn.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "109": {
+    "CardName": "Barbarian Runes",
+    "Description": "Start with [key_c]2[/color] <img-Ch_Src>charge, gain [buff_c]1[/color] <img-Ch_Src>charge when any hero dies.\n\nChoose an allied hero. The target attacks all enemy heroes within [key_c]1[/color] hex of them, drawing [buff_c]1[/color] card for each successful attack.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "110": {
+    "CardName": "Elixir",
+    "Description": "Choose an allied hero. The target restores [buff_c]30%[/color] Max HP and choose [key_c]1[/color] card from the draw pile to add to the hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "111": {
+    "CardName": "Step A",
+    "Description": "Choose an enemy hero and apply [l_status:\"Card_HC00111_1\"] to them.\nGenerate [buff_c]1[/color] [l_card:\"112\"] in the Draw Pile.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "112": {
+    "CardName": "Step B",
+    "Description": "Fight.\nIf [l_status:\"Card_HC00111_1\"] is killed, generate [buff_c]1[/color] [l_card:\"113\"] in your hand at the start of the next action phase.\nIf [l_status:\"Card_HC00111_1\"] is not killed, generate [buff_c]1[/color] [l_card:\"111\"] in the Discard Pile.\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and all heroes within [key_c]1[/color] tile of the target of [l_status:\"Card_HC00111_1\"]\n<Img-R_Src> [key_c]3[/color] Rounds",
+    "TimeDescription": "Generated by [l_card:\"111\"]",
+    "SpecialDes": ""
+  },
+  "113": {
+    "CardName": "Step C",
+    "Description": "Generate [buff_c]1[/color] [l_card:\"111\"] in the Draw Pile.\nChoose [key_c]1[/color] effect to gain until the end of the current game:\n1. Gain an additional [buff_c]50%[/color] Critical Chance on the first attack hit in a fight.\n2. When you play [l_card:\"111\"], immediately generate [l_card:\"112\"] in your hand.\n3. When you play [l_card:\"111\"], attack the target hero. This attack [buff_c]can critically strike[/color].\n\nOnce all upgrades are completed, <hero/> gains [buff_c]50%[/color] Critical Damage.",
+    "TimeDescription": "Generated by [l_card:\"112\"]",
+    "SpecialDes": ""
+  },
+  "114": {
+    "CardName": "Big Snowman",
+    "Description": "Choose an allied hero and apply [buff_c]3[/color] stacks of [l_status:\"Hero_057_1\"] buff.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "115": {
+    "CardName": "Hail",
+    "Description": "Choose a lane. Attack the outermost enemy hero or turret on that lane, repeat [key_c]3[/color] times. If the attack hits a hero, inflict an additional [buff_c]1[/color] hex pushback.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "116": {
+    "CardName": "Throw Snowballs",
+    "Description": "Choose an enemy hero, attack: [buff_c]Always hits[/color]. Apply [buff_c]20[/color] stacks of [l_status:\"Hero_Utility_3\"] to the target for [key_c]10[/color] turn.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "117": {
+    "CardName": "Eagle Soar",
+    "Description": "Choose an enemy hero, summon the Wild Heart, and fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> The Wild Heart and all heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "118": {
+    "CardName": "Sentinel",
+    "Description": "Choose an allied hero. Apply [l_status:\"Card_HC00118_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "119": {
+    "CardName": "Frostbite",
+    "Description": "Choose an enemy hero. Apply [key_c]1[/color] stack of [l_status:\"Card_HC00119_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "120": {
+    "CardName": "Cavalry Charge",
+    "Description": "Choose an enemy hero in a direction. <hero/> moves to the target's hex and fights. During this fight, <hero/>'s special attack deals extra moving distance × [buff_c]10%[/color] damage.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "121": {
+    "CardName": "Melody of Revive",
+    "Description": "Respawn all monsters in jungle of your team, and when these monsters are eliminated by allied heroes, they provide [buff_c]150%[/color] additional gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "122": {
+    "CardName": "Cannon Strike",
+    "Description": "Choose a direction and attack enemy heroes within [key_c]1[/color] hex in that direction. If the attack hits, inflict an additional [buff_c]1[/color] hex knockback. After the attack ends, spawn [key_c]1[/color] [l_card:\"140\"] into your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "123": {
+    "CardName": "Thunderstorm",
+    "Description": "Attack all enemy heroes.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "124": {
+    "CardName": "Scavenger",
+    "Description": "Choose [key_c]1[/color] card in the discard pile, draw it.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "125": {
+    "CardName": "Undercurrent",
+    "Description": "When this card is not in your hand, the token increases by [buff_c]1[/color] each turn. If it leaves your hand, remove all tokens.\n\nChoose an enemy hero within [key_c]2[/color] hexes who doesn't have any allies within [key_c]1[/color] hex and <hero/> move to their hex, then fight. During this fight, <hero/> gains an additional number of tokens × [buff_c]4%[/color] ATK.\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and the target hero\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "126": {
+    "CardName": "Precision Airstrike",
+    "Description": "Choose an enemy hero. Attack all enemy heroes on the target's tile. If the attack hits, generate [buff_c]1[/color] [l_card:\"34\"] in your hand and add [buff_c]1[/color] extra stack of [l_status:\"Hero_018_1\"] for the next fight.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "127": {
+    "CardName": "Death from Above",
+    "Description": "Choose an enemy hero within [key_c]2[/color] hexes. <hero/> moves to the target's hex and then attacks. If the attack hits, gain half of the target's bounty.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "128": {
+    "CardName": "Hyper Protection",
+    "Description": "<hero/> restores [buff_c]30%[/color] Max HP, then attacks all enemy heroes within [key_c]1[/color] hex: [buff_c]always hits[/color], dealing [buff_c]50%[/color] of excess healing damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "129": {
+    "CardName": "Justice Slash",
+    "Description": "Choose an enemy hero or turret within [key_c]1[/color] hex, attack: If the attack hits, gain an additional [buff_c]1[/color] stack of [l_status:\"Hero_035_2\"].\nHero: If the attack hits, draw [buff_c]1[/color] card.\nTurret: Deal [buff_c]2[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "130": {
+    "CardName": "Return Performance",
+    "Description": "Attack all enemy heroes that have been hit by attacks this turn.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "131": {
+    "CardName": "Inferno March",
+    "Description": "Move [buff_c]2[/color] hexes and attack all enemy heroes and monsters within [key_c]1[/color] hex of the target hex. For each enemy hero or monster hit by, gain [buff_c]1[/color] Strategy Point.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "132": {
+    "CardName": "Rapid Cooling",
+    "Description": "Choose a card from your hand: when the chosen card would enter the discard pile, it will be placed at the top of your draw pile instead.",
+    "TimeDescription": "Lv.[key_c]1[/color]/[key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]",
+    "SpecialDes": ""
+  },
+  "133": {
+    "CardName": "Radiant Lance",
+    "Description": "Choose an enemy hero, attack: [buff_c]always hits[/color]. All allied heroes within [key_c]1[/color] hex of the target hero will restore [buff_c]250%[/color] of damage dealt HP.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "134": {
+    "CardName": "Demolish",
+    "Description": "Choose a lane. Attack the outermost enemy hero or Turret on that lane and all enemy heroes and Turrets within [key_c]1[/color] tile of that target.\nHero: If the attack hits, generate [l_card:\"135\"] in your hand.\nTurret: Deal [buff_c]3[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "135": {
+    "CardName": "Shut up",
+    "Description": "Attack all enemy heroes who have been hit by <hero/>'s attacks during this turn.",
+    "TimeDescription": "Generated by a card",
+    "SpecialDes": ""
+  },
+  "136": {
+    "CardName": "Boom!",
+    "Description": "Choose a hex in any direction, attack all heroes (both allies and enemies) within [key_c]1[/color] hex of the target hex, dealing [buff_c]75%[/color] damage.",
+    "TimeDescription": "Added to hand when the Special Ability triggers",
+    "SpecialDes": ""
+  },
+  "137": {
+    "CardName": "Concussion Grenade",
+    "Description": "While in hand, <hero/>'s first attack in a fight applies [l_status:\"Hero_Utility_1\"] to the target, then discards [l_card:\"137\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "138": {
+    "CardName": "Shield Generator",
+    "Description": "While in hand, <hero/>'s first attack in a fight grants all allied units a Shield equal to [buff_c]33%[/color] of <hero/>'s ATK, then discards [l_card:\"138\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "139": {
+    "CardName": "Multiple Shot",
+    "Description": "While in hand, <hero/>'s first attack in a fight attacks [buff_c]1[/color] extra target, then discards [l_card:\"139\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "140": {
+    "CardName": "Final Shot",
+    "Description": "Choose a location within [key_c]1[/color] hex of <hero/>, then attack all enemy turrets and monsters within the fan-shaped area centered at the target hex.",
+    "TimeDescription": "Generated by [l_card:\"122\"] and [l_card:\"10\"]",
+    "SpecialDes": ""
+  },
+  "141": {
+    "CardName": "Jackpot",
+    "Description": "Select an allied hero to receive a random benefit:\nGold, stats, a card search, or a unique buff. (Two consecutive draws will not give the same result.)",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "142": {
+    "CardName": "Signal Detection",
+    "Description": "Starts with [key_c]1[/color] <img-Ch_Src>Charge. Gain [buff_c]1[/color] <img-Ch_Src>Charge every [key_c]20[/color] Turns.\n\nSearch for all cards belonging to [l_status:\"Card_HC00045_1\"] and add them to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "143": {
+    "CardName": "Traveler's Blessing",
+    "Description": "Choose an allied hero. Apply a [buff_c]200%[/color] of <hero/>'s ATK shield and [l_status:\"Card_HC00143_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "144": {
+    "CardName": "Death Grasp",
+    "Description": "Choose a hero in any direction:\n\nEnemy Hero: Attack ([buff_c]always hits[/color]). If the attack hits, the target moves to <hero/>'s hex instead take damage.\nallied hero: The target moves to <hero/>'s hex.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "145": {
+    "CardName": "Hypnosis",
+    "Description": "Choose a hero. Control the target to move [key_c]1[/color] hex.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "146": {
+    "CardName": "Double Trouble",
+    "Description": "Choose another living allied hero (cannot target <hero/>). Apply [l_status:\"Card_HC00146_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "147": {
+    "CardName": "Happy Birthday!",
+    "Description": "Attack all heroes within [key_c]2[/color] hexes (both allies and enemies).",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "148": {
+    "CardName": "Spectral Weapon",
+    "Description": "Choose an allied hero: Apply [l_status:\"Card_HC00148_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "149": {
+    "CardName": "Metal Fatigue",
+    "Description": "Choose an enemy turret, that turret receives additional damage increased by [debuff_c]100%[/color]. [l_card:\"149\"] can only be played once on each turret.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "150": {
+    "CardName": "Heaven Rainfall",
+    "Description": "Reduce the cost of every card currently in your hand by [buff_c]1[/color] the next time it is played. Any unused reduction expires at the end of this action phase.",
+    "TimeDescription": "Added to the Draw Pile at levels [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]",
+    "SpecialDes": ""
+  },
+  "151": {
+    "CardName": "Meisou",
+    "Description": "Starts with [key_c]3[/color] <img-Ch_Src>Charges. Remove when <img-Ch_Src>Charges run out.\n\nDiscard all cards to the left of [l_card:\"151\"] in hand, then draw the same number of cards.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "152": {
+    "CardName": "Horn of Abundance",
+    "Description": "Gain Forging for [key_c]10[/color] turns. While active, each [key_c]1[/color] Gold gained adds [buff_c]1[/color] Forging stack. When the effect expires, generate [buff_c]1[/color] [l_card:\"155\"] in your hand with counters equal to the number of Forging stacks.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "153": {
+    "CardName": "Amulet",
+    "Description": "Apply a status to any hero: [buff_c]1[/color]. Gain (Gold/[buff_c]400[/color])% Critical Chance. [buff_c]2[/color]. Gain a (Gold/[buff_c]10[/color]) shield when entering a fight. [key_c]3[/color]. Convert [buff_c]20%[/color] of DMG dealt in the first round of a fight into Gold income.",
+    "TimeDescription": "Added to the Draw Pile at levels [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]",
+    "SpecialDes": ""
+  },
+  "154": {
+    "CardName": "Splendor",
+    "Description": "Attack an enemy hero within [key_c]1[/color] tile. If the attack deals DMG, generate [buff_c]1[/color] [l_card:\"155\"] in your hand afterward with counters equal to the DMG dealt.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "155": {
+    "CardName": "Liquid Metal",
+    "Description": "Select an allied hero to gain Gold equal to the number of counters.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "156": {
+    "CardName": "Monkey Business",
+    "Description": "Move [buff_c]2[/color] hexes.\n\nThen search for [l_card:\"103\"] and add it to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "157": {
+    "CardName": "Mod Upgrade",
+    "Description": "Spawned into discard pile when activating a piece of equipment.\nChoose [l_card:\"137\"], [l_card:\"138\"], or [l_card:\"139\"]: Remove that card and gain its corresponding effect until the end of the current game.",
+    "TimeDescription": "Added to the discard pile whenever equipment is activated.",
+    "SpecialDes": ""
+  },
+  "158": {
+    "CardName": "Devouring Soul",
+    "Description": "Attack all enemy heroes within [key_c]1[/color] hex. Add [buff_c]2[/color] tokens to [l_card:\"105\"]. Restore [buff_c]30%[/color] Max HP, with excess healing converted into a shield.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "159": {
+    "CardName": "Serenity Training",
+    "Description": "Choose [key_c]1[/color] enemy hero within [key_c]1[/color] tile. Attack ([buff_c]always hits[/color]).\nWhen played, remove [buff_c]2[/color] additional stacks of [l_status:\"Hero_001_1\"].\nRemove after <hero/> gains [l_status:\"Hero_001_3\"].",
+    "TimeDescription": "Removed after transforming",
+    "SpecialDes": ""
+  },
+  "160": {
+    "CardName": "Plunder",
+    "Description": "Choose an enemy turret, Attack: Deal [buff_c]2[/color] damage.",
+    "TimeDescription": "from [l_card:\"53\"]",
+    "SpecialDes": ""
+  },
+  "161": {
+    "CardName": "Interrogation",
+    "Description": "Attack all enemy heroes in <hero/>'s cell. If there are no enemy heroes there, Push [buff_c]1[/color] time.\nTransform this card into [l_card:\"162\"] and shuffle it into the draw pile.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "162": {
+    "CardName": "Swift Negotiation",
+    "Description": "Choose an enemy hero within [key_c]2[/color] tiles. Attack: If it hits, apply [buff_c]1[/color] extra stack of [l_status:\"Hero_062_1\"] to the target, then search for [l_card:\"164\"] and add it to your hand.\nTransform into [l_card:\"161\"] and shuffle into the Discard Pile.",
+    "TimeDescription": "from [l_card:\"161\"]",
+    "SpecialDes": ""
+  },
+  "163": {
+    "CardName": "Key Clues",
+    "Description": "Choose an enemy hero within [key_c]2[/color] tiles. Move to their position, then attack: If it hits, search for [key_c]1[/color] [l_card:\"161\"] or [l_card:\"162\"] and add it to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "164": {
+    "CardName": "Climax",
+    "Description": "Apply [buff_c]1[/color] stack of [l_status:\"Hero_062_1\"] to all enemy units with [l_status:\"Hero_062_1\"] within [key_c]2[/color] hexes，Fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/>, all enemy heros in <hero/>'s cell and all enemy heroes with [l_status:\"Hero_062_1\"] within [key_c]2[/color] hexes\n<Img-R_Src> The total number of [l_status:\"Hero_062_1\"] stacks on participating units, in rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "165": {
+    "CardName": "Callback",
+    "Description": "Recall the Stone Hound.\nTransform into [l_card:\"38\"].\n\nWhen <hero/> or the Stone Hound dies, one copy of this card in the deck also transforms into [l_card:\"38\"].",
+    "TimeDescription": "from [l_card:\"38\"]",
+    "SpecialDes": ""
+  },
+  "166": {
+    "CardName": "Lurk",
+    "Description": "Stone Hound Moves [buff_c]1[/color] hex, then Search [l_card:\"39\"] into the hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "167": {
+    "CardName": "Flame Spread",
+    "Description": "Choose a hero. Target Moves [buff_c]1[/color] hex, then Attacks all enemy heroes within [key_c]1[/color] hex of the target, and inflict each of them [buff_c]1[/color] stack of <heroAbility key=\"44\" con=\"44_0\">[l_status:\"Hero_044_1\"]</heroAbility><heroAbility key=\"44\" con=\"44_1\">[l_status:\"Hero_044_2\"]</heroAbility>.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "168": {
+    "CardName": "Ignite",
+    "Description": "Choose an enemy hero within [key_c]3[/color] hexes. Inflict [buff_c]3[/color] stacks of <heroAbility key=\"44\" con=\"44_0\">[l_status:\"Hero_044_1\"]</heroAbility><heroAbility key=\"44\" con=\"44_1\">[l_status:\"Hero_044_2\"]</heroAbility>, then Attack: This attack benefits from the damage bonus of <heroAbility key=\"44\" con=\"44_0\">[l_status:\"Hero_044_1\"]</heroAbility><heroAbility key=\"44\" con=\"44_1\">[l_status:\"Hero_044_2\"]</heroAbility>.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "169": {
+    "CardName": "Flame Embrace",
+    "Description": "Choose an enemy hero. Remove all the <heroAbility key=\"44\" con=\"44_0\">[l_status:\"Hero_044_1\"]</heroAbility><heroAbility key=\"44\" con=\"44_1\">[l_status:\"Hero_044_2\"]</heroAbility> from other heroes, and inflict same stacks of <heroAbility key=\"44\" con=\"44_0\">[l_status:\"Hero_044_1\"]</heroAbility><heroAbility key=\"44\" con=\"44_1\">[l_status:\"Hero_044_2\"]</heroAbility> to the target. If stack amount of <heroAbility key=\"44\" con=\"44_0\">[l_status:\"Hero_044_1\"]</heroAbility><heroAbility key=\"44\" con=\"44_1\">[l_status:\"Hero_044_2\"]</heroAbility> is below to [key_c]5[/color], it increases to [buff_c]5[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "170": {
+    "CardName": "Overclocking",
+    "Description": "While this card is in hand: When a played card attacks, its first attack [buff_c]always hits[/color].\n[l_card:\"20\"] reduces accuracy by [debuff_c]5%[/color] instead, and its maximum number of attacks increases by [buff_c]1[/color].\n[l_card:\"21\"] deals an additional [buff_c]2[/color] damage to turrets.\n\nIf this card enters your hand during the action phase, search for [l_card:\"20\"] and [l_card:\"21\"] and add them to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "171": {
+    "CardName": "Reboot",
+    "Description": "Starts with [key_c]3[/color]<img-Ch_Src> charges. Remove this card when its <img-Ch_Src> charges run out.\n\n<hero/> gains [l_status:\"Card_171_1\"].\nSearch for <hero/>'s Hero Card and add it to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "172": {
+    "CardName": "Transition",
+    "Description": "Increase [buff_c]3[/color] Energy and draw [buff_c]3[/color] cards. [debuff_c]Cannot draw[/color] more cards until the end of this action phase.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "173": {
+    "CardName": "Assault Mode",
+    "Description": "Gain [buff_c]25[/color]× level shield, then Attack each enemy hero within [key_c]1[/color] hex: Increase [debuff_c]1[/color] Energy for each hit.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "174": {
+    "CardName": "Ultimate Charge",
+    "Description": "Can only be played while <hero/> is on a lane.\n\nPush to the outermost enemy Turret, then make a number of attacks equal to Energy Level (up to [key_c]10[/color]). Each attack deals [buff_c]15%[/color] damage to [buff_c]1[/color] random enemy hero on the same tile. Then gain Shield equal to [buff_c]25[/color] × level.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "175": {
+    "CardName": "Excited State",
+    "Description": "Perform Energy Level (up to [key_c]5[/color]) Attacks: Deal [buff_c]15%[/color] damage with each attack to a random enemy hero in the same hex.",
+    "TimeDescription": "Added to hand when the Special Ability triggers",
+    "SpecialDes": ""
+  },
+  "176": {
+    "CardName": "Hito Tachi",
+    "Description": "Choose a location within [key_c]1[/color] hex of <hero/>, then attack all enemy heroes and monsters within the fan-shaped area centered at the target hex.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "177": {
+    "CardName": "Shukuchi",
+    "Description": "Choose a position within [key_c]1[/color] tile. Move there and make [buff_c]1[/color] attack against each enemy hero at both the original and target positions.\nSearch for [l_card:\"176\"] and add it to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "178": {
+    "CardName": "Deathmatch",
+    "Description": "Each card belonging to <hero/> played adds [key_c]1[/color] counter to this card. Remove all counters at the end of the Turn.\n\nChoose an enemy hero within [key_c]1[/color] tile and Fight.\nEach [key_c]1[/color] counter on this card reduces its cost by [buff_c]1[/color] and grants <hero/> [key_c]3[/color] stacks of [l_status:\"Hero_065_3\"] when played.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] tile of the target\n<Img-R_Src> [key_c]3[/color] Rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "179": {
+    "CardName": "Thundercloud",
+    "Description": "Start with [key_c]1[/color] <img-Ch_Src>charge and gain [buff_c]1[/color] <img-Ch_Src>charge every [key_c]25[/color] turns.\n\nGain [buff_c]2[/color] stacks of [l_status:\"Card_179_1\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "180": {
+    "CardName": "Attack Order",
+    "Description": "Each allied hero attacks a random enemy hero within [key_c]1[/color] hex. If there are no available targets, they instead push for once.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "181": {
+    "CardName": "Homefront",
+    "Description": "Gain [buff_c]1[/color] Warden charge.\nGive each allied hero a shield equal to [buff_c]100%[/color] of the playing hero's ATK.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "182": {
+    "CardName": "Reorganization",
+    "Description": "Start with [key_c]2[/color] <img-Ch_Src>charge and gain [buff_c]1[/color] <img-Ch_Src>charge every [key_c]25[/color] turns, up to [key_c]2[/color].\nDiscard all cards in hand. Search for a random hero card for each allied hero except <hero/>, and Search for [l_card:\"180\"] and [l_card:\"181\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "183": {
+    "CardName": "Fly in Night",
+    "Description": "Move [key_c]1[/color] hex.\nAfter playing this card, it returns to the most left of your hand, and its cost increases by [debuff_c]1[/color]. Remove extra cost when <hero/> participates in kill during fights.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "184": {
+    "CardName": "Rapid Dive",
+    "Description": "Cost [debuff_c]1[/color] Feather and Move at most [key_c]3[/color] hexes in the direction.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "185": {
+    "CardName": "Death Claw",
+    "Description": "Cost [debuff_c]1[/color] Feather and initiate a Fight with the nearest enemy hero along the chosen direction.\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and all heroes within the same hex of the target\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "186": {
+    "CardName": "Tea Time",
+    "Description": "Immediately end the action phase.\nGain [buff_c]1[/color] stack of [l_status:\"Card_HC00186_1\"] each turn until the next action phase starts.\nIf [key_c]0[/color] Strategy Points remain after playing this card, gain [buff_c]2[/color] stacks of [l_status:\"Card_HC00186_1\"] each turn instead.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "187": {
+    "CardName": "Morning Greeting",
+    "Description": "Choose an enemy hero and Attack. Then, until this Turn ends:\nIf <hero/> joins a fight, gain [buff_c]1[/color] stack of [l_status:\"Hero_067_2\"].\nIf the target hero is killed, restore [buff_c]2[/color] Strategy Points and search for [key_c]1[/color] [l_card:\"186\"] to add to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "188": {
+    "CardName": "Royal Etiquette",
+    "Description": "Start with [key_c]2[/color] <img-Ch_Src>charge. Remove when no charge.\nWhen entering into discard pile by playing or other card effects, Search [l_card:\"186\"] and [l_card:\"187\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "189": {
+    "CardName": "Black Star",
+    "Description": "Choose an enemy hero and attack. Continue to attack enemy heroes within [key_c]1[/color] hex of each target until no valid targets remain. Each enemy hero can be attacked this way at most [key_c]1[/color] time.\nGain a shield equal to [buff_c]50%[/color] of damage dealt.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "190": {
+    "CardName": "Astral Guardian",
+    "Description": "When entering your hand, <hero/> gains a shield equal to [buff_c]12%[/color] of the current HP of the hero on the battlefield with the highest current HP.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "191": {
+    "CardName": "Libra",
+    "Description": "Fight. At the start of the fight, the choosen allied hero gains <hero/>'s shield.\n\n<Img-FI_LSrc>\n<Img-M_Src> The allied hero with the lowest HP percentage and the enemy hero with the lowest HP percentage\n<Img-R_Src> Lasts until one of them dies",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "192": {
+    "CardName": "Heavy Slash",
+    "Description": "Choose one enemy hero within [key_c]1[/color] tile range: Attack.\n\nCombat Rhythm:\nIf this attack hits a target in the same hex, inflict [buff_c]15[/color] [l_status:\"Hero_Utility_5\"] on the target, lasting until the target dies.\nIf this attack hits a target in a different hex, Knock Back the target by [buff_c]3[/color] hexes.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "193": {
+    "CardName": "Pounce",
+    "Description": "Move [buff_c]1[/color] hex, then eliminate the monster at the target hex. When eliminating a monster, gain an additional [buff_c]1[/color] stack of [l_status:\"Hero_069_1\"].\n\nCombat Rhythm:\nEffect changes to Move [buff_c]2[/color] hexes, then eliminate all monsters within [key_c]1[/color] hex of the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "194": {
+    "CardName": "Warcry",
+    "Description": "Fight. Enemy turrets will not participate.\nCombat Rhythm: Duration increases by [buff_c]2[/color] rounds, this effect will not remove the stacks of [l_status:\"Hero_069_1\"].\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]2[/color] hexes of <hero/>\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "195": {
+    "CardName": "Floral Language",
+    "Description": "Spawn [l_card:\"196\"], [l_card:\"197\"], and [l_card:\"198\"] added to the draw pile.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "196": {
+    "CardName": "Cosmos",
+    "Description": "Choose an allied hero: control the target to move [key_c]1[/color] hex.",
+    "TimeDescription": "Generated by [l_card:\"195\"]",
+    "SpecialDes": ""
+  },
+  "197": {
+    "CardName": "Flame Orchid",
+    "Description": "Choose an allied hero:\nIf there are Creeps within [key_c]1[/color] hex, the target Hero eliminates all Creeps within [key_c]1[/color] hex.\nIf there are no Creeps within [key_c]1[/color] hex, apply [l_status:\"Card_HC00197_1\"] to the target Hero.",
+    "TimeDescription": "Generated by [l_card:\"195\"]",
+    "SpecialDes": ""
+  },
+  "198": {
+    "CardName": "Mandala Flower",
+    "Description": "Choose an enemy Hero, Fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All Heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] Rounds",
+    "TimeDescription": "Generated by [l_card:\"195\"]",
+    "SpecialDes": ""
+  },
+  "199": {
+    "CardName": "Eternal Brand",
+    "Description": "Choose an enemy Hero: Apply [l_status:\"Hero_071_1\"] to the target, then attack the target Hero.",
+    "TimeDescription": "Added to the Draw Pile when the Special Ability triggers",
+    "SpecialDes": ""
+  },
+  "200": {
+    "CardName": "Terrifying Swing",
+    "Description": "Attack all enemy Heroes within [key_c]2[/color] hexs. If there is only one target Hero, attack it [key_c]2[/color] times instead. When hitting with this card, if the target has [l_status:\"Hero_071_1\"], apply an additional [buff_c]4[/color] stacks of [l_status:\"Hero_071_1\"] to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "201": {
+    "CardName": "Mad Whisper",
+    "Description": "The cost of this card is equal to the number of Heroes on the field with [l_status:\"Hero_071_1\"]. All enemy Heroes with [l_status:\"Hero_071_1\"] attack a random Hero within [key_c]1[/color] hex (regardless of friend or foe), then search for [l_card:\"202\"].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "202": {
+    "CardName": "Nightmare Slayer",
+    "Description": "Fight.\nThis fight prohibits any \"participating fights\" effects from heroes or summons.\nIf the target hero is killed in this fight, the [l_status:\"Hero_071_1\"] of that hero is reduced by half of its stacks.\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and the hero with the highest [l_status:\"Hero_071_1\"] stacks\n<Img-R_Src> [key_c]4[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "203": {
+    "CardName": "Divide the Spoils",
+    "Description": "Gain a total of [buff_c]50%[/color] of Ship Coins gold, divided equally among all currently alive heroes (regardless of ally or enemy).",
+    "TimeDescription": "Added to the Draw Pile whenever equipment is activated",
+    "SpecialDes": ""
+  },
+  "204": {
+    "CardName": "Reward and Punish",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, attack: [buff_c]always hits[/color], gain [buff_c]100%[/color] of the damage dealt as gold and Ship Coins.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "205": {
+    "CardName": "Burn, Kill, and Loot",
+    "Description": "Choose an enemy Hero within [key_c]2[/color] hexs, Fight. If a kill is scored, search [l_card:\"203\"] and add it to your hand.\n\n<Img-FI_LSrc>\n<Img-M_Src> All Heroes within [key_c]2[/color] hexs of the target\n<Img-R_Src> [key_c]3[/color] Rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "206": {
+    "CardName": "Expedition Preparation",
+    "Description": "When participating in the next Fight, you can perform Special Attack (this effect is not consumed if the fight is an Objective Fight, Showdown, or initiated by [l_card:\"205\"]).",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "207": {
+    "CardName": "Return to Embrace",
+    "Description": "Starts with [key_c]1[/color] <img-Ch_Src>Charge, up to [key_c]1[/color] <img-Ch_Src>Charge.\nGain [buff_c]1[/color] <img-Ch_Src>Charge every [key_c]20[/color] Turns.\n\nAll heroes within [key_c]2[/color] tiles move to <hero/>'s position. Each [key_c]1[/color] hero moved this way restores [buff_c]1[/color] Strategy Point.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "208": {
+    "CardName": "Blessing",
+    "Description": "Choose a Hero to dispel all <img-Buff_Src>buffs and <img-Debuff_Src>debuffs from the target. If the target is an enemy Hero, the target Hero attacks itself once.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "209": {
+    "CardName": "Mirage Scales",
+    "Description": "The cost of this card is number of heroes in <hero/>'s position + [key_c]2[/color].\nFight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes in <hero/>'s position\n<Img-R_Src> number of participants rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "210": {
+    "CardName": "Wriggle",
+    "Description": "Move [buff_c]1[/color] hex. Then choose [key_c]1[/color] hero card of <hero/> (cannot be [l_card:\"210\"]), search for the target card and add it to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "211": {
+    "CardName": "Extract Memory",
+    "Description": "Choose an enemy Hero, attack ([buff_c]always hits[/color]): If the attack hits, spawn [l_card:\"214\"] and add it to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "212": {
+    "CardName": "Ephemeral Collection",
+    "Description": "Choose an enemy hero, then select one of their Hero cards: Spawn a copy of that card and add it to your hand. The copy is controlled by <hero/> and is removed after being played up to [key_c]3[/color] times.",
+    "TimeDescription": "",
+    "SpecialDes": "Choose an enemy hero, then select one of their Hero cards: Spawn a copy of that card and add it to your hand. The copy is controlled by <hero/> and is removed after being played up to [key_c]3[/color] times."
+  },
+  "213": {
+    "CardName": "Mirror Flash",
+    "Description": "The cost is [key_c]2[/color] instead before played for the first time.\nMove to any position. Then this card's cost becomes the distance moved.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "214": {
+    "CardName": "Reappearance",
+    "Description": "Choose [key_c]1[/color] card of attacked target. Spawn a copy of this card and add it to your hand. The copy is controlled by <hero/> and gains the keywords [key_c]Single-use[/color], Vanish.",
+    "TimeDescription": "Generated by [l_card:\"211\"]",
+    "SpecialDes": ""
+  },
+  "TC10001": {
+    "CardName": "Initiate",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, Fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10002": {
+    "CardName": "Poke",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, Attack.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10003": {
+    "CardName": "Roam",
+    "Description": "Move [buff_c]2[/color] hexes.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10004": {
+    "CardName": "Push",
+    "Description": "Can only be played on a lane, Push [buff_c]1[/color] time.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10005": {
+    "CardName": "Farm",
+    "Description": "Increase [buff_c]25%[/color] Farming Efficiency, lasting for [key_c]5[/color] turns.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10006": {
+    "CardName": "Versatility",
+    "Description": "Choose one card from [l_card:\"TC10001\"], [l_card:\"TC10002\"], [l_card:\"TC10003\"], [l_card:\"TC10004\"], [l_card:\"TC10005\"], spawn one copy of the selected card into your hand, and add the keywords [key_c]Single-use[/color] and [key_c]Perishable[/color] to it.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10007": {
+    "CardName": "Clear Jungle",
+    "Description": "Choose a nearby monster within [key_c]2[/color] hexes, eliminate it, and gain an additional [buff_c]150%[/color] monster gold and experience.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10008": {
+    "CardName": "Energy Boost",
+    "Description": "Cannot be played.\nWhile in hand, increase [buff_c]15%[/color] Field Hit. Whenever <hero/> participates in a fight and survives, this card moves to the most left of your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10009": {
+    "CardName": "Perfect Tempo",
+    "Description": "Increase Farming Efficiency by [buff_c]25%[/color], lasting until the next action phase. Then discard all cards and end the action phase immediately.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10010": {
+    "CardName": "Warm-up",
+    "Description": "Increase [buff_c]5%[/color] Offensive Scaling and Defensive Scaling. Draw [buff_c]1[/color] card.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10011": {
+    "CardName": "Solo Show",
+    "Description": "Discard all cards in hand except for the athlete's. For each card discarded this way, gain [buff_c]1[/color] Strategy Point. Then search for [buff_c]4[/color] cards from the athlete's cards.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10012": {
+    "CardName": "Gathering Momentum",
+    "Description": "At the start of the next action phase, gain [buff_c]3[/color] Strategy Points and draw [buff_c]3[/color] cards.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10013": {
+    "CardName": "Tactical Adjustment",
+    "Description": "Gain [buff_c]1[/color] Strategy Point and draw [buff_c]1[/color] card.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10014": {
+    "CardName": "Adrenaline",
+    "Description": "Gain [buff_c]6[/color] Strategy Point. \nAttach keyword [key_c]Cannot Play[/color] after played.\nReduce [debuff_c]1[/color] Strategy Point if [key_c]Cannot Play[/color] when this card enters into the hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10015": {
+    "CardName": "Transfer",
+    "Description": "Choose a monster in jungle of your team and an allied hero within [key_c]1[/color] hex of it. The hero eliminates the monster and gains an additional [buff_c]200%[/color] monster gold and experience.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10016": {
+    "CardName": "Perfect Opportunity",
+    "Description": "Fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]2[/color] hexes\n<Img-R_Src> [key_c]4[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10017": {
+    "CardName": "Offer",
+    "Description": "Choose an allied hero within [key_c]2[/color] hexes. For [key_c]5[/color] turns, [buff_c]80%[/color] of subsequent Gold earned through farming is transferred to the target.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10018": {
+    "CardName": "Leeching",
+    "Description": "Choose a lane. For [key_c]9[/color] turns, gain extra Gold and EXP equal to [buff_c]35%[/color] of the Gold and EXP earned each turn by allied heroes in that lane. Units in that lane lose no Farming Efficiency or EXP.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10019": {
+    "CardName": "Rethink",
+    "Description": "Shuffle all cards from the discard pile and hand back into the draw pile, then draw amount of shuffled hand cards cards.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10020": {
+    "CardName": "Farming Jungle",
+    "Description": "Choose a Creep within [key_c]2[/color] tiles, eliminate it, and gain [buff_c]100%[/color] extra Creep Gold and EXP.\nAfter each play, this card costs [buff_c]1[/color] less, to a minimum of [key_c]0[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10021": {
+    "CardName": "Aggressive Laning",
+    "Description": "For the next [key_c]10[/color] turns, increase Field Hit by [buff_c]20%[/color]. Whenever an automatic attack hits, recover [buff_c]1[/color] Strategy Point.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10022": {
+    "CardName": "Demolition",
+    "Description": "Select a Turret within [key_c]1[/color] tile that has less than [debuff_c]50%[/color] HP.\nEnemy and allied heroes within [key_c]1[/color] tile of it join the fight, along with the Turret. The fight lasts [key_c]4[/color] rounds.\nIf all enemy heroes are killed, the Turret is destroyed.\nIf there are no enemy heroes within [key_c]1[/color] tile of the Turret, lose [debuff_c]50%[/color] of current HP and destroy it immediately.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10023": {
+    "CardName": "Invasion",
+    "Description": "Select an enemy Jungler within [key_c]1[/color] tile who is in the enemy jungle. Move to their tile and start a fight.\nAll heroes within [key_c]1[/color] tile of the enemy hero participate. The fight lasts [key_c]3[/color] rounds.\nIf the enemy Jungler is killed, your Jungler invades their jungle and clears the remaining Monsters until the enemy Jungler revives.\nIf all enemy heroes are killed, your team captures that jungle area.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10024": {
+    "CardName": "Stealing Jungle",
+    "Description": "Choose an enemy jungle monster within [key_c]2[/color] hexes and eliminate it.\nEach successful steal increases the Gold earned the next time each of this athlete's [l_card:\"TC10024\"] cards is played by [buff_c]15%[/color]. This bonus stacks. Each card consumes its accumulated bonus when next played.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10025": {
+    "CardName": "Prepare for Action",
+    "Description": "Move [buff_c]2[/color] hexes.\nUntil the end of this action phase, the cost of the next [key_c]Initiate[/color] card in your hand is reduced by [buff_c]2[/color]. Cost reductions from the same or different sources [debuff_c]do not stack[/color]. Reapplying this effect replaces the previous cost reduction with the new one.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10027": {
+    "CardName": "Advanced Transfer",
+    "Description": "Only can be played if there is monster in ally jungle.\nChoose an allied hero, target hero eliminates the nearest monster in jungle of ally team, then increase [buff_c]5%[/color] Offensive Scaling and Defensive Scaling.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10029": {
+    "CardName": "Quick Recall",
+    "Description": "Choose an allied hero. The target moves to the Nexus hex and restores all HP.\nThis card is not counted towards the hand limit.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10030": {
+    "CardName": "Find Another Chance",
+    "Description": "For the next [key_c]10[/color] turns, no cards in your hand will be automatically discarded.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10031": {
+    "CardName": "Stick to Plan",
+    "Description": "Choose [key_c]1[/color] card in hand. It cannot be discarded for exceeding the hand limit. Lasts until the next action phase.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10032": {
+    "CardName": "Strong Push",
+    "Description": "Can only be played in a lane.\nPush [buff_c]1[/color] time, then attack a random enemy hero on the same hex [buff_c]2[/color] times. For each [key_c]1[/color] hit, push [buff_c]1[/color] more time. If no enemy hero is on the same hex, advance directly to the enemy's outermost turret and deal [buff_c]4[/color] damage to it.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10033": {
+    "CardName": "Aggressive Tower Push",
+    "Description": "Choose an enemy Turret within [key_c]2[/color] tiles. All enemy heroes within [key_c]1[/color] tile attack this card's hero, then attack the target Turret for [buff_c]3[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10034": {
+    "CardName": "Watch This!",
+    "Description": "Before the end of this action phase, when next enemy hero is killed, immediately restore [buff_c]4[/color] Strategy Points and spawn [key_c]1[/color] [l_card:\"TC10019\"] in your hand (resolve up to once).",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10035": {
+    "CardName": "Precision Poke",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, Attack. This attack has an additional [buff_c]20%[/color] Field Hit.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10036": {
+    "CardName": "Fast Jungle Clearing",
+    "Description": "Choose a monster within [key_c]2[/color] hexes, Move to its hex, then Eliminate it.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10037": {
+    "CardName": "Quick Thinking",
+    "Description": "Discard the rightmost [debuff_c]3[/color] cards from your hand and draw [buff_c]5[/color] cards.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10038": {
+    "CardName": "Passive Farming",
+    "Description": "Gain [buff_c]50%[/color] Farming Efficiency, but do not perform automatic harass, for [key_c]10[/color] turns.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10039": {
+    "CardName": "Farm Command",
+    "Description": "Choose another allied hero. Grant [buff_c]35%[/color] Farming Efficiency until the target dies. [debuff_c]Does not stack[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10040": {
+    "CardName": "Cooperative Roam",
+    "Description": "Choose an allied hero within [key_c]1[/color] hex and a hex within [key_c]2[/color] hexes. Move together with the target hero to the target hex.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10041": {
+    "CardName": "Bush Ambush",
+    "Description": "Choose a jungle position within [key_c]1[/color] tile. Move there and stay until the next action phase.\n\nAt the start of the next action phase, search for one of this hero's Fight Cards and add it to your hand, extending its fight by [buff_c]1[/color] Round. Also generate [buff_c]1[/color] [l_card:\"TC10003\"] with [key_c]Single-use[/color] and [key_c]Perishable[/color]. This Roam costs [buff_c]0[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10042": {
+    "CardName": "Cooperative Assault",
+    "Description": "Choose an allied hero within [key_c]2[/color] tiles. If this card's hero participates in a fight, the target also participates. Lasts until the end of this action phase.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10043": {
+    "CardName": "Swift",
+    "Description": "Move [buff_c]2[/color] hexes. However, the duration of the next fight is reduced by [debuff_c]1[/color] round, until the end of this action phase.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10044": {
+    "CardName": "Overwatch",
+    "Description": "Choose an enemy hero. If the target hero participates in a fight, the owner hero of this card also participates in the fight. Lasts for [key_c]10[/color] turns. This effect would not be applied for Special Teamfights.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10045": {
+    "CardName": "Reckless Assault",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex. attacked [buff_c]2[/color] times by target hero, then attack [buff_c]2[/color] times.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10046": {
+    "CardName": "Clear Mind",
+    "Description": "Cannot be played.\n\nWhile in hand, adjacent card costs are reduced by [buff_c]1[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10048": {
+    "CardName": "Careful Budgeting",
+    "Description": "Increase [buff_c]25%[/color] Farming Efficiency, lasting for [key_c]5[/color] turns. If it enters the hand during the action phase (draw, search, etc.), its cost becomes [buff_c]0[/color] before the end of the action phase.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10049": {
+    "CardName": "Aggressive",
+    "Description": "While this card is in hand, on an attack hit, remove it and gain [buff_c]10%[/color] Field Hit until the end of the current game.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10050": {
+    "CardName": "Focused Thinking",
+    "Description": "Can only be played [key_c]1[/color] time each action phase.\n\nGain [buff_c]2[/color] Strategy Points. Decrease [debuff_c]10%[/color] Field Hit and [debuff_c]10%[/color] Field Evade for [key_c]10[/color] turns.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10051": {
+    "CardName": "Invade Jungle",
+    "Description": "Choose a jungle hex within [key_c]2[/color] hexes. If no enemy hero is within [key_c]1[/color] hex of it, occupy it.\nAfter resolving the occupation, the hero who owns this card gains [buff_c]3%[/color] Farming Efficiency per [key_c]1[/color] jungle hex currently controlled by your team, until the end of the match.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10052": {
+    "CardName": "Stacking Camps",
+    "Description": "Allied jungle monsters grant [buff_c]40%[/color] extra Gold for [key_c]10[/color] turns.\nThey also grant [buff_c]10%[/color] extra Gold until the end of the match.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10053": {
+    "CardName": "Probe Attack",
+    "Description": "Choose an enemy hero within [key_c]2[/color] hexes, Attack: If the attack hits, Remove this card. The cost of the next [key_c]Initiate[/color] card is reduced by [buff_c]4[/color] during this action phase.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10054": {
+    "CardName": "Racing Forward",
+    "Description": "Choose a direction and move up to [key_c]3[/color] tiles that way. After each move, immediately stop moving if an enemy Turret or hero occupies the same position.\nAfter playing, if this card's hero has Fight Cards, randomly draw [buff_c]1[/color] of that hero's Fight Cards.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10055": {
+    "CardName": "Turtle",
+    "Description": "Return to the outermost allied turret in your lane. For the next [key_c]10[/color] turns, you cannot push past it. Afterwards, gain [buff_c]100%[/color] Farming Efficiency for [key_c]10[/color] turns.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10056": {
+    "CardName": "PVE Jungle",
+    "Description": "Choose a jungle hex and give control of it to the enemy. Gain [buff_c]25%[/color] Farming Efficiency until the end of the match.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10057": {
+    "CardName": "Patient Waiting",
+    "Description": "Choose a card from your hand, and target card is moved to the most left of your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10058": {
+    "CardName": "Tactical Roaming",
+    "Description": "Choose a location within [key_c]2[/color] hex in the jungle. Move to the target hex and stay there until the next action phase.\nYour hand card will not be discarded temporarily due to exceeding the maximum card limit, until the next action phase.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10059": {
+    "CardName": "Freely Firing",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, perform [debuff_c]3[/color] attacks: Field Hit is reduced by [debuff_c]20%[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10060": {
+    "CardName": "Focus",
+    "Description": "Choose up to [key_c]2[/color] cards, then remove them.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10061": {
+    "CardName": "Poacher",
+    "Description": "During this turn, eliminating monsters gains additional [buff_c]100%[/color] gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10062": {
+    "CardName": "Confrontation",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, Fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]2[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10063": {
+    "CardName": "Surprise Assault",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, Fight. If this card is the only [key_c]Initiate[/color] card in hand, reduce cost by [buff_c]1[/color] and increase the duration by [buff_c]1[/color] round.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] rounds or [key_c]4[/color] rounds (conditional)",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10064": {
+    "CardName": "Forceful",
+    "Description": "While in hand, increase [buff_c]8%[/color] Farming Efficiency.\n\nWhen played, Attack all enemy heroes within [key_c]1[/color] hex.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10065": {
+    "CardName": "Break in",
+    "Description": "Choose an enemy hero or turret within [key_c]1[/color] hex, then Attack.\nTurret: Deal [buff_c]2[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10066": {
+    "CardName": "Suppression",
+    "Description": "While in your hand, each counter grants [buff_c]10%[/color] Farming Efficiency. After a battlefield attack hits, add [buff_c]1[/color] counter and move this card to the leftmost position in your hand. Maximum [key_c]5[/color] counters.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10067": {
+    "CardName": "Flank Protection",
+    "Description": "Move to a jungle hex within [key_c]2[/color] hexes and remain there until the next action phase. During this time, when an allied hero within [key_c]3[/color] hexes is pulled into a fight, the hero who owns this card also joins.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10068": {
+    "CardName": "Resourceful",
+    "Description": "If this card is in hand, Draw [buff_c]2[/color] cards and add [buff_c]1[/color] token when play an adjacent card. \nWhen there are [key_c]4[/color] tokens on this card, remove this card instantly.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10069": {
+    "CardName": "Farming Training",
+    "Description": "Each time this card enters your hand, add [buff_c]1[/color] counter.\nGain ([buff_c]10[/color] × counters)% Farming Efficiency for [key_c]5[/color] Turns.\nAlso add [buff_c]1[/color] counter when this card is discarded by a card effect.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10070": {
+    "CardName": "Emergency Dispatch",
+    "Description": "Gain [buff_c]1[/color] Strategy Point. \nAt the end of this action phase, discard all hand cards and remaining Strategy Points.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10071": {
+    "CardName": "Witted",
+    "Description": "This card only triggered once per turn.\nGain [buff_c]1[/color] Strategy Point when this card enters discard pile. If this card enters discard pile during action phase, gain additional [buff_c]1[/color] Strategy Point.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10072": {
+    "CardName": "Attack And Attack",
+    "Description": "Starts with [key_c]2[/color] counters.\nChoose an enemy hero within [key_c]1[/color] tile and Attack.\nIf this card has counters, remove [key_c]1[/color] counter, then generate [buff_c]1[/color] copy with no counters in the Discard Pile.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10073": {
+    "CardName": "Push Command",
+    "Description": "Choose an allied hero in another lane. The target immediately pushes [key_c]1[/color] time.\nIf this push damages a turret, refund [buff_c]1[/color] Strategy Point.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10074": {
+    "CardName": "Meticulous Plan",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, Fight.\nIf cost of this card is equal with remaining strategy points, duration is increased by [buff_c]1[/color] round.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] rounds or [key_c]4[/color] round",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10075": {
+    "CardName": "Ratting",
+    "Description": "Choose an enemy turret within [key_c]1[/color] hex (There must be no enemy heroes within [key_c]1[/color] hex around the target), Attack: Deal [buff_c]3[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10076": {
+    "CardName": "Feigned Attack",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, attack: If the attack hits, start a fight that cannot be canceled, otherwise, gain [buff_c]5[/color] Strategy Points.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes within [key_c]1[/color] hex of the target\n<Img-R_Src> [key_c]3[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "TC10077": {
+    "CardName": "Laning With Caution",
+    "Description": "Can only be played on a lane, Push [buff_c]1[/color] time.\nWhen in hand, <hero/>no longer automatically push.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10007": {
+    "CardName": "Resource Stealing",
+    "Description": "Choose an allied hero. Reduce the target's Farming Efficiency by [debuff_c]20%[/color] for [key_c]10[/color] turns. The hero who owns this card gains [buff_c]40%[/color] Farming Efficiency until their next death.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10008": {
+    "CardName": "Continuously Poke",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, Attack. If the attack hits, spawn [key_c]1[/color] [l_card:\"TC10002\"] card into hand and add the keywords [key_c]Single-use[/color] and [key_c]Perishable[/color] to it.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10009": {
+    "CardName": "Teleporting for Support",
+    "Description": "Choose an ally turret, Move to the hex of the target turret, then Search for a [key_c]Initiate[/color] card belonging to this card's owner hero, if owner hero has no [key_c]Initiate[/color] card, spawn [key_c]1[/color] [l_card:\"TC10001\"] card into hand and add the keywords [key_c]Single-use[/color] and [key_c]Perishable[/color] to it.<hero/> return to the original hex at the end of this action phase.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10010": {
+    "CardName": "Overpower",
+    "Description": "Choose an enemy hero within [key_c]1[/color] hex, Attack: Deal additional damage equal to [buff_c]15%[/color] HP of this card's owner hero.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10012": {
+    "CardName": "Clash",
+    "Description": "Fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes at the same hex.\n<Img-R_Src> [key_c]1[/color] round.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10013": {
+    "CardName": "Farming Style",
+    "Description": "Increase [buff_c]5%[/color] Farming Efficiency.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10014": {
+    "CardName": "Aggressive Push",
+    "Description": "Can only be used on a lane. Lose [debuff_c]25%[/color] of current HP, then immediately push [buff_c]1[/color] time. If this push reaches an enemy Turret, deal [buff_c]2[/color] damage to it. When the push resolves, if the opposing laner is dead, deal [buff_c]1[/color] extra damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10015": {
+    "CardName": "Thinking Tank",
+    "Description": "Gain [buff_c]1[/color] Strategy Point and choose [key_c]1[/color] card from the draw pile or discard pile to add to your hand.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10016": {
+    "CardName": "Skillful Roaming",
+    "Description": "Move [key_c]1[/color] hex.\n\nAfter playing, this card returns to the most left of your hand and its cost increases by [debuff_c]1[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10017": {
+    "CardName": "Gold Rush",
+    "Description": "While in your hand, increase your (the number of tokens×[buff_c]12[/color])% Farming Efficiency.\n\nAfter playing this card, it returns to the most left of your hand, gains [buff_c]1[/color] token, and its cost increases by [debuff_c]1[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10019": {
+    "CardName": "One-Carry",
+    "Description": "Increase [debuff_c]35%[/color] Farming Efficiency while decreasing Farming Efficiency for other allied heroes by [debuff_c]4%[/color], last for [key_c]20[/color] turns.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10020": {
+    "CardName": "Resource Sacrifice",
+    "Description": "Choose another allied hero. Reduce the card owner's Farming Efficiency by [debuff_c]20%[/color] and increase the target's by [buff_c]30%[/color]. Both effects last until the end of the match.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10021": {
+    "CardName": "Lack of Focus",
+    "Description": "When this card enters your hand, lose [debuff_c]1[/color] Strategy Point.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10022": {
+    "CardName": "Hot Hands",
+    "Description": "Increase [buff_c]5%[/color] Offensive Scaling, [buff_c]5%[/color] Defensive Scaling, and [buff_c]7%[/color] Farming Efficiency.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10027": {
+    "CardName": "Plan B",
+    "Description": "Draw [buff_c]2[/color] cards.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10028": {
+    "CardName": "Quick Decision",
+    "Description": "All card current in your hand costs are reduced by [buff_c]1[/color] until next time be played or the end of the action phase.\nThis effect does not stack.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "SC10029": {
+    "CardName": "Pause",
+    "Description": "Move2 hexes and remain at the target hex until the next action phase. At the start of the next action phase, gain [buff_c]4[/color] Strategy Points and Search an [key_c]Initiate[/color] card belonging to this card's owner hero.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00001": {
+    "CardName": "Close out the Game",
+    "Description": "Can only be played [key_c]1[/color] time per turn.\nFight. If the enemy team is wiped out before the fight ends, you will win the game immediately! This fight is considered as the Final Fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes\n<Img-R_Src> [key_c]8[/color] rounds",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00002": {
+    "CardName": "Summon Herald",
+    "Description": "Choose a turret. Deal damage equal to [buff_c]50%[/color] of its Max HP.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00003": {
+    "CardName": "500 Gold",
+    "Description": "Choose an allied hero. The target gains [buff_c]500[/color] gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00004": {
+    "CardName": "5 Decision Points",
+    "Description": "Gain [buff_c]5[/color] Strategy Points.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00005": {
+    "CardName": "150 Gold",
+    "Description": "All allied heroes gain [buff_c]150[/color] gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00010": {
+    "CardName": "Dimension Wander",
+    "Description": "Move2 hexes, Then spawn [l_card:\"RU00011\"] and add it to the draw pile.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00011": {
+    "CardName": "Stone Shard",
+    "Description": "When enter in your hand, reduce [debuff_c]1[/color] Strategy Point.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00012": {
+    "CardName": "Midas Touch",
+    "Description": "Gain [buff_c]50%[/color] of dealing damage by equipped hero during this turn Gold. Max [key_c]400[/color].",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00013": {
+    "CardName": "Emergency Airbag",
+    "Description": "Choose an allied hero. The target gains [buff_c]10[/color]×Current Turn shield.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00014": {
+    "CardName": "Piggy Bank",
+    "Description": "For every [key_c]100[/color] Gold gained, add [buff_c]25[/color] counters.\nChoose an allied hero and grant Gold equal to the counter count. Maximum [key_c]1000[/color] counters.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00016": {
+    "CardName": "Dash (wild)",
+    "Description": "Choose a direction: Move [buff_c]2[/color] hexes in this direction and eliminates monsters in this path, then attacks a random enemy hero within [key_c]1[/color] hex.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00017": {
+    "CardName": "Transfer (wild)",
+    "Description": "Choose a monster in jungle of your team and an allied hero within [key_c]1[/color] hex of it. The hero eliminates the monster and gains an additional [buff_c]100%[/color] monster gold and experience.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00018": {
+    "CardName": "Defend Lane (Top)",
+    "Description": "Choose a hero, restore [buff_c]100%[/color] of their Max HP, then switch them to Top lane for [key_c]6[/color] Turns.\nOnly one Defend Lane card can be played per Turn.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00019": {
+    "CardName": "Recall (Permanent)",
+    "Description": "<hero/> moves to the Nexus hex and restores all HP.\nThis card can be played any number of times and does not enter the Discard Pile.\nThis card does not count toward the hand limit.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00020": {
+    "CardName": "Defend Lane (Mid)",
+    "Description": "Choose a hero, restore [buff_c]100%[/color] of their Max HP, then switch them to Mid lane for [key_c]6[/color] Turns.\nOnly one Defend Lane card can be played per Turn.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00021": {
+    "CardName": "Defend Lane (Bot)",
+    "Description": "Choose a hero, restore [buff_c]100%[/color] of their Max HP, then switch them to Bot lane for [key_c]6[/color] Turns.\nOnly one Defend Lane card can be played per Turn.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00022": {
+    "CardName": "Shock Wave",
+    "Description": "Start with [key_c]1[/color] <img-Ch_Src>charge, gain [buff_c]1[/color] <img-Ch_Src>charge every [key_c]10[/color] turns.\nChoose an enemy hero. Attack. \nReturn to the hand when played.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00023": {
+    "CardName": "Nice Guy Card",
+    "Description": "Choose an allied hero. The target gains [l_status:\"Equip_094_0\"] effect. This effect can not stack.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RU00024": {
+    "CardName": "Sudden Idea",
+    "Description": "Search [buff_c]1[/color] Hero card of Equipment's Hero.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUADR1011": {
+    "CardName": "Recall (wild)",
+    "Description": "Choose an allied hero. The target moves to the Nexus hex and restores all HP.\nThis card is not counted towards the hand limit.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUADR1032": {
+    "CardName": "Yummy Biscuit",
+    "Description": "Choose an allied hero. The target restores [buff_c]100%[/color] Max HP.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUADR1033": {
+    "CardName": "Primal Roar",
+    "Description": "Choose an allied hero. The target gains [buff_c]50[/color] ATK, last for [key_c]5[/color] turns.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUADR1034": {
+    "CardName": "Reinforce Dragon Fight",
+    "Description": "Choose an allied hero. The target will participate in next Dragon teamfight.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUDragon001": {
+    "CardName": "Dragon Bless",
+    "Description": "All allied heroes gain [buff_c]15[/color] ATK.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUDragon002": {
+    "CardName": "Treasure",
+    "Description": "This card gains Dragon teamfight times token when spawned.\nChoose an allied hero. The target gains [buff_c]300[/color]×token gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUDragon003": {
+    "CardName": "Dragon Bless",
+    "Description": "All allied heroes gain [buff_c]5[/color] Armor.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUDragon004": {
+    "CardName": "Treasure",
+    "Description": "All allied heroes gain [buff_c]100[/color] gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUDragon005": {
+    "CardName": "Treasure",
+    "Description": "All allied heroes gain [buff_c]200[/color] gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUDragon009": {
+    "CardName": "Dragon Bless",
+    "Description": "Choose an allied hero. The target gains [buff_c]8%[/color] Critical Chance.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUDragon010": {
+    "CardName": "Dragon Bless",
+    "Description": "Choose the outermost turret on a lane, dealing [buff_c]8[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUDragon012": {
+    "CardName": "Dragon Bless",
+    "Description": "All allied heroes gain [buff_c]5%[/color] Farming Efficiency.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUHerald002": {
+    "CardName": "Power of Herald",
+    "Description": "Choose an allied hero. The target gains [buff_c]10%[/color] Critical Chance.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUHerald004": {
+    "CardName": "Treasure",
+    "Description": "Choose an allied hero. The target gains [buff_c]300[/color] Gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUHerald009": {
+    "CardName": "Herald Bless",
+    "Description": "Choose an allied hero. The target gains [buff_c]24[/color] ATK.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUHerald010": {
+    "CardName": "Summon Herald",
+    "Description": "Choose the outermost turret on a lane and deal [buff_c]5[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUHerald012": {
+    "CardName": "Treasure",
+    "Description": "All allied heroes gain [buff_c]500[/color] gold.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUHerald013": {
+    "CardName": "Power of Herald",
+    "Description": "Choose an allied hero. The target gains [buff_c]15%[/color] Critical Damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUColossusFight": {
+    "CardName": "Colossus Teamfight",
+    "Description": "Initiate a Colossus teamfight. The winning side receives the Colossus reward.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "RUColossus11": {
+    "CardName": "Colossus Siege",
+    "Description": "Choose the outermost turret on a lane, dealing [buff_c]15[/color] damage.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "ADR00019": {
+    "CardName": "Award",
+    "Description": "Choose an allied hero. The target gains [buff_c]300[/color] Gold and improves [key_c]1[/color] level.",
+    "TimeDescription": "",
+    "SpecialDes": ""
+  },
+  "ADR2012": {
+    "CardName": "Golden Finger Potion",
+    "Description": "Choose an allied hero. Remove all [l_status:\"ADR2012_2\"].",
+    "TimeDescription": ""
+  },
+  "BP0007": {
+    "CardName": "BP rule adjustment",
+    "Description": "Gain [buff_c]1[/color] Strategy Point."
+  },
+  "BP0008": {
+    "CardName": "BP rule adjustment",
+    "Description": "Discard all cards in hand, then draw the same number of cards."
+  },
+  "BP0009": {
+    "CardName": "BP rule adjustment",
+    "Description": "Choose an allied hero. The target restore [buff_c]50%[/color] of max Hp Hp.",
+    "TimeDescription": ""
+  },
+  "BP0010": {
+    "CardName": "BP rule adjustment",
+    "Description": "Choose an allied hero. Target Attack all enemy heros in same hex.",
+    "TimeDescription": ""
+  },
+  "BP0011": {
+    "CardName": "BP rule adjustment",
+    "Description": "Choose an allied hero. The target gain [buff_c]100[/color] Gold.",
+    "TimeDescription": ""
+  },
+  "BP0012": {
+    "CardName": "BP rule adjustment",
+    "Description": "Choose an allied hero. The target gain [buff_c]3%[/color] Farming Efficiency.",
+    "TimeDescription": ""
+  },
+  "215": {
+    "CardName": "Endless Slaughter",
+    "Description": "Fight.\nThis turn, each time you play one of <hero/>'s Hero Cards, the fight lasts [key_c]1[/color] additional round.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes at <hero/>'s location\n<Img-R_Src> [key_c]2[/color] rounds"
+  },
+  "216": {
+    "CardName": "Lure Them In",
+    "Description": "Select [key_c]1[/color] enemy hero at the same location: make them Push [buff_c]1[/color] time, then Search for [l_card:\"215\"] and add it to your hand."
+  },
+  "217": {
+    "CardName": "Unquenched Bloodlust",
+    "Description": "<hero/> gains stacks of [l_status:\"Hero_075_1\"] equal to the current cost of [l_card:\"217\"].\n<heroAbility key=\"75\" con=\"75_0\">Reduce the cost of [l_card:\"217\"] by [buff_c]1[/color] and return it to your hand.\nWhen [l_card:\"217\"] is played at a cost of [key_c]0[/color], reset its cost to [buff_c]3[/color].</heroAbility>\n<heroAbility key=\"75\" con=\"75_1\">Reduce the cost of [l_card:\"217\"] by [buff_c]1[/color] and return it to your hand.\nWhen [l_card:\"217\"] is played at a cost of [key_c]1[/color], reset its cost to [buff_c]3[/color].</heroAbility>"
+  },
+  "218": {
+    "CardName": "Absolute Command",
+    "Description": "Discard all cards in your hand that do not belong to <hero/>.\nSearch for all of <hero/>'s Hero Cards and add them to your hand.\nFor every [key_c]1[/color] card discarded, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_075_1\"]."
+  },
+  "219": {
+    "CardName": "Verbal Citation",
+    "Description": "Select an enemy hero within [key_c]1[/color] tile and Attack: <hero/> gains Gold equal to [buff_c]100%[/color] of the DMG dealt.\n<heroAbility key=\"76\" con=\"76_1\">\nCannot be played when [l_status:\"Hero_076_2\"] is at level [key_c]0[/color].</heroAbility>\nWhenever another Martial Law level increases, [l_status:\"Hero_076_2\"] increases by [buff_c]1[/color] level.\nAt level [key_c]3[/color], search for [l_card:\"219\"] and add it to your hand.\nAfter playing [l_card:\"219\"], [l_status:\"Hero_076_2\"] resets to zero."
+  },
+  "220": {
+    "CardName": "No Speeding",
+    "Description": "Move [l_status:\"Hero_076_3\"] tiles.\n<heroAbility key=\"76\" con=\"76_1\">\nCannot be played when [l_status:\"Hero_076_3\"] is at level [key_c]0[/color].</heroAbility>\n<heroAbility key=\"76\" con=\"76_0\">When any hero moves through a card effect</heroAbility><heroAbility key=\"76\" con=\"76_1\">When an allied hero moves through a card effect</heroAbility>, [l_status:\"Hero_076_3\"] increases by [buff_c]1[/color] level.\nAfter playing [l_card:\"220\"], [l_status:\"Hero_076_3\"] resets to zero."
+  },
+  "221": {
+    "CardName": "Cease Fire",
+    "Description": "Select an enemy hero: apply stacks of [l_status:\"Card_221_1\"] equal to [buff_c]100%[/color] of <hero/>'s Attack to the target.\n<heroAbility key=\"76\" con=\"76_1\">\nCannot be played when [l_status:\"Hero_076_4\"] is at level [key_c]0[/color].</heroAbility>\n<heroAbility key=\"76\" con=\"76_0\">While [l_card:\"221\"] is in your hand, when any hero attacks through a card on the battlefield</heroAbility><heroAbility key=\"76\" con=\"76_1\">While [l_card:\"221\"] is in your hand, when an allied hero attacks through a card on the battlefield</heroAbility>, [l_status:\"Hero_076_4\"] increases by [buff_c]1[/color] level.\nAfter playing [l_card:\"221\"], [l_status:\"Hero_076_4\"] resets to zero."
+  },
+  "222": {
+    "CardName": "Deep Dive Escape",
+    "Description": "Choose a direction and Move to the edge of the map in that direction."
+  },
+  "223": {
+    "CardName": "Lone Shadow Hunt",
+    "Description": "Can only be played while you have [l_status:\"Hero_077_1\"].\nSelect a hero within [key_c]2[/color] tiles: Fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> All units able to fight within [key_c]1[/color] tile of the target, plus <hero/>\n<Img-R_Src> [key_c]2[/color] rounds"
+  },
+  "224": {
+    "CardName": "Turbo Dash",
+    "Description": "Choose a direction and Move [buff_c]2[/color] tiles in that direction."
+  },
+  "225": {
+    "CardName": "Lone Shadow Snipe",
+    "Description": "Can only be played when there is exactly [key_c]1[/color] enemy hero within [key_c]1[/color] tile of <hero/>.\nAttack that hero. Guaranteed hit and [buff_c]guaranteed critical[/color] hit.\nSearch for [key_c]1[/color] of <hero/>'s Hero Cards and add it to your hand."
+  },
+  "226": {
+    "CardName": "Victory Assured",
+    "Description": "After playing this card, search for [l_card:\"227\"] and add it to your hand, then draw [buff_c]1[/color] card."
+  },
+  "227": {
+    "CardName": "Execution",
+    "Description": "Can only target enemy heroes marked by [l_status:\"Card_228_1\"].\n<heroAbility key=\"78\" con=\"78_0\">Attack: Deal damage equal to ([buff_c]100%[/color] + [l_card:\"226\"] count × [buff_c]10%[/color]) of <hero/>'s ATK<chm key=\"HST00347\" not=\"true\">; [buff_c]always hits[/color]</chm>.\nIf the target dies this Turn, your team restores [buff_c]4[/color] Strategy Points, then moves all [l_card:\"226\"] in the Draw Pile to the Exile Pile.</heroAbility><heroAbility key=\"78\" con=\"78_1\">Attack: Deal damage equal to ([buff_c]50%[/color] + [l_card:\"226\"] count × [buff_c]6%[/color]) of <hero/>'s ATK<chm key=\"HST00347\" not=\"true\">; [buff_c]always hits[/color]</chm>.\nIf the target dies this Turn, your team restores [buff_c]3[/color] Strategy Points.</heroAbility>"
+  },
+  "228": {
+    "CardName": "Death Sentence",
+    "Description": "Select any enemy hero: apply [l_status:\"Card_228_1\"] to them and generate [buff_c]1[/color] [l_card:\"226\"] in the Draw Pile.\nWhen [l_card:\"228\"] enters your hand, generate [buff_c]1[/color] [l_card:\"226\"] in the Discard Pile.\nWhen [l_card:\"228\"] is discarded, generate [buff_c]1[/color] [l_card:\"226\"] in the Draw Pile."
+  },
+  "229": {
+    "CardName": "Hear Me Out",
+    "Description": "Select a hero:\nIf the target is an ally, discard the [debuff_c]1[/color] leftmost card in your hand, search for [key_c]1[/color] of that hero's cards and add it to your hand, and give the target [buff_c]2[/color] stacks of [l_status:\"Hero_079_1\"].\nIf the target is an enemy, give them [buff_c]4[/color] stacks of [l_status:\"Hero_079_1\"]."
+  },
+  "230": {
+    "CardName": "Hallucinogen",
+    "Description": "Cannot be played.\nWhen discarded, all allied heroes gain [buff_c]3[/color] stacks of [l_status:\"Hero_079_1\"] and a shield equal to [buff_c]100%[/color] of <hero/>'s Attack. Then [l_card:\"230\"] returns to your hand."
+  },
+  "231": {
+    "CardName": "Stir Up Clash",
+    "Description": "Discard [debuff_c]1[/color] card.\nFight.\nWhen the fight starts, units with [l_status:\"Hero_079_1\"] double their stacks.\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes and units within [key_c]2[/color] tiles of <hero/>\n<Img-R_Src> [key_c]3[/color] rounds"
+  },
+  "232": {
+    "CardName": "Time to Defect",
+    "Description": "Can only be played when the counter is [key_c]0[/color].\nFight. This fight counts as the Showdown. The winning side immediately wins the match!\n\nThe counter starts at the Showdown turn number.\nAt the end of each turn, reduce the counter by [debuff_c]1[/color].\nWhen [l_card:\"230\"] is discarded, reduce the counter by [debuff_c]5[/color].\nWhenever a hero dies, reduce the counter by [debuff_c]1[/color].<heroAbility key=\"79\" con=\"79_1\">\nWhen a hero with [l_status:\"Hero_079_1\"] dies, reduce the counter by [debuff_c]3[/color].</heroAbility>\n\n<Img-FI_LSrc>\n<Img-M_Src> All heroes\n<Img-R_Src> Until one side is eliminated"
+  },
+  "233": {
+    "CardName": "Glorious Execution",
+    "Description": "Select an enemy hero within [key_c]1[/color] tile: Fight.\n\n<Img-FI_LSrc>\n<Img-M_Src> <hero/> and the target\n<Img-R_Src> [key_c]2[/color] rounds"
+  },
+  "234": {
+    "CardName": "Rising Fighting Spirit",
+    "Description": "Search for [l_card:\"233\"] and add it to your hand.\nThis turn, fights last [key_c]1[/color] additional round. Fights started by [l_card:\"233\"] last a further [key_c]1[/color] round.\nAfter playing [l_card:\"234\"], it returns to the leftmost position in your hand and its cost increases by [debuff_c]1[/color].\nWhen [l_card:\"234\"] enters the Discard Pile, its cost decreases by [buff_c]1[/color]."
+  },
+  "235": {
+    "CardName": "One-Hero Show",
+    "Description": "Can only be played with at least [key_c]3[/color] counters.\nAttack all other heroes within [key_c]1[/color] tile a number of times equal to the counter value, then reset the counter to zero.\n\nStarts with [key_c]1[/color] counter.\nKilling an enemy hero adds [buff_c]2[/color] counters. If they are your lane opponent, add another [buff_c]2[/color] counters.\nPlaying [l_card:\"234\"] adds [key_c]1[/color] counter."
+  }
+}

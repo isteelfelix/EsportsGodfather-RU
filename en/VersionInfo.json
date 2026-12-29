@@ -1,0 +1,110 @@
+{
+  "Default": {
+    "PrimeRule": "无主要变体。",
+    "Pioneer": "先锋在第45回合刷新，奖励为卡牌<a type=\"card\" key=\"RU00002\">召唤先锋</a>。",
+    "Dragon": "小龙在第30/50/70回合刷新。奖励【全队获得200金钱】。",
+    "Energy": "能量阈值为8，最大值为10。",
+    "DragonRule": "Dragon1",
+    "HeraldRule": "Herald1"
+  },
+  "1": {
+    "PrimeRule": "在沙盘上造成伤害时，获得[hl_color](50%造成伤害)金钱[/color]。\n英雄增加[hp_color]200最大生命值[/color]。\n80%每回合增长金钱和野怪金钱。",
+    "Pioneer": "先锋在第20/60回合刷新，奖励为卡牌<a type=\"card\" key=\"RU00003\">500金钱</a>。",
+    "Dragon": "小龙在第40/80回合刷新。奖励为卡牌<a type=\"card\" key=\"RU00003\">500金钱</a>。小龙团战开始时双方参战英雄立即恢复[hp_color]50%已损失生命值[/color]。",
+    "Energy": "能量阈值为8，最大值为10。",
+    "DragonRule": "Dragon2",
+    "HeraldRule": "Herald2"
+  },
+  "2": {
+    "PrimeRule": "在第10回合进行一次所有英雄参与的战斗，持续8轮。\n击杀敌方英雄时恢复2决策点数。\n打出卡牌时，该卡牌的所属英雄增加[hl_color](50×该卡牌花费决策点数)金钱[/color]。",
+    "Pioneer": "先锋在第40回合刷新，奖励为卡牌<a type=\"card\" key=\"RU00004\">5决策点数</a>。",
+    "Dragon": "小龙在第30/50/70回合刷新。奖励为卡牌<a type=\"card\" key=\"RU00004\">5决策点数</a>。小龙团战开始时双方参战英雄立即恢复[hp_color]50%已损失生命值[/color]。",
+    "Energy": "能量阈值为10，最大值为12。",
+    "DragonRule": "Dragon3",
+    "HeraldRule": "Herald3"
+  },
+  "ADR0001": {
+    "Desc": "All heroes gain 5 Bounty for every turn they survive. All characters start with +100 HP."
+  },
+  "ADR0002": {
+    "Desc": "All players gain +15% Push Chance. Automatic Poke DMG is multiplied by 75%. The automatic Recall HP threshold becomes 40%."
+  },
+  "ADR0003": {
+    "Desc": "When allied and enemy heroes share a tile and both melee and ranged heroes are present, melee heroes' Gold income rate is multiplied by 0.9. All melee heroes start with +100 HP and +10 Attack."
+  },
+  "ADR0004": {
+    "Desc": "Whenever the Jungler participates in a kill, gain one enemy jungle area. Each additional jungle area increases jungle income by +20%. Every 10 turns, generate a single-use Transfer card."
+  },
+  "ADR0005": {
+    "Desc": "Turret HP is multiplied by 4. Each kill on a lane hero deals 3 DMG to the outermost Turret in that lane. If there is no Turret, the base takes the DMG. If both bases are destroyed on the same turn, the side with lower HP loses."
+  },
+  "ADR0006": {
+    "Desc": "Double the rewards for First Turret, First Blood, and the first Dragon."
+  },
+  "ADR0007": {
+    "Desc": "All heroes gain 15% Crit Rate. Attacks on the battlefield can critically hit. All Attack cards cost +1."
+  },
+  "ADR0008": {
+    "Desc": "Attacks made through cards grant Gold equal to 15% of total DMG dealt."
+  },
+  "ADR0009": {
+    "Desc": "All melee heroes start with +300 HP, and all ranged heroes start with +200 HP. The Energy threshold for playing cards increases by 2. Maximum hand size increases by 1."
+  },
+  "ADR0010": {
+    "Desc": "During fights, from the fourth round onward, all heroes' Attack is multiplied by 1.5."
+  },
+  "ADR0011": {
+    "Desc": "Killing the enemy Jungler captures one jungle area. Gold from all Monsters is multiplied by 1.2."
+  },
+  "ADR0012": {
+    "Desc": "During the first 50 turns, dealing DMG to a Turret grants 50 Gold per point of DMG, shared equally by allied units within 2 tiles of the Turret (rounded up)."
+  },
+  "ADR0013": {
+    "Desc": "Every card played grants its hero 40 Gold (affected by Gold income rate). Draw 1 additional card per turn."
+  },
+  "ADR0014": {
+    "Desc": "Every 15 turns, generate a Supply card that fully restores any hero's HP. Heroes can no longer automatically Recall due to low HP."
+  },
+  "ADR0015": {
+    "Desc": "All equipment prices are multiplied by 0.5. Gold income rate is multiplied by 0.75."
+  },
+  "ADR0016": {
+    "Desc": "All Battle cards last 1 additional round. Killing a hero grants +20% Gold income rate until the next death. Stacks."
+  },
+  "ADR0017": {
+    "Desc": "Base HP becomes 15. Each kill deals 1 DMG to the enemy base. Bases can be destroyed while Turrets still stand."
+  },
+  "ADR0018": {
+    "Desc": "The hero who claims First Blood gains a status granting +10% Gold income rate per stack. Each kill adds 2 stacks. On death, transfer the status to the killer and add 5 stacks."
+  },
+  "ADR0019": {
+    "Desc": "Each destroyed Turret adds a Commendation card to your hand: single-use; select a hero to immediately gain 300 Gold and one level."
+  },
+  "ADR0020": {
+    "Desc": "All heroes' HP is multiplied by 0.8. All DMG taken on the battlefield is reduced by 30%."
+  },
+  "ADR0021": {
+    "Desc": "Melee heroes gain 20% additional HP. Ranged heroes deal 20% additional Poke DMG on the battlefield."
+  },
+  "ADR0022": {
+    "Desc": "Physical heroes gain 1% Crit Rate per 200 Gold. Magic heroes gain 4 Attack per 200 Gold. Hybrid heroes gain half of each bonus."
+  },
+  "ADR0023": {
+    "Desc": "Track Monster kills with a counter. Every time it reaches 10, reset it and reward a healing card."
+  },
+  "ADR0024": {
+    "Desc": "Track Monster kills with a counter. Every time it reaches 10, reset it and reward a card that grants +50 Attack for 5 turns."
+  },
+  "ADR0025": {
+    "Desc": "Track Monster kills with a counter. Every time it reaches 10, reset it and reward a card that lets you select a hero to join the Dragon fight."
+  },
+  "ADR0026": {
+    "Desc": "Add two new Monsters that can only be eliminated with cards. The hero who eliminates one gains 30 Attack."
+  },
+  "ADR0027": {
+    "Desc": "Before Dragon and Herald teamfights, all heroes revive and recover to 100% HP. Dragon rewards are multiplied by 200%."
+  },
+  "ADR0028": {
+    "Desc": "Heroes do not automatically recover HP on the battlefield. The Recall threshold becomes 50%. Gold income decreases by 50% when not beyond the outermost Turret."
+  }
+}

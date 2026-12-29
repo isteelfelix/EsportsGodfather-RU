@@ -1,0 +1,303 @@
+{
+  "Default_0_FinalFight": {
+    "Rule1": "Kill all enemy heroes.",
+    "Bonus1": "Immediately win this game.",
+    "Colossus1": "",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Dragon0000": {
+    "Rule1": "Kill [key_c]1[/color] enemy hero.",
+    "Bonus1": "Spawn [l_card:\"RU00005\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]2[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RU00005\"] to the hand at next action phase.",
+    "Rule3": "Kill [key_c]3[/color] enemy heroes.",
+    "Bonus3": "Spawn [l_card:\"RU00005\"] to the hand at next action phase."
+  },
+  "Dragon0001": {
+    "Rule1": "Kill [key_c]2[/color] enemy hero.",
+    "Bonus1": "Spawn [l_card:\"RUDragon002\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]3[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUDragon002\"] to the hand at next action phase.",
+    "Rule3": "Kill [key_c]4[/color] enemy heroes.",
+    "Bonus3": "Spawn [l_card:\"RUDragon002\"] to the hand at next action phase."
+  },
+  "Dragon0002": {
+    "Rule1": "Kill [key_c]1[/color] enemy heroes.",
+    "Bonus1": "Spawn [l_card:\"RUDragon001\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]3[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUDragon001\"] to the hand at next action phase.",
+    "Bonus3": ""
+  },
+  "Dragon0003": {
+    "Rule1": "Kill [key_c]1[/color] enemy hero.",
+    "Bonus1": "Spawn [l_card:\"RUDragon003\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]2[/color] enemy hero.",
+    "Bonus2": "Spawn [l_card:\"RUDragon003\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Dragon0004": {
+    "Rule1": "Kill [key_c]1[/color] enemy hero.",
+    "Bonus1": "Spawn [l_card:\"RUDragon004\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]3[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUDragon004\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Dragon0005": {
+    "Rule1": "Kill [key_c]2[/color] enemy heroes.",
+    "Bonus1": "Spawn [l_card:\"RUDragon005\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]3[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUDragon005\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Dragon0006": {
+    "Rule1": "Kill [key_c]1[/color] enemy hero.",
+    "Bonus1": "Each surviving participating hero on the winning side gains [buff_c]5[/color] Attack and [buff_c]50[/color] Max HP.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]3[/color] enemy heroes.",
+    "Bonus2": "Each surviving participating hero on the winning side gains [buff_c]5[/color] Attack and [buff_c]50[/color] Max HP.",
+    "Rule3": "Kill [key_c]5[/color] enemy heroes.",
+    "Bonus3": "Each surviving participating hero on the winning side gains [buff_c]5[/color] Attack and [buff_c]50[/color] Max HP."
+  },
+  "Dragon0007": {
+    "Rule1": "Kill [key_c]5[/color] enemy heroes.",
+    "Bonus1": "Each surviving participating hero on the winning side gains [buff_c]200[/color] Gold.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]5[/color] enemy heroes.",
+    "Bonus2": "Each surviving participating hero on the winning side gains [buff_c]200[/color] Gold.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Dragon0008": {
+    "Rule1": "Kill [key_c]3[/color] enemy heroes.",
+    "Bonus1": "Deal [buff_c]30%[/color] of Max HP damage to each enemy outer turret.",
+    "Colossus1": "",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Dragon0009": {
+    "Rule1": "Kill [key_c]1[/color] enemy hero.",
+    "Bonus1": "Spawn [l_card:\"RUDragon009\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]2[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUDragon009\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Dragon0010": {
+    "Rule1": "Kill [key_c]3[/color] enemy heroes.",
+    "Bonus1": "Spawn [l_card:\"RUDragon010\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Dragon0011": {
+    "Rule1": "Kill [key_c]4[/color] enemy heroes.",
+    "Bonus1": "Each surviving participating hero on the winning side gains [buff_c]20[/color] Attack and [buff_c]200[/color] Max HP.",
+    "Colossus1": "",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Dragon0012": {
+    "Rule1": "Kill all enemy heroes.",
+    "Bonus1": "Spawn [l_card:\"RUDragon012\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill all enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUDragon012\"] to the hand at next action phase.",
+    "Rule3": "Kill all enemy heroes.",
+    "Bonus3": "Spawn [l_card:\"RUDragon012\"] to the hand at next action phase."
+  },
+  "Dragon0013": {
+    "Rule1": "Kill [key_c]1[/color] enemy hero.",
+    "Bonus1": "Spawn [l_card:\"RUDragon009\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]2[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUDragon009\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0000": {
+    "Rule1": "Kill [key_c]1[/color] enemy within [key_c]5[/color] rounds.",
+    "Bonus1": "Spawn [l_card:\"RU00002\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0001": {
+    "Rule1": "Kill [key_c]1[/color] enemy hero.",
+    "Bonus1": "Spawn [l_card:\"RUHerald002\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]2[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUHerald002\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0002": {
+    "Rule1": "",
+    "Bonus1": "",
+    "Colossus1": "",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0003": {
+    "Rule1": "Kill [key_c]1[/color] enemy hero within [key_c]6[/color] rounds.",
+    "Bonus1": "Spawn [l_card:\"RU00002\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0004": {
+    "Rule1": "Kill [key_c]1[/color] enemy hero.",
+    "Bonus1": "Spawn [l_card:\"RUHerald004\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]4[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUHerald004\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0005": {
+    "Rule1": "Kill [key_c]2[/color] enemy heroes.",
+    "Bonus1": "Spawn [l_card:\"RUHerald004\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0006": {
+    "Rule1": "Kill [key_c]5[/color] enemy heroes.",
+    "Bonus1": "Each surviving participating hero on the winning side gains [buff_c]10[/color] Attack and [buff_c]100[/color] Max HP.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]5[/color] enemy heroes.",
+    "Bonus2": "Each surviving participating hero on the winning side gains [buff_c]10[/color] Attack and [buff_c]100[/color] Max HP.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0007": {
+    "Rule1": "Kill [key_c]3[/color] enemy heroes.",
+    "Bonus1": "Each surviving participating hero on the winning side gains [buff_c]200[/color] Gold.",
+    "Colossus1": "",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0008": {
+    "Rule1": "Kill [key_c]1[/color] enemy hero within [key_c]5[/color] rounds.",
+    "Bonus1": "Spawn [l_card:\"RU00002\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]2[/color] enemy heroes within [key_c]5[/color] rounds.",
+    "Bonus2": "Spawn [l_card:\"RU00002\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0009": {
+    "Rule1": "Kill [key_c]2[/color] enemy heroes.",
+    "Bonus1": "Spawn [l_card:\"RUHerald009\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]4[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUHerald009\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0010": {
+    "Rule1": "Kill [key_c]2[/color] enemy heroes.",
+    "Bonus1": "Spawn [l_card:\"RUHerald010\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]2[/color] enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUHerald010\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0011": {
+    "Rule1": "Kill [key_c]3[/color] enemy heroes.",
+    "Bonus1": "Each surviving participating hero on the winning side gains [buff_c]8[/color] Attack and [buff_c]80[/color] Max HP.",
+    "Colossus1": "",
+    "Rule2": "Kill [key_c]4[/color] enemy heroes.",
+    "Bonus2": "Each surviving participating hero on the winning side gains [buff_c]8[/color] Attack and [buff_c]80[/color] Max HP.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0012": {
+    "Rule1": "Kill all enemy heroes.",
+    "Bonus1": "Spawn [l_card:\"RUHerald012\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Herald0013": {
+    "Rule1": "Kill all enemy heroes.",
+    "Bonus1": "Spawn [l_card:\"RUHerald013\"] to the hand at next action phase.",
+    "Colossus1": "",
+    "Rule2": "Kill all enemy heroes.",
+    "Bonus2": "Spawn [l_card:\"RUHerald013\"] to the hand at next action phase.",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Colossus0002": {
+    "Rule1": "Kill [key_c]3[/color] enemy heroes within [key_c]5[/color] rounds.",
+    "Bonus1": "Deal [buff_c]8[/color] damage to each enemy outer turret.",
+    "Colossus1": "For initiating team, the hero with lowest HP takes [key_c]500[/color] damage at the end of every round. This damage cannot kill.",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Colossus0003": {
+    "Rule1": "Kill [key_c]4[/color] enemy heroes within [key_c]6[/color] rounds.",
+    "Bonus1": "Deal [buff_c]10[/color] damage to each enemy outer turret.",
+    "Colossus1": "For initiating team, each hero takes [key_c]200[/color] at the end of every round. This damage cannot kill.",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Colossus0008": {
+    "Rule1": "Kill [key_c]3[/color] enemy heroes within [key_c]6[/color] rounds.",
+    "Bonus1": "Deal [buff_c]14[/color] damage to each enemy outer turret.",
+    "Colossus1": "For initiating team, each hero takes [key_c]300[/color] at the end of every round. This damage cannot kill.",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Colossus0011": {
+    "Rule1": "Kill [key_c]2[/color] enemy heroes within [key_c]4[/color] rounds.",
+    "Bonus1": "Spawn [l_card:\"RUColossus11\"] to the hand at next action phase.",
+    "Colossus1": "For initiating team, each hero reduces [debuff_c]15[/color] Armor.",
+    "Rule2": "",
+    "Bonus2": "",
+    "Rule3": "",
+    "Bonus3": ""
+  },
+  "Colossus0012": {
+    "Rule1": "Kill all enemy heroes within [key_c]6[/color] rounds.",
+    "Bonus1": "Spawn [l_card:\"RUColossus11\"] to the hand at next action phase.",
+    "Colossus1": "For initiating team, each hero takes [key_c]500[/color] at the end of every round. This damage cannot kill."
+  }
+}

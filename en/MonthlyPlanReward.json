@@ -1,0 +1,25 @@
+{
+  "ClubRewardTypes_ClubCoachPoint": {
+    "CardDesc": "Coach Point ×{val}",
+    "Result": "Coach Point"
+  },
+  "ClubRewardTypes_ClubTrainPoint": {
+    "CardDesc": "Training Point ×{val}",
+    "Result": "Training Point"
+  },
+  "ClubRewardTypes_AthleteFans": {
+    "CardDesc": "Followers Each Athlete ×{val}",
+    "Result": "Followers"
+  },
+  "ClubRewardTypes_AbilityExp": {
+    "CardDesc": "Distributable {type} EXP ×{val}",
+    "Result": "{type} EXP"
+  },
+  "ClubRewardTypes_UnlockClubMedal": {
+    "CardDesc": "Unlock Medal"
+  },
+  "ClubRewardTypes_RandomTrainingGroup": {
+    "CardDesc": "Random Rank-{rank} RT Course ×{val}",
+    "Result": "Routine Training Course"
+  }
+}

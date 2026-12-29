@@ -1,0 +1,500 @@
+{
+  "Fight_TauntTip": {
+    "Text": "You must attack target which taunts."
+  },
+  "Config_Quality_0": {
+    "Text": "Very Low"
+  },
+  "Config_Quality_1": {
+    "Text": "Low"
+  },
+  "Config_Quality_2": {
+    "Text": "Medium"
+  },
+  "Config_Quality_3": {
+    "Text": "High"
+  },
+  "Config_Quality_4": {
+    "Text": "Very High"
+  },
+  "Config_Quality_5": {
+    "Text": "Ultra"
+  },
+  "Config_Display_0": {
+    "Text": "Fullscreen"
+  },
+  "Config_Display_1": {
+    "Text": "Windowed"
+  },
+  "Config_Display_2": {
+    "Text": "Borderless"
+  },
+  "Config_Language_Chinese": {
+    "Text": "Chinese"
+  },
+  "Config_Language_English": {
+    "Text": "English"
+  },
+  "Config_CG_0": {
+    "Text": "On"
+  },
+  "Config_CG_1": {
+    "Text": "Off"
+  },
+  "Config_Dialog_0": {
+    "Text": "On"
+  },
+  "Config_Dialog_1": {
+    "Text": "Off"
+  },
+  "Config_Frame_0": {
+    "Text": "30"
+  },
+  "Config_Frame_1": {
+    "Text": "60"
+  },
+  "Config_Frame_2": {
+    "Text": "144"
+  },
+  "Config_Frame_3": {
+    "Text": "No Limit"
+  },
+  "Ran_Upgrade001": {
+    "Text": "During a fight, Ran's first attack gains an additional [buff_color]50%[/color] critical chance."
+  },
+  "Ran_Upgrade002": {
+    "Text": "When you play [l_card:\"111\"], immediately spawn [l_card:\"112\"] into your hand."
+  },
+  "Ran_Upgrade003": {
+    "Text": "When you play [l_card:\"111\"], perform 1 additional harassment attack on the target. This harassment [buff_color]can critically strike[/color]."
+  },
+  "SpecialUnitName_Base": {
+    "Text": "Base"
+  },
+  "SpecialUnitName_TowerSpecial": {
+    "Text": "Turret"
+  },
+  "SpecialUnitName_Tower": {
+    "Text": "Turret"
+  },
+  "SpecialUnitName_Tower_TopOuter": {
+    "Text": "Top Outer"
+  },
+  "SpecialUnitName_Tower_TopInner": {
+    "Text": "Top Inner"
+  },
+  "SpecialUnitName_Tower_MidOuter": {
+    "Text": "Mid Outer"
+  },
+  "SpecialUnitName_Tower_MidInner": {
+    "Text": "Mid Inner"
+  },
+  "SpecialUnitName_Tower_BotOuter": {
+    "Text": "Bot Outer"
+  },
+  "SpecialUnitName_Tower_BotInner": {
+    "Text": "Bot Inner"
+  },
+  "SpecialUnitName_Dragon": {
+    "Text": "Dragon"
+  },
+  "SpecialUnitName_Pioneer": {
+    "Text": "Herald"
+  },
+  "SpecialUnitName_Colossus": {
+    "Text": "Colossus"
+  },
+  "SpecialFightName_Final": {
+    "Text": "Final Fight"
+  },
+  "SpecialUnitName_Dragon_Desc": {
+    "Text": "Forceful initiated teamfight."
+  },
+  "SpecialUnitName_Pioneer_Desc": {
+    "Text": "Forceful initiated teamfight."
+  },
+  "SpecialUnitName_Colossus_Desc": {
+    "Text": "Forceful initiated teamfight."
+  },
+  "SpecialUnitName_Tower_Desc": {
+    "Text": "Base Attack Power and HP of turrets."
+  },
+  "SpecialFightName_Final_Desc": {
+    "Text": "Each hero revives and restore to 100% HP, then forceful initiate a teamfight."
+  },
+  "CardTargetType_Hero": {
+    "Text": "Hero"
+  },
+  "CardTargetType_Unit": {
+    "Text": "Unit"
+  },
+  "CardTargetType_Card": {
+    "Text": "Card"
+  },
+  "CardTargetType_Region": {
+    "Text": "Region"
+  },
+  "CardTargetType_Lane": {
+    "Text": "Lane"
+  },
+  "CardTargetType_Cell": {
+    "Text": "Hex"
+  },
+  "CardTargetType_CardSetting": {
+    "Text": "Card"
+  },
+  "Tab_Rule": {
+    "Text": "Rule"
+  },
+  "Team_Red": {
+    "Text": "Red Team"
+  },
+  "Team_Blue": {
+    "Text": "Blue Team"
+  },
+  "DailyTraining_ShowDetail": {
+    "Text": "View Details"
+  },
+  "DailyTraining_HideDetail": {
+    "Text": "Hide Details"
+  },
+  "BreakthroughTask": {
+    "Text": "Breakthrough Task"
+  },
+  "Date_Year": {
+    "Text": "Year {0}"
+  },
+  "Date_Month": {
+    "Text": "Month {0}"
+  },
+  "Date_Week": {
+    "Text": "Week {0}"
+  },
+  "Date_Week_Serial": {
+    "Text": "Week {0}"
+  },
+  "Date_Year_Serial": {
+    "Text": "Year {0}"
+  },
+  "Date_Format_Default": {
+    "Text": "m W, y"
+  },
+  "Date_Format_MW": {
+    "Text": "m W"
+  },
+  "SeasonEnd_Promote": {
+    "Text": "Advance!"
+  },
+  "SeasonEnd_Activity": {
+    "Text": "Trailer"
+  },
+  "BestMVP_BestWeek": {
+    "Text": "Week Star"
+  },
+  "BestMVP_BestMonth": {
+    "Text": "Month Star"
+  },
+  "BestMVP_BestSeason": {
+    "Text": "Season Star"
+  },
+  "BestTeam_BestWeek": {
+    "Text": "Week's Lineup"
+  },
+  "BestTeam_BestMonth": {
+    "Text": "Month's Lineup"
+  },
+  "BestTeam_BestSeason": {
+    "Text": "Season's Lineup"
+  },
+  "MostWatchedTeam_Month": {
+    "Text": "Most Liked Team of Month"
+  },
+  "MostWatchedTeam_Season": {
+    "Text": "Most Liked Team of Season"
+  },
+  "Selection_Personal": {
+    "Text": "Personal Statisics"
+  },
+  "Selection_HeroDamage": {
+    "Text": "Avg. Damage to Hero"
+  },
+  "Selection_TakeDamagePerDie": {
+    "Text": "Avg. Taking Damage/Death"
+  },
+  "Selection_Legendary": {
+    "Text": "Legendary of Season"
+  },
+  "Selection_TripleKill": {
+    "Text": "Triple Kill of Season"
+  },
+  "Selection_UseHeroCount": {
+    "Text": "Hero Used This Season"
+  },
+  "Selection_UseAthleteCardCount": {
+    "Text": "Avg. Card Usage"
+  },
+  "Selection_CounterpointAdvantage": {
+    "Text": "Average Lane Advantage"
+  },
+  "Selection_DamageConversionRate": {
+    "Text": "Damage/Gold"
+  },
+  "Selection_InjuryConversionRate": {
+    "Text": "Dmg Taken/Gold"
+  },
+  "Selection_PeakPaying": {
+    "Text": "Peak Farming"
+  },
+  "ClubUpgrade_StartStudy": {
+    "Text": "Purchase"
+  },
+  "ClubUpgrade_Studying": {
+    "Text": "In Progress"
+  },
+  "Organizing": {
+    "Text": "Committee"
+  },
+  "TraitCooldown": {
+    "Text": "Cooldown: "
+  },
+  "Thank0": {
+    "Text": "Congratulations on completing Challenger Series. We appreciate your gameplay!\n\n[color=#ffff66]You can click \"Continue\" to experience first 8 matches of the League 2.[/color]"
+  },
+  "Thank1": {
+    "Text": "Congratulations on completing \"Esports Godfather.\" demo. We appreciate your gameplay!\n\nMore heroes, traits, cards, equipment, higher leagues, and version rules... Stay tuned for the official version of \"Esports Godfather\"!\n\nAdditionally, we are currently running a naming campaign. If you want to see your ID added to the game, you can leave a comment on the naming thread in the Steam community!\n\n*The English version localization is unfinished, we will fix it in the near future, thanks for your understanding!"
+  },
+  "MedalReward_Mastry": {
+    "Text": "Mastery"
+  },
+  "MedalReward_Fan": {
+    "Text": "Follower"
+  },
+  "MedalReward_Ability": {
+    "Text": "Athlete Ability Exp"
+  },
+  "MedalReward_MM": {
+    "Text": "Mastery"
+  },
+  "AICoachName": {
+    "Text": "Coach"
+  },
+  "Transfer_Fire": {
+    "Text": "Sure to dismiss this athlete?"
+  },
+  "Transfer_Sign": {
+    "Text": "Sure to sign this athlete?"
+  },
+  "Transfer_Sell": {
+    "Text": "Sure to sell this athlete?"
+  },
+  "Transfer_Talk": {
+    "Text": "Sure to transfer talk with this athlete?"
+  },
+  "Transfer_Replace": {
+    "Text": "The team roster is full; signing will replace players in the same position on the team."
+  },
+  "Transfer_LackBudget": {
+    "Text": "You don't have enough budget."
+  },
+  "Transfer_FullAthlete": {
+    "Text": "The roster for this position is full. Dismiss or sell an athlete before signing another."
+  },
+  "Transfer_FullTrainingAthlete": {
+    "Text": "Unable to sign because of full youth academy."
+  },
+  "Transfer_Skip": {
+    "Text": "Sure to skip this transfer window?"
+  },
+  "Rank": {
+    "Text": "Rank {0}"
+  },
+  "CustomAthlete_RepeatTrait": {
+    "Text": "Your {heroRole} has chosen this, sure to replace?"
+  },
+  "CustomAthlete_RepeatImage": {
+    "Text": "Your {heroRole} has chosen this, sure to replace?"
+  },
+  "Overdue": {
+    "Text": "Expire after {value} {timeType}."
+  },
+  "LeagueSummary_MVP": {
+    "Text": "MVP"
+  },
+  "LeagueSummary_WeekStar": {
+    "Text": "Week Star"
+  },
+  "LeagueSummary_MonthStar": {
+    "Text": "Month Star"
+  },
+  "LeagueSummary_SeasonStar": {
+    "Text": "Season Star"
+  },
+  "LeagueSummary_WeekLineup": {
+    "Text": "Week's Lineup"
+  },
+  "LeagueSummary_MonthLineup": {
+    "Text": "Month's Lineup"
+  },
+  "LeagueSummary_SeasonLineup3": {
+    "Text": "Season's Lineup (Option 3)"
+  },
+  "LeagueSummary_SeasonLineup2": {
+    "Text": "Season's Lineup (Option 2)"
+  },
+  "LeagueSummary_SeasonLineup1": {
+    "Text": "Season's Lineup (Option 1)"
+  },
+  "Max": {
+    "Text": "Limit"
+  },
+  "NotBattleData": {
+    "Text": "No Record"
+  },
+  "AchieveTip": {
+    "Text": "Some achievements can only be unlocked in {level=十八层地狱} difficulty."
+  },
+  "CanAchieve": {
+    "Text": "You can unlock all achievements in this difficulty."
+  },
+  "Transfer_FinalTeam": {
+    "Text": "Would you like to participate in the next season with this lineup?\n(Athletes not included in the lineup will leave the club.)"
+  },
+  "CoachNote_Export": {
+    "Text": "Sure to export your coach notes?"
+  },
+  "CoachNote_Import": {
+    "Text": "Sure to import coach notes?"
+  },
+  "CoachNote_Warning": {
+    "Text": "Need to subscribe Coach Notes item from Steam workshop."
+  },
+  "Custom_AchieveWarming": {
+    "Text": "Changing this option will forbidden \"Hell Journey\" achievements."
+  },
+  "NoAvailableHero": {
+    "Text": "No Available Hero"
+  },
+  "Custom_ChangeTip": {
+    "Text": "These changes will forbidden \"Hell Journey\" achievements.Sure to continue?"
+  },
+  "Custom_HigherTip": {
+    "Text": "Can Only Adjust to a Higher Value"
+  },
+  "ModSaveTip": {
+    "Text": "Sure to save MOD settings and restart Esports Godfather?"
+  },
+  "Charm": {
+    "Text": "Charisma"
+  },
+  "ModLoadError": {
+    "Text": "Mod Loading Error"
+  },
+  "DeleteImage": {
+    "Text": "Sure to delete this graphic?"
+  },
+  "DailyTraining_TrainingResult": {
+    "Text": "This course cannot Critical Success."
+  },
+  "NotRenew": {
+    "Text": "Athletes those are not renewed will leave your club. Sure to continue?"
+  },
+  "SkipScoutSearch": {
+    "Text": "Sure to skip Scout Searching?"
+  },
+  "SkipSearchCycle": {
+    "Text": "Sure to skip this searching period?"
+  },
+  "YouthAthlete": {
+    "Text": "Academy"
+  },
+  "OfficialAthlete": {
+    "Text": "Professional"
+  },
+  "ConfirmDelete": {
+    "Text": "Sure to delete?"
+  },
+  "UploadLimit": {
+    "Text": "Uploaded data reaches limit."
+  },
+  "LinkSteamFail": {
+    "Text": "Failed to connect Steam."
+  },
+  "SkipClubUpgrade": {
+    "Text": "Sure to skip Club Upgrade?"
+  },
+  "SkipNewTraitSet": {
+    "Text": "Choosing \"Skip\" will forfeit the opportunity to unlock the tactical style this time. You will be able to reselect the match trait and unlock the tactical style during the next breakthrough."
+  },
+  "ConfirmBuyScout": {
+    "Text": "Sure to hire this scout?"
+  },
+  "ConfirmBuyBluePrint": {
+    "Text": "Sure to purchase this blueprint?"
+  },
+  "NoSeat": {
+    "Text": "No Seat"
+  },
+  "NoAthlete": {
+    "Text": "No Available Athlete"
+  },
+  "SkipTeamBuilding": {
+    "Text": "Sure to skip Team Building?"
+  },
+  "CustomWarning": {
+    "Text": "Choosing this option may cause you to encounter significant difficulties during the game."
+  },
+  "CustomWarningTitle": {
+    "Text": "Some of your choices may cause you to encounter significant difficulties during the game. Are you sure you want to continue?"
+  },
+  "LowBuyWill": {
+    "Text": "Low Desire"
+  },
+  "Saving": {
+    "Text": "Saving"
+  },
+  "SaveFail": {
+    "Text": "Save Failed"
+  },
+  "OutdatedVersion": {
+    "Text": "This savedata is disabled to load for its expired version."
+  },
+  "StatResetTip": {
+    "Text": "Due to the lack of recorded data in the previous version, there may be anomalies in the data displayed.\nAs a result, the data for heroes and equipment has been reset, and relevant data will be recorded anew starting from the current version."
+  },
+  "NoDlc": {
+    "Text": "This savedata contains DLCs."
+  },
+  "LackMod": {
+    "Text": "This save file contains inactive mods. Loading the save may cause unexpected issues. Are you sure you want to continue?"
+  },
+  "DLC": {
+    "Text": "DLC {0}"
+  },
+  "CareerResetTip": {
+    "Text": "Due to the lack of recorded data in previous version, there may be anomalies in the data displayed."
+  },
+  "RePlayTheMatch": {
+    "Text": "There is no insurance left and you are eliminated. Click \"Confirm\" to replay and win last match to advance.\nClick \"Cancel\" to finish this run and delete this savedata."
+  },
+  "LoadTip": {
+    "Text": "The content available for testing is The Conqueror Series (rogue mode). The Continent Pro League (classic gameplay mode) will be available during the World Championship test, which will soon be included in the test. Stay tuned!"
+  },
+  "SkipRogueMatch": {
+    "Text": "You have not used this stage's Insurance. Click \"Confirm\" to consume it, skip the next match, and receive all rewards. Insurance is restored when entering the next stage."
+  },
+  "SkipFickleRules": {
+    "Text": "Sure to skip Replace Rules?"
+  },
+  "Card211TipPart": {
+    "Text": "Part of this hero's cards cannot be copied."
+  },
+  "Card211TipAll": {
+    "Text": "All of this hero's cards cannot be copied."
+  },
+  "BPCustomWarning": {
+    "Text": "[critDmg_color]If \"Version Rules - Frequency of New Heroes Unlocking\" option is not set as \"All Unlocked at The Start\" , then you cannot set this option as League 2 or League 1.[/color]"
+  },
+  "AchievementBaseGroup": {
+    "Text": "Base Game"
+  }
+}

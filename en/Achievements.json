@@ -1,0 +1,609 @@
+{
+  "1": {
+    "API": "ACH_1",
+    "Name": "Cybercafe Kid's Counterattack - Prologue",
+    "Description": "Complete Challenger Series.",
+    "Count": ""
+  },
+  "2": {
+    "API": "ACH_2",
+    "Name": "Dark Horse",
+    "Description": "Enter playoffs of League 2.",
+    "Count": ""
+  },
+  "3": {
+    "API": "ACH_3",
+    "Name": "Second-tier Team",
+    "Description": "Promote to League 1.",
+    "Count": ""
+  },
+  "4": {
+    "API": "ACH_4",
+    "Name": "Thriving",
+    "Description": "Enter playoffs of League 1.",
+    "Count": ""
+  },
+  "5": {
+    "API": "ACH_5",
+    "Name": "First-tier Team",
+    "Description": "Promote to Premiere League.",
+    "Count": ""
+  },
+  "6": {
+    "API": "ACH_6",
+    "Name": "Scaling the Summit",
+    "Description": "Enter playoffs of Premiere League.",
+    "Count": ""
+  },
+  "7": {
+    "API": "ACH_7",
+    "Name": "Dominating the Division",
+    "Description": "Claim the champion of Premier League.",
+    "Count": ""
+  },
+  "8": {
+    "API": "ACH_8",
+    "Name": "Certified",
+    "Description": "Get your coach certification.",
+    "Count": ""
+  },
+  "9": {
+    "API": "ACH_9",
+    "Name": "Demonstrating Gaming Understanding",
+    "Description": "Used a Coach Note.",
+    "Count": ""
+  },
+  "10": {
+    "API": "ACH_10",
+    "Name": "Excellent Coach",
+    "Description": "Coach Rank reaches B.",
+    "Count": ""
+  },
+  "11": {
+    "API": "ACH_11",
+    "Name": "Top-tier League Coach",
+    "Description": "Coach Rank reaches S.",
+    "Count": ""
+  },
+  "12": {
+    "API": "ACH_12",
+    "Name": "World's Best Coach",
+    "Description": "Coach Rank reaches SS.",
+    "Count": ""
+  },
+  "13": {
+    "API": "ACH_13",
+    "Name": "Fans Club",
+    "Description": "Have 2500 followers in total.",
+    "Count": "Followers"
+  },
+  "14": {
+    "API": "ACH_13",
+    "Name": "Fans Group 5",
+    "Description": "Have 10000 followers in total.",
+    "Count": "Followers"
+  },
+  "15": {
+    "API": "ACH_13",
+    "Name": "Fans Alliance",
+    "Description": "Have 100000 followers in total.",
+    "Count": "Followers"
+  },
+  "16": {
+    "API": "ACH_16",
+    "Name": "Dream League",
+    "Description": "At least 3 of your ahtletes are simultaneously named to the All-Season First Team.",
+    "Count": ""
+  },
+  "17": {
+    "API": "ACH_17",
+    "Name": "Season Star",
+    "Description": "Your athlete wins the Season Star.",
+    "Count": ""
+  },
+  "18": {
+    "API": "ACH_18",
+    "Name": "Online Team",
+    "Description": "Gain 500 Training Points.",
+    "Count": "Training Points"
+  },
+  "19": {
+    "API": "ACH_18",
+    "Name": "Small Flat",
+    "Description": "Gain 1000 Training Points.",
+    "Count": "Training Points"
+  },
+  "20": {
+    "API": "ACH_18",
+    "Name": "Luxury Training Base",
+    "Description": "Gain 5000 Training Points.",
+    "Count": "Training Points"
+  },
+  "21": {
+    "API": "ACH_21",
+    "Name": "Hard Power",
+    "Description": "Have an athlete with total attribute of 500.",
+    "Count": ""
+  },
+  "22": {
+    "API": "ACH_22",
+    "Name": "Diligence",
+    "Description": "Have an athlete with maximum attribute level of 115.",
+    "Count": ""
+  },
+  "23": {
+    "API": "ACH_23",
+    "Name": "Max Level Runes",
+    "Description": "Have an athlete with 5 level-3 skills.",
+    "Count": ""
+  },
+  "24": {
+    "API": "ACH_24",
+    "Name": "Master of Heroes",
+    "Description": "Have an athlete with at least 3 heroes of \"Legend\" mastery level."
+  },
+  "25": {
+    "API": "ACH_25",
+    "Name": "Superstar",
+    "Description": "Have an athlete with at least 100000 followers."
+  },
+  "26": {
+    "API": "ACH_26",
+    "Name": "GG WP",
+    "Description": "Win a match by playing \"Close Out the Game\"."
+  },
+  "27": {
+    "API": "ACH_27",
+    "Name": "Legendary",
+    "Description": "Achieve \"Legendary\" for once.",
+    "Count": "Legendary"
+  },
+  "28": {
+    "API": "ACH_28",
+    "Name": "Triple Kill",
+    "Description": "Achieve \"Triple Kill\" for once."
+  },
+  "29": {
+    "API": "ACH_29",
+    "Name": "Penta Kill",
+    "Description": "Achieve \"Penta Kill\" for once."
+  },
+  "30": {
+    "API": "ACH_27",
+    "Name": "Legendary × 20",
+    "Description": "Achieve \"Legendary\" for 20 times.",
+    "Count": "Legendary"
+  },
+  "31": {
+    "API": "ACH_31",
+    "Name": "All Heroes Challenge",
+    "Description": "Use each hero for at least once.",
+    "Count": "Heroes"
+  },
+  "32": {
+    "API": "ACH_32",
+    "Name": "Where's the kill?",
+    "Description": "Win a match without death of ally heroes."
+  },
+  "33": {
+    "API": "ACH_33",
+    "Name": "Medal Wall",
+    "Description": "A single athlete gains at least 9 medals in one match."
+  },
+  "34": {
+    "API": "ACH_34",
+    "Name": "Fountain Diving",
+    "Description": "Achieve a kill in a fight at the enemy Nexus."
+  },
+  "35": {
+    "API": "ACH_35",
+    "Name": "Comprehensive Attack",
+    "Description": "Initiate 3 fights within the same turn."
+  },
+  "36": {
+    "API": "ACH_36",
+    "Name": "Ordinary Punch",
+    "Description": "Inflict at least 9999 damage in a single hit during fights."
+  },
+  "37": {
+    "API": "ACH_37",
+    "Name": "Nano Machine",
+    "Description": "Have a hero with at least 2500 shield in a fight."
+  },
+  "38": {
+    "API": "ACH_38",
+    "Name": "Learning Medicine Can't Save...",
+    "Description": "Achieve a kill using Tivie or Palulu."
+  },
+  "39": {
+    "API": "ACH_39",
+    "Name": "You Should Go for Head",
+    "Description": "Achieve a kill while with the \"Walking Dead\" or \"Dissonance\" effect."
+  },
+  "40": {
+    "API": "ACH_40",
+    "Name": "Duel Sta...Over!",
+    "Description": "Use Lubos and win a \"Duel\" using only his special attack."
+  },
+  "41": {
+    "API": "ACH_41",
+    "Name": "Fury Master",
+    "Description": "Use Bunu Shan and gain \"Awaken\" before turn 45."
+  },
+  "42": {
+    "API": "ACH_42",
+    "Name": "Taking off Sunglasses",
+    "Description": "Use Bajie and reach at least 100% Critical Chance before turn 50, excluding temporary Critical Chance bonuses."
+  },
+  "43": {
+    "API": "ACH_43",
+    "Name": "This Is Called Professionalism",
+    "Description": "Use Lan and complete all \"Step C\" upgrades before turn 45."
+  },
+  "44": {
+    "API": "ACH_44",
+    "Name": "Double Slash",
+    "Description": "Use Xiangxi Ke and kill 1 enemy unit by her extra attack (Hero feat) and trigger extra attack again."
+  },
+  "45": {
+    "API": "ACH_45",
+    "Name": "Those Who Can't Kill Me...",
+    "Description": "Use Frank and increase Max HP by at least 6000 using hero feat in one match."
+  },
+  "46": {
+    "API": "ACH_46",
+    "Name": "Banno Circus",
+    "Description": "Use Deep Space and use \"Volley\" to simultaneously kill 2 enemy heroes."
+  },
+  "47": {
+    "API": "ACH_47",
+    "Name": "Bigger And Taller",
+    "Description": "Use Kaka and evolve the Stone Hound to its maximum size (trigger the Stone Curse 5 times)."
+  },
+  "48": {
+    "API": "ACH_48",
+    "Name": "Hawk And Hound",
+    "Description": "Initiate a fight that Stone Hound and Wild Heart are the only ally units, and achieve a kill."
+  },
+  "49": {
+    "API": "ACH_49",
+    "Name": "All Guilty",
+    "Description": "Use Kid, stack \"Verdict\" (trigger Kid's hero feat) at least 8 times in one fight."
+  },
+  "50": {
+    "API": "ACH_50",
+    "Name": "What Will Happen?",
+    "Description": "Use Tiger Boy and play \"Mischief\" to Wukong."
+  },
+  "51": {
+    "API": "ACH_51",
+    "Name": "Full Attendance Failed",
+    "Description": "Make the enemy Miki absent from a Dragon teamfight."
+  },
+  "52": {
+    "API": "ACH_52",
+    "Name": "Hell Journey - League 1",
+    "Description": "In Hell difficulty (without any other adjustments), promote to League 1."
+  },
+  "53": {
+    "API": "ACH_53",
+    "Name": "Hell Journey - Premiere League",
+    "Description": "In Hell difficulty (without any other adjustments), promote to Premiere League."
+  },
+  "54": {
+    "API": "ACH_54",
+    "Name": "Hell Journey - Dominating the Division",
+    "Description": "In Hell difficulty (without any other adjustments), claim the champion of Premiere League."
+  },
+  "55": {
+    "API": "ACH_55",
+    "Name": "Conqueror",
+    "Description": "(TCS Division) Complete any stage on Difficulty 0."
+  },
+  "56": {
+    "API": "ACH_56",
+    "Name": "Grand Conqueror",
+    "Description": "(TCS Division) Complete any stage on Difficulty 1."
+  },
+  "57": {
+    "API": "ACH_57",
+    "Name": "Epic Conqueror",
+    "Description": "(TCS Division) Complete any stage on Difficulty 2."
+  },
+  "58": {
+    "API": "ACH_58",
+    "Name": "Super Conqueror",
+    "Description": "(TCS Division) Complete any stage on Difficulty 3."
+  },
+  "59": {
+    "API": "ACH_59",
+    "Name": "Legendary Conqueror",
+    "Description": "(TCS Division) Complete any stage on Difficulty 4."
+  },
+  "60": {
+    "API": "ACH_60",
+    "Name": "Absolute Conqueror",
+    "Description": "(TCS Division) Complete any stage on Difficulty 5."
+  },
+  "61": {
+    "API": "ACH_61",
+    "Name": "Conqueror of Conquerors",
+    "Description": "(TCS Division) Complete any stage on Difficulty 6."
+  },
+  "62": {
+    "API": "ACH_62",
+    "Name": "Flawless Victory",
+    "Description": "(TCS Division) Complete World Championship without consuming Insurance.\n-NOTE: Don't use \"skip last game\" because it consumes Insurance."
+  },
+  "63": {
+    "API": "ACH_63",
+    "Name": "24K Gold",
+    "Description": "(TCS Division) Have a hero equipped with 6 Level-4 skills."
+  },
+  "64": {
+    "API": "ACH_64",
+    "Name": "Overtime Till Dawn",
+    "Description": "(TCS Division) Unlock all slots of Extra Training."
+  },
+  "65": {
+    "API": "ACH_65",
+    "Name": "Basic Hero Pool, Not-So-Basic TP",
+    "Description": "(TCS Division) Complete any stage with at least 300 Training Points."
+  },
+  "66": {
+    "API": "ACH_66",
+    "Name": "The Pinnacle",
+    "Description": "Your Athlete becomes the first in the Hall of Fame."
+  },
+  "67": {
+    "API": "ACH_67",
+    "Name": "Galaxy Battleship",
+    "Description": "The top 5 in the Hall of Fame are all your Athletes."
+  },
+  "68": {
+    "API": "ACH_68",
+    "Name": "Highlight Moment",
+    "Description": "After a game, one of your athletes has earned over 100 Highlight Points."
+  },
+  "69": {
+    "API": "ACH_69",
+    "Name": "We Are the Champions",
+    "Description": "(CPL/LTE Division) Win the World Championship."
+  },
+  "70": {
+    "API": "ACH_70",
+    "Name": "How Lonely It Is to Be Invincible",
+    "Description": "(CPL/LTE Division) Win the World Championship without any lose match."
+  },
+  "71": {
+    "API": "ACH_71",
+    "Name": "World-Class Athlete",
+    "Description": "Have an athlete equipped with 5 Level-4 skills."
+  },
+  "72": {
+    "API": "ACH_72",
+    "Name": "Perfect Plan",
+    "Description": "All your starting Athletes have 3 backup SP cards."
+  },
+  "73": {
+    "API": "ACH_73",
+    "Name": "Where Are My Cards?",
+    "Description": "Reroll 5 times in a card shop."
+  },
+  "74": {
+    "API": "ACH_74",
+    "Name": "Still Got Power",
+    "Description": "Win a Showdown with Foso's shield exceeding his Max HP."
+  },
+  "75": {
+    "API": "ACH_75",
+    "Name": "Brick Fly",
+    "Description": "Use Quinn to kill 3 enemy units in a single action."
+  },
+  "76": {
+    "API": "ACH_76",
+    "Name": "Perfect Attendance Award",
+    "Description": "Use Qin Hu to ensure the Shield Guard participates in every Fight."
+  },
+  "77": {
+    "API": "ACH_77",
+    "Name": "Upgrade Complete",
+    "Description": "Use Ada to complete all upgrades before Turn 40."
+  },
+  "78": {
+    "API": "ACH_78",
+    "Name": "I will strike in an invincible form.",
+    "Description": "Use Hass while having 4 or more different buff effects."
+  },
+  "79": {
+    "API": "ACH_79",
+    "Name": "Divine Finale",
+    "Description": "Use Justice to eliminate the enemy Nexus with Justice Execute."
+  },
+  "80": {
+    "API": "ACH_80",
+    "Name": "Top Club",
+    "Description": "The club ranks 25th in the world."
+  },
+  "81": {
+    "API": "ACH_81",
+    "Name": "Top TOP",
+    "Description": "Your TOP athlete ranks 25th in the world."
+  },
+  "82": {
+    "API": "ACH_82",
+    "Name": "Top JUG",
+    "Description": "Your JUG athlete ranks 25th in the world."
+  },
+  "83": {
+    "API": "ACH_83",
+    "Name": "Top MID",
+    "Description": "Your MID athlete ranks 25th in the world."
+  },
+  "84": {
+    "API": "ACH_84",
+    "Name": "Top BOT",
+    "Description": "Your BOT athlete ranks 25th in the world."
+  },
+  "85": {
+    "API": "ACH_85",
+    "Name": "Top SUP",
+    "Description": "Your SUP athlete ranks No.25 in the world."
+  },
+  "86": {
+    "API": "ACH_86",
+    "Name": "Strongest Club",
+    "Description": "The club ranks No.1 in the world."
+  },
+  "87": {
+    "API": "ACH_87",
+    "Name": "Best TOP",
+    "Description": "Your TOP athlete ranks No.1 in the world."
+  },
+  "88": {
+    "API": "ACH_88",
+    "Name": "Best JUG",
+    "Description": "Your JUG athlete ranks No.1 in the world."
+  },
+  "89": {
+    "API": "ACH_89",
+    "Name": "Best MID",
+    "Description": "Your MID athlete ranks No.1 in the world."
+  },
+  "90": {
+    "API": "ACH_90",
+    "Name": "Best BOT",
+    "Description": "Your BOT athlete ranks No.1 in the world."
+  },
+  "91": {
+    "API": "ACH_91",
+    "Name": "Best SUP",
+    "Description": "Your SUP Athlete ranks No.1 in the world."
+  },
+  "92": {
+    "API": "ACH_92",
+    "Name": "Scaling the Summit - The League of Tactical Elite",
+    "Description": "(LTE Division) Enter the playoffs of the Premier League."
+  },
+  "93": {
+    "API": "ACH_93",
+    "Name": "Dominate the Division - The League of Tactical Elite",
+    "Description": "(LTE Division) Win the Premier League championship."
+  },
+  "94": {
+    "API": "ACH_94",
+    "Name": "Tactical Ocean",
+    "Description": "(LTE Division) Accumulate the use of 50 different version rules."
+  },
+  "95": {
+    "API": "ACH_95",
+    "Name": "New Clothes",
+    "Description": "(LTE Division) Ban a version rule that was previously used."
+  },
+  "96": {
+    "API": "ACH_96",
+    "Name": "Resistance",
+    "Description": "(LTE Division) Ban the same version rule more than 3 times."
+  },
+  "97": {
+    "API": "ACH_97",
+    "Name": "Expedition - The League of Tactical Elite",
+    "Description": "(LTE Division) Qualify for the World Championship."
+  },
+  "98": {
+    "API": "ACH_98",
+    "Name": "Glory - The League of Tactical Elite",
+    "Description": "(LTE Division) Claim the champion of the World Championship."
+  },
+  "99": {
+    "API": "ACH_99",
+    "Name": "Starry Brilliance",
+    "Description": "Sign a total of 12 athletes."
+  },
+  "100": {
+    "API": "ACH_100",
+    "Name": "Talent Pipeline",
+    "Description": "List a total of 10 athletes for sale."
+  },
+  "101": {
+    "API": "ACH_101",
+    "Name": "Shopaholic",
+    "Description": "Sign at least 5 Athletes in one transfer window."
+  },
+  "102": {
+    "API": "ACH_102",
+    "Name": "Money Rain",
+    "Description": "The venue's single income exceeds 3000000 (3M) budget."
+  },
+  "103": {
+    "API": "ACH_103",
+    "Name": "Friends from Afar",
+    "Description": "Single match attendance exceeds 2000 in the venue."
+  },
+  "104": {
+    "API": "ACH_13",
+    "Name": "Million Fans",
+    "Description": "Have 1000000 followers in total.",
+    "Count": "Followers"
+  },
+  "105": {
+    "API": "ACH_105",
+    "Name": "Full House",
+    "Description": "The venue's spectator area achieved \"full house\" for the first time."
+  },
+  "106": {
+    "API": "ACH_106",
+    "Name": "Harvest",
+    "Description": "The venue's cumulative income exceeds 1000000 (1M) budget."
+  },
+  "107": {
+    "API": "ACH_106",
+    "Name": "Bountiful Harvest",
+    "Description": "The venue's cumulative income exceeds 10000000 (10M) budget."
+  },
+  "108": {
+    "API": "ACH_106",
+    "Name": "Treasure Bowl",
+    "Description": "The venue's cumulative income exceeds 100000000 (100M) budget."
+  },
+  "109": {
+    "API": "ACH_107",
+    "Name": "Hell Journey - World Champion",
+    "Description": "In Hell difficulty (without any other adjustments), claim the champion of World Championship."
+  },
+  "110": {
+    "API": "ACH_110",
+    "Name": "Two Blooms",
+    "Description": "Have two different allied heroes each complete \"Trial before Awarding\" in the same turn, without Anna joining either fight."
+  },
+  "111": {
+    "API": "ACH_111",
+    "Name": "Do You Even Play?",
+    "Description": "During a single \"Endless Slaughter\" fight, have Ares personally kill at least 2 participating enemy heroes while he remains the only allied participant throughout the fight."
+  },
+  "112": {
+    "API": "ACH_112",
+    "Name": "No Guest Appearances",
+    "Description": "Directly kill at least 2 different enemy heroes with a single \"One-Hero Show\" card play, without attacking any allied heroes during that play."
+  },
+  "113": {
+    "API": "ACH_113",
+    "Name": "Working Through the List",
+    "Description": "Directly kill 2 different enemy heroes with \"Execution\" in the same turn."
+  },
+  "114": {
+    "API": "ACH_114",
+    "Name": "This One's for You",
+    "Description": "As Chen Fengcheng, directly kill at least 2 enemy heroes with a single special attack in the first round of an Objective Fight or Showdown."
+  },
+  "115": {
+    "API": "ACH_115",
+    "Name": "Quota Exceeded",
+    "Description": "As Chacha, play \"Verbal Citation\", \"No Speeding\", and \"Cease Fire\" in the same turn, with each card's corresponding Martial Law level at 3 when it is played."
+  },
+  "116": {
+    "API": "ACH_116",
+    "Name": "Late Game Canceled",
+    "Description": "Actively play \"Time to Defect\" before the end of turn 40 and win the resulting Final Showdown."
+  }
+}

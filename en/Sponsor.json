@@ -1,0 +1,238 @@
+{
+  "SP00001": {
+    "SponsorName": "Grinning Chicken Blast",
+    "SponsorDesc": "An affordable local brand, the vendor claims their food leaves customers \"grinning from ear to ear\" with joy. In reality, this is due to the excessive amount of chili peppers added.",
+    "PersonName": "Brother Chicken",
+    "PersonPositon": "Owner & Head Chef",
+    "PersonDesc": "I’ve heard that young people love watching you play games. I want to ride this wave and boost my brand’s popularity. Sign a contract with me, and I’ll send you free fried chicken every Thursday!",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Enter playoffs next season. Or be a Premiere League Team.",
+    "MinorTarget": "Achieve 3 wins in a row next season."
+  },
+  "SP00002": {
+    "SponsorName": "Owl Glasses",
+    "SponsorDesc": "Wearing their glasses not only supposedly increases intelligence (according to the company) but also reinforces public stereotypes about esports players.",
+    "PersonName": "Hawkeye",
+    "PersonPositon": "Store Manager",
+    "PersonDesc": "According to scientific research, using Owl Glasses can improve information processing speed by 43% and reaction speed by 69%. If you sign with us, we will provide you with the latest models for free, along with a six-month warranty. How about it? A great deal, right?",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Enter semi final of playoffs next season. Or be a Premiere League Team.",
+    "MinorTarget": "Gain 4000 followers next season."
+  },
+  "SP00003": {
+    "SponsorName": "Flamingo Skincare",
+    "SponsorDesc": "The company claims using their product makes you look \"hot and burning,\" but in reality, it has become the most popular barbecue seasoning.",
+    "PersonName": "Sister Bird",
+    "PersonPositon": "Sales Manager",
+    "PersonDesc": "I often see you guys appearing on the field online. How should I say it? You look so cool! If you use our skincare products, it would be even better. I guarantee you will be more eye-catching under the spotlight! Sign with us and use our products for free for an entire season!",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Enter final of playoffs next season. Or be a Premiere League Team.",
+    "MinorTarget": "Achieve 4 wins in a row next season."
+  },
+  "SP00004": {
+    "SponsorName": "Bigfoot Leather Shoes",
+    "SponsorDesc": "It's quite awkward for a leather shoe company to sponsor esports because athletes' feet are usually under the table, and they don't actually wear leather shoes during matches.",
+    "PersonName": "Mr. Leather",
+    "PersonPositon": "Shoe Factory Director",
+    "PersonDesc": "Seeing your photos and posters, I feel you are just one pair of nice shoes away from being superstars. Imagine wearing Bigfoot Leather Shoes and walking onto the field amidst cheers; you would be truly unique! Just sign with us, and you can get them for free! Choose Bigfoot, choose success.",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Gain 10000 followers next season. Or be a Premiere League Team.",
+    "MinorTarget": "Gain 5000 followers next season."
+  },
+  "SP00005": {
+    "SponsorName": "Pinghai Board Game Club",
+    "SponsorDesc": "This club, focusing on tabletop role-playing games, attracts many role-playing enthusiasts. The club also writes game scripts.",
+    "PersonName": "Mango",
+    "PersonPositon": "Poster Girl",
+    "PersonDesc": "Hello, can you sign a contract with  Pinghai Club? I recently came up with a tabletop RPG script based on esports, and I think you could be great inspirations and prototypes.",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Gain 20000 followers next season.",
+    "MinorTarget": "Pick 25 different heroes next season."
+  },
+  "SP00006": {
+    "SponsorName": "Honey Girl",
+    "SponsorDesc": "Famous dessert chain. Their various desserts are well-received by league audiences. Their latest product, a strawberry pudding inspired by the image of Cubey, is currently a hot seller!",
+    "PersonName": "Chibi Cubey",
+    "PersonPositon": "Employee in Costume",
+    "PersonDesc": "I am the strongest, everyone's favorite hero, Cubey! Accept a sponsorship from Honey Girl, and you will get unlimited strawberry pudding, boosting your stats and speeding up your metabolism! Sign with Honey Girl to become the strongest team in the league!",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Enter playoffs next season.",
+    "MinorTarget": "Gain 20000 followers next season."
+  },
+  "SP00007": {
+    "SponsorName": "High Voltage",
+    "SponsorDesc": "Famous peripheral development company. The name itself suggests it provides an explosive tactile experience. The company recommends wearing insulated gloves while using it to prevent overly strong feedback.",
+    "PersonName": "Shock Boy",
+    "PersonPositon": "Mascot",
+    "PersonDesc": "Zap! I am Shock Boy! Choose High Voltage peripherals for a hot, burning tactile experience! With these peripherals, you will crush your opponents on the field. Sign with us now!",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Enter playoffs next season.",
+    "MinorTarget": "No consecutive loss next season."
+  },
+  "SP00008": {
+    "SponsorName": "Happy Water",
+    "SponsorDesc": "A supposedly wholesome health drink that can mess up urine test results and potentially end an athlete's career... Luckily, esports competitions don't require urine tests.",
+    "PersonName": "Happiness Messenger #1104",
+    "PersonPositon": "Happiness Messenger",
+    "PersonDesc": "Drink Happy Water to maintain your vigor, invincibility, family harmony, longevity, and rejuvenation. Click the link below to learn more. Reply TD to unsubscribe.\n (The email also includes a link.)",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Enter semi final of playoffs next season.",
+    "MinorTarget": "Win a game before turn 60 during next season."
+  },
+  "SP00009": {
+    "SponsorName": "\"Heavy-Duty\" Home Appliances",
+    "SponsorDesc": "Brand founded by retired veterans. It's a well-known brand, but from the name, it's hard to tell if it deals with electronics or firearms.",
+    "PersonName": "Bombo",
+    "PersonPositon": "Colonel",
+    "PersonDesc": "Soldier! This is Colonel Bombo. I heard your team is in a \"heavy-duty\" war and needs some \"heavy-duty\" firepower support. According to higher-ups, if you sign with Heavy-Duty Home Appliances, you will get all the assistance you need to win the war. I want your answer in one minute. Bombo out!",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Enter semi final of playoffs next season.",
+    "MinorTarget": "Achieve 6 wins in a row next season"
+  },
+  "SP00010": {
+    "SponsorName": "Big Guy Gym",
+    "SponsorDesc": "I've heard there are also big guys in this game?!",
+    "PersonName": "Armstrong",
+    "PersonPositon": "Muscle Man",
+    "PersonDesc": "Big guys also have big brains. Our gym focuses on developing your mind while training your body. Accept our sponsorship, and you will get free training sessions, significantly boosting your brainpower, even making your left brain unaware of your right brain’s thoughts! Dominate your opponents intellectually!",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Enter final of playoffs next season.",
+    "MinorTarget": "Achieve 3 wins in a row next season"
+  },
+  "SP00011": {
+    "SponsorName": "Cool Cat Band",
+    "SponsorDesc": "A famous band that provides theme songs for each season! The lead singer is an internet-addicted girl!",
+    "PersonName": "Lazy Cat",
+    "PersonPositon": "Bassist",
+    "PersonDesc": "Hello, meow~ I am Lazy Cat~ Our lead singer really loves your team, meow. She wants to name our band after your team, but everyone is busy rehearsing. No one notices if the bassist (me) slips away. Can you sign with us? The lead singer will be thrilled, meow~",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Claim the Champion of next season.",
+    "MinorTarget": "Achieve at least 8 wins during next season regular."
+  },
+  "SP00012": {
+    "SponsorName": "Baosika Breakfast",
+    "SponsorDesc": "National breakfast chain which is known for their unique fish-filled buns. However, because customers often find fish bones in the buns, sales aren't very good.",
+    "PersonName": "Baosika",
+    "PersonPositon": "King of Buns",
+    "PersonDesc": "Sign with an esports team? Really? My kid arranged this; I’m just a breakfast seller... I don’t have much to sponsor, but I can cover your breakfasts...",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "",
+    "MinorTarget": ""
+  },
+  "SP00013": {
+    "SponsorName": "Oddball Fast Food",
+    "SponsorDesc": "A brand closely partnered with the league, with Dylan as its virtual mascot. Its shops tend to hide in the city's most out-of-the-way corners.",
+    "PersonName": "",
+    "PersonPositon": "",
+    "PersonDesc": "",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "",
+    "MinorTarget": ""
+  },
+  "SP00014": {
+    "SponsorName": "G.E. Infinite Loan Company",
+    "SponsorDesc": "A serious company with Golden Eagle Infinite Loan as its main business. The brand's slogan is: \"Caw, Caw? Caw!\"",
+    "PersonName": "Golden Eagle",
+    "PersonPositon": "Chairman",
+    "PersonDesc": "(Noble Golden Eagle's language) Caw caw↑, caw caw, caw caw↑ caw↓, caw~ caw↑~~~. Caw caw caw caw caw!",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Claim the Champion of next season.",
+    "MinorTarget": "Claim the 1st place next season regular."
+  },
+  "SP00015": {
+    "SponsorName": "Thousand Drops Spring Water",
+    "SponsorDesc": "Claims every bottle contains a thousand drops of mountain spring water, though how they measure that is a mystery. Smokers love the unique groove around the opening: it makes a perfect ashtray.",
+    "PersonName": "",
+    "PersonPositon": "",
+    "PersonDesc": "",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "",
+    "MinorTarget": ""
+  },
+  "SP00016": {
+    "SponsorName": "Accelerate Telecom",
+    "SponsorDesc": "A well-known telecom provider famous for fast internet, but terrible signal coverage. Hence its slogan: All I'm asking is, is it fast?",
+    "PersonName": "",
+    "PersonPositon": "",
+    "PersonDesc": "",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "",
+    "MinorTarget": ""
+  },
+  "SP000": {
+    "SponsorName": "Test Sponsor 0",
+    "SponsorDesc": "Sponsor 0 Description (Not Yet Configured)",
+    "PersonName": "Person's Name (Not Yet Configured)",
+    "PersonPositon": "Position (Not Yet Configured)",
+    "PersonDesc": "Dialogue (Not Yet Configured)",
+    "OptionText0": "Option 0 (Not Yet Configured)",
+    "OptionText1": "Option 1 (Not Yet Configured)"
+  },
+  "SP001": {
+    "SponsorName": "Test Sponsor 1",
+    "SponsorDesc": "Sponsor 1 Description (Not Yet Configured)",
+    "PersonName": "Person's Name (Not Yet Configured)",
+    "PersonPositon": "Position (Not Yet Configured)",
+    "PersonDesc": "Dialogue (Not Yet Configured)",
+    "OptionText0": "Option 0 (Not Yet Configured)",
+    "OptionText1": "Option 1 (Not Yet Configured)"
+  },
+  "SP002": {
+    "SponsorName": "Test Sponsor 2",
+    "SponsorDesc": "Sponsor 2 Description (Not Yet Configured)",
+    "PersonName": "Person's Name (Not Yet Configured)",
+    "PersonPositon": "Position (Not Yet Configured)",
+    "PersonDesc": "Dialogue (Not Yet Configured)",
+    "OptionText0": "Option 0 (Not Yet Configured)",
+    "OptionText1": "Option 1 (Not Yet Configured)"
+  },
+  "SPD0001": {
+    "SponsorName": "Grinning Chicken Blast",
+    "SponsorDesc": "An affordable local brand, the vendor claims their food leaves customers \"grinning from ear to ear\" with joy. In reality, this is due to the excessive amount of chili peppers added.",
+    "PersonName": "Chef",
+    "PersonPositon": "Owner",
+    "PersonDesc": "Hello! I'm the owner of Grinning Fried Chicken. Our restaurant is known for delicious fried chicken and a cheerful dining experience. We've noticed your club's outstanding performance in the league, and we're very excited about it.\n\nWe feel your club's spirit is a perfect match for our philosophy. Our customers and your fans have a lot in common: they're young people who love life and seek excitement. We'd like to explore a sponsorship to celebrate the best moments in esports together and help both our brands reach more people.\n\n\nWould you be willing to arrange a meeting to discuss the details? We look forward to hearing from you.",
+    "OptionText0": "Long live fried chicken!",
+    "OptionText1": "Mildly spicy, please.",
+    "MainTarget": "Primary Objective Description (Not Yet Configured)",
+    "MinorTarget": "Secondary Objective Description (Not Yet Configured)"
+  },
+  "SPD0002": {
+    "SponsorName": "Owl Glasses",
+    "SponsorDesc": "Wearing their glasses not only supposedly increases intelligence (according to the company) but also reinforces public stereotypes about esports players.",
+    "PersonName": "Hawkeye",
+    "PersonPositon": "Manager of Owl Eyewear",
+    "PersonDesc": "Hello!\n\nI'm the manager of Owl Eyewear, a store specializing in high-quality glasses. We have long followed and supported esports. It showcases players' skills and teamwork while bringing fans endless excitement and joy.\n\nWe would love to partner with your club and support the growth of esports together. If you're interested, please contact us. We look forward to discussing a partnership.\n\nThank you for your time and consideration.\n\nBest regards,\n\nHawkeye, Manager of Owl Eyewear",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Primary Objective Description (Not Yet Configured)",
+    "MinorTarget": "Secondary Objective Description (Not Yet Configured)"
+  },
+  "SPD0003": {
+    "SponsorName": "Pinghai Board Game Club",
+    "SponsorDesc": "Main activities: tabletop RPGs and board games.",
+    "PersonName": "Mango",
+    "PersonPositon": "Board Game Club Hostess",
+    "PersonDesc": "Hello! I'm Xiaomang, the hostess at Pinghai Board Game Club. Our shop is a paradise for board game and tabletop RPG enthusiasts. Like your fans, our customers are passionate about games.\n\nWe've noticed your club's excellent league performance and would love to become a sponsor. We believe our support could help your team reach new heights.\n\nWe look forward to talking with you about a partnership that benefits us both. We hope we can contribute to esports culture together.",
+    "OptionText0": "Pleasant cooperation.",
+    "OptionText1": "Let's think it over.",
+    "MainTarget": "Primary Objective Description (Not Yet Configured)",
+    "MinorTarget": "Secondary Objective Description (Not Yet Configured)"
+  }
+}

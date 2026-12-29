@@ -1,0 +1,52 @@
+{
+  "SI0000": {
+    "Name": "Reporter Name",
+    "Position": "Position",
+    "Title": "Title"
+  },
+  "SI0001": {
+    "Name": "Esports Techniques",
+    "Position": "Intern",
+    "Title": "Nobody"
+  },
+  "SI0002": {
+    "Name": "Esports Weekly",
+    "Position": "Reporter",
+    "Title": "Somewhat famous"
+  },
+  "SI0003": {
+    "Name": "Esports Times",
+    "Position": "Editor",
+    "Title": "Household name"
+  },
+  "SI0013": {
+    "Name": "Esports Enthusiasts",
+    "Position": "Member",
+    "Title": "Nobody"
+  },
+  "SI0014": {
+    "Name": "Esports TV",
+    "Position": "Reporter",
+    "Title": "Somewhat famous"
+  },
+  "SI0015": {
+    "Name": "Rich Lady Club",
+    "Position": "Rich Lady",
+    "Title": "Household name"
+  },
+  "SI0016": {
+    "Name": "Cheater Club",
+    "Position": "Reporter",
+    "Title": "Somewhat famous"
+  },
+  "SI0017": {
+    "Name": "Hardcore Esports",
+    "Position": "Reporter",
+    "Title": "Household name"
+  },
+  "SI0018": {
+    "Name": "Galactic Esports Alliance",
+    "Position": "Secretary-General",
+    "Title": "Renowned"
+  }
+}

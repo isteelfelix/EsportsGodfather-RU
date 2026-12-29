@@ -1,0 +1,110 @@
+{
+  "Assistant_Dialog1": {
+    "Text": "Hello, Coach {0}, it's an honor to be your assistant."
+  },
+  "Assistant_Dialog2": {
+    "Text": "In the future, I will assist you in handling various club affairs."
+  },
+  "Assistant_Dialog3": {
+    "Text": "Now, let's start building the club from scratch. Next, I will ask you a few questions, and based on your answers, I will contact a batch of suitable athletes for you to choose from."
+  },
+  "Assistant_Dialog_Question1": {
+    "Text": "What do you think is the most indispensable element in a team?"
+  },
+  "Assistant_Dialog_Question1_Option1": {
+    "Text": "Discipline, obedience to commands, and execution are the keys to victory."
+  },
+  "Assistant_Dialog_Question1_Option2": {
+    "Text": "Innovation, breaking conventions can lead to unexpected victories."
+  },
+  "Assistant_Dialog_Question1_Option3": {
+    "Text": "Adaptability, being like a fish in water in every game version."
+  },
+  "Assistant_Dialog_Question1_Option4": {
+    "Text": "Unity and trust, the foundation of a team."
+  },
+  "Assistant_Dialog_Question2": {
+    "Text": "What does your ideal team look like?"
+  },
+  "Assistant_Dialog_Question2_Option1": {
+    "Text": "United and working together, facing challenges as one."
+  },
+  "Assistant_Dialog_Question2_Option2": {
+    "Text": "Everyone has unique advantage and creativity."
+  },
+  "Assistant_Dialog_Question2_Option3": {
+    "Text": "Like red flowers and green leaves, with a common core."
+  },
+  "Assistant_Dialog_Question2_Option4": {
+    "Text": "Each one has their strengths, complementing other's weaknesses."
+  },
+  "Assistant_Dialog_Question3": {
+    "Text": "What style of game do you like the most?"
+  },
+  "Assistant_Dialog_Question3_Option1": {
+    "Text": "Sharp spear, continuously accelerating offense"
+  },
+  "Assistant_Dialog_Question3_Option2": {
+    "Text": "Sturdy shield, seeking counterattacks in defense"
+  },
+  "Assistant_Dialog_Question3_Option3": {
+    "Text": "Balanced sword, the key to victory lies in a unified offense and defense"
+  },
+  "Assistant_Dialog_Question3_Option4": {
+    "Text": "Agile bow, adapting unpredictably and catching opponents off guard"
+  },
+  "Assistant_Dialog_Question4": {
+    "Text": "In your opinion, what is the most important ability for a player?"
+  },
+  "Assistant_Dialog_Question4_Option1": {
+    "Text": "Gold determines everything."
+  },
+  "Assistant_Dialog_Question4_Option2": {
+    "Text": "The ability to maneuver both offensively and defensively is crucial."
+  },
+  "Assistant_Dialog_Question4_Option3": {
+    "Text": "Courage for a decisive battle to the death."
+  },
+  "Assistant_Dialog_Question4_Option4": {
+    "Text": "Effective communication with teammates is essential."
+  },
+  "Assistant_Dialog4": {
+    "Text": "Alright, I have a complete understanding now. If you're ready to select athletes for the club, you can click the \"Continue\" button in the bottom right corner."
+  },
+  "Assistant_Dialog_Question5": {
+    "Text": "If you have any more questions about the club's affairs, I'll try to answer them."
+  },
+  "Assistant_Dialog_Question5_Option1": {
+    "Text": "How do we enter the professional league?"
+  },
+  "Assistant_Dialog_Question5_Option2": {
+    "Text": "What are the responsibilities of a coach?"
+  },
+  "Assistant_Dialog_Question5_Option3": {
+    "Text": "I changed my mind, please ask me the previous question again."
+  },
+  "Assistant_Dialog5": {
+    "Text": "We need to cultivate athletes during regular times and handle various daily affairs of the club. During competitions, you'll need to guide the athletes to help us secure victories."
+  },
+  "Assistant_Dialog6": {
+    "Text": "Don't worry about the daily affairs being too complicated; I'll help you organize all the tasks that need to be done each week and present them in your schedule. You just need to handle them one by one. I'll do my best to be your assistant."
+  },
+  "Assistant_Dialog7": {
+    "Text": "As our club is just starting, according to league regulations, we need to go through internet cafe qualifiers. After successive rounds of selection, if we perform well in the qualifiers, we'll be included in the B-level league."
+  },
+  "Assistant_Dialog8": {
+    "Text": "I've already registered the club in the professional league. After you finalize the lineup, we can immediately participate in the next round of qualifiers."
+  },
+  "Assistant_Dialog9": {
+    "Text": "By the way, the Community has high expectations for you!"
+  },
+  "Assistant_Dialog10": {
+    "Text": "...Are you perhaps being too cautious in selecting athletes? We'll have the opportunity to reorganize the lineup during the transfer period."
+  },
+  "Assistant_Dialog11": {
+    "Text": "..."
+  },
+  "Assistant_Dialog12": {
+    "Text": "Alright, selecting athletes is crucial; feel free to ask me as many times as you need!"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "BP5B0001": {
+    "Red": "Draw [buff_c]2[/color] cards at the start of the first action phase."
+  },
+  "BP5B0003": {
+    "Blue": "Start to draw cards from turn [buff_c]12[/color]."
+  },
+  "BP5B0007": {
+    "Red": "Spawn [l_card:\"BP0007\"] to the hand at the start of the first action phase."
+  },
+  "BP5B0008": {
+    "Red": "Spawn [l_card:\"BP0008\"] to the hand at the start of the first action phase."
+  },
+  "BP5B0009": {
+    "Red": "Spawn [l_card:\"BP0009\"] to the hand at the start of the first action phase."
+  },
+  "BP5B0010": {
+    "Red": "Spawn [l_card:\"BP0010\"] to the hand at the start of the first action phase."
+  },
+  "BP5B0011": {
+    "Red": "Spawn [l_card:\"BP0011\"] to the hand at the start of the first action phase."
+  },
+  "BP5B0012": {
+    "Red": "Spawn [l_card:\"BP0012\"] to the hand at the start of the first action phase."
+  },
+  "BP5B0013": {
+    "Red": "All heroes gain [buff_c]10%[/color] Farming Efficiency until the first action phase."
+  },
+  "BP5B0014": {
+    "Red": "All heroes gain [buff_c]50[/color] Shield at the start of the opposing team's first action phase."
+  },
+  "BP5B0015": {
+    "Blue": "Cannot play Initiate cards during the first action phase.",
+    "Red": "Cannot play Initiate cards during the first action phase."
+  },
+  "BP5B0016": {
+    "Blue": "Increase the cost of Initiate cards by [debuff_c]1[/color] during the first action phase."
+  }
+}

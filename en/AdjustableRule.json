@@ -1,0 +1,468 @@
+{
+  "ADR1002": {
+    "Name": "Lush",
+    "Desc": "For each [key_c]10[/color] turns, Spawn [l_card:\"RU00017\"] and add it to your hand.\ncreep respawn time is changed to [key_c]3[/color] turns.\nHand size is increases by [buff_c]1[/color].",
+    "EliminatingMonsterCounter": "Creep provides additional [key_c]counter×3%[/color] Gold."
+  },
+  "ADR1003": {
+    "Name": "Dash",
+    "EliminatingMonsterCounter": "When it reaches [key_c]10[/color], spawn [l_card:\"RU00016\"] and add it to your hand, then clear the counter."
+  },
+  "ADR1004": {
+    "Name": "Piercing Attack",
+    "Desc": "Outer turret increases [buff_c]6[/color] Max HP, Inner turret increases [buff_c]2[/color] Max HP.\nEach time kill a non-JUG hero, deal [buff_c]2[/color] damage to the turret of target hero's lane."
+  },
+  "ADR1005": {
+    "Name": "Gold Plated",
+    "Desc": "The hero gains [buff_c]50[/color] Gold for each point of damage dealt to turrets. \nOuter turret in each lane increase [buff_c]4[/color] Max HP."
+  },
+  "ADR1006": {
+    "Name": "Generous Reward",
+    "EliminatingMonsterCounter": "When hero scores a kill, gain additional [key_c]counter×5[/color] Gold."
+  },
+  "ADR1007": {
+    "Name": ""
+  },
+  "ADR1008": {
+    "Name": "Upvaluation",
+    "Desc": "Fight round of Initiate Card is reduced by [debuff_c]1[/color].\nFrom [key_c]20[/color]th turn, each alive hero increases [buff_c]10[/color] bounty per turn."
+  },
+  "ADR1009": {
+    "Name": "",
+    "Desc": "All card costs increase by [debuff_c]1[/color]. Enter the action phase when the Strategy Points reach [key_c]10[/color]."
+  },
+  "ADR1010": {
+    "Name": "Flash Card",
+    "Desc": "When a card is played, owner hero gains [buff_c]20[/color] Gold."
+  },
+  "ADR1011": {
+    "Name": "Homesick",
+    "Desc": "Heroes no longer automatically recover HP.\nAt the start of Dragon teamfights, all heroes fully recover HP.\nAdd [buff_c]2[/color] [l_card:\"RUADR1011\"] to the deck."
+  },
+  "ADR1012": {
+    "Name": "Weight Gain",
+    "Desc": "Each alive hero increases [buff_c]5[/color] bounty per turn.\nEach hero gains additional [buff_c]25[/color] Max HP per level."
+  },
+  "ADR1013": {
+    "Name": "",
+    "Desc": "Double the rewards for First Turret, First Blood, and the first Dragon teamfight.\nAt the start of special teamfights, all heroes recover [buff_c]60%[/color] of missing HP.",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1014": {
+    "Name": "CRIT!",
+    "Desc": "Each hero gains [buff_c]15%[/color] Critical Chance.\nAttack on the battlefield [buff_c]can critically strike[/color]."
+  },
+  "ADR1015": {
+    "Name": "Deep Tactics",
+    "Desc": "Melee heroes gain an additional [buff_c]400[/color] Max HP.\nRanged heroes gain an additional [buff_c]300[/color] Max HP.\nIncrease the Strategy Points required to enter the action phase by [buff_c]2[/color].\nIncrease the hand limit by [buff_c]1[/color]."
+  },
+  "ADR1016": {
+    "Name": "",
+    "Desc": "When the Jungler moves into a jungle area with nearby enemy heroes, perform one Poke check against a random enemy hero. (Movement is required; staying in place does not trigger Poke.)\nAfter the Jungler moves: if nearby",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1017": {
+    "Name": "Gold Plated (Limited Edition)",
+    "Desc": "Before Turn [key_c]50[/color], each [key_c]1[/color] damage dealt to a Turret grants [key_c]50[/color] Gold, split equally among allied heroes within [key_c]2[/color] tiles of that Turret."
+  },
+  "ADR1018": {
+    "Name": "",
+    "Desc": "For each card played, its hero gains [buff_c]40[/color] Gold (affected by Farming Efficiency).\nIncrease the hand limit by [buff_c]1[/color]."
+  },
+  "ADR1019": {
+    "Name": "Big Sale",
+    "Desc": "Price of equipment is reduced by [buff_c]50%[/color]. \nFarming Efficiency ×[buff_c]75%[/color]."
+  },
+  "ADR1020": {
+    "Name": "Blood Money",
+    "Desc": "Each hero restores [buff_c]2%[/color] Max HP per turn.\nWhen hero scores a kill, all heroes on their team gain [l_status:\"Rule_1020\"] effect.",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1021": {
+    "Name": "",
+    "Desc": "Hero scoring First Blood gains [l_status:\"Rule_1021\"] effect.\n\n[l_status:\"Rule_1021\"]: Increase [buff_c]3%[/color] Farming Efficiency per stack. When score a kill gain additional [key_c]2[/color] stacks, when killed this effect will move to killer hero and they will gain additional [buff_c]3[/color] stacks.",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1022": {
+    "Name": "Guard & Ranger",
+    "Desc": "Melee hero increases [buff_c]20%[/color] Max HP.\nRanged hero increases [buff_c]8%[/color] hit rate when harassing.\nTop turret increases [buff_c]2[/color] Max HP, Mid turret increases [buff_c]3[/color] Max HP, Bot turret increases [buff_c]4[/color] Max HP."
+  },
+  "ADR1023": {
+    "Name": "",
+    "Desc": "Add two new Monsters that can only be eliminated with cards. The hero who eliminates one gains [buff_c]25[/color] Attack. (The Jungler also receives the elimination effect when moving onto a new Monster's tile.)",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1024": {
+    "Name": "",
+    "Desc": "Before Dragon and Herald teamfights, all heroes revive and recover [buff_c]80%[/color] of missing HP. Dragon and Herald rewards are multiplied by [buff_c]200%[/color].",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1025": {
+    "Name": "",
+    "Desc": "When applying buffs on the battlefield, double the stacks of all buffs.",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1026": {
+    "Name": "Piercing Attack 2",
+    "Desc": "Turret Max HP × [buff_c]200%[/color].\nEach time kill a non-JUG hero, deal [buff_c]3[/color] damage to the turret of target hero's lane.(deal damage to Nexus instead if there is no available turret)."
+  },
+  "ADR1027": {
+    "Name": "Kleptomania",
+    "Desc": "Hero gains [buff_c]15%[/color] dealing damage Gold when attack hit on the battlefield."
+  },
+  "ADR1028": {
+    "Name": "Death Match",
+    "Desc": "Nexus has [buff_c]15[/color] Max HP now. When hero scores a kill, deal [buff_c]1[/color] damage to enemy Nexus."
+  },
+  "ADR1029": {
+    "Name": "Eviction Order",
+    "Desc": "When destroying enemy turret, spawn [buff_c]1[/color] [l_card:\"ADR00019\"] and add it to the hand during next action phase.\nTop turret increases [buff_c]4[/color] Max HP, Mid turret increases [buff_c]6[/color] Max HP, Bot turret increases [buff_c]8[/color] Max HP.",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1030": {
+    "Name": "Safe Field",
+    "Desc": "Hero reduces [debuff_c]20%[/color] Max HP, damage taken on the battlefield is reduced by [buff_c]50%[/color].\nEach hero restores [buff_c]10[/color] HP per turn."
+  },
+  "ADR1031": {
+    "Name": "Extra Reward",
+    "Desc": "For each [key_c]200[/color] Gold gained: Physical hero gains additional [buff_c]1%[/color] Critical Chance, Magical hero gains additional [buff_c]4[/color] Attack Power, Hybrid hero gains additional [buff_c]0.5%[/color] Critical Chance and [buff_c]2[/color] Attack Power."
+  },
+  "ADR1032": {
+    "Name": "Cookie Factory",
+    "Desc": "Each hero gains additional [buff_c]200[/color] Max HP.",
+    "EliminatingMonsterCounter": "When it reaches [key_c]10[/color], spawn [l_card:\"RUADR1032\"] and add it to your hand, then clear the counter."
+  },
+  "ADR1033": {
+    "Name": "Roaring",
+    "EliminatingMonsterCounter": "When it reaches [key_c]10[/color], spawn [l_card:\"RUADR1033\"] and add it to your hand, then clear the counter."
+  },
+  "ADR1034": {
+    "Name": "",
+    "EliminatingMonsterCounter": "When it reaches [key_c]10[/color], spawn [l_card:\"RUADR1034\"] and add it to your hand, then clear the counter."
+  },
+  "ADR1035": {
+    "Name": "Quick Refresh",
+    "Desc": "When there are [key_c]10[/color] cards in discard pile, instantly reshuffle into draw pile."
+  },
+  "ADR1036": {
+    "Name": "",
+    "Desc": "Gold is shared by the team. (All five teammates have the same Level and Gold.)"
+  },
+  "ADR1037": {
+    "Name": "",
+    "Desc": "Each kill grants the killer a single-use, Ethereal Hero Card belonging to the slain hero. (The card obtained from each hero is fixed.)"
+  },
+  "ADR1038": {
+    "Name": "Dead Circle",
+    "Desc": "During special teamfights (Dragon, Herald, Colossus teamfights, [l_card:\"RU00001\"], and the Final Battle), all heroes take [buff_c]150[/color] damage at the end of each Round. This damage cannot kill.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1039": {
+    "Name": "Nutritious",
+    "Desc": "When eliminating a creep by card effect: \nWarrior and Gladiator: Gain [buff_c]1[/color] Attack Power and [buff_c]10[/color] Max HP.\nTank: Gain [buff_c]20[/color] Max HP.\nOther class: Gain [buff_c]2[/color] Attack Power.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1040": {
+    "Name": "Egalitarianism",
+    "Desc": "When achieve a kill, each allied hero gains [buff_c]100[/color] Gold instead.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1041": {
+    "Name": "Anti-rich",
+    "Desc": "Killing Streak won't increase Bounty.\nIncrease [buff_c]5[/color] Bounty for each [key_c]100[/color] Gold earned.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1042": {
+    "Name": "Hard to Close",
+    "Desc": "[l_card:\"RU00001\"]: Cost is [key_c]4[/color], duration is [key_c]5[/color] round and remove keyword [key_c]Keep[/color] and [key_c]Float[/color].",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1043": {
+    "Name": "Huge Budget",
+    "Desc": "Natural Growth Gold is increased by [buff_c]15[/color].",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1044": {
+    "Name": "Quick Recycle",
+    "Desc": "Reduce the hand limit by [debuff_c]2[/color].\nWhile you have fewer than [key_c]3[/color] cards in hand, draw [buff_c]1[/color] card each time you play a card.\nWhen [key_c]6[/color] cards remain in the Draw Pile, immediately shuffle it into the Draw Pile.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1045": {
+    "Name": "Advanced Nexus",
+    "Desc": "[l_card:\"RU00001\"]: Cost is reduced by [buff_c]4[/color]，but enemy Nexus participates in fight.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1046": {
+    "Name": "Energy Saving",
+    "Desc": "Hand size is reduced by [debuff_c]1[/color].\nCard which cost is over [buff_c]4[/color]: Cost is reduced by [buff_c]1[/color].",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1047": {
+    "Name": "Close The Gap",
+    "Desc": "Reduce Farming Efficiency by [debuff_c]10%[/color].\nThe SUP hero gains Gold income at the normal multiplier.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1048": {
+    "Name": "Reinforced Concrete",
+    "Desc": "Turret Max HP + [buff_c]10[/color].\nExtra reward for winning Dragon and Herald fights: deal [buff_c]1[/color] additional damage whenever you damage a turret or the base.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1049": {
+    "Name": "Earn Money Together",
+    "Desc": "Gain Strategy Points from Turn [buff_c]20[/color] instead.",
+    "EliminatingMonsterCounter": "When counter reach [key_c]10, 20, 30...[/color], each ally hero gains [key_c]30[/color] Gold.",
+    "TurretCounter": ""
+  },
+  "ADR1050": {
+    "Name": "Weeds",
+    "Desc": "Inner Turret Max HP × [buff_c]50%[/color].\nInner Turret will revive after [key_c]15[/color] turns since destroyed (Destroy revived turrets cannot gain reward).\n[l_card:\"RU00001\"]: Cost is reduced by [buff_c]3[/color].",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR1051": {
+    "Name": "Gold from Turrets",
+    "Desc": "Farming Efficiency is Reduced by [debuff_c]20%[/color].",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": "Each [key_c]1[/color] damage dealt to a Turret adds [key_c]1[/color] to the counter.\nAll allied heroes gain extra Gold equal to [key_c]the counter[/color] each Turn."
+  },
+  "ADR1052": {
+    "Name": "Sprite of Turret",
+    "TurretCounter": "Destroying a Turret adds [key_c]10[/color] to the counter.\nFor each [key_c]1[/color] counter, all allied heroes gain [key_c]1[/color] ATK and [key_c]10[/color] Max HP."
+  },
+  "ADR1053": {
+    "Name": "Fragile Turret",
+    "Desc": "Battlefield attacks and automatic harass deal [buff_c]1[/color] additional DMG to Turrets.\nWhen a Turret is destroyed, all allied heroes each gain [buff_c]100[/color] Gold."
+  },
+  "ADR1054": {
+    "Name": "Peaceful",
+    "Desc": "Price of equipment is increased by [debuff_c]500[/color] Gold.\nAward of kill and assist is reduced by [debuff_c]25%[/color]."
+  },
+  "ADR1055": {
+    "Name": "Slow Pace",
+    "Desc": "All units gain [buff_c]10[/color] armor.\nAll equipment prices increase by [debuff_c]20%[/color].",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1056": {
+    "Name": "Arena",
+    "Desc": "The cost of Initiate cards is reduced by [buff_c]1[/color].\nEvery turn, all heroes restore [buff_c]2%[/color] of their maximum HP (up to [key_c]100[/color]).",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1057": {
+    "Name": "Frantic",
+    "Desc": "All heroes gain [buff_c]15%[/color] Critical Chance.\nAll heroes reduce [debuff_c]30%[/color] Critical Damage, with Critical Damage being at least [key_c]120%[/color].",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1058": {
+    "Name": "Killing Frenzy",
+    "Desc": "During fights, when a hero dies, other surviving heroes gain [buff_c]2[/color]×turns stacks of [l_status:\"Rule_ADR1058_1\"].",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1059": {
+    "Name": "Spring",
+    "Desc": "Before [key_c]50[/color] turns, all heroes gain [buff_c]125%[/color] Gold.",
+    "EliminatingMonsterCounter": ""
+  },
+  "ADR1060": {
+    "Name": "Upgrade Boost",
+    "Desc": "When a Hero reaches levels [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color], they gain [buff_c]300[/color]/[buff_c]500[/color]/[buff_c]1000[/color] gold."
+  },
+  "ADR1061": {
+    "Name": "Golden Tactics",
+    "Desc": "For every [key_c]1[/color] SP spent, all Heroes in the same team gain [buff_c]5%[/color] Farming Efficiency, lasting until the next action phase."
+  },
+  "ADR1062": {
+    "Name": "Stable Tactics",
+    "Desc": "When the number of cards in hand reaches the limit, you will no longer receive automatically drawn cards each turn. At the start of the action phase, spawn [buff_c]1[/color] free, perishable [l_card:\"TC10019\"] card and add it to your hand."
+  },
+  "ADR1063": {
+    "Name": "Challenge the Wealthy",
+    "Desc": "When a Hero is killed, the killer gains an additional [buff_c]5%[/color] of the killed Hero's gold, and the assist gains [buff_c]1%[/color] of the killed Hero's gold."
+  },
+  "ADR1064": {
+    "Name": "Agile Movement",
+    "Desc": "Tank, Warrior, Gladiator: Gain [buff_c]5[/color] Presence when HP is above [key_c]50%[/color].\nMage, Assassin, Marksman, SUP: Presence is halved when HP is below [key_c]50%[/color]."
+  },
+  "ADR1065": {
+    "Name": "Offensive Boost",
+    "Desc": "On the battlefield, each attack hit grants [buff_c]1%[/color] Farming Efficiency."
+  },
+  "ADR1066": {
+    "Name": "Unstable Shield",
+    "Desc": "Heroes with a Shield deal and take [buff_c]120%[/color] DMG.\nWhen entering an Objective Fight or Showdown, all Heroes consume [debuff_c]30%[/color] of their current HP and gain an equal amount of Shield."
+  },
+  "ADR1067": {
+    "Name": "Double Dragon",
+    "Desc": "The winning side of the first Dragon fight gains an additional Herald reward (if there is no Herald in this version, spawn [buff_c]1[/color] [l_card:\"RU00005\"] instead)."
+  },
+  "ADR1068": {
+    "Name": "Enlarge",
+    "Desc": "Melee Heroes gain [buff_c]4[/color] Presence and [buff_c]200[/color] Max HP."
+  },
+  "ADR1069": {
+    "Name": "Bounty Boost",
+    "Desc": "When a Hero gains a bounty, also gain [buff_c]50%[/color] of the bounty as gold. When killing a Hero with a bounty, gain an additional [buff_c]150[/color] gold."
+  },
+  "ADR1070": {
+    "Name": "Elite Creep 1",
+    "Desc": "Elite creeps appear: for every [key_c]10[/color] creeps spawned in a team's jungle, the next creep becomes an elite creep.\nEliminating an elite creep grants an additional [buff_c]75[/color] Gold to the entire team."
+  },
+  "ADR1071": {
+    "Name": "Elite Creep 2",
+    "Desc": "Elite creeps appear: for every [key_c]10[/color] creeps spawned in a team's jungle, the next creep becomes an elite creep.\nWhen an elite creep spawns, generate a [l_card:\"RU00017\"] for your JUG athlete and add it to your hand. The hero who eliminates the elite creep gains [buff_c]8%[/color] Critical Damage."
+  },
+  "ADR1072": {
+    "Name": "Lane Dominance Boost",
+    "Desc": "When a hero's lane opponent recalls or dies, the hero gains attributes based on their class.\nTank, Warrior: [buff_c]80[/color] Max HP.\nGladiator, Mage, Support: [buff_c]4[/color] ATK and [buff_c]40[/color] Max HP.\nAssassin, Marksman: [buff_c]8[/color] ATK."
+  },
+  "ADR1073": {
+    "Name": "Super Heat",
+    "Desc": "Overtime effects activate from the first round of the Fight."
+  },
+  "ADR1074": {
+    "Name": "Golden Blade",
+    "Desc": "For each active equipment, the Hero gains [buff_c]1%[/color] of the equipment's price as ATK."
+  },
+  "ADR2001": {
+    "Name": "Trial Pack",
+    "Desc": "The first equipment free.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2002": {
+    "Name": "Buy Two Get One Free",
+    "Desc": "The first equipment price ×[debuff_c]150%[/color].\nThe third equipment free.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2003": {
+    "Name": "Better Safe Than Sorry",
+    "Desc": "For every [key_c]1[/color] Armor, increase damage dealt by [buff_c]0.5%[/color].",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2004": {
+    "Name": "Deluxe Edition",
+    "Desc": "Base stats provided by equipment are increased by [buff_c]50%[/color].",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2005": {
+    "Name": "Leek",
+    "Desc": "Creep respawn time is reduced to [debuff_c]1[/color] Turn.\nGold and EXP granted by Creeps no longer increase with respawns.\nWhen a card is played, its hero eliminates the [key_c]1[/color] nearest Creep.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2006": {
+    "Name": "Blessing of Resurrection",
+    "Desc": "Heroes who die in an Objective Fight are immediately revived.\nWhen a team's Jungle has no Creeps, Creeps are immediately respawned.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2007": {
+    "Name": "Born Warrior",
+    "Desc": "At the start of the game and after each Objective Fight, all Heroes gain [l_status:\"ADR2007_1\"].\nDuring the final battle, all Heroes gain double effect of [l_status:\"ADR2007_1\"].",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2008": {
+    "Name": "Inorganic",
+    "Desc": "[key_c]50%[/color] of all direct healing is converted into a Shield, except effects that fully restore HP at the base.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2009": {
+    "Name": "Fully Armed",
+    "Desc": "At the start of an Objective Fight or Showdown, all units gain a [buff_c]30%[/color] Max HP shield.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2010": {
+    "Name": "Starting Funds",
+    "Desc": "At the start of the game, all Heroes gain [buff_c]2000[/color] gold.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2011": {
+    "Name": "Dead Money",
+    "Desc": "After a Hero dies, gain [l_status:\"ADR2011_2\"] equal to the removed bounty stacks.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR2012": {
+    "Name": "Gold Potion",
+    "Desc": "At the start of the game, all Heroes gain [l_status:\"ADR2012_1\"].\nWhen entering the action phase for the first time, spawn [buff_c]1[/color] [l_card:\"ADR2012\"] and add it to your hand.",
+    "EliminatingMonsterCounter": "",
+    "TurretCounter": ""
+  },
+  "ADR3001": {
+    "Name": "Overhealing Shield",
+    "Desc": "When a hero receives direct healing, excess healing becomes a shield.\nA hero's total shield is capped at [key_c]50%[/color] of their Max HP."
+  },
+  "ADR3002": {
+    "Name": "Heavy Strike",
+    "Desc": "When a hero's card attack hits, deal additional DMG of the same type equal to [buff_c]3%[/color] of that hero's Max HP."
+  },
+  "ADR3003": {
+    "Name": "Age of Light Equipment",
+    "Desc": "All equipment prices decrease by [buff_c]30%[/color], and base stats decrease by [debuff_c]40%[/color]."
+  },
+  "ADR3004": {
+    "Name": "Siege Through Objectives",
+    "Desc": "Winning a Dragon or Herald teamfight deals [buff_c]2[/color] DMG to the enemy's outermost remaining Turret in each lane.\nFor each [key_c]1[/color] DMG an enemy Turret takes, allied heroes in that lane gain Attack equal to [buff_c]1%[/color] of their current Attack and Max HP equal to [key_c]1%[/color] of their current Max HP."
+  },
+  "ADR3005": {
+    "Name": "High Stakes",
+    "Desc": "For every [key_c]100[/color] Bounty a hero has, both their DMG dealt and DMG taken increase by [buff_c]5%[/color].\nEvery [key_c]10[/color] consecutive turns a hero stays alive grants them [key_c]100[/color] Bounty."
+  },
+  "ADR3006": {
+    "Name": "Rich Jungle",
+    "Desc": "Monster respawn time increases by [buff_c]1[/color] turn. Monsters grant [buff_c]25%[/color] more Gold and EXP.\nMonsters killed with cards respawn on the next turn."
+  },
+  "ADR3007": {
+    "Name": "Class Polarization",
+    "Desc": "Tank and Support heroes gain [buff_c]15%[/color] Max HP and lose [debuff_c]10%[/color] Attack.\nAssassin, Marksman, and Mage heroes gain [buff_c]10%[/color] Attack and lose [debuff_c]10%[/color] Max HP.\nFighter and Gladiator heroes are unaffected."
+  },
+  "ADR3008": {
+    "Name": "Top Lane Trial",
+    "Desc": "Gold received by Top Lane heroes from any source is multiplied by [buff_c]125%[/color].\nTheir equipment prices increase by [debuff_c]25%[/color].\nTop Lane Turrets lose [debuff_c]2[/color] Max HP."
+  },
+  "ADR3009": {
+    "Name": "Final Supplies",
+    "Desc": "In all fights, when a unit dies, their surviving teammates equally share healing equal to [buff_c]50%[/color] of that unit's Max HP."
+  },
+  "ADR3010": {
+    "Name": "Armor Economy",
+    "Desc": "For every [key_c]10[/color] Armor a hero has, their Farming Efficiency increases by [buff_c]3%[/color]."
+  },
+  "ADR3011": {
+    "Name": "Premium Quality",
+    "Desc": "Equipment with a base price above [key_c]3000[/color] Gold has its base stats multiplied by [buff_c]150%[/color]."
+  },
+  "ADR3012": {
+    "Name": "Premium Discount",
+    "Desc": "Equipment with a base price above [key_c]3000[/color] Gold costs [buff_c]15%[/color] less."
+  },
+  "ADR3013": {
+    "Name": "Plunder and Grow",
+    "Desc": "Killing an enemy Monster grants the killer [key_c]3[/color] Attack and [debuff_c]15[/color] Max HP.\nKilling an enemy hero grants the killer [debuff_c]15[/color] Attack and [debuff_c]100[/color] Max HP.\nA solo kill on an enemy hero grants [buff_c]3[/color] times this growth ([debuff_c]45[/color] Attack and [debuff_c]300[/color] Max HP)."
+  },
+  "ADR3014": {
+    "Name": "War of Attrition",
+    "Desc": "Battle cards last [key_c]2[/color] more rounds.\nAll heroes lose [debuff_c]30%[/color] Attack."
+  },
+  "ADR3015": {
+    "Name": "Elite Economy",
+    "Desc": "Elite Monsters appear: for every [key_c]10[/color] monsters spawned in a team's jungle, the next monster becomes an Elite Monster.\nElite Monsters grant [buff_c]300%[/color] more Gold and EXP.\nNormal Monsters grant [debuff_c]40%[/color] less Gold and EXP."
+  }
+}

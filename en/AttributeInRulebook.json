@@ -1,0 +1,44 @@
+{
+  "General_AthleteAccuracyFight_Desc": {
+    "Name": "Fight Hit",
+    "Desc": "Increase the chance of hitting when attacking In a fight.",
+    "Calc": "Offense×[key_c]50%[/color]+Mechanics×[key_c]40%[/color]+Reflex×[key_c]10%[/color]",
+    "Note": "X = Attacker's Fight Hit - Victim's Fight Evade\n\nFight hit rate = X × [key_c]0.75%[/color] + [key_c]85%[/color]\nFight hit rate cannot be below [key_c]65%[/color]."
+  },
+  "General_AthleteEvasionFight_Desc": {
+    "Name": "Fight Evade",
+    "Desc": "Reduce the chance of being hit when under attack In a fight.",
+    "Calc": "Defense×[key_c]30%[/color]+Mechanics×[key_c]10%[/color]+Reflex×[key_c]40%[/color]+Farming×[key_c]20%[/color]",
+    "Note": "X = Attacker's Fight Hit - Victim's Fight Evade\n\nFight hit rate = X × [key_c]0.75%[/color] + [key_c]85%[/color]\nFight hit rate cannot be below [key_c]65%[/color]."
+  },
+  "General_AthleteAccuracyBattle_Desc": {
+    "Name": "Field Hit",
+    "Desc": "Increase the chance of hitting when attacking or harassing on the battlefield.",
+    "Calc": "Offense×[key_c]50%[/color]+Mechanics×[key_c]30%[/color]+Reflex×[key_c]20%[/color]",
+    "Note": "X = Attacker's Field Hit - Victim's Field Evade\n\nHarass hit rate = X × [key_c]0.8%[/color] + [key_c]30%[/color]\nHarass hit rate cannot be below [key_c]10%[/color] and up to [key_c]40%[/color]. \n\nField hit rate = X × [key_c]1%[/color] + [key_c]75%[/color]\nField hit rate cannot be below [key_c]50%[/color]."
+  },
+  "General_AthleteEvasionBattle_Desc": {
+    "Name": "Field Evade",
+    "Desc": "Reduce the chance of being hit when under attack or harassed on the battlefield.",
+    "Calc": "Defense×[key_c]30%[/color]+Mechanics×[key_c]20%[/color]+Reflex×[key_c]30%[/color]+Farming×[key_c]20%[/color]",
+    "Note": "X = Attacker's Field Hit - Victim's Field Evade\n\nHarass hit rate = X × [key_c]0.8%[/color] + [key_c]30%[/color]\nHarass hit rate cannot be below [key_c]10%[/color] and up to [key_c]40%[/color]. \n\nField hit rate = X × [key_c]1%[/color] + [key_c]75%[/color]\nField hit rate cannot be below [key_c]50%[/color]."
+  },
+  "General_AthleteEcoEfficiency_Desc": {
+    "Name": "Farming Efficiency",
+    "Desc": "Increase gold gained from natural growth, laning and eliminating monsters.",
+    "Calc": "Extra Farming Efficiency=\nDefense×[key_c]0.08%[/color]+Farming×[key_c]0.18%[/color]\nThe Attributes over [key_c]100[/color] provides with 1.5x Efficiency.",
+    "Note": "Athlete attributes provide up to [key_c]165%[/color] Farming Efficiency, with a base value of [key_c]100%[/color].\nWhen an enemy hero occupies the same tile, some Farming Efficiency is lost based on the hero's current HP percentage: Farming Efficiency multiplier = [buff_c]40%[/color] × current HP percentage + [buff_c]60%[/color]."
+  },
+  "General_AthleteEcoTransferEfficiencyAttack_Desc": {
+    "Name": "Offensive Scaling",
+    "Desc": "Increase Attack Power provided by gold.",
+    "Calc": "Extra Offensive Scaling=\nOffense×[key_c]0.08%[/color]+Mechanics×[key_c]0.04%[/color]+Reflex×[key_c]0.04%[/color]+Farming×[key_c]0.04%[/color]\nThe Attributes over [key_c]100[/color] provides with 2x Scaling.",
+    "Note": "Base [key_c]100%[/color], max [key_c]136%[/color] Offensive Scaling from Attributes."
+  },
+  "General_AthleteEcoTransferEfficiencyDefense_Desc": {
+    "Name": "Defensive Scaling",
+    "Desc": "Increase Max HP provided by gold.",
+    "Calc": "Extra Defensive Scaling=\nDefense×[key_c]0.08%[/color]+Mechanics×[key_c]0.04%[/color]+Reflex×[key_c]0.04%[/color]+Farming×[key_c]0.04%[/color]\nThe Attributes over [key_c]100[/color] provides with 2x Scaling.",
+    "Note": "Base [key_c]100%[/color], max [key_c]136%[/color] Defensive Scaling from Attributes."
+  }
+}

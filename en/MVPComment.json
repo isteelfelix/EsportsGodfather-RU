@@ -1,0 +1,2697 @@
+{
+  "UC00001_0": {
+    "Description": "Came to watch casually. Ended up glued to {athlete}.",
+    "Condition": ""
+  },
+  "UC00001_1": {
+    "Description": "{athlete}, I'll be back for the next match.",
+    "Condition": ""
+  },
+  "UC00001_2": {
+    "Description": "There's a real personal touch to {athlete}'s play.",
+    "Condition": ""
+  },
+  "UC00001_3": {
+    "Description": "After that match, {athlete} gets a like from me.",
+    "Condition": ""
+  },
+  "UC00001_4": {
+    "Description": "I could happily watch that performance from {athlete} again.",
+    "Condition": ""
+  },
+  "UC00001_5": {
+    "Description": "Forgot my snacks watching {athlete}. That's a good sign.",
+    "Condition": ""
+  },
+  "UC00001_6": {
+    "Description": "{athlete} made that ticket worth it.",
+    "Condition": ""
+  },
+  "UC00001_7": {
+    "Description": "Worth paying attention to {athlete} this match.",
+    "Condition": ""
+  },
+  "UC00001_8": {
+    "Description": "Bet {athlete} comes up in {club2}'s review tonight.",
+    "Condition": ""
+  },
+  "UC00001_9": {
+    "Description": "{athlete}, got room for one more student?",
+    "Condition": ""
+  },
+  "UC00001_10": {
+    "Description": "Thank goodness {club1} has you.",
+    "Condition": ""
+  },
+  "UC00002_0": {
+    "Description": "Some things to praise, some things to discuss for {athlete}.",
+    "Condition": ""
+  },
+  "UC00002_1": {
+    "Description": "{athlete}, no crisis meeting. No champagne either.",
+    "Condition": ""
+  },
+  "UC00002_2": {
+    "Description": "A few cheers went up. A few got stuck halfway.",
+    "Condition": ""
+  },
+  "UC00002_3": {
+    "Description": "Still on the fence after watching {athlete}.",
+    "Condition": ""
+  },
+  "UC00002_4": {
+    "Description": "Don't skip the good or the bad in {athlete}'s review.",
+    "Condition": ""
+  },
+  "UC00002_5": {
+    "Description": "Decent from {athlete}. Not an all-night bragging session, though.",
+    "Condition": ""
+  },
+  "UC00002_6": {
+    "Description": "Got both compliments and complaints ready for {athlete}.",
+    "Condition": ""
+  },
+  "UC00002_7": {
+    "Description": "Didn't make me cheer at my desk. Didn't make me close the stream.",
+    "Condition": ""
+  },
+  "UC00002_8": {
+    "Description": "{athlete} has something. I'd like to see more of it.",
+    "Condition": ""
+  },
+  "UC00002_9": {
+    "Description": "Fan goggles halfway on. Your move next match, {athlete}.",
+    "Condition": ""
+  },
+  "UC00002_10": {
+    "Description": "Holding off on the hype and the roast. Let's see more, {athlete}.",
+    "Condition": ""
+  },
+  "UC00002_11": {
+    "Description": "{athlete}'s homework is in. Still room for edits.",
+    "Condition": ""
+  },
+  "UC00002_12": {
+    "Description": "My verdict: make my mind up for me next time, {athlete}.",
+    "Condition": ""
+  },
+  "UC00003_0": {
+    "Description": "{athlete} turned my expectations into question marks.",
+    "Condition": ""
+  },
+  "UC00003_1": {
+    "Description": "{athlete}, that replay needs commentary from the coach.",
+    "Condition": ""
+  },
+  "UC00003_2": {
+    "Description": "Harder to admit I'm a {athlete} fan with every minute today.",
+    "Condition": ""
+  },
+  "UC00003_3": {
+    "Description": "Disappointing from {athlete}. Next match needs an answer.",
+    "Condition": ""
+  },
+  "UC00003_4": {
+    "Description": "Front-row seat in the review room for you, {athlete}.",
+    "Condition": ""
+  },
+  "UC00003_5": {
+    "Description": "{athlete} looked lost. Try opening the map again?",
+    "Condition": ""
+  },
+  "UC00003_6": {
+    "Description": "Had a whole speech praising {athlete}. Didn't use it.",
+    "Condition": ""
+  },
+  "UC00003_7": {
+    "Description": "My silence after that {athlete} game is deafening.",
+    "Condition": ""
+  },
+  "UC00003_8": {
+    "Description": "Nearly forgot {athlete} was in this one.",
+    "Condition": ""
+  },
+  "UC00003_9": {
+    "Description": "{athlete}, can we get subtitles for that game plan?",
+    "Condition": ""
+  },
+  "UC00003_10": {
+    "Description": "Mum, after that {athlete} game, I fancy my chances at tryouts.",
+    "Condition": ""
+  },
+  "UC00003_11": {
+    "Description": "{club1}, don't brush this performance aside in review.",
+    "Condition": ""
+  },
+  "UC00004_0": {
+    "Description": "My hand's up for {athlete} as MVP.",
+    "Condition": "MVP"
+  },
+  "UC00004_1": {
+    "Description": "No complaints about that MVP for {athlete}.",
+    "Condition": "MVP"
+  },
+  "UC00004_2": {
+    "Description": "Who's the star today? Put {athlete}'s name in chat!",
+    "Condition": "MVP"
+  },
+  "UC00004_3": {
+    "Description": "Saved that {athlete} game. That's my evening sorted.",
+    "Condition": "MVP"
+  },
+  "UC00004_4": {
+    "Description": "I'd polish that MVP trophy for {athlete} myself.",
+    "Condition": "MVP"
+  },
+  "UC00004_5": {
+    "Description": "{athlete}, {club2} fan here. Go easy on us next time!",
+    "Condition": "MVP"
+  },
+  "UC00004_6": {
+    "Description": "If I were {athlete2}, I'd be reviewing this one in my sleep.",
+    "Condition": "MVP"
+  },
+  "UC00004_7": {
+    "Description": "{athlete} fans, you've earned the right to be loud today!",
+    "Condition": "MVP"
+  },
+  "UC00004_8": {
+    "Description": "If I shook {athlete}'s hand, I'd ask for lessons first.",
+    "Condition": "MVP"
+  },
+  "UC00004_9": {
+    "Description": "Coach {coach}, more of {athlete} on {hero}, please!",
+    "Condition": "MVP"
+  },
+  "UC00004_10": {
+    "Description": "Following {league} paid off. I'm a {athlete} fan now.",
+    "Condition": "MVP"
+  },
+  "UC00004_11": {
+    "Description": "That's how you play {location}, {athlete}.",
+    "Condition": "MVP"
+  },
+  "UC00004_12": {
+    "Description": "Can we get {athlete}'s plays in slow motion? I can't learn this fast.",
+    "Condition": "MVP"
+  },
+  "UC00004_13": {
+    "Description": "So that's how you play {hero}? Thanks for the lesson, {athlete}.",
+    "Condition": "MVP"
+  },
+  "UC00004_14": {
+    "Description": "Who was doubting {athlete} earlier? Yep, me. My apologies.",
+    "Condition": "MVP"
+  },
+  "UC00004_15": {
+    "Description": "Next time {athlete} picks {hero}, I'm sitting up straight.",
+    "Condition": "MVP"
+  },
+  "UC00004_16": {
+    "Description": "{club2} fans, {athlete} was a bit much today, eh?",
+    "Condition": "MVP"
+  },
+  "UC00005_0": {
+    "Description": "I was here for {athlete}'s first MVP!",
+    "Condition": "First career MVP"
+  },
+  "UC00005_1": {
+    "Description": "First MVP in the bag. {athlete}'s trophy cabinet is open for business.",
+    "Condition": "First career MVP"
+  },
+  "UC00005_2": {
+    "Description": "{athlete}'s first MVP? Could've fooled me with that performance!",
+    "Condition": "First career MVP"
+  },
+  "UC00005_3": {
+    "Description": "Congrats, {athlete}. That's a date to remember in your career.",
+    "Condition": "First career MVP"
+  },
+  "UC00005_4": {
+    "Description": "Finally an MVP for {athlete}. Been waiting for this as a fan.",
+    "Condition": "First career MVP"
+  },
+  "UC00005_5": {
+    "Description": "{athlete}, first MVP is just the start. I'm keeping an eye on you.",
+    "Condition": "First career MVP"
+  },
+  "UC00005_6": {
+    "Description": "More excited for {athlete}'s first MVP than for my own day off.",
+    "Condition": "First career MVP"
+  },
+  "UC00005_7": {
+    "Description": "Screenshot time! First MVP for {athlete}. Claiming early-fan status.",
+    "Condition": "First career MVP"
+  },
+  "UC00005_8": {
+    "Description": "Hearing {athlete} called MVP for the first time feels good.",
+    "Condition": "First career MVP"
+  },
+  "UC00006_0": {
+    "Description": "Shame about the result. {athlete} deserved more than an SVP.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00006_1": {
+    "Description": "Lost the match, but I'll give {athlete} credit for that performance.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00006_2": {
+    "Description": "SVP for {athlete} makes sense. Still hurts to watch that result.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00006_3": {
+    "Description": "Wanted to praise {athlete}. Saw the result and sighed instead.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00006_4": {
+    "Description": "Even losses have performances worth revisiting. Like {athlete}'s.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00006_5": {
+    "Description": "Come on, {club1}. A game like that from {athlete} deserves more than consolation.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00006_6": {
+    "Description": "{athlete} gave {club1} something to be proud of in this loss.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00006_7": {
+    "Description": "Didn't win this time. Bring that same energy next match, {athlete}.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00006_8": {
+    "Description": "Did all they could. The post-match court finds no fault here.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00007_0": {
+    "Description": "Full marks for {athlete}. No argument here.",
+    "Condition": ""
+  },
+  "UC00007_1": {
+    "Description": "Pass {athlete}'s game around as the model answer.",
+    "Condition": ""
+  },
+  "UC00007_2": {
+    "Description": "Now I know what a perfect score looks like, {athlete}.",
+    "Condition": ""
+  },
+  "UC00007_3": {
+    "Description": "{athlete} just exhausted my entire vocabulary of praise.",
+    "Condition": ""
+  },
+  "UC00007_4": {
+    "Description": "Frame that perfect report card, {athlete}.",
+    "Condition": ""
+  },
+  "UC00007_5": {
+    "Description": "Today's {location} homework is titled: {athlete}.",
+    "Condition": ""
+  },
+  "UC00007_6": {
+    "Description": "Already clapping over here, {athlete}.",
+    "Condition": ""
+  },
+  "UC00007_7": {
+    "Description": "The rating caps at ten. Not sure {athlete} does.",
+    "Condition": ""
+  },
+  "UC00007_8": {
+    "Description": "Want a friend hooked on esports? Send them this {athlete} game.",
+    "Condition": ""
+  },
+  "UC00007_9": {
+    "Description": "Barely dared to blink watching {athlete} today.",
+    "Condition": ""
+  },
+  "UC00007_10": {
+    "Description": "Even as a rival fan, I accept that perfect score for {athlete}.",
+    "Condition": ""
+  },
+  "UC00007_11": {
+    "Description": "I'd worry for anyone facing {athlete} in this form.",
+    "Condition": ""
+  },
+  "UC00007_12": {
+    "Description": "That performance from {athlete} deserves the loudest applause.",
+    "Condition": ""
+  },
+  "UC00007_13": {
+    "Description": "It's not fan bias. {athlete} really was that good.",
+    "Condition": ""
+  },
+  "UC00007_14": {
+    "Description": "That perfect score has my full respect.",
+    "Condition": ""
+  },
+  "UC00007_15": {
+    "Description": "Can't take my finger off the like button for {athlete}.",
+    "Condition": ""
+  },
+  "UC00007_16": {
+    "Description": "Who's coaching {athlete}? I have compliments to deliver.",
+    "Condition": ""
+  },
+  "UC00007_17": {
+    "Description": "Ten points? I propose a hundred. Any objections?",
+    "Condition": ""
+  },
+  "UC00007_18": {
+    "Description": "{athlete2}, fancy studying that {athlete} replay together?",
+    "Condition": ""
+  },
+  "UC00007_19": {
+    "Description": "{athlete} on {hero} makes me want to restart the replay.",
+    "Condition": ""
+  },
+  "UC00007_20": {
+    "Description": "{club1} fans, save this {athlete} game!",
+    "Condition": ""
+  },
+  "UC00007_21": {
+    "Description": "Any discussion of this match ought to mention {athlete}.",
+    "Condition": ""
+  },
+  "UC00007_22": {
+    "Description": "Perfect score. Just sit back and appreciate it.",
+    "Condition": ""
+  },
+  "UC00007_23": {
+    "Description": "{athlete} brought highlight-reel energy straight into the match.",
+    "Condition": ""
+  },
+  "UC00007_24": {
+    "Description": "That {athlete} performance was worth the ticket alone!",
+    "Condition": ""
+  },
+  "UC00008_0": {
+    "Description": "Really enjoyed watching {athlete} this match.",
+    "Condition": ""
+  },
+  "UC00008_1": {
+    "Description": "That's enough to brag to my friends about, {athlete}.",
+    "Condition": ""
+  },
+  "UC00008_2": {
+    "Description": "Room before perfection, but {athlete} deserves praise today.",
+    "Condition": ""
+  },
+  "UC00008_3": {
+    "Description": "I'd recommend this {athlete} game to a friend.",
+    "Condition": ""
+  },
+  "UC00008_4": {
+    "Description": "Following {athlete} after that. See you next match.",
+    "Condition": ""
+  },
+  "UC00008_5": {
+    "Description": "{athlete} made a passing viewer stop and watch.",
+    "Condition": ""
+  },
+  "UC00008_6": {
+    "Description": "Plenty to watch from {athlete}. The numbers aren't the whole story.",
+    "Condition": ""
+  },
+  "UC00008_7": {
+    "Description": "A game like that earns {athlete} more of my trust.",
+    "Condition": ""
+  },
+  "UC00008_8": {
+    "Description": "Already opening the replay of {athlete}'s game.",
+    "Condition": ""
+  },
+  "UC00008_9": {
+    "Description": "Don't leave {athlete} out when talking about this match.",
+    "Condition": ""
+  },
+  "UC00008_10": {
+    "Description": "A little praise for {athlete} is only fair.",
+    "Condition": ""
+  },
+  "UC00008_11": {
+    "Description": "Didn't expect much. {athlete} pleasantly surprised me.",
+    "Condition": ""
+  },
+  "UC00008_12": {
+    "Description": "Underestimated {athlete}. Fair play today.",
+    "Condition": ""
+  },
+  "UC00008_13": {
+    "Description": "Watch and learn from {athlete} in this one.",
+    "Condition": ""
+  },
+  "UC00008_14": {
+    "Description": "This like for {athlete} comes without fan goggles.",
+    "Condition": ""
+  },
+  "UC00008_15": {
+    "Description": "Pack that form for the next match too, {athlete}.",
+    "Condition": ""
+  },
+  "UC00008_16": {
+    "Description": "Spent all evening arguing with a friend. {athlete} just made my case.",
+    "Condition": ""
+  },
+  "UC00008_17": {
+    "Description": "{athlete} gives me another reason to watch {club1}.",
+    "Condition": ""
+  },
+  "UC00008_18": {
+    "Description": "Finished watching and realised I'd already liked {athlete}'s performance.",
+    "Condition": ""
+  },
+  "UC00008_19": {
+    "Description": "Not the ceiling yet for {athlete}, but a bright showing.",
+    "Condition": ""
+  },
+  "UC00008_20": {
+    "Description": "No hype, no hate. That was good.",
+    "Condition": ""
+  },
+  "UC00008_21": {
+    "Description": "Well played. More of that next match!",
+    "Condition": ""
+  },
+  "UC00008_22": {
+    "Description": "You don't need perfection to deserve applause. This earned it.",
+    "Condition": ""
+  },
+  "UC00008_23": {
+    "Description": "{athlete} made this match better to watch.",
+    "Condition": ""
+  },
+  "UC00008_24": {
+    "Description": "Like a good meal. No fancy garnish, just satisfying.",
+    "Condition": ""
+  },
+  "UC00008_25": {
+    "Description": "Worth studying that {athlete} game, not just praising it.",
+    "Condition": ""
+  },
+  "UC00008_26": {
+    "Description": "As a {athlete} fan, I'm happy with that.",
+    "Condition": ""
+  },
+  "UC00008_27": {
+    "Description": "Keep climbing like that, {athlete}.",
+    "Condition": ""
+  },
+  "UC00008_28": {
+    "Description": "I was too harsh on {athlete}. Today's game earned an apology.",
+    "Condition": ""
+  },
+  "UC00008_29": {
+    "Description": "A bit of a carry today. Next time, let's see the full show!",
+    "Condition": ""
+  },
+  "UC00009_0": {
+    "Description": "Passable from {athlete}. Hoping for something more convincing next time.",
+    "Condition": ""
+  },
+  "UC00009_1": {
+    "Description": "Saving some of my expectations for {athlete}'s next match.",
+    "Condition": ""
+  },
+  "UC00009_2": {
+    "Description": "No roasting needed for {athlete}. No parade either.",
+    "Condition": ""
+  },
+  "UC00009_3": {
+    "Description": "You can hand that report in, {athlete}. Don't frame it yet.",
+    "Condition": ""
+  },
+  "UC00009_4": {
+    "Description": "{athlete} didn't lose me today. Didn't win me over either.",
+    "Condition": ""
+  },
+  "UC00009_5": {
+    "Description": "Feels like there's another step in you, {athlete}.",
+    "Condition": ""
+  },
+  "UC00009_6": {
+    "Description": "{athlete} stays on my watchlist after this one.",
+    "Condition": ""
+  },
+  "UC00009_7": {
+    "Description": "Too much praise feels wrong. Too much criticism too. Tough one, {athlete}.",
+    "Condition": ""
+  },
+  "UC00009_8": {
+    "Description": "Not wasted effort from {athlete}. Just missing a little spark.",
+    "Condition": ""
+  },
+  "UC00009_9": {
+    "Description": "Worth discussing {athlete}'s game. No need for a shrine yet.",
+    "Condition": ""
+  },
+  "UC00009_10": {
+    "Description": "Not my favourite viewing experience. Not asking for a refund either.",
+    "Condition": ""
+  },
+  "UC00009_11": {
+    "Description": "Want to see {athlete} go higher. This needs a bit more.",
+    "Condition": ""
+  },
+  "UC00009_12": {
+    "Description": "Almost got a cheer out of me, {athlete}. Almost.",
+    "Condition": ""
+  },
+  "UC00009_13": {
+    "Description": "Want to see a more convincing {athlete} against {club2} next time.",
+    "Condition": ""
+  },
+  "UC00009_14": {
+    "Description": "Put both strengths and weaknesses on the table in {athlete}'s review.",
+    "Condition": ""
+  },
+  "UC00009_15": {
+    "Description": "Like lukewarm tea from {athlete}. Drinkable, not a wake-up call.",
+    "Condition": ""
+  },
+  "UC00009_16": {
+    "Description": "Result aside, there's room for more from {athlete}.",
+    "Condition": ""
+  },
+  "UC00009_17": {
+    "Description": "Give me a few more moments to remember next time, {athlete}.",
+    "Condition": ""
+  },
+  "UC00009_18": {
+    "Description": "If {club1} wants to climb, I'm hoping {athlete} finds another gear too.",
+    "Condition": ""
+  },
+  "UC00009_19": {
+    "Description": "Think you've got more, {athlete}. Prove me right next match.",
+    "Condition": ""
+  },
+  "UC00010_0": {
+    "Description": "That rating isn't decoration, {athlete}. Time for a review.",
+    "Condition": ""
+  },
+  "UC00010_1": {
+    "Description": "That rating stings. Need a better answer from {athlete}.",
+    "Condition": ""
+  },
+  "UC00010_2": {
+    "Description": "Worried for the coach's notebook after that {athlete} game.",
+    "Condition": ""
+  },
+  "UC00010_3": {
+    "Description": "Need a minute to put that {athlete} performance into words.",
+    "Condition": ""
+  },
+  "UC00010_4": {
+    "Description": "Might not like the highlight title today, {athlete}.",
+    "Condition": ""
+  },
+  "UC00010_5": {
+    "Description": "Finding praise for {athlete} was my hardest task today.",
+    "Condition": ""
+  },
+  "UC00010_6": {
+    "Description": "No fast-forwarding the review, {athlete}. This needs time.",
+    "Condition": ""
+  },
+  "UC00010_7": {
+    "Description": "Let's keep this {athlete} performance in the lessons-learned folder.",
+    "Condition": ""
+  },
+  "UC00010_8": {
+    "Description": "My eyebrows did a full workout watching {athlete}.",
+    "Condition": ""
+  },
+  "UC00010_9": {
+    "Description": "{athlete} made the pro entry requirements look very generous today.",
+    "Condition": ""
+  },
+  "UC00010_10": {
+    "Description": "Can we see the review? I'd like to hear {athlete}'s take.",
+    "Condition": ""
+  },
+  "UC00010_11": {
+    "Description": "Don't shut the PC down yet, {athlete}. There's a replay waiting.",
+    "Condition": ""
+  },
+  "UC00010_12": {
+    "Description": "This is the pro stage. Need better from {athlete}.",
+    "Condition": ""
+  },
+  "UC00010_13": {
+    "Description": "{athlete} reminds me of my flatmate. The one we carry every night.",
+    "Condition": ""
+  },
+  "UC00010_14": {
+    "Description": "Bring the plays next time, {athlete}, not more review homework.",
+    "Condition": ""
+  },
+  "UC00010_15": {
+    "Description": "{athlete} fans, speak up! Actually, I'm one too. Muting myself.",
+    "Condition": ""
+  },
+  "UC00010_16": {
+    "Description": "Why am I struggling to find highlights for {hero} today?",
+    "Condition": ""
+  },
+  "UC00011_0": {
+    "Description": "Those kills hit different when {athlete} gets rolling!",
+    "Condition": "Six-kill streak"
+  },
+  "UC00011_1": {
+    "Description": "Unstoppable! {athlete} came to play!",
+    "Condition": "Six-kill streak"
+  },
+  "UC00011_2": {
+    "Description": "Hard to contain {athlete} once that kill streak gets going.",
+    "Condition": "Six-kill streak"
+  },
+  "UC00011_3": {
+    "Description": "Anyone got brakes for {athlete}? We're taking off!",
+    "Condition": "Six-kill streak"
+  },
+  "UC00011_4": {
+    "Description": "Love that edge from {athlete} on the pro stage.",
+    "Condition": "Six-kill streak"
+  },
+  "UC00011_5": {
+    "Description": "Slow down, {athlete}. I can't screenshot this fast!",
+    "Condition": "Six-kill streak"
+  },
+  "UC00012_0": {
+    "Description": "Legendary! All eyes on {athlete}!",
+    "Condition": "Legendary streak"
+  },
+  "UC00012_1": {
+    "Description": "That kill streak just sent {athlete} into legendary territory!",
+    "Condition": "Legendary streak"
+  },
+  "UC00012_2": {
+    "Description": "{athlete} just gave me a live demonstration of legendary.",
+    "Condition": "Legendary streak"
+  },
+  "UC00012_3": {
+    "Description": "Sweaty palms watching that legendary streak. I'm not even playing.",
+    "Condition": "Legendary streak"
+  },
+  "UC00012_4": {
+    "Description": "A separate clip of {athlete}'s legendary streak, please.",
+    "Condition": "Legendary streak"
+  },
+  "UC00012_5": {
+    "Description": "A godsend for teammates, a nightmare for opponents. That's {athlete}.",
+    "Condition": "Legendary streak"
+  },
+  "UC00012_6": {
+    "Description": "That legendary streak made me a fan, {athlete}!",
+    "Condition": "Legendary streak"
+  },
+  "UC00013_0": {
+    "Description": "That double kill from {athlete} got a shout out of me!",
+    "Condition": "Double kill"
+  },
+  "UC00014_0": {
+    "Description": "Triple kill! I'll watch that {athlete} replay three times!",
+    "Condition": "Triple kill"
+  },
+  "UC00015_0": {
+    "Description": "Quadra kill! Camera on {athlete}!",
+    "Condition": "Quadra kill"
+  },
+  "UC00015_1": {
+    "Description": "So close. One away from a penta.",
+    "Condition": "Quadra kill"
+  },
+  "UC00015_2": {
+    "Description": "Four down! Who can handle {athlete} like this?",
+    "Condition": "Quadra kill"
+  },
+  "UC00015_3": {
+    "Description": "No penta, but a quadra is still massive, okay?!",
+    "Condition": "Quadra kill"
+  },
+  "UC00015_4": {
+    "Description": "Great quadra. Still holding up that fifth finger, though.",
+    "Condition": "Quadra kill"
+  },
+  "UC00015_5": {
+    "Description": "That felt good to watch. What a quadra!",
+    "Condition": "Quadra kill"
+  },
+  "UC00016_0": {
+    "Description": "Standing up at my screen for that {athlete} pentakill!",
+    "Condition": "Pentakill"
+  },
+  "UC00016_1": {
+    "Description": "Book that pentakill a spot in the year's highlights!",
+    "Condition": "Pentakill"
+  },
+  "UC00016_2": {
+    "Description": "Don't cut away from the penta replay. I'm not done!",
+    "Condition": "Pentakill"
+  },
+  "UC00016_3": {
+    "Description": "A pentakill? On the pro stage? Did that just happen?",
+    "Condition": "Pentakill"
+  },
+  "UC00016_4": {
+    "Description": "A pro-stage penta. {athlete} made that look like a dream game.",
+    "Condition": "Pentakill"
+  },
+  "UC00016_5": {
+    "Description": "That pentakill sent my snacks across the desk.",
+    "Condition": "Pentakill"
+  },
+  "UC00016_6": {
+    "Description": "Already sent that {athlete} penta to the group chat.",
+    "Condition": "Pentakill"
+  },
+  "UC00016_7": {
+    "Description": "Tried watching quietly. The penta ruined that plan.",
+    "Condition": "Pentakill"
+  },
+  "UC00016_8": {
+    "Description": "All five. Every last one. Fair play, {athlete}.",
+    "Condition": "Pentakill"
+  },
+  "UC00016_9": {
+    "Description": "Caught a pro-stage penta live. Worth showing up.",
+    "Condition": "Pentakill"
+  },
+  "UC00016_10": {
+    "Description": "Whenever {athlete} comes up, I'm bringing up this penta.",
+    "Condition": "Pentakill"
+  },
+  "UC00017_0": {
+    "Description": "That death counter didn't budge for {athlete}.",
+    "Condition": "Deathless"
+  },
+  "UC00017_1": {
+    "Description": "{club2}, there's still a zero in {athlete}'s death column.",
+    "Condition": "Deathless"
+  },
+  "UC00017_2": {
+    "Description": "Alive from start to finish. A like for that clean death count.",
+    "Condition": "Deathless"
+  },
+  "UC00017_3": {
+    "Description": "Next time, {club2} might want a plan to put {athlete} on the death board.",
+    "Condition": "Deathless"
+  },
+  "UC00018_0": {
+    "Description": "Full attendance on kill participation for {athlete}.",
+    "Condition": "100% kill participation"
+  },
+  "UC00019_0": {
+    "Description": "First tower for {athlete}. Demolition crew is open for business.",
+    "Condition": "First turret"
+  },
+  "UC00020_0": {
+    "Description": "First blood! {athlete} lights up the kill board!",
+    "Condition": "First blood"
+  },
+  "UC00020_1": {
+    "Description": "First blood from {athlete}. That's one loud hello!",
+    "Condition": "First blood"
+  },
+  "UC00021_0": {
+    "Description": "{athlete} was busy picking up kills around those objectives.",
+    "Condition": "Most objective-fight kills"
+  },
+  "UC00022_0": {
+    "Description": "With that tower damage, {athlete} must have a demolition permit.",
+    "Condition": "Turret damage share ≥40%"
+  },
+  "UC00023_0": {
+    "Description": "{athlete} put in plenty of shifts on push duty.",
+    "Condition": "Team's most pushes"
+  },
+  "UC00024_0": {
+    "Description": "{athlete} set an example with that ranged tactical-card accuracy.",
+    "Condition": "Team's best poke accuracy"
+  },
+  "UC00025_0": {
+    "Description": "Ask {athlete} for tips on dodging ranged tactical-card attacks.",
+    "Condition": "Team's best poke evasion"
+  },
+  "UC00026_0": {
+    "Description": "{athlete}'s teamfight accuracy stands out on the team.",
+    "Condition": "Team's best fight accuracy"
+  },
+  "UC00027_0": {
+    "Description": "Teammates could learn from {athlete}'s dodging in teamfights.",
+    "Condition": "Team's best fight evasion"
+  },
+  "UC00028_0": {
+    "Description": "That {athlete} kill count must sting for {club2} fans.",
+    "Condition": "High damage taken"
+  },
+  "UC00028_1": {
+    "Description": "Easy there. You're scaring me now.",
+    "Condition": "High damage taken"
+  },
+  "UC00028_2": {
+    "Description": "Seen {athlete} in the kill feed so much I could spell it asleep.",
+    "Condition": "High damage taken"
+  },
+  "UC00028_3": {
+    "Description": "Light on the feet, lethal on the board. Beautiful from {athlete}.",
+    "Condition": "High damage taken"
+  },
+  "UC00028_4": {
+    "Description": "{athlete}: I'll handle a few extra kills today.",
+    "Condition": "High damage taken"
+  },
+  "UC00028_5": {
+    "Description": "{athlete}'s kill count is giving the scorekeeper writer's cramp.",
+    "Condition": "High damage taken"
+  },
+  "UC00028_6": {
+    "Description": "Love watching {athlete} rack up kills like that.",
+    "Condition": "High damage taken"
+  },
+  "UC00028_7": {
+    "Description": "Made those kills look effortless.",
+    "Condition": "High damage taken"
+  },
+  "UC00029_0": {
+    "Description": "Jungle royalty! Those kills suit you, {athlete}!",
+    "Condition": "Jungler kill share ≥40%"
+  },
+  "UC00029_1": {
+    "Description": "Hard to miss this jungler in the kill feed, {athlete}.",
+    "Condition": "Jungler kill share ≥40%"
+  },
+  "UC00029_2": {
+    "Description": "{athlete} came out of the jungle and lit up the kill board.",
+    "Condition": "Jungler kill share ≥40%"
+  },
+  "UC00029_3": {
+    "Description": "Junglers only farm camps? Tell that to {athlete}'s kill count.",
+    "Condition": "Jungler kill share ≥40%"
+  },
+  "UC00029_4": {
+    "Description": "{athlete} came out of the jungle like a predator. Even I'm nervous.",
+    "Condition": "Jungler kill share ≥40%"
+  },
+  "UC00029_5": {
+    "Description": "{club2} will probably remember this jungler, {athlete}.",
+    "Condition": "Jungler kill share ≥40%"
+  },
+  "UC00029_6": {
+    "Description": "That share of the kills makes {athlete} one eye-catching jungler.",
+    "Condition": "Jungler kill share ≥40%"
+  },
+  "UC00030_0": {
+    "Description": "That firepower from {athlete} has me backing away from the screen.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_1": {
+    "Description": "Full firepower from {athlete}. Those damage numbers look hot.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_2": {
+    "Description": "{athlete} took a huge slice of the team's damage pie.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_3": {
+    "Description": "The damage chart can barely contain {athlete}.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_4": {
+    "Description": "{club2}, how did that dose of {hero} damage feel?",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_5": {
+    "Description": "{athlete} brought enough heat to try melting {club2}.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_6": {
+    "Description": "Glad I'm not a {club2} fan. Those damage numbers hurt to look at.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_7": {
+    "Description": "Ouch. Wincing on behalf of those enemy health bars.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_8": {
+    "Description": "{athlete}, is this damage a stress test for the opponents?",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_9": {
+    "Description": "With damage like that, {athlete} deserves the carry spotlight.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_10": {
+    "Description": "Okay, that damage share is ridiculous.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00031_0": {
+    "Description": "That damage soaked by {athlete} makes me feel safe at my desk.",
+    "Condition": "Frontline damage taken"
+  },
+  "UC00031_1": {
+    "Description": "That enemy damage met a tough customer in {athlete}.",
+    "Condition": "Frontline damage taken"
+  },
+  "UC00031_2": {
+    "Description": "Ready to fight, ready to soak. {athlete} was a damage sponge.",
+    "Condition": "Frontline damage taken"
+  },
+  "UC00031_3": {
+    "Description": "How does {athlete} take that much punishment?",
+    "Condition": "Frontline damage taken"
+  },
+  "UC00031_4": {
+    "Description": "Watching {athlete} soak damage makes me want to stand behind them.",
+    "Condition": "Frontline damage taken"
+  },
+  "UC00031_5": {
+    "Description": "That much incoming damage. {athlete} is built tough.",
+    "Condition": "Frontline damage taken"
+  },
+  "UC00031_6": {
+    "Description": "{athlete} just taught a class in taking damage under pressure.",
+    "Condition": "Frontline damage taken"
+  },
+  "UC00031_7": {
+    "Description": "{athlete} is one seriously stubborn wall.",
+    "Condition": "Frontline damage taken"
+  },
+  "UC00032_0": {
+    "Description": "{athlete} turned this match into Monopoly.",
+    "Condition": "Gold share ≥30%"
+  },
+  "UC00032_1": {
+    "Description": "Getting crowded in {athlete}'s wallet today.",
+    "Condition": "Gold share ≥30%"
+  },
+  "UC00032_2": {
+    "Description": "Everyone else earns gold. {athlete} collects rent.",
+    "Condition": "Gold share ≥30%"
+  },
+  "UC00032_3": {
+    "Description": "Looking at {athlete}'s gold, I want financial advice.",
+    "Condition": "Gold share ≥30%"
+  },
+  "UC00032_4": {
+    "Description": "{athlete}, does gold just like your pockets better?",
+    "Condition": "Gold share ≥30%"
+  },
+  "UC00032_5": {
+    "Description": "Hey, does anyone care that someone stole a money printer?!",
+    "Condition": "Gold share ≥30%"
+  },
+  "UC00032_6": {
+    "Description": "With that kind of gold, {athlete} is buying the post-match snacks, right?",
+    "Condition": "Gold share ≥30%"
+  },
+  "UC00033_0": {
+    "Description": "{athlete} gets serious bang for that gold.",
+    "Condition": "Team's best damage/gold"
+  },
+  "UC00033_1": {
+    "Description": "Gold into damage. {athlete} got a good exchange rate today.",
+    "Condition": "Team's best damage/gold"
+  },
+  "UC00033_2": {
+    "Description": "{athlete} bought the value pack. That's good damage for the gold.",
+    "Condition": "Team's best damage/gold"
+  },
+  "UC00033_3": {
+    "Description": "{athlete} can give the team notes on turning gold into damage.",
+    "Condition": "Team's best damage/gold"
+  },
+  "UC00033_4": {
+    "Description": "Same budget, louder impact from {athlete}.",
+    "Condition": "Team's best damage/gold"
+  },
+  "UC00033_5": {
+    "Description": "Every coin put to good use.",
+    "Condition": "Team's best damage/gold"
+  },
+  "UC00033_6": {
+    "Description": "That damage efficiency made every coin work overtime.",
+    "Condition": "Team's best damage/gold"
+  },
+  "UC00034_0": {
+    "Description": "Busy assist column. {athlete} lent plenty of helping hands.",
+    "Condition": "High assists"
+  },
+  "UC00034_1": {
+    "Description": "Those assists earned {athlete} a page in the credit book.",
+    "Condition": "High assists"
+  },
+  "UC00034_2": {
+    "Description": "Teammate gets a kill, and there's {athlete} on the assist list again.",
+    "Condition": "High assists"
+  },
+  "UC00034_3": {
+    "Description": "That assist count looks like {athlete} spent the match giving teammates a leg up.",
+    "Condition": "High assists"
+  },
+  "UC00034_4": {
+    "Description": "Carries get the spotlight. Don't forget {athlete}'s assists.",
+    "Condition": "High assists"
+  },
+  "UC00035_0": {
+    "Description": "{athlete} played a big share of the team's engage cards.",
+    "Condition": "Jungler leads engages"
+  },
+  "UC00035_1": {
+    "Description": "Who wants to engage? {athlete} kept volunteering.",
+    "Condition": "Jungler leads engages"
+  },
+  "UC00035_2": {
+    "Description": "{athlete} took on a hefty share of starting the fights.",
+    "Condition": "Jungler leads engages"
+  },
+  "UC00035_3": {
+    "Description": "{athlete} gave that engage button plenty of use.",
+    "Condition": "Jungler leads engages"
+  },
+  "UC00035_4": {
+    "Description": "With that share of engage cards, {athlete} looks like the team's starter pistol.",
+    "Condition": "Jungler leads engages"
+  },
+  "UC00036_0": {
+    "Description": "Another look at {athlete}'s deaths around objectives for the review.",
+    "Condition": "Team's most objective deaths"
+  },
+  "UC00036_1": {
+    "Description": "{athlete}, staying alive around objectives needs a proper look after this one.",
+    "Condition": "Team's most objective deaths"
+  },
+  "UC00037_0": {
+    "Description": "{athlete} went down first. My heart sank right at the start.",
+    "Condition": "Gave first blood"
+  },
+  "UC00038_0": {
+    "Description": "First tower down was {club1}'s. That made me wince.",
+    "Condition": "Lost first turret"
+  },
+  "UC00039_0": {
+    "Description": "{athlete} could borrow some teammates' aim with those ranged tactical cards.",
+    "Condition": "Team's lowest poke accuracy"
+  },
+  "UC00040_0": {
+    "Description": "Teammates could tutor {athlete} in dodging ranged tactical-card attacks.",
+    "Condition": "Team's lowest poke evasion"
+  },
+  "UC00041_0": {
+    "Description": "Don't let teammates steal all the teamfight accuracy limelight, {athlete}.",
+    "Condition": "Team's lowest fight accuracy"
+  },
+  "UC00042_0": {
+    "Description": "Time to learn some teamfight footwork from teammates, {athlete}.",
+    "Condition": "Team's lowest fight evasion"
+  },
+  "UC00043_0": {
+    "Description": "{athlete} wasn't exactly the team's busiest pusher today.",
+    "Condition": "Team's fewest pushes"
+  },
+  "UC00043_1": {
+    "Description": "{athlete}'s page in the push log looks quieter than some teammates'.",
+    "Condition": "Team's fewest pushes"
+  },
+  "UC00044_0": {
+    "Description": "Top lane like that? Full marks for {athlete}, agreed.",
+    "Condition": "Perfect top-lane score"
+  },
+  "UC00044_1": {
+    "Description": "{athlete} on {hero} filled out a perfect top-lane answer sheet.",
+    "Condition": "Perfect top-lane score"
+  },
+  "UC00044_2": {
+    "Description": "Didn't know {hero} could own the top-lane spotlight like that. Thanks, {athlete}.",
+    "Condition": "Perfect top-lane score"
+  },
+  "UC00045_0": {
+    "Description": "Welcome to {athlete}'s perfect-score mid-lane class.",
+    "Condition": "Perfect mid-lane score"
+  },
+  "UC00045_1": {
+    "Description": "Rival fan here. Even I'm applauding {athlete}'s perfect mid-lane score.",
+    "Condition": "Perfect mid-lane score"
+  },
+  "UC00046_0": {
+    "Description": "A perfect-score carry game. Take the spotlight, {athlete}.",
+    "Condition": "Perfect carry score"
+  },
+  "UC00046_1": {
+    "Description": "Saving this carry textbook. Author: {athlete}.",
+    "Condition": "Perfect carry score"
+  },
+  "UC00046_2": {
+    "Description": "{athlete} is my ideal carry template today.",
+    "Condition": "Perfect carry score"
+  },
+  "UC00047_0": {
+    "Description": "Support main here. I'll be studying that {athlete} game on repeat.",
+    "Condition": "Perfect support score"
+  },
+  "UC00047_1": {
+    "Description": "A perfect score shines just as bright on support. Well played, {athlete}.",
+    "Condition": "Perfect support score"
+  },
+  "UC00048_0": {
+    "Description": "Bring this {athlete} game when discussing top junglers.",
+    "Condition": "Perfect jungle score"
+  },
+  "UC00048_1": {
+    "Description": "{athlete} on {hero} just turned the jungle manual into gameplay.",
+    "Condition": "Perfect jungle score"
+  },
+  "UC00049_0": {
+    "Description": "With that jungle income, {athlete} might be running a bank out there.",
+    "Condition": "Jungler gold share ≥30%"
+  },
+  "UC00050_0": {
+    "Description": "{athlete} turned top lane into an MVP showcase on {hero}.",
+    "Condition": "Top-lane MVP"
+  },
+  "UC00051_0": {
+    "Description": "A team like this? Please keep playing together!",
+    "Condition": "Team sweeps top five scores"
+  },
+  "UC00051_1": {
+    "Description": "Top five on the ratings, all {club1}. Nice formation.",
+    "Condition": "Team sweeps top five scores"
+  },
+  "UC00051_2": {
+    "Description": "All five performances from {club1} look good together.",
+    "Condition": "Team sweeps top five scores"
+  },
+  "UC00051_3": {
+    "Description": "All five from {club1} booked the top half of the ratings page.",
+    "Condition": "Team sweeps top five scores"
+  },
+  "UC00052_0": {
+    "Description": "Read the ratings backwards and {athlete} comes first today.",
+    "Condition": "Match's lowest score"
+  },
+  "UC00052_1": {
+    "Description": "Had to scroll to the bottom for {athlete}. Didn't even reach six.",
+    "Condition": "Match's lowest score"
+  },
+  "UC00052_2": {
+    "Description": "Was looking for excuses for {athlete}. That last-place rating stopped me.",
+    "Condition": "Match's lowest score"
+  },
+  "UC00052_3": {
+    "Description": "Plenty of room to climb for {athlete} after that rating.",
+    "Condition": "Match's lowest score"
+  },
+  "UC00052_4": {
+    "Description": "I'll remember that low rating, {athlete}. Give us a better story next match.",
+    "Condition": "Match's lowest score"
+  },
+  "UC00053_0": {
+    "Description": "Picked that hero to see a show, {athlete}, not the bottom of the ratings.",
+    "Condition": "Match's lowest score"
+  },
+  "UC00054_0": {
+    "Description": "Zero kills, zero assists. {athlete} left two blanks on the form.",
+    "Condition": "No kills or assists"
+  },
+  "UC00055_0": {
+    "Description": "Team's fattest wallet, yet {athlete} sits in the bottom half of the ratings.",
+    "Condition": "High gold, low score"
+  },
+  "CC00001_0": {
+    "Description": "Watching {Athlete} perform is truly exhilarating, anticipating more splendid performances in the future!",
+    "Condition": ""
+  },
+  "CC00001_1": {
+    "Description": "I will reconsider my evaluation of {Athlete}, he is better than I imagined.",
+    "Condition": ""
+  },
+  "CC00001_2": {
+    "Description": "Very good. After this match, I believe more people will be watching {Athlete}'s performance.",
+    "Condition": ""
+  },
+  "CC00001_3": {
+    "Description": "{Athlete} performed steadily in the match and will surely show his unique style in the future.",
+    "Condition": ""
+  },
+  "CC00001_4": {
+    "Description": "Every time {Athlete} takes the field, you can feel the player's profound understanding of the game.",
+    "Condition": ""
+  },
+  "CC00001_5": {
+    "Description": "In this game, {Athlete}'s technique displayed an undeniable charm.",
+    "Condition": ""
+  },
+  "CC00001_6": {
+    "Description": "{Athlete}'s overall performance is quite solid, with promising potential.",
+    "Condition": ""
+  },
+  "CC00001_7": {
+    "Description": "Watching {Athlete}'s matches is always filled with anticipation, every move is captivating.",
+    "Condition": ""
+  },
+  "CC00001_8": {
+    "Description": "I don't deny that I underestimated {club1} before, but you must admit, {Athlete} seemed to be on another level in this game.",
+    "Condition": ""
+  },
+  "CC00001_9": {
+    "Description": "{Athlete} did perform well in this game indeed, {coach} from {club1} seems to have a knack for picking players.",
+    "Condition": ""
+  },
+  "CC00001_10": {
+    "Description": "I suggest {club1}'s next opponent consider countering {Athlete}'s {hero}.",
+    "Condition": ""
+  },
+  "CC00002_0": {
+    "Description": "{Athlete} had some flaws in this game, I believe he could have done better.",
+    "Condition": ""
+  },
+  "CC00002_1": {
+    "Description": "{Athlete}'s performance in this round was average.",
+    "Condition": ""
+  },
+  "CC00002_2": {
+    "Description": "{Athlete}’s performance is mediocre, perhaps needing more opportunities to stand out?",
+    "Condition": ""
+  },
+  "CC00002_3": {
+    "Description": "Although {Athlete}'s performance is not perfect, it is full of spirit and deserves respect.",
+    "Condition": ""
+  },
+  "CC00002_4": {
+    "Description": "This match is interesting, with {Athlete}'s performance having minor flaws but overall splendid.",
+    "Condition": ""
+  },
+  "CC00002_5": {
+    "Description": "It's evident that {Athlete} has put in effort, with room for improvement.",
+    "Condition": ""
+  },
+  "CC00002_6": {
+    "Description": "Today's match was tense and exciting, {Athlete}'s performance was decent, looking forward to further progress.",
+    "Condition": ""
+  },
+  "CC00002_7": {
+    "Description": "{Athlete} performed averagely in the game, hoping for greater breakthroughs in the future.",
+    "Condition": ""
+  },
+  "CC00002_8": {
+    "Description": "{Athlete} demonstrated technical prowess in the match but still needs to address some detail issues.",
+    "Condition": ""
+  },
+  "CC00002_9": {
+    "Description": "Sometimes {Athlete}'s decisions are puzzling, but overall, the performance is okay.",
+    "Condition": ""
+  },
+  "CC00002_10": {
+    "Description": "It's an exciting match, {Athlete}'s performance has flaws but remains entertaining.",
+    "Condition": ""
+  },
+  "CC00003_0": {
+    "Description": "Wow, {Athlete}'s performance today was disastrous, this match left me speechless.",
+    "Condition": ""
+  },
+  "CC00003_1": {
+    "Description": "{Athlete}'s performance was truly awful, the entire field was a minefield, how can the team win?",
+    "Condition": ""
+  },
+  "CC00003_2": {
+    "Description": "Speechless, {Athlete} played this round in a bewildering manner, the overall level needs improvement.",
+    "Condition": ""
+  },
+  "CC00003_3": {
+    "Description": "Watching {Athlete}'s performance, I wonder if they are playing a different game, no coordination at all.",
+    "Condition": ""
+  },
+  "CC00003_4": {
+    "Description": "Today's match, {Athlete}'s actions were like that of a beginner, no progress at all.",
+    "Condition": ""
+  },
+  "CC00003_5": {
+    "Description": "{Athlete}'s overall performance is truly frustrating, no wonder they lost the game.",
+    "Condition": ""
+  },
+  "CC00003_6": {
+    "Description": "{Athlete}'s performance in this match was like a nightmare, hoping for some reflection.",
+    "Condition": ""
+  },
+  "CC00003_7": {
+    "Description": "{Athlete}'s level is truly worrying, how can they compete at this level?",
+    "Condition": ""
+  },
+  "CC00003_8": {
+    "Description": "Seeing {Athlete} perform like this, I can't help but worry for the team.",
+    "Condition": ""
+  },
+  "CC00003_9": {
+    "Description": "{Athlete}'s overall performance is simply speechless, they are simply a burden.",
+    "Condition": ""
+  },
+  "CC00004_0": {
+    "Description": "The performance of {Athlete} is truly outstanding, with a high KDA ranking, perfectly demonstrating dominance!",
+    "Condition": ""
+  },
+  "CC00004_1": {
+    "Description": "Watching {Athlete} play in the match is like enjoying a feast of skills, impressive!",
+    "Condition": ""
+  },
+  "CC00004_2": {
+    "Description": "In this game, {Athlete} showed extraordinary tactical insight, as if playing with a god's eye view.",
+    "Condition": ""
+  },
+  "CC00004_3": {
+    "Description": "{Athlete}'s maneuvers are simply divine, leaving the opponents completely defenseless!",
+    "Condition": ""
+  },
+  "CC00004_4": {
+    "Description": "Every time I see {Athlete} play, I have the urge to scream, it's just too spectacular!",
+    "Condition": ""
+  },
+  "CC00004_5": {
+    "Description": "Better than I expected, the performance of {Athlete} in this game is truly spectacular!",
+    "Condition": ""
+  },
+  "CC00004_6": {
+    "Description": "{Athlete}'s performance not only demonstrates exceptional technical skills but also outstanding teamwork spirit.",
+    "Condition": ""
+  },
+  "CC00004_7": {
+    "Description": "In this game, {Athlete} made a strong presence that cannot be ignored!",
+    "Condition": ""
+  },
+  "CC00004_8": {
+    "Description": "{Athlete}'s maneuvers are impressive, and I feel like {league} might no longer be challenging enough for them.",
+    "Condition": ""
+  },
+  "CC00004_9": {
+    "Description": "Seeing {Athlete}'s performance in the game truly fills one with anticipation for {Athlete}'s future!",
+    "Condition": ""
+  },
+  "CC00004_10": {
+    "Description": "I've been following {Athlete} for a while now, and I must admit, they dominate in {league}!",
+    "Condition": ""
+  },
+  "CC00004_11": {
+    "Description": "Exceptional abilities, outstanding performance, an indispensable role in the team.",
+    "Condition": ""
+  },
+  "CC00004_12": {
+    "Description": "Not only technically proficient but also showing a strong team spirit. A player worthy of the coach's trust.",
+    "Condition": ""
+  },
+  "CC00004_13": {
+    "Description": "I hope {Athlete}'s {hero} won't leave any psychological shadow on {Athlete2}.",
+    "Condition": ""
+  },
+  "CC00004_14": {
+    "Description": "I don't usually give such high ratings to a player, but {Athlete}'s {hero} deserves an exception.",
+    "Condition": ""
+  },
+  "CC00004_15": {
+    "Description": "They've shown strong individual skill and deserve Coach {coach}'s trust.",
+    "Condition": ""
+  },
+  "CC00005_0": {
+    "Description": "{Athlete}'s overall performance is commendable, fulfilling their duties effectively.",
+    "Condition": ""
+  },
+  "CC00005_1": {
+    "Description": "{Athlete} has excelled in all aspects, but there is still room for improvement.",
+    "Condition": ""
+  },
+  "CC00005_2": {
+    "Description": "{Athlete} player's KDA ranks high throughout the game, showing excellence in all aspects.",
+    "Condition": ""
+  },
+  "CC00005_3": {
+    "Description": "{Athlete} player fully played their role in the game.",
+    "Condition": ""
+  },
+  "CC00005_4": {
+    "Description": "{Athlete} was the backbone of this match. I'm sure {club}'s fans are delighted.",
+    "Condition": ""
+  },
+  "CC00005_5": {
+    "Description": "Throughout the game, {Athlete} player maintained a high presence.",
+    "Condition": ""
+  },
+  "CC00005_6": {
+    "Description": "{Athlete} player has been contributing, with an overall good performance.",
+    "Condition": ""
+  },
+  "CC00005_7": {
+    "Description": "In this game, I saw the potential of {Athlete} player, a promising future ahead.",
+    "Condition": ""
+  },
+  "CC00005_8": {
+    "Description": "Although {Athlete} player's performance isn't particularly stunning, they still played a certain role.",
+    "Condition": ""
+  },
+  "CC00005_9": {
+    "Description": "{Athlete} player has a strong presence and is irreplaceable in the team!",
+    "Condition": ""
+  },
+  "CC00006_0": {
+    "Description": "I noticed in the game that although {Athlete} player's KDA is low, there's still room for improvement in their abilities.",
+    "Condition": ""
+  },
+  "CC00006_1": {
+    "Description": "While KDA might not be at the top, {Athlete}'s contribution in the game cannot be ignored.",
+    "Condition": ""
+  },
+  "CC00006_2": {
+    "Description": "Despite a relatively low KDA, {Athlete} exhibits good gaming awareness and skills.",
+    "Condition": ""
+  },
+  "CC00006_3": {
+    "Description": "I noticed that {Athlete}'s calm reaction speed under pressure in the game is commendable, but overall, they played fairly average in this match.",
+    "Condition": ""
+  },
+  "CC00006_4": {
+    "Description": "Although {Athlete}'s overall performance in the game was ordinary, they still demonstrated a resilient esports spirit.",
+    "Condition": ""
+  },
+  "CC00006_5": {
+    "Description": "Coach {coach} needs to train {Athlete} more. I think they can play better.",
+    "Condition": ""
+  },
+  "CC00006_6": {
+    "Description": "Listen up, {Athlete}, there are still many areas to explore with {hero}; you have potential, but you need to keep working hard.",
+    "Condition": ""
+  },
+  "CC00006_7": {
+    "Description": "I suggest {coach} consider that {Athlete} might need a hero more suited to them; the performance with this {hero} in this match was somewhat mediocre.",
+    "Condition": ""
+  },
+  "CC00006_8": {
+    "Description": "I actually quite like {club1}, but in this game, I felt {Athlete} lagged behind in some aspects.",
+    "Condition": ""
+  },
+  "CC00006_9": {
+    "Description": "If the team wants to improve, {Athlete} must perform even better.",
+    "Condition": ""
+  },
+  "CC00007_0": {
+    "Description": "In this game, {Athlete} really performed like a newbie.",
+    "Condition": ""
+  },
+  "CC00007_1": {
+    "Description": "It's surprising to see {Athlete}'s KDA ranking so low; hopefully, there will be some improvement in the next game.",
+    "Condition": ""
+  },
+  "CC00007_2": {
+    "Description": "{Athlete} was a stumbling block in the last game; if the team continues like this, it won't be good.",
+    "Condition": ""
+  },
+  "CC00007_3": {
+    "Description": "{Athlete}'s performance is a bit worrying; hopefully, they'll double down on training and avoid making mistakes.",
+    "Condition": ""
+  },
+  "CC00007_4": {
+    "Description": "{Athlete} made one mistake after another in this game; hopefully, there will be a turnaround in the subsequent matches.",
+    "Condition": ""
+  },
+  "CC00007_5": {
+    "Description": "After watching {Athlete}'s performance, I'm speechless; it was entertaining.",
+    "Condition": ""
+  },
+  "CC00007_6": {
+    "Description": "{Athlete} really didn't meet expectations this time; hopefully, they'll seriously analyze their experience in training and face the next challenge.",
+    "Condition": ""
+  },
+  "CC00007_7": {
+    "Description": "I bet {Athlete} was shocked by their mistakes in the last game.",
+    "Condition": ""
+  },
+  "CC00007_8": {
+    "Description": "I rarely find fault with players, but {Athlete} seemed like a beginner with {hero} in this match.",
+    "Condition": ""
+  },
+  "CC00007_9": {
+    "Description": "{Athlete}'s performance in this game was truly surprising; hopefully, they can quickly regain their form.",
+    "Condition": ""
+  },
+  "CC00008_0": {
+    "Description": "Securing six consecutive kills, {Athlete} displayed remarkable rhythm.",
+    "Condition": "Six-kill streak"
+  },
+  "CC00009_0": {
+    "Description": "Achieving a legendary feat in a professional match, {Athlete}'s performance was truly stunning.",
+    "Condition": "Legendary streak"
+  },
+  "CC00009_1": {
+    "Description": "I seldom see legends in {league}, but {Athlete}'s {hero} left a lasting impression on me.",
+    "Condition": "Legendary streak"
+  },
+  "CC00009_2": {
+    "Description": "The player's individual style was evident, with outstanding abilities; they performed exceptionally well in this match!",
+    "Condition": "Legendary streak"
+  },
+  "CC00009_3": {
+    "Description": "Played excellently, outstanding performance! They are my favorite type of {location} player.",
+    "Condition": "Legendary streak"
+  },
+  "CC00009_4": {
+    "Description": "If I were coaching, I'd consider {Athlete}'s {hero} as a trump card; their performance in this match was outstanding.",
+    "Condition": "Legendary streak"
+  },
+  "CC00009_5": {
+    "Description": "Because it's not common, let me explain to unfamiliar viewers: achieving a legendary feat means an eight-kill streak!",
+    "Condition": "Legendary streak"
+  },
+  "CC00009_6": {
+    "Description": "The perfect combination of individual skill and coaching tactics!",
+    "Condition": "Legendary streak"
+  },
+  "CC00009_7": {
+    "Description": "Bold and daring, achieving legendary status is entirely reasonable.",
+    "Condition": "Legendary streak"
+  },
+  "CC00010_0": {
+    "Description": "{Athlete}'s double kill effectively disrupted the opponent's rhythm.",
+    "Condition": "Double kill"
+  },
+  "CC00011_0": {
+    "Description": "{Athlete}'s triple kill was indeed impressive.",
+    "Condition": "Triple kill"
+  },
+  "CC00011_1": {
+    "Description": "A triple kill! {hero} had an excellent Turn.",
+    "Condition": "Triple kill"
+  },
+  "CC00012_0": {
+    "Description": "{Athlete} player's execution in securing a quadruple kill was exceptionally brilliant.",
+    "Condition": "Quadra kill"
+  },
+  "CC00012_1": {
+    "Description": "{Athlete} is quite impressive, with solid skills and a stable mindset, which are exactly the qualities needed to secure a quadruple kill.",
+    "Condition": "Quadra kill"
+  },
+  "CC00012_2": {
+    "Description": "Played very well, and {Athlete}'s ability to secure a quadruple kill truly reflects their skills.",
+    "Condition": "Quadra kill"
+  },
+  "CC00013_0": {
+    "Description": "Securing a pentakill, it's certain that {Athlete} is the star of this match.",
+    "Condition": "Pentakill"
+  },
+  "CC00013_1": {
+    "Description": "{Athlete}'s abilities are remarkable, and players who achieve pentakills in {league} are rare.",
+    "Condition": "Pentakill"
+  },
+  "CC00013_2": {
+    "Description": "Top-notch skills, this pentakill is proof, now I'm also a fan of {Athlete}!",
+    "Condition": "Pentakill"
+  },
+  "CC00013_3": {
+    "Description": "Double kill, triple kill, quadruple kill, pentakill, this sequence of plays was executed perfectly, showcasing {hero}'s specialties to the fullest.",
+    "Condition": "Pentakill"
+  },
+  "CC00013_4": {
+    "Description": "{Athlete} is a highly talented player, and this pentakill is a testament to their talent.",
+    "Condition": "Pentakill"
+  },
+  "CC00013_5": {
+    "Description": "{Athlete} from {club1} delivered a massacre! Pentakill!",
+    "Condition": "Pentakill"
+  },
+  "CC00013_6": {
+    "Description": "This pentakill perfectly showcases their precise execution of the coach's tactics.",
+    "Condition": "Pentakill"
+  },
+  "CC00013_7": {
+    "Description": "Too strong! I rarely praise a player like this, but {Athlete} deserves it! The pentakill says it all!",
+    "Condition": "Pentakill"
+  },
+  "CC00013_8": {
+    "Description": "I rarely see {hero} perform this well, a pentakill? {Athlete} is just too incredible.",
+    "Condition": "Pentakill"
+  },
+  "CC00014_0": {
+    "Description": "{Athlete} player is indeed solid, leaving no chance for opponents to secure kills.",
+    "Condition": "Deathless"
+  },
+  "CC00014_1": {
+    "Description": "{Athlete2} couldn't even find an opportunity to coordinate with teammates to kill {Athlete}, well done {Athlete}!",
+    "Condition": "Deathless"
+  },
+  "CC00014_2": {
+    "Description": "I've never questioned {club2}'s offensive capabilities, but today, I think we need a rethink.",
+    "Condition": "Deathless"
+  },
+  "CC00015_0": {
+    "Description": "The team's kills are all related to {Athlete}, such control over the rhythm is truly rare.",
+    "Condition": "100% kill participation"
+  },
+  "CC00015_1": {
+    "Description": "Everything is under control, {hero} participated in all the attacks! {Athlete} dominated the game!",
+    "Condition": "100% kill participation"
+  },
+  "CC00015_2": {
+    "Description": "{club1} heavily relies on {Athlete}'s offensive abilities in this match, it's obvious that {Athlete} is trustworthy.",
+    "Condition": "100% kill participation"
+  },
+  "CC00015_3": {
+    "Description": "{club2} needs to learn from this, if facing {club1} again next time, they must limit {Athlete}'s offense.",
+    "Condition": "100% kill participation"
+  },
+  "CC00016_0": {
+    "Description": "Thanks to outstanding pushing efficiency, {Athlete} smoothly secured the first tower.",
+    "Condition": "First turret"
+  },
+  "CC00017_0": {
+    "Description": "The first blood secured by {Athlete} was a crucial rhythm point.",
+    "Condition": "First blood"
+  },
+  "CC00017_1": {
+    "Description": "A good performance, seizing the opportunity, {Athlete} secured the first blood.",
+    "Condition": "First blood"
+  },
+  "CC00017_2": {
+    "Description": "{club1}'s offensive organization is not bad, and {Athlete} smoothly secured the first blood.",
+    "Condition": "First blood"
+  },
+  "CC00018_0": {
+    "Description": "The {Athlete} player plays a vital role in team fights, particularly in resource allocation.",
+    "Condition": "Most objective-fight kills"
+  },
+  "CC00019_0": {
+    "Description": "From the damage inflicted on defensive towers, the {Athlete} player is truly a relentless pushing machine.",
+    "Condition": "Turret damage share ≥40%"
+  },
+  "CC00019_1": {
+    "Description": "Absorbing a considerable amount of damage, the {Athlete} player creates ample space for teammates to shine.",
+    "Condition": "Turret damage share ≥40%"
+  },
+  "CC00020_0": {
+    "Description": "Dominating in the lane, the {Athlete} player's maneuvers during clashes are often impressive.",
+    "Condition": "Team's most pushes"
+  },
+  "CC00021_0": {
+    "Description": "The {Athlete} player demonstrates a remarkably high attack accuracy rate on the battlefield.",
+    "Condition": "Team's best poke accuracy"
+  },
+  "CC00022_0": {
+    "Description": "With intense focus, the {Athlete} player makes it difficult for opponents to land hits.",
+    "Condition": "Team's best poke evasion"
+  },
+  "CC00023_0": {
+    "Description": "During team fights, the {Athlete} player's high attack accuracy rate is truly remarkable.",
+    "Condition": "Team's best fight accuracy"
+  },
+  "CC00024_0": {
+    "Description": "The {Athlete} player's performance in team fights is impressive, evading many enemy attacks.",
+    "Condition": "Team's best fight evasion"
+  },
+  "CC00025_0": {
+    "Description": "Highly effective at soaking up damage, the {Athlete} player excels at buying time and creating opportunities for teammates.",
+    "Condition": "High damage taken"
+  },
+  "CC00025_1": {
+    "Description": "The {Athlete}'s performance in resource-based team fights is quite remarkable.",
+    "Condition": "High damage taken"
+  },
+  "CC00025_2": {
+    "Description": "{Athlete}'s defense is an impregnable fortress, giving the team a solid defensive line.",
+    "Condition": "High damage taken"
+  },
+  "CC00025_3": {
+    "Description": "Like a battlefield engineer, the {Athlete} creates an immortal fortress for the team on the map.",
+    "Condition": "High damage taken"
+  },
+  "CC00025_4": {
+    "Description": "The defensive towers controlled by the {Athlete} are like indestructible fortresses, presenting an insurmountable obstacle to every enemy assault.",
+    "Condition": "High damage taken"
+  },
+  "CC00026_0": {
+    "Description": "Demonstrated strong defensive abilities, providing the team with a greater sense of security.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00026_1": {
+    "Description": "{Athlete}'s attacks surged like a torrent, and each move by {hero} was an unpredictable storm.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00026_2": {
+    "Description": "Their individual skill filled the match with tension and excitement, with {Athlete} repeatedly securing crucial kills for the team.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00026_3": {
+    "Description": "I believe {club2} is completely unable to stop {Athlete}'s performance; {Athlete} is far ahead in terms of kills during the match.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00026_4": {
+    "Description": "Frequent successful kills throughout the match secure advantages for the team.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00026_5": {
+    "Description": "The {Athlete} frequently secures kills during matches, a vital factor in the team's victories.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00026_6": {
+    "Description": "Their outstanding kill rate in battles, coupled with their remarkable performance, plays a crucial role in matches.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00026_7": {
+    "Description": "Frequently achieving critical kills is a key driving force behind the team's victories.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00026_8": {
+    "Description": "The {Athlete} frequently securing kills during matches is an indispensable force in the team's success.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00026_9": {
+    "Description": "{Athlete}'s kill rate in fights exceeds most athletes', and their frequent crucial kills are a major force behind the team's victories.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00026_10": {
+    "Description": "{Athlete}'s frequent kills are indispensable to the team's victory.",
+    "Condition": "Kill share ≥40%"
+  },
+  "CC00027_0": {
+    "Description": "Each of the {Athlete}'s attacks reverberates like thunder, leaving a profound impression on opponents.",
+    "Condition": "Gold share ≥30%"
+  },
+  "CC00027_1": {
+    "Description": "{Athlete}'s damage is like an alchemist's magic, turning every attack into a golden moment for the team.",
+    "Condition": "Gold share ≥30%"
+  },
+  "CC00027_2": {
+    "Description": "{Athlete}'s damage per Turn is outstanding, making them the team's main damage source and a serious threat to opponents.",
+    "Condition": "Gold share ≥30%"
+  },
+  "CC00027_3": {
+    "Description": "As the main output source for the team, they continuously apply pressure to opponents.",
+    "Condition": "Gold share ≥30%"
+  },
+  "CC00027_4": {
+    "Description": "{Athlete} deals exceptional damage as the team's main damage source, landing devastating blows on opponents.",
+    "Condition": "Gold share ≥30%"
+  },
+  "CC00027_5": {
+    "Description": "Like the climax of a musical piece, their passionate bursts inject infinite dynamism into the game.",
+    "Condition": "Gold share ≥30%"
+  },
+  "UC00004_17": {
+    "Description": "This game's raid boss: {athlete}.",
+    "Condition": "MVP"
+  },
+  "UC00004_18": {
+    "Description": "{athlete} earned the right to say, 'Watch this.'",
+    "Condition": "MVP"
+  },
+  "UC00006_9": {
+    "Description": "{athlete}: did everything I could. Still staring at DEFEAT.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00006_10": {
+    "Description": "Lost the game, but {athlete}'s haters will need a different VOD.",
+    "Condition": "SVP score ≥8"
+  },
+  "UC00007_25": {
+    "Description": "{athlete} has unlocked flame immunity for this game.",
+    "Condition": ""
+  },
+  "UC00007_26": {
+    "Description": "Haters, say something! ...Yeah, hard to argue with that 10 from {athlete}.",
+    "Condition": ""
+  },
+  "UC00008_30": {
+    "Description": "{athlete} brought the sauce. Save some for next game, too.",
+    "Condition": ""
+  },
+  "UC00008_31": {
+    "Description": "Said 'mid' out loud. Already hit like on {athlete}.",
+    "Condition": ""
+  },
+  "UC00009_20": {
+    "Description": "Can't hype {athlete} to the moon for this one. Can't launch a full rant either.",
+    "Condition": ""
+  },
+  "UC00009_21": {
+    "Description": "{athlete}, detailed analysis can wait. My chat review is stuck on 'decent.'",
+    "Condition": ""
+  },
+  "UC00010_17": {
+    "Description": "Watching that game from {athlete} brought my pro-player delusions back.",
+    "Condition": ""
+  },
+  "UC00010_18": {
+    "Description": "{athlete}, the co-streamers got a little too much material out of this one.",
+    "Condition": ""
+  },
+  "UC00015_6": {
+    "Description": "Quadra! Had 'PENTA' typed out. Couldn't hit send.",
+    "Condition": "Quadra kill"
+  },
+  "UC00015_7": {
+    "Description": "{athlete} got the hype this high. Chat will have to supply the fifth.",
+    "Condition": "Quadra kill"
+  },
+  "UC00016_11": {
+    "Description": "Penta announced. Chat vocabulary reduced to: GOAT.",
+    "Condition": "Pentakill"
+  },
+  "UC00016_12": {
+    "Description": "{athlete}: hold on, I want all five names.",
+    "Condition": "Pentakill"
+  },
+  "UC00019_1": {
+    "Description": "First turret secured. {athlete} got a head start on the demolition bar.",
+    "Condition": "First turret"
+  },
+  "UC00019_2": {
+    "Description": "{athlete}: delivery for first turret? I'll sign for that.",
+    "Condition": "First turret"
+  },
+  "UC00020_2": {
+    "Description": "First blood! {athlete} got chat's 'HERE WE GO' out early.",
+    "Condition": "First blood"
+  },
+  "UC00020_3": {
+    "Description": "Everyone was waiting for content. {athlete} served first blood.",
+    "Condition": "First blood"
+  },
+  "UC00022_1": {
+    "Description": "For {athlete}, turrets are the actual job description.",
+    "Condition": "Turret damage share ≥40%"
+  },
+  "UC00022_2": {
+    "Description": "{athlete} knows the turret business. An expert in structural damage.",
+    "Condition": "Turret damage share ≥40%"
+  },
+  "UC00030_11": {
+    "Description": "Pure carry work from {athlete}. Talk all you want, the damage chart is right there.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_12": {
+    "Description": "Give {athlete}'s damage its own page on the scoreboard.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00035_5": {
+    "Description": "{athlete}: stop macroing around my patience. Engage!",
+    "Condition": "Jungler leads engages"
+  },
+  "UC00035_6": {
+    "Description": "Starting fights? {athlete} keeps picking 'I'll go first.'",
+    "Condition": "Jungler leads engages"
+  },
+  "UC00055_1": {
+    "Description": "Top dog in team gold, bottom half in match ratings. Quite the split, {athlete}.",
+    "Condition": "High gold, low score"
+  },
+  "UC00055_2": {
+    "Description": "{athlete}'s wallet flies first class. The rating is seated in the back half.",
+    "Condition": "High gold, low score"
+  },
+  "UC00056_0": {
+    "Description": "{athlete} ran on crumbs and served a full damage buffet.",
+    "Condition": "Low gold, high damage"
+  },
+  "UC00056_1": {
+    "Description": "Small gold portion, supersized damage. {athlete} knows value.",
+    "Condition": "Low gold, high damage"
+  },
+  "UC00056_2": {
+    "Description": "Budget funding, premium firepower. That's {athlete}.",
+    "Condition": "Low gold, high damage"
+  },
+  "UC00056_3": {
+    "Description": "Gold chart said {athlete} was under pressure. Damage chart says the opponents were.",
+    "Condition": "Low gold, high damage"
+  },
+  "UC00057_0": {
+    "Description": "{athlete} kept the KDA clean while actually showing up for the action.",
+    "Condition": "Deathless, high participation"
+  },
+  "UC00057_1": {
+    "Description": "{athlete}: clean scoreline, plenty of participation. Both, please.",
+    "Condition": "Deathless, high participation"
+  },
+  "UC00057_2": {
+    "Description": "High participation, zero deaths. Hard to call {athlete} 'just a KDA player' here.",
+    "Condition": "Deathless, high participation"
+  },
+  "UC00057_3": {
+    "Description": "{athlete}'s death column: day off. Kills and assists: fully booked.",
+    "Condition": "Deathless, high participation"
+  },
+  "UC00058_0": {
+    "Description": "Kill column empty, assists in bulk. {athlete} found a different business model.",
+    "Condition": "No kills, high assists"
+  },
+  "UC00058_1": {
+    "Description": "Hold the zero-kill roast for {athlete}. You haven't read the assists yet.",
+    "Condition": "No kills, high assists"
+  },
+  "UC00058_2": {
+    "Description": "For {athlete}'s impact, keep reading past the K on that scoreline.",
+    "Condition": "No kills, high assists"
+  },
+  "UC00058_3": {
+    "Description": "No kills banked, assists everywhere. {athlete} is the premium utility package.",
+    "Condition": "No kills, high assists"
+  },
+  "CCP_G1_0": {
+    "Description": "I used to wonder why anyone believed in you. Now I say, just believe."
+  },
+  "CCP_G2_0": {
+    "Description": "You're starting to look like a real talent. My eyes still work sometimes."
+  },
+  "CCP_G3_0": {
+    "Description": "Somewhere between genius and an experiment. I'll watch one more match."
+  },
+  "CCP_G4_0": {
+    "Description": "Your thinking is three patches ahead of mine. I can't keep up yet."
+  },
+  "CCP_G5_0": {
+    "Description": "This match defies explanation. Send it to the research lab."
+  },
+  "CCP_00_1_0": {
+    "Description": "You look like a champion today. I'm putting my faith in you.",
+    "Condition": "Random score bonus +2"
+  },
+  "CCP_00_2_0": {
+    "Description": "My gut says to dock a few points. I understand if you disagree.",
+    "Condition": "Random score penalty -2"
+  },
+  "CCP_00_3_0": {
+    "Description": "Take the award. I'll keep my reservations. Experts can disagree.",
+    "Condition": "MVP with random score penalty"
+  },
+  "CCP_00_4_0": {
+    "Description": "When everyone doubts you, someone has to keep believing.",
+    "Condition": "Low rating with random score bonus"
+  },
+  "CCP_00_5_0": {
+    "Description": "A little cold water, so you don't pop the champagne too soon.",
+    "Condition": "High rating with random score penalty"
+  },
+  "CCP_G1_1": {
+    "Description": "This investment finally calls for champagne."
+  },
+  "CCP_G2_1": {
+    "Description": "A healthy return. Worth holding on to."
+  },
+  "CCP_G3_1": {
+    "Description": "Stay on the watchlist. Further investment can wait."
+  },
+  "CCP_G4_1": {
+    "Description": "I invested in potential. Why am I getting an R&D report?"
+  },
+  "CCP_G5_1": {
+    "Description": "If I keep believing, we'll both go bankrupt."
+  },
+  "CCP_01_1_1": {
+    "Description": "For now, my money is safe in your hands.",
+    "Condition": "Most gold on the team"
+  },
+  "CCP_01_2_1": {
+    "Description": "The shopkeeper ought to greet you as a VIP today.",
+    "Condition": "Most gold in the match"
+  },
+  "CCP_01_3_1": {
+    "Description": "We funded a luxury roster. Don't give us scrim results.",
+    "Condition": "High gold, low rating"
+  },
+  "CCP_01_4_1": {
+    "Description": "Fill your pockets first. Dreams don't buy equipment.",
+    "Condition": "Least gold on the team"
+  },
+  "CCP_01_5_1": {
+    "Description": "You had all the capital. Must I still explain why your best wasn't enough?",
+    "Condition": "Most gold on the team in a loss"
+  },
+  "CCP_G1_2": {
+    "Description": "At last, a match I can watch without worrying about my blood pressure."
+  },
+  "CCP_G2_2": {
+    "Description": "Keep it up. I just put the blood pressure monitor away."
+  },
+  "CCP_G3_2": {
+    "Description": "Hold the praise. I need to watch the replay."
+  },
+  "CCP_G4_2": {
+    "Description": "Keep playing like that and I'll tilt before your opponents do."
+  },
+  "CCP_G5_2": {
+    "Description": "Where's the pause button? I need a moment."
+  },
+  "CCP_02_1_2": {
+    "Description": "Still standing for the post-match interview. Lovely.",
+    "Condition": "Zero deaths"
+  },
+  "CCP_02_2_2": {
+    "Description": "At least someone on this team recognizes danger.",
+    "Condition": "Fewest deaths on the team"
+  },
+  "CCP_02_3_2": {
+    "Description": "Job done, everyone safe. More of this, please.",
+    "Condition": "Zero deaths with kill participation"
+  },
+  "CCP_02_4_2": {
+    "Description": "Are you getting a little too attached to the respawn point?",
+    "Condition": "Most deaths on the team"
+  },
+  "CCP_02_5_2": {
+    "Description": "Before I praise you, let me catch my breath.",
+    "Condition": "MVP with most deaths on the team"
+  },
+  "CCP_G1_3": {
+    "Description": "No fan defense required. The performance speaks for itself."
+  },
+  "CCP_G2_3": {
+    "Description": "Praise upheld. No objections for now."
+  },
+  "CCP_G3_3": {
+    "Description": "A normal performance. Too early for a championship formula."
+  },
+  "CCP_G4_3": {
+    "Description": "Submit actual results. Pregame boasts don't count as points."
+  },
+  "CCP_G5_3": {
+    "Description": "This court rejects 'next time' as a defense for this match."
+  },
+  "CCP_03_1_3": {
+    "Description": "This verdict requires a performance that survives every check.",
+    "Condition": "Highest weighted KDA on the team"
+  },
+  "CCP_03_2_3": {
+    "Description": "This court recognizes contribution, not who landed the last hit.",
+    "Condition": "Zero kills, most assists on the team"
+  },
+  "CCP_03_3_3": {
+    "Description": "Your name belongs in your teammates' highlights too.",
+    "Condition": "More assists than kills"
+  },
+  "CCP_03_4_3": {
+    "Description": "A highlight reel cannot replace the full replay.",
+    "Condition": "High kills and deaths"
+  },
+  "CCP_03_5_3": {
+    "Description": "Neither camera nor records found you. Please explain your involvement.",
+    "Condition": "Zero kills and zero assists"
+  },
+  "CCP_G1_4": {
+    "Description": "Clip that separately! Tonight's highlights need it!"
+  },
+  "CCP_G2_4": {
+    "Description": "The camera's on you. Give us something for the cover!"
+  },
+  "CCP_G3_4": {
+    "Description": "The feature's over. Still waiting for the highlight."
+  },
+  "CCP_G4_4": {
+    "Description": "Chat's having fun. Why does the coach look angrier by the second?"
+  },
+  "CCP_G5_4": {
+    "Description": "Enough footage for three episodes. You might not want to watch them."
+  },
+  "CCP_04_1_4": {
+    "Description": "Stay on that camera! There's more in those cards!",
+    "Condition": "Most cards played on the team"
+  },
+  "CCP_04_2_4": {
+    "Description": "Today's footage library depends on you!",
+    "Condition": "Most cards played in the match"
+  },
+  "CCP_04_3_4": {
+    "Description": "The feature ended and you didn't even show a trailer.",
+    "Condition": "No cards played"
+  },
+  "CCP_04_4_4": {
+    "Description": "The trailer promised a title run. Why was the feature an experiment?",
+    "Condition": "Many cards played, low rating"
+  },
+  "CCP_04_5_4": {
+    "Description": "No best actor award, but best scene-stealer is yours!",
+    "Condition": "Most cards played on the team, not MVP"
+  },
+  "CCP_G1_5": {
+    "Description": "With you around, your teammates really can believe!"
+  },
+  "CCP_G2_5": {
+    "Description": "Well played! Let's go again next match!"
+  },
+  "CCP_G3_5": {
+    "Description": "You can do better. Don't write yourself off yet."
+  },
+  "CCP_G4_5": {
+    "Description": "We'll review the problems together. 'My bad' isn't the end of it."
+  },
+  "CCP_G5_5": {
+    "Description": "That hurt everyone. Keep the team together and try again."
+  },
+  "CCP_05_1_5": {
+    "Description": "When the teammates' highlights are done, add a special thanks for you.",
+    "Condition": "Most assists on the team"
+  },
+  "CCP_05_2_5": {
+    "Description": "The cameras chased everyone else. I didn't overlook you.",
+    "Condition": "Zero kills, high assists"
+  },
+  "CCP_05_3_5": {
+    "Description": "With you here, everyone has more reason to believe.",
+    "Condition": "More assists than kills"
+  },
+  "CCP_05_4_5": {
+    "Description": "Next celebration, do more than pose at the side. Let's all do the work.",
+    "Condition": "Zero assists"
+  },
+  "CCP_05_5_5": {
+    "Description": "I'll be the one to say you gave it your all.",
+    "Condition": "SVP with most assists on the team"
+  },
+  "CCP_G1_6": {
+    "Description": "Now they should worry about catching up to you."
+  },
+  "CCP_G2_6": {
+    "Description": "Good. Still too early for champagne."
+  },
+  "CCP_G3_6": {
+    "Description": "Save that scrim confidence until you've actually won."
+  },
+  "CCP_G4_6": {
+    "Description": "Prove yourself before declaring yourself the answer to the meta."
+  },
+  "CCP_G5_6": {
+    "Description": "So that's your quality check result?"
+  },
+  "CCP_06_1_6": {
+    "Description": "Keep pressing. Don't let them think this is negotiable.",
+    "Condition": "Gold lead over lane opponent"
+  },
+  "CCP_06_2_6": {
+    "Description": "This side is yours. The rest need to catch up.",
+    "Condition": "Largest lane gold advantage on the team"
+  },
+  "CCP_06_3_6": {
+    "Description": "You can repeat those pregame words now.",
+    "Condition": "Won with a lane gold lead"
+  },
+  "CCP_06_4_6": {
+    "Description": "Next time we meet, I want answers, not explanations.",
+    "Condition": "Lost with a lane gold deficit"
+  },
+  "CCP_06_5_6": {
+    "Description": "Stop checking your team rank. Your real rival is across the lane.",
+    "Condition": "Most team gold, still behind lane opponent"
+  },
+  "CCP_G1_7": {
+    "Description": "That's the spirit! I'm backing you next match too!"
+  },
+  "CCP_G2_7": {
+    "Description": "Good play! Squeeze them a little harder!"
+  },
+  "CCP_G3_7": {
+    "Description": "Don't just make me nod. Make me jump out of my chair!"
+  },
+  "CCP_G4_7": {
+    "Description": "Opportunity's right in your face. Who's supposed to authorize the engage?"
+  },
+  "CCP_G5_7": {
+    "Description": "I want to rip off this headset and play myself!"
+  },
+  "CCP_07_1_7": {
+    "Description": "At last, someone makes 'follow me in' mean something!",
+    "Condition": "Most Initiate cards played on the team"
+  },
+  "CCP_07_2_7": {
+    "Description": "Anyone hoping to farm in peace has to ask you first!",
+    "Condition": "Most Initiate cards played in the match"
+  },
+  "CCP_07_3_7": {
+    "Description": "Fight, come back, call the next one. Let's go again!",
+    "Condition": "Initiated fights with zero deaths"
+  },
+  "CCP_07_4_7": {
+    "Description": "Is your mic broken? Why wait for someone else to call every engage?",
+    "Condition": "No Initiate cards played"
+  },
+  "CCP_07_5_7": {
+    "Description": "Come back after engaging, buddy. We need you for the next call!",
+    "Condition": "Most Initiate cards and deaths on the team"
+  },
+  "CCP_G1_8": {
+    "Description": "Praise is deserved. Save the championship formulas for later."
+  },
+  "CCP_G2_8": {
+    "Description": "Well played. Consistency matters more than making a legend."
+  },
+  "CCP_G3_8": {
+    "Description": "An ordinary match. No need to crown gods or name scapegoats."
+  },
+  "CCP_G4_8": {
+    "Description": "Cool down first. The review has only just started."
+  },
+  "CCP_G5_8": {
+    "Description": "The performance was poor. We still need to discuss each problem clearly."
+  },
+  "CCP_08_1_8": {
+    "Description": "You earned the spotlight today. Remember your teammates too.",
+    "Condition": "Highest rating in the match"
+  },
+  "CCP_08_2_8": {
+    "Description": "Take responsibility, but not for every possible way the team lost.",
+    "Condition": "Lowest rating in the match"
+  },
+  "CCP_08_3_8": {
+    "Description": "That's plenty of praise. Any more and we're inventing a legend.",
+    "Condition": "Rating ≥9"
+  },
+  "CCP_08_4_8": {
+    "Description": "Hold the public trial. Let the replay tell the whole story.",
+    "Condition": "Rating <4"
+  },
+  "CCP_08_5_8": {
+    "Description": "The award suits you. The others deserve applause too.",
+    "Condition": "MVP lead ≤{threshold} points"
+  },
+  "CCP_G1_9": {
+    "Description": "Today, you gave everyone a reason to believe without worry."
+  },
+  "CCP_G2_9": {
+    "Description": "Reassuring to watch. Someone finally caught the team's rhythm."
+  },
+  "CCP_G3_9": {
+    "Description": "No highlight moment doesn't mean the match had no value."
+  },
+  "CCP_G4_9": {
+    "Description": "Before you say 'my bad,' tell us what made it difficult."
+  },
+  "CCP_G5_9": {
+    "Description": "Take off the headset and rest. Find yourself again next match."
+  },
+  "CCP_09_1_9": {
+    "Description": "This time, the camera can stay on you a little longer.",
+    "Condition": "SUP MVP"
+  },
+  "CCP_09_2_9": {
+    "Description": "You weren't in the kill feed. I saw you all along.",
+    "Condition": "SUP with zero kills and some assists"
+  },
+  "CCP_09_3_9": {
+    "Description": "Don't let everything you skipped in the shop turn into quiet resentment.",
+    "Condition": "SUP with least gold on the team"
+  },
+  "CCP_09_4_9": {
+    "Description": "Everyone trusts the carry. I'd like to thank the one supporting them.",
+    "Condition": "SUP with most assists on the team"
+  },
+  "CCP_09_5_9": {
+    "Description": "Leave yourself a way out next time too, all right?",
+    "Condition": "SUP with high deaths"
+  },
+  "CCP_G1_10": {
+    "Description": "Quality check passed."
+  },
+  "CCP_G2_10": {
+    "Description": "Good. Faster next time."
+  },
+  "CCP_G3_10": {
+    "Description": "Not enough for a winning formula yet."
+  },
+  "CCP_G4_10": {
+    "Description": "Fewer highlights. More replay review."
+  },
+  "CCP_G5_10": {
+    "Description": "Skip the faith. Practice first."
+  },
+  "CCP_10_1_10": {
+    "Description": "When it was time to finish, you didn't hesitate.",
+    "Condition": "Most kills on the team"
+  },
+  "CCP_10_2_10": {
+    "Description": "They all have to face you in the end.",
+    "Condition": "Most kills in the match"
+  },
+  "CCP_10_3_10": {
+    "Description": "The blade is sharp. Don't leave your team with just one.",
+    "Condition": "Kill share >50%"
+  },
+  "CCP_10_4_10": {
+    "Description": "Good setup. Needs a better finish.",
+    "Condition": "Zero kills with some assists"
+  },
+  "CCP_10_5_10": {
+    "Description": "Stay alive long enough to draw your blade.",
+    "Condition": "More deaths than kills"
+  },
+  "CCP_G1_11": {
+    "Description": "No need for your fans to supply the damage today. Good."
+  },
+  "CCP_G2_11": {
+    "Description": "Quality check passed. Two fewer paragraphs of excuses needed."
+  },
+  "CCP_G3_11": {
+    "Description": "Average results don't need an epic post-match write-up."
+  },
+  "CCP_G4_11": {
+    "Description": "R&D results received. Still waiting for match results."
+  },
+  "CCP_G5_11": {
+    "Description": "Keep the replay. No 'unable to reproduce' excuses next time."
+  },
+  "CCP_11_1_11": {
+    "Description": "The stats know who's working better than chat does.",
+    "Condition": "Most damage on the team"
+  },
+  "CCP_11_2_11": {
+    "Description": "They're fighting over highlights. You've already done the work.",
+    "Condition": "Most damage in the match"
+  },
+  "CCP_11_3_11": {
+    "Description": "Someone took the credit. You still have the original.",
+    "Condition": "Zero kills, most damage on the team"
+  },
+  "CCP_11_4_11": {
+    "Description": "It's your choice to use a top-end PC for a screensaver.",
+    "Condition": "Most gold, least damage on the team"
+  },
+  "CCP_11_5_11": {
+    "Description": "There's evidence you tried, and evidence you fed. Submit both.",
+    "Condition": "Most damage and deaths on the team"
+  },
+  "CCP_G1_13": {
+    "Description": "That's it! Beat them before they can even find an excuse!"
+  },
+  "CCP_G2_13": {
+    "Description": "Go harder! Don't even let them say they still believe!"
+  },
+  "CCP_G3_13": {
+    "Description": "Still missing that final spark. Push forward!"
+  },
+  "CCP_G4_13": {
+    "Description": "Don't turn an opening into a marathon. Start fighting!"
+  },
+  "CCP_G5_13": {
+    "Description": "How will you win while hesitating? Show some fire!"
+  },
+  "CCP_13_1_13": {
+    "Description": "The blade is out. Keep them scared to the finish!",
+    "Condition": "First blood"
+  },
+  "CCP_13_2_13": {
+    "Description": "You've cracked them open. Keep pressing all the way!",
+    "Condition": "First turret"
+  },
+  "CCP_13_3_13": {
+    "Description": "Why wait for late game? Win it right now!",
+    "Condition": "Secured first blood and first turret"
+  },
+  "CCP_13_4_13": {
+    "Description": "Who struck first doesn't matter. Take the game back!",
+    "Condition": "Lost first blood and first turret"
+  },
+  "CCP_13_5_13": {
+    "Description": "Beautiful! Leave their late-game lineup for the replay!",
+    "Condition": "Early objective and win before turn {roundLimit}"
+  },
+  "CCP_G1_14": {
+    "Description": "That's how you earn your teammates' trust!"
+  },
+  "CCP_G2_14": {
+    "Description": "Good game. Keep it up next time, and stay grounded!"
+  },
+  "CCP_G3_14": {
+    "Description": "Put the champagne away. There's still work to do!"
+  },
+  "CCP_G4_14": {
+    "Description": "Does saying 'my bad' make the problem disappear?"
+  },
+  "CCP_G5_14": {
+    "Description": "Keep the headset on. Roll the replay!"
+  },
+  "CCP_14_1_14": {
+    "Description": "Always there when called. That's a teammate you can count on!",
+    "Condition": "Highest teamfight participation on the team"
+  },
+  "CCP_14_2_14": {
+    "Description": "Do you own the jungle? Can't you hear the fight outside?",
+    "Condition": "Most gold, lowest teamfight participation on the team"
+  },
+  "CCP_14_3_14": {
+    "Description": "Five queued up. Why is one missing when the fight starts?",
+    "Condition": "No teamfight participation"
+  },
+  "CCP_14_4_14": {
+    "Description": "You got none of the resources, yet never refused the call.",
+    "Condition": "Highest teamfight participation, least gold on the team"
+  },
+  "CCP_14_5_14": {
+    "Description": "I know you'll follow, but this isn't a queue back to the fountain!",
+    "Condition": "Highest teamfight participation and deaths on the team"
+  },
+  "CCP_G1_15": {
+    "Description": "You really lived up to everyone's faith today!"
+  },
+  "CCP_G2_15": {
+    "Description": "Nice! Another match might bring another surprise!"
+  },
+  "CCP_G3_15": {
+    "Description": "Let this match go. The next one's still unwritten."
+  },
+  "CCP_G4_15": {
+    "Description": "Even experiments need results. Let's fix one problem first!"
+  },
+  "CCP_G5_15": {
+    "Description": "Take a breather today. I'll be waiting for your comeback."
+  },
+  "CCP_15_1_15": {
+    "Description": "Today, I'm putting a little extra faith in you!",
+    "Condition": "Random score bonus ≥{threshold}"
+  },
+  "CCP_15_2_15": {
+    "Description": "Don't be nervous in the interview. You've earned some self-praise!",
+    "Condition": "MVP"
+  },
+  "CCP_15_3_15": {
+    "Description": "You can accept it proudly: you gave it your all.",
+    "Condition": "SVP"
+  },
+  "CCP_15_4_15": {
+    "Description": "Leave the comments alone. Let's prepare for the next match.",
+    "Condition": "Lowest rating in the match"
+  },
+  "CCP_15_5_15": {
+    "Description": "Your name belongs in your teammates' highlights!",
+    "Condition": "Zero kills, most assists on the team"
+  },
+  "CCP_G1_16": {
+    "Description": "A real quality check at last! Those paper stats finally delivered!"
+  },
+  "CCP_G2_16": {
+    "Description": "Good plan. Let's see if it works consistently next match."
+  },
+  "CCP_G3_16": {
+    "Description": "Not quite the answer to the meta. I'll keep studying."
+  },
+  "CCP_G4_16": {
+    "Description": "So strong in practice. Why does it become an experiment on stage?"
+  },
+  "CCP_G5_16": {
+    "Description": "Don't put this in a guide yet. Someone might actually believe it."
+  },
+  "CCP_16_1_16": {
+    "Description": "The shopkeeper should give you a loyalty card.",
+    "Condition": "Most equipment on the team"
+  },
+  "CCP_16_2_16": {
+    "Description": "Keep shopping and they'll reserve a whole shelf for you.",
+    "Condition": "Most equipment in the match"
+  },
+  "CCP_16_3_16": {
+    "Description": "Savings don't trigger equipment effects. Spend some.",
+    "Condition": "High gold, little equipment"
+  },
+  "CCP_16_4_16": {
+    "Description": "The starter gear's story ended. Still haven't turned the page?",
+    "Condition": "No equipment"
+  },
+  "CCP_16_5_16": {
+    "Description": "The pregame meta answer still needs R&D after the match?",
+    "Condition": "Most equipment, lowest rating on the team"
+  },
+  "CCP_G1_20": {
+    "Description": "Worth putting down my cup to give some proper praise."
+  },
+  "CCP_G2_20": {
+    "Description": "Good tea, good match. I enjoyed both."
+  },
+  "CCP_G3_20": {
+    "Description": "A calm match from start to finish. Easy on the nerves."
+  },
+  "CCP_G4_20": {
+    "Description": "Barely two sips in and I already want a timeout."
+  },
+  "CCP_G5_20": {
+    "Description": "No rush into the next one. I need a moment."
+  },
+  "CCP_20_1_20": {
+    "Description": "Everyone else made a fuss. You kept it calm. I'll give you that point.",
+    "Condition": "Sole lowest kills + deaths in the match"
+  },
+  "CCP_20_2_20": {
+    "Description": "So many calm heads. More chairs at the tea table, please.",
+    "Condition": "Tied lowest kills + deaths in the match"
+  },
+  "CCP_20_3_20": {
+    "Description": "Showed up, did the job, skipped the fountain. Comfortable.",
+    "Condition": "Zero kills and deaths, with assists"
+  },
+  "CCP_20_4_20": {
+    "Description": "The tea is good, but perhaps you should put the cup down?",
+    "Condition": "Zero kills, deaths, and assists"
+  },
+  "CCP_20_5_20": {
+    "Description": "Busier than my kettle this match. Sit down and rest.",
+    "Condition": "Most kills + deaths in the match"
+  },
+  "CCP_01_3_1_1": {
+    "Description": "All that R&D funding, and this is your big product reveal?",
+    "Condition": "High gold, low rating"
+  },
+  "CCP_02_5_2_1": {
+    "Description": "I question the deaths, respect the MVP, but playing like you would wreck my heart.",
+    "Condition": "MVP with most deaths on the team"
+  },
+  "CCP_04_4_4_1": {
+    "Description": "A scratchpad full of formulas, and that's still your final score?",
+    "Condition": "Many cards played, low rating"
+  },
+  "CCP_06_3_6_1": {
+    "Description": "No vote for the king of this lane. Your gold and the win settled it.",
+    "Condition": "Won with a lane gold lead"
+  },
+  "CCP_08_5_8_1": {
+    "Description": "That MVP fits the score gap like it was tailor-made.",
+    "Condition": "MVP lead ≤{threshold} points"
+  },
+  "CCP_09_1_9_1": {
+    "Description": "People dedicate trophies to teammates. This time, they should dedicate one to you.",
+    "Condition": "SUP MVP"
+  },
+  "CCP_10_2_10_1": {
+    "Description": "Forget ranking kings. The kill board recognizes only your card today.",
+    "Condition": "Most kills in the match"
+  },
+  "CCP_11_3_11_1": {
+    "Description": "No name in the kill column, but you carried the damage. Don't let the credits erase you.",
+    "Condition": "Zero kills, most damage on the team"
+  },
+  "CCP_13_5_13_1": {
+    "Description": "The result was settled before things heated up! Clock out. No overtime today!",
+    "Condition": "Early objective and win before turn {roundLimit}"
+  },
+  "CCP_14_3_14_1": {
+    "Description": "Absent from every teamfight. Don't suddenly say 'we' in the post-match review.",
+    "Condition": "No teamfight participation"
+  },
+  "CCP_16_5_16_1": {
+    "Description": "Your experiment had plenty of equipment. Where's the finished product? A loadout screenshot isn't a match report.",
+    "Condition": "Most equipment, lowest rating on the team"
+  },
+  "CCP_20_1_20_1": {
+    "Description": "Everyone's heating up. You're in power-saving mode. Quiet is good. Have my point.",
+    "Condition": "Sole lowest kills + deaths in the match"
+  },
+  "UC00007_27": {
+    "Description": "The scale stops at ten. Add a separate column for 'ridiculous.'"
+  },
+  "UC00007_28": {
+    "Description": "Stop calling it a handpicked award. This performance could quality-test the trophy."
+  },
+  "UC00008_32": {
+    "Description": "Who said {athlete} couldn't do it? Find your own delete button, chat."
+  },
+  "UC00008_33": {
+    "Description": "After today's performance, the doubt department is temporarily closed."
+  },
+  "UC00009_22": {
+    "Description": "I understand now. Still not changing my profile picture for you."
+  },
+  "UC00009_23": {
+    "Description": "Watchable. No rush to take a seat among the kings."
+  },
+  "UC00010_19": {
+    "Description": "You copied the formulas well. How did the answer miss every correct option?"
+  },
+  "UC00010_20": {
+    "Description": "Chat's boiling over, but {athlete} still hasn't warmed up."
+  },
+  "UC00005_9": {
+    "Description": "First MVP secured. 'Promising future' finally paid in cash.",
+    "Condition": "First career MVP"
+  },
+  "UC00005_10": {
+    "Description": "Once a prospect. Today, {athlete} finally paid the shareholders.",
+    "Condition": "First career MVP"
+  },
+  "UC00016_13": {
+    "Description": "All five signed for delivery. {athlete} didn't miss a single customer.",
+    "Condition": "Penta kill"
+  },
+  "UC00016_14": {
+    "Description": "Not just the king and queen. You took the entire deck.",
+    "Condition": "Penta kill"
+  },
+  "UC00017_4": {
+    "Description": "The enemy never got that life. Even the blame-dodger passed quality control today.",
+    "Condition": "Zero deaths"
+  },
+  "UC00017_5": {
+    "Description": "The death column is cleaner than my untouched training plans.",
+    "Condition": "Zero deaths"
+  },
+  "UC00030_13": {
+    "Description": "Stop asking who's carrying. The damage board handed {athlete} the mic.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00030_14": {
+    "Description": "That damage isn't on credit. It's already cashed into the enemy's account.",
+    "Condition": "Damage share ≥40%"
+  },
+  "UC00051_4": {
+    "Description": "Still arguing over kings? {club1} brought five aces.",
+    "Condition": "Team occupies all top five ratings"
+  },
+  "UC00051_5": {
+    "Description": "The top five look like a team photo. The opponents can't even fit in the background.",
+    "Condition": "Team occupies all top five ratings"
+  },
+  "UC00054_1": {
+    "Description": "No entry under kills. Never even clocked in under assists.",
+    "Condition": "Zero kills and zero assists"
+  },
+  "UC00054_2": {
+    "Description": "{athlete}'s kill participation is cleaner than my freshly wiped search history.",
+    "Condition": "Zero kills and zero assists"
+  },
+  "UC00055_3": {
+    "Description": "Top R&D budget on the team. Why are the results in the bottom half?",
+    "Condition": "High gold, low rating"
+  },
+  "UC00055_4": {
+    "Description": "Royal gold, wildcard rating. The editor doesn't even need a transition.",
+    "Condition": "High gold, low rating"
+  },
+  "UC00056_4": {
+    "Description": "Budget price, premium damage. Everyone else, copy this formula.",
+    "Condition": "Low gold, high damage"
+  },
+  "UC00056_5": {
+    "Description": "Fed on scraps, milked every advantage. Tiny paycheck, full production.",
+    "Condition": "Low gold, high damage"
+  },
+  "UC00057_4": {
+    "Description": "Carries without feeding. No material for the KDA-padding critics today.",
+    "Condition": "Zero deaths, high kill participation"
+  },
+  "UC00057_5": {
+    "Description": "Dodged the blame and still cooked. {athlete} has real technique.",
+    "Condition": "Zero deaths, high kill participation"
+  },
+  "UC00058_4": {
+    "Description": "Keep staring at kills and I'll paste this assist chart onto your screen.",
+    "Condition": "Zero kills, high assists"
+  },
+  "UC00058_5": {
+    "Description": "Empty kill column, full workload. {athlete} deserves a raise.",
+    "Condition": "Zero kills, high assists"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "100": {
+    "Desc": "The increase in influence is equivalent to the number on the coin. Value decays every 2 weeks until discarded."
+  },
+  "201": {
+    "Desc": "The target athlete gains +5 each week until signed."
+  },
+  "202": {
+    "Desc": "The target athlete gains +10 each week until signed."
+  },
+  "203": {
+    "Desc": "The target athlete gains +20 each week until signed."
+  },
+  "301": {
+    "Desc": "Only for academy athletes, +10."
+  },
+  "302": {
+    "Desc": "Only for academy athletes, +20."
+  },
+  "303": {
+    "Desc": "Only for academy athletes, +40."
+  },
+  "401": {
+    "Desc": "The team with the highest influence on the target athlete will have a -5 influence growth this week."
+  },
+  "402": {
+    "Desc": "The team with the highest influence on the target athlete will have a -10 influence growth this week."
+  },
+  "403": {
+    "Desc": "The team with the highest influence on the target athlete will have a -20 influence growth this week."
+  },
+  "500": {
+    "Desc": "This investment does not count against the weekly limit. This week, the target athlete gets the \"Deadline\" effect."
+  },
+  "600": {
+    "Desc": "From now on, influence applied to the target athlete will be doubled."
+  },
+  "701": {
+    "Desc": "If you're not the club with the highest influence, +10."
+  },
+  "702": {
+    "Desc": "If you're not the club with the highest influence, +20."
+  },
+  "703": {
+    "Desc": "If you're not the club with the highest influence, +40."
+  },
+  "801": {
+    "Desc": "If the athlete has less than 3 weeks remaining, +10."
+  },
+  "802": {
+    "Desc": "If the athlete has less than 3 weeks remaining, +20."
+  },
+  "803": {
+    "Desc": "If the athlete has less than 3 weeks remaining, +40."
+  },
+  "900": {
+    "Desc": "Target athlete's current influence × 1.5."
+  },
+  "1000": {
+    "Desc": "This investment does not count against the weekly limit. The increase in influence is equivalent to the number on the coin."
+  },
+  "1100": {
+    "Desc": "This investment does not count against the weekly limit. For the rest of this week, double any influence subsequently applied to the target athlete. Repeated use on the same target does not stack the multiplier."
+  },
+  "1200": {
+    "Desc": "This investment does not count against the weekly limit. Halves the current influence of other teams."
+  },
+  "1300": {
+    "Desc": "This investment does not count against the weekly limit. Other teams will not increase influence this week."
+  },
+  "1401": {
+    "Desc": "If this is the first time you invest in this athlete, +10."
+  },
+  "1402": {
+    "Desc": "If this is the first time you invest in this athlete, +20."
+  },
+  "1403": {
+    "Desc": "If this is the first time you invest in this athlete, +40."
+  },
+  "1501": {
+    "Desc": "+10 to the current target, the coin will be removed at the end of the week."
+  },
+  "1502": {
+    "Desc": "+20 to the current target, the coin will be removed at the end of the week."
+  },
+  "1503": {
+    "Desc": "+40 to the current target, the coin will be removed at the end of the week."
+  },
+  "1600": {
+    "Desc": "The increase in influence is equivalent to the number on the coin. The value upgrades every 2 weeks, and will be removed at the end of the season."
+  },
+  "1701": {
+    "Desc": "+10 when current Inventory does not exceed 3 coins."
+  },
+  "1702": {
+    "Desc": "+20 when current Inventory does not exceed 3 coins."
+  },
+  "1703": {
+    "Desc": "+40 when current Inventory does not exceed 3 coins."
+  },
+  "1801": {
+    "Desc": "+4 for each color of coin in Inventory."
+  },
+  "1802": {
+    "Desc": "+8 for each color of coin in Inventory."
+  },
+  "1803": {
+    "Desc": "+15 for each color of coin in Inventory."
+  },
+  "1901": {
+    "Desc": "+10 only when the coin Inventory is full."
+  },
+  "1902": {
+    "Desc": "+20 only when the coin Inventory is full."
+  },
+  "1903": {
+    "Desc": "+40 only when the coin Inventory is full."
+  },
+  "2001": {
+    "Desc": "This coin's value is equal to the number of coins used this week × 5."
+  },
+  "2002": {
+    "Desc": "This coin's value is equal to the number of coins used this week × 10."
+  },
+  "2003": {
+    "Desc": "This coin's value is equal to the number of coins used this week × 20."
+  },
+  "2100": {
+    "Desc": "This coin can be used to sign regular athletes directly."
+  },
+  "2201": {
+    "Desc": "+10 only for \"Top Potential\" athletes."
+  },
+  "2202": {
+    "Desc": "+20 only for \"Top Potential\" athletes."
+  },
+  "2203": {
+    "Desc": "+40 only for \"Top Potential\" athletes."
+  },
+  "2301": {
+    "Desc": "When this coin is in Inventory, other coins gain +3 influence (effects of the same type don't stack, take the highest). Removed at the end of the season."
+  },
+  "2302": {
+    "Desc": "When this coin is in Inventory, other coins gain +5 influence (effects of the same type don't stack, take the highest). Removed at the end of the season."
+  },
+  "2303": {
+    "Desc": "When this coin is in Inventory, other coins gain +10 influence (effects of the same type don't stack, take the highest). Removed at the end of the season."
+  },
+  "2400": {
+    "Desc": "When this coin is used in Scout Work Guidance, a random-sized standard coin will be generated. Removed at the end of the season."
+  },
+  "2500": {
+    "Desc": "This coin does not count against the number of times used in Scout Work Guidance."
+  },
+  "2600": {
+    "Desc": "This coin adds 1 reroll when used in Scout Work Guidance."
+  },
+  "2700": {
+    "Desc": "After applying this coin to a athlete, their initial relationship level with other teammates will improve."
+  },
+  "2800": {
+    "Desc": "After applying this coin to a athlete, their signing fee and salary are reduced by 10%."
+  },
+  "2900": {
+    "Desc": "After applying this coin to a athlete, they will immediately have the highest emotional level when signed."
+  },
+  "3500": {
+    "Desc": "If this coin is paid to the Aggressive option in Scout Work Guidance, the probability of the athlete's Offense Potential reaching Level A will slightly improve."
+  },
+  "3600": {
+    "Desc": "If this coin is paid to the Aggressive option in Scout Work Guidance, the probability of the athlete's Mechanics Potential reaching Level A will slightly improve."
+  },
+  "3700": {
+    "Desc": "If this coin is paid to the Defensive option in Scout Work Guidance, the probability of the athlete's Defense Potential reaching Level A will slightly improve."
+  },
+  "3800": {
+    "Desc": "If this coin is paid to the Defensive option in Scout Work Guidance, the probability of the athlete's Reflex Potential reaching Level A will slightly improve."
+  },
+  "3900": {
+    "Desc": "If this coin is paid to the Farming option in Scout Work Guidance, the probability of the athlete's Farming Potential reaching Level A will slightly improve."
+  },
+  "4000": {
+    "Desc": "If this coin is paid to the Aggressive option in Scout Work Guidance, the probability of the athlete's Offense Potential reaching Level A and S will slightly improve."
+  },
+  "4100": {
+    "Desc": "If this coin is paid to the Aggressive option in Scout Work Guidance, the probability of the athlete's Mechanics Potential reaching Level A and S will slightly improve."
+  },
+  "4200": {
+    "Desc": "If this coin is paid to the Defensive option in Scout Work Guidance, the probability of the athlete's Defense Potential reaching Level A and S will slightly improve."
+  },
+  "4300": {
+    "Desc": "If this coin is paid to the Defensive option in Scout Work Guidance, the probability of the athlete's Reflex Potential reaching Level A and S will slightly improve."
+  },
+  "4400": {
+    "Desc": "If this coin is paid to the Farming option in Scout Work Guidance, the probability of the athlete's Farming Potential reaching Level A and S will slightly improve."
+  },
+  "4500": {
+    "Desc": "If this coin is paid to the Aggressive option in Scout Work Guidance, the probability of the athlete's Assassin Adaptation reaching Level A and S will slightly rise."
+  },
+  "4600": {
+    "Desc": "If this coin is paid to the Aggressive option in Scout Work Guidance, the probability of the athlete's Gladiator Adaptation reaching Level A and S will slightly rise."
+  },
+  "4700": {
+    "Desc": "If this coin is paid to the Aggressive option in Scout Work Guidance, the probability of the athlete's Support Adaptation reaching Level A and S will slightly rise."
+  },
+  "4800": {
+    "Desc": "If this coin is paid to the Defensive option in Scout Work Guidance, the probability of the athlete's Tank Adaptation reaching Level A and S will slightly rise."
+  },
+  "4900": {
+    "Desc": "If this coin is paid to the Defensive option in Scout Work Guidance, the probability of the athlete's Fighter Adaptation reaching Level A and S will slightly rise."
+  },
+  "5000": {
+    "Desc": "If this coin is paid to the Farming option in Scout Work Guidance, the probability of the athlete's Marksman Adaptation reaching Level A and S will slightly rise."
+  },
+  "5100": {
+    "Desc": "If this coin is paid to the Farming option in Scout Work Guidance, the probability of the athlete's Mage Adaptation reaching Level A and S will slightly rise."
+  },
+  "10011_1": {
+    "Desc": "+10, removed at the end of the season."
+  },
+  "10011_2": {
+    "Desc": "+20, removed at the end of the season."
+  },
+  "10011_3": {
+    "Desc": "+40, removed at the end of the season."
+  },
+  "10012_1": {
+    "Desc": "+15, removed after 1 week."
+  },
+  "10012_2": {
+    "Desc": "+30, removed after 1 week."
+  },
+  "10012_3": {
+    "Desc": "+60, removed after 1 week."
+  },
+  "10013_1": {
+    "Desc": "+5 per week for the target athlete until signed."
+  },
+  "10013_2": {
+    "Desc": "+10 per week for the target athlete until signed."
+  },
+  "10013_3": {
+    "Desc": "+20 per week for the target athlete until signed."
+  },
+  "10014_1": {
+    "Desc": "+15, can only be used for academy athletes, removed at the end of the season."
+  },
+  "10014_2": {
+    "Desc": "+30, can only be used for academy athletes, removed at the end of the season."
+  },
+  "10014_3": {
+    "Desc": "+60, can only be used for academy athletes, removed at the end of the season."
+  },
+  "10015_2": {
+    "Desc": "Fix the influence growth of the team with the highest influence for the target athlete to -20 this week."
+  },
+  "10016_1": {
+    "Desc": "+10 and no influence growth for other teams this week."
+  },
+  "10016_2": {
+    "Desc": "+20 and no influence growth for other teams this week."
+  },
+  "10016_3": {
+    "Desc": "+40 and no influence growth for other teams this week."
+  },
+  "10017_1": {
+    "Desc": "+10 and sign with the highest influence club immediately after this week, removed at the end of the season."
+  },
+  "10017_2": {
+    "Desc": "+20 and sign with the highest influence club immediately after this week, removed at the end of the season."
+  },
+  "10017_3": {
+    "Desc": "+40 and sign with the highest influence club immediately after this week, removed at the end of the season."
+  },
+  "10018_2": {
+    "Desc": "Double the influence applied to the target athlete, removed at the end of the season."
+  },
+  "10019_1": {
+    "Desc": "+15 if you're not the highest influence club, removed at the end of the season."
+  },
+  "10019_2": {
+    "Desc": "+30 if you're not the highest influence club, removed at the end of the season."
+  },
+  "10019_3": {
+    "Desc": "+60 if you're not the highest influence club, removed at the end of the season."
+  },
+  "YS10039_2": {
+    "Desc": "Decay after 1 week. The increase in influence is equivalent to the number on the coin."
+  },
+  "Normal_L": {
+    "Desc": "The increase in influence is equivalent to the number on the coin."
+  },
+  "Normal_M": {
+    "Desc": "The increase in influence is equivalent to the number on the coin."
+  },
+  "Normal_S": {
+    "Desc": "The increase in influence is equivalent to the number on the coin."
+  },
+  "3000": {
+    "Desc": "If this currency is spent on the Offense preference in Scout Instructions, the player's Offense stat increases slightly."
+  },
+  "3100": {
+    "Desc": "If this currency is spent on the Offense preference in Scout Instructions, the player's Mechanics stat increases slightly."
+  },
+  "3200": {
+    "Desc": "If this currency is spent on the Defense preference in Scout Instructions, the player's Defense stat increases slightly."
+  },
+  "3300": {
+    "Desc": "If this currency is spent on the Defense preference in Scout Instructions, the player's Reflexes stat increases slightly."
+  },
+  "3400": {
+    "Desc": "If this currency is spent on the Farming preference in Scout Instructions, the player's Farming stat increases slightly."
+  }
+}

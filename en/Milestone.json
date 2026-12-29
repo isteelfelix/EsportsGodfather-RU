@@ -1,0 +1,798 @@
+{
+  "0": {
+    "Name": "Rookie Debut",
+    "Desc": "Play a match"
+  },
+  "1": {
+    "Name": "Third Victory",
+    "Desc": "Club wins reach 3"
+  },
+  "2": {
+    "Name": "Obtain Coach License",
+    "Desc": "Coach Level D"
+  },
+  "3": {
+    "Name": "Club 10 Kills",
+    "Desc": "Club total kills: 10"
+  },
+  "4": {
+    "Name": "Promotion to League 2",
+    "Desc": "When securing promotion qualification"
+  },
+  "5": {
+    "Name": "First Professional Season",
+    "Desc": "League 2 begins"
+  },
+  "6": {
+    "Name": "Club 100 Kills",
+    "Desc": "Club total kills reach 100"
+  },
+  "7": {
+    "Name": "The Beginning of a Legend",
+    "Desc": "Won the first match in League 2"
+  },
+  "8": {
+    "Name": "Keep It Up",
+    "Desc": "Lost the first match in League 2"
+  },
+  "9": {
+    "Name": "Taking Shape",
+    "Desc": "Upgraded five club facilities"
+  },
+  "10": {
+    "Name": "Club Fan Club Established",
+    "Desc": "Club fans (total team fans) reach 3000"
+  },
+  "11": {
+    "Name": "3 consecutive wins in League 2",
+    "Desc": "3 consecutive wins in League 2"
+  },
+  "12": {
+    "Name": "Qualified for playoffs",
+    "Desc": "Secure a playoff spot in League 2."
+  },
+  "13": {
+    "Name": "Emerging Edge",
+    "Desc": "Total ability of Athletes reaches 1250 (only counts the 5 on the field)."
+  },
+  "14": {
+    "Name": "Top of the Table",
+    "Desc": "Rank first when half of the schedule is completed (6 matches in League 2)."
+  },
+  "15": {
+    "Name": "Temporarily Ranked Second",
+    "Desc": "Ranked second when half of the schedule is completed (6 matches in League 2)."
+  },
+  "16": {
+    "Name": "Temporarily Ranked Third",
+    "Desc": "Ranked third when half of the schedule is completed (6 matches in League 2)."
+  },
+  "17": {
+    "Name": "Halfway Through the Schedule",
+    "Desc": "Rank between 4th and 12th when half of the schedule is completed (6 matches in League 2)"
+  },
+  "18": {
+    "Name": "Club 10 Wins",
+    "Desc": "Club wins reach 10"
+  },
+  "19": {
+    "Name": "Club Expansion (1)",
+    "Desc": "Club upgrades 10 items"
+  },
+  "20": {
+    "Name": "10,000 Club Fans",
+    "Desc": "Club fans (total fans of all members) reach 10,000"
+  },
+  "21": {
+    "Name": "Teaching Achievement",
+    "Desc": "An athlete's single attribute exceeds 50"
+  },
+  "22": {
+    "Name": "Playoffs Opening",
+    "Desc": "League 2 playoffs begin and the player enters the playoffs"
+  },
+  "23": {
+    "Name": "Semifinals",
+    "Desc": "Win the first round of League 2 playoffs"
+  },
+  "24": {
+    "Name": "Finals",
+    "Desc": "Win the semifinals of League 2 playoffs"
+  },
+  "25": {
+    "Name": "We Are the Champions",
+    "Desc": "Win the League 2 playoffs championship"
+  },
+  "26": {
+    "Name": "Second to None",
+    "Desc": "Achieve the runner-up position in League 2 playoffs"
+  },
+  "27": {
+    "Name": "Club Expansion (2)",
+    "Desc": "Upgrade 15 club facilities"
+  },
+  "28": {
+    "Name": "Club Fans Reach 50,000",
+    "Desc": "Club fans (total fans of all members) reach 50,000"
+  },
+  "29": {
+    "Name": "Coach Level B",
+    "Desc": "Reach Coach Level B"
+  },
+  "30": {
+    "Name": "Elite Forces (1)",
+    "Desc": "Total Athlete ability reaches 1750 (only counts the 5 on the field)"
+  },
+  "31": {
+    "Name": "Legend in the Making",
+    "Desc": "League 1 begins"
+  },
+  "32": {
+    "Name": "3 Consecutive Wins in League 1",
+    "Desc": "3 consecutive wins in League 1."
+  },
+  "33": {
+    "Name": "Top of the League",
+    "Desc": "Rank first when half of the schedule is completed (6 matches in League 1)."
+  },
+  "34": {
+    "Name": "Temporarily Ranked Second",
+    "Desc": "Rank second when half of the schedule is completed (6 matches in League 1)."
+  },
+  "35": {
+    "Name": "Temporarily Ranked Third",
+    "Desc": "When half of the schedule is completed (6 matches in League 1), ranked third"
+  },
+  "36": {
+    "Name": "Halfway Through",
+    "Desc": "When half of the schedule is completed (6 matches in League 1), ranked between 4th and 12th"
+  },
+  "37": {
+    "Name": "Club Expansion (3)",
+    "Desc": "Club upgraded 20 items"
+  },
+  "38": {
+    "Name": "Teaching Achievement (1)",
+    "Desc": "An athlete has a single ability exceeding 60"
+  },
+  "39": {
+    "Name": "Teaching Achievement (2)",
+    "Desc": "An athlete has a single ability exceeding 70"
+  },
+  "40": {
+    "Name": "Teaching Achievement (3)",
+    "Desc": "An athlete's single ability exceeds 80"
+  },
+  "41": {
+    "Name": "Club 200 Kills",
+    "Desc": "Club total kills reach 200"
+  },
+  "42": {
+    "Name": "Club 30 Wins",
+    "Desc": "Club wins reach 30"
+  },
+  "43": {
+    "Name": "Playoff Qualification",
+    "Desc": "League 1 confirms playoff spot"
+  },
+  "44": {
+    "Name": "Playoff Opening",
+    "Desc": "League 1 playoffs begin and the player enters the playoffs"
+  },
+  "45": {
+    "Name": "Semifinal",
+    "Desc": "Win the first round of League 1 playoffs"
+  },
+  "46": {
+    "Name": "Final",
+    "Desc": "Win the semifinal of League 1 playoffs"
+  },
+  "47": {
+    "Name": "We Are the Champions\nSeason 2",
+    "Desc": "Win the League 1 playoff championship"
+  },
+  "48": {
+    "Name": "Second to None",
+    "Desc": "Win the League 1 playoff runner-up"
+  },
+  "49": {
+    "Name": "Become a Legend",
+    "Desc": "Premier League begins"
+  },
+  "50": {
+    "Name": "Coach Level A",
+    "Desc": "Reach Coach Level A"
+  },
+  "51": {
+    "Name": "Coach Level S",
+    "Desc": "Reach Coach Level S"
+  },
+  "52": {
+    "Name": "Teaching Achievement (4)",
+    "Desc": "An Athlete's single attribute exceeds 90"
+  },
+  "53": {
+    "Name": "Break the Limit",
+    "Desc": "An Athlete's single attribute exceeds 100"
+  },
+  "54": {
+    "Name": "Club Expansion (4)",
+    "Desc": "Upgrade 25 club facilities"
+  },
+  "55": {
+    "Name": "Elite Team (2)",
+    "Desc": "Total Athlete ability reaches 2200 (only counts the 5 on the field)"
+  },
+  "56": {
+    "Name": "Elite Team (3)",
+    "Desc": "Total Athlete ability reaches 2300 (only counts the 5 on the field)"
+  },
+  "57": {
+    "Name": "Elite Team (4)",
+    "Desc": "Total Athlete ability reaches 2400 (only counts the 5 on the field)"
+  },
+  "58": {
+    "Name": "Elite Squad (5)",
+    "Desc": "Total Athlete ability reaches 2450 (only counts the 5 on the field)"
+  },
+  "59": {
+    "Name": "Club Expansion (5)",
+    "Desc": "Unlock all club upgrades"
+  },
+  "60": {
+    "Name": "Playoff Qualification",
+    "Desc": "Secured a playoff spot in the Premier League"
+  },
+  "61": {
+    "Name": "Top of the League",
+    "Desc": "Ranked first after 6 matches in the Premier League"
+  },
+  "62": {
+    "Name": "Second Place",
+    "Desc": "Ranked second when half of the season is completed (6 matches played in the Premier League)."
+  },
+  "63": {
+    "Name": "Ranked Third",
+    "Desc": "Ranked third when half of the season is completed (6 matches played in the Premier League)."
+  },
+  "64": {
+    "Name": "Mid-Season",
+    "Desc": "Ranked 4th to 12th when half of the season is completed (6 matches played in the Premier League)."
+  },
+  "65": {
+    "Name": "Club 500 Kills",
+    "Desc": "Club total kills reach 500"
+  },
+  "66": {
+    "Name": "Club 50 Wins",
+    "Desc": "Club wins reach 50"
+  },
+  "67": {
+    "Name": "Club 1000 Kills",
+    "Desc": "Total club kills reach 1000"
+  },
+  "68": {
+    "Name": "100 Club Wins",
+    "Desc": "Club wins reach 100"
+  },
+  "69": {
+    "Name": "Playoffs Opening",
+    "Desc": "Premier Playoffs open and player enters playoffs"
+  },
+  "70": {
+    "Name": "Semifinal",
+    "Desc": "Win the first round of the Premier League Playoffs"
+  },
+  "71": {
+    "Name": "Final",
+    "Desc": "Win the semifinals of the Premier League Playoffs"
+  },
+  "72": {
+    "Name": "We are the Premier Champions",
+    "Desc": "Champion of Premier League playoffs"
+  },
+  "73": {
+    "Name": "Second to None",
+    "Desc": "Runner-up in Premier League playoffs"
+  },
+  "A0001": {
+    "Name": "Dragon's Wrath (I)",
+    "Desc": "Win 10 Dragon fights in total."
+  },
+  "A0002": {
+    "Name": "Dragon's Calamity (II)",
+    "Desc": "Win 30 Dragon objective fights in total."
+  },
+  "A0003": {
+    "Name": "Dragon's Calamity (III)",
+    "Desc": "Win 70 Dragon objective fights in total."
+  },
+  "A0004": {
+    "Name": "Dragon's Calamity (IV)",
+    "Desc": "Win 120 Dragon team fights in total."
+  },
+  "A0005": {
+    "Name": "Dragon's Calamity (V)",
+    "Desc": "Win 180 Dragon team fights in total."
+  },
+  "A0006": {
+    "Name": "Excessive Execution (I)",
+    "Desc": "Deal 60000 DMG in total when mainly using warriors, Gladiators, mages, or assassins."
+  },
+  "A0007": {
+    "Name": "Overkill (II)",
+    "Desc": "When primarily using warriors, Gladiators, mages, and assassins, reach a DMG output of 150,000."
+  },
+  "A0008": {
+    "Name": "Overkill (III)",
+    "Desc": "When primarily using warriors, Gladiators, mages, and assassins, reach a DMG output of 320,000."
+  },
+  "A0009": {
+    "Name": "Overkill (IV)",
+    "Desc": "Deal 700,000 DMG when primarily using Warriors, Gladiators, Mages, or Assassins."
+  },
+  "A0010": {
+    "Name": "Excessive Annihilation (V)",
+    "Desc": "Deal 1,000,000 DMG when primarily using Warriors, Gladiators, Mages, or Assassins."
+  },
+  "A0011": {
+    "Name": "Sniper God (I)",
+    "Desc": "Deal 60,000 DMG when primarily using Marksmen."
+  },
+  "A0012": {
+    "Name": "Sniper God (II)",
+    "Desc": "Deal 150,000 DMG primarily using Marksman."
+  },
+  "A0013": {
+    "Name": "Sniper God (III)",
+    "Desc": "Deal 320,000 DMG primarily using Marksman."
+  },
+  "A0014": {
+    "Name": "Sniper God (IV)",
+    "Desc": "Deal 700,000 DMG when primarily using marksmen."
+  },
+  "A0015": {
+    "Name": "Sniper God (V)",
+    "Desc": "Deal 1,000,000 DMG when primarily using marksmen."
+  },
+  "A0016": {
+    "Name": "Guardian (I)",
+    "Desc": "Take 50,000 DMG when primarily using tanks."
+  },
+  "A0017": {
+    "Name": "Guardian (II)",
+    "Desc": "When primarily using tanks, take 130,000 DMG."
+  },
+  "A0018": {
+    "Name": "Guardian (III)",
+    "Desc": "When primarily using tanks, take 250,000 DMG."
+  },
+  "A0019": {
+    "Name": "Guardian (IV)",
+    "Desc": "When primarily using a tank, take a total of 500,000 DMG."
+  },
+  "A0020": {
+    "Name": "Guardian (V)",
+    "Desc": "When primarily using a tank, take a total of 800,000 DMG."
+  },
+  "A0021": {
+    "Name": "Rookie of the Year (I)",
+    "Desc": "In the first 10 matches of your career, achieve MVP 4 times (in qualifiers or second division league)."
+  },
+  "A0022": {
+    "Name": "Best Rookie (II)",
+    "Desc": "Achieve 4 MVP awards in the first 10 career matches (League 1)"
+  },
+  "A0023": {
+    "Name": "Best Rookie (III)",
+    "Desc": "Achieve 4 MVP awards in the first 10 career matches (Super League)"
+  },
+  "A0024": {
+    "Name": "Team Core (I)",
+    "Desc": "Earn 8 MVPs in a League 2 season."
+  },
+  "A0025": {
+    "Name": "Team Core (II)",
+    "Desc": "Earn 8 MVPs in a League 1 season."
+  },
+  "A0026": {
+    "Name": "Team Core (III)",
+    "Desc": "Earn 8 MVPs in a Premier League season."
+  },
+  "A0027": {
+    "Name": "Hard Power (I)",
+    "Desc": "Total attribute value reaches 400."
+  },
+  "A0028": {
+    "Name": "Hard Power (II)",
+    "Desc": "Total attribute value reaches 440."
+  },
+  "A0029": {
+    "Name": "Hard Power (III)",
+    "Desc": "Total attribute value reaches 470."
+  },
+  "A0030": {
+    "Name": "League 2 Killer (I)",
+    "Desc": "In a League 2 season, become the Athlete with the most kills in your team, reaching 75 kills."
+  },
+  "A0031": {
+    "Name": "League 2 Killer (II)",
+    "Desc": "In a League 2 season, become the Athlete with the most kills in your team, reaching 100 kills."
+  },
+  "A0032": {
+    "Name": "League 2 Killer (III)",
+    "Desc": "In a League 2 season, become the athlete with the most kills in your team, reaching at least 120 kills."
+  },
+  "A0033": {
+    "Name": "League 1 Killer (I)",
+    "Desc": "In a League 1 season, become the athlete with the most kills in your team, reaching at least 75 kills."
+  },
+  "A0034": {
+    "Name": "League 1 Killer (II)",
+    "Desc": "In a season of the Class A league, become the athlete with the most kills in the team, reaching 100 kills."
+  },
+  "A0035": {
+    "Name": "Class A Killer (III)",
+    "Desc": "In a season of the Class A league, become the athlete with the most kills in the team, reaching 120 kills."
+  },
+  "A0036": {
+    "Name": "Super Killer (I)",
+    "Desc": "In a season of the Super league, become the athlete with the most kills in the team, reaching 75 kills."
+  },
+  "A0037": {
+    "Name": "Super Killer (II)",
+    "Desc": "In a Super League season, become the athlete with the most kills in your team, reaching at least 100 kills."
+  },
+  "A0038": {
+    "Name": "Super Killer (III)",
+    "Desc": "In a Super League season, become the athlete with the most kills in your team, reaching at least 120 kills."
+  },
+  "A0039": {
+    "Name": "League 2 Undying Legend (I)",
+    "Desc": "In a League 2 season, be the athlete with the fewest deaths in your team, with no more than 16 deaths."
+  },
+  "A0040": {
+    "Name": "League 2 Undying Legend (II)",
+    "Desc": "In a League 2 season, be the athlete with the fewest deaths in your team, with no more than 12 deaths."
+  },
+  "A0041": {
+    "Name": "League 2 Undying Legend (III)",
+    "Desc": "In a League 2 season, be the athlete with the fewest deaths in your team, with no more than 9 deaths."
+  },
+  "A0042": {
+    "Name": "League 1 Immortal Legend (I)",
+    "Desc": "In a League 1 season, be the athlete with the fewest deaths in the team, with no more than 16 deaths."
+  },
+  "A0043": {
+    "Name": "League 1 Immortal Legend (II)",
+    "Desc": "In a League 1 season, be the athlete with the fewest deaths in the team, with no more than 12 deaths."
+  },
+  "A0044": {
+    "Name": "League 1 Immortal Legend (III)",
+    "Desc": "In a season of the Class A League, be the athlete with the fewest deaths in the team, and the number of deaths does not exceed 9."
+  },
+  "A0045": {
+    "Name": "Super Immortal Legend (I)",
+    "Desc": "In a season of the Super League, be the athlete with the fewest deaths in the team, and the number of deaths does not exceed 16."
+  },
+  "A0046": {
+    "Name": "Super Immortal Legend (II)",
+    "Desc": "In a season of the Super League, be the athlete with the fewest deaths in the team, and the number of deaths does not exceed 12."
+  },
+  "A0047": {
+    "Name": "Super Immortal Legend (III)",
+    "Desc": "In a Super League season, become the athlete with the fewest deaths in your team, with no more than 9 deaths."
+  },
+  "A0048": {
+    "Name": "League 2 Engager (I)",
+    "Desc": "In a League 2 season, become the athlete with the most engagements in your team, reaching at least 40 engagements."
+  },
+  "A0049": {
+    "Name": "League 2 Engager (II)",
+    "Desc": "In a League 2 season, become the athlete with the most initiations in the team, reaching 50 times."
+  },
+  "A0050": {
+    "Name": "League 2 Initiator (III)",
+    "Desc": "In a League 2 season, become the athlete with the most initiations in the team, reaching 58 times."
+  },
+  "A0051": {
+    "Name": "League 1 Initiator (I)",
+    "Desc": "In a League 1 season, become the athlete with the most initiations in the team, reaching 40 times."
+  },
+  "A0052": {
+    "Name": "League 1 Engager (II)",
+    "Desc": "In a League 1 season, become the athlete with the most engagements in your team, reaching at least 50 engagements."
+  },
+  "A0053": {
+    "Name": "League 1 Engager (III)",
+    "Desc": "In a League 1 season, become the athlete with the most engagements in your team, reaching at least 58 engagements."
+  },
+  "A0054": {
+    "Name": "Super Engager (I)",
+    "Desc": "In a season of the Super League, become the athlete with the most engagements in the team, reaching 40 engagements."
+  },
+  "A0055": {
+    "Name": "Super Engager (II)",
+    "Desc": "In a season of the Super League, become the athlete with the most engagements in the team, reaching 50 engagements."
+  },
+  "A0056": {
+    "Name": "Super Engager (III)",
+    "Desc": "In a season of the Super League, become the athlete with the most engagements in the team, reaching 58 engagements."
+  },
+  "A0057": {
+    "Name": "League 2 Bloodseeker (I)",
+    "Desc": "In a League 2 season, become the athlete with the highest first blood participation rate in the team, reaching 40%."
+  },
+  "A0058": {
+    "Name": "League 2 Bloodseeker (II)",
+    "Desc": "In a League 2 season, become the athlete with the highest first blood participation rate in the team, reaching 50%."
+  },
+  "A0059": {
+    "Name": "League 2 Bloodseeker (III)",
+    "Desc": "In a League 2 season, become the athlete with the highest first blood participation rate in the team, reaching 60%."
+  },
+  "A0060": {
+    "Name": "League 1 Blood Seeker (I)",
+    "Desc": "In a League 1 season, become the athlete with the highest first blood participation rate in the team, reaching 40%."
+  },
+  "A0061": {
+    "Name": "League 1 Blood Seeker (II)",
+    "Desc": "In a League 1 season, become the athlete with the highest first blood participation rate in the team, reaching 50%."
+  },
+  "A0062": {
+    "Name": "League 1 Bloodseeker (III)",
+    "Desc": "In a season of League 1, become the athlete with the highest first blood participation rate in the team, reaching 60%."
+  },
+  "A0063": {
+    "Name": "Super Bloodseeker (I)",
+    "Desc": "In a season of the Super League, become the athlete with the highest first blood participation rate in the team, reaching 40%."
+  },
+  "A0064": {
+    "Name": "Super Bloodseeker (II)",
+    "Desc": "In a season of the Super League, become the athlete with the highest first blood participation rate in the team, reaching 50%."
+  },
+  "A0065": {
+    "Name": "Super Blood Seeker (III)",
+    "Desc": "In a season of the Super League, become the athlete with the highest first blood participation rate in the team, reaching 60%."
+  },
+  "A0066": {
+    "Name": "Continued Service (I)",
+    "Desc": "Has been in the team for 3 seasons."
+  },
+  "A0067": {
+    "Name": "Continued Service (II)",
+    "Desc": "Has been in the team for 4 seasons."
+  },
+  "A0068": {
+    "Name": "Continued Service (III)",
+    "Desc": "Has been in the team for 5 seasons."
+  },
+  "A0069": {
+    "Name": "Career Path (I)",
+    "Desc": "Enter Challenger Series."
+  },
+  "A0070": {
+    "Name": "Path to Pro (II)",
+    "Desc": "Enter League 2."
+  },
+  "A0071": {
+    "Name": "Path to Pro (III)",
+    "Desc": "Enter League 1."
+  },
+  "A0072": {
+    "Name": "Career Path (IV)",
+    "Desc": "Enter the Premier League."
+  },
+  "A0073": {
+    "Name": "Playoff Star (I)",
+    "Desc": "Win the Playoff MVP in League 2."
+  },
+  "A0074": {
+    "Name": "Playoff Star (II)",
+    "Desc": "Win the Playoffs MVP in League 1."
+  },
+  "A0075": {
+    "Name": "Playoffs Star (III)",
+    "Desc": "Win the Playoffs MVP in Premier League."
+  },
+  "A0076": {
+    "Name": "Regular Season Star (I)",
+    "Desc": "Win the Regular Season MVP in League 2."
+  },
+  "A0077": {
+    "Name": "Regular Season Star (II)",
+    "Desc": "Win the Regular Season MVP in League 1."
+  },
+  "A0078": {
+    "Name": "Regular Season Star (III)",
+    "Desc": "Win the Regular Season MVP in the Premier League."
+  },
+  "A0079": {
+    "Name": "Hero Master (I)",
+    "Desc": "Reach level 5 proficiency with one hero."
+  },
+  "A0080": {
+    "Name": "Hero Master (II)",
+    "Desc": "Reach level 6 proficiency with one hero."
+  },
+  "A0081": {
+    "Name": "Hero Master (III)",
+    "Desc": "Reach level 7 proficiency with one hero."
+  },
+  "A0082": {
+    "Name": "Dream Pick (I)",
+    "Desc": "Reach the Best Lineup 6 times in total."
+  },
+  "A0083": {
+    "Name": "Dream Pick (II)",
+    "Desc": "Reach the Best Lineup 12 times in total."
+  },
+  "A0084": {
+    "Name": "Dream Pick (III)",
+    "Desc": "Reach the Best Lineup 24 times in total."
+  },
+  "A0085": {
+    "Name": "Dream Pick (IV)",
+    "Desc": "Reach the Best Lineup 36 times in total."
+  },
+  "A0086": {
+    "Name": "Dream Pick (V)",
+    "Desc": "Reach the Best Lineup 50 times in total."
+  },
+  "A0087": {
+    "Name": "Attribute Master (I)",
+    "Desc": "The athlete's highest attribute reaches 90."
+  },
+  "A0088": {
+    "Name": "Attribute Master (II)",
+    "Desc": "The athlete's highest attribute reaches 100."
+  },
+  "A0089": {
+    "Name": "Attribute Master (III)",
+    "Desc": "Reach a maximum attribute value of 115 for an Athlete."
+  },
+  "A0090": {
+    "Name": "Versatile (I)",
+    "Desc": "Win with 3 different Heroes."
+  },
+  "A0091": {
+    "Name": "Versatile (II)",
+    "Desc": "Win with 5 different Heroes."
+  },
+  "A0092": {
+    "Name": "Versatile (III)",
+    "Desc": "Win with 7 different Heroes in total."
+  },
+  "A0093": {
+    "Name": "Versatile (IV)",
+    "Desc": "Win with 9 different Heroes in total."
+  },
+  "A0094": {
+    "Name": "Versatile (V)",
+    "Desc": "Achieve victory with 11 different Heroes."
+  },
+  "A0095": {
+    "Name": "The Condition to Become a God...",
+    "Desc": "Win the Premier League championship"
+  },
+  "A0096": {
+    "Name": "Challenge: Pentakill",
+    "Desc": "Complete a Pentakill in the Premier League playoffs."
+  },
+  "A0097": {
+    "Name": "Challenge: Immortal",
+    "Desc": "In a full season of the Premier League, play at least 10 matches with no more than 1 death in total."
+  },
+  "A0098": {
+    "Name": "Challenge: Participation in Kills",
+    "Desc": "Win a match in the Premier League playoffs with 100% participation rate and no deaths."
+  },
+  "A0099": {
+    "Name": "Challenge: Hero Pool",
+    "Desc": "In a regular season of the Super League, win with at least 9 different Heroes."
+  },
+  "A0100": {
+    "Name": "Challenge: Economy",
+    "Desc": "In the Super League playoffs, win a game with an economy lead of at least 4000 in the lane."
+  },
+  "A0101": {
+    "Name": "Challenge: DMG Output",
+    "Desc": "In the Super League, deal at least 8000 DMG in a single team fight."
+  },
+  "A0102": {
+    "Name": "Challenge: Medals",
+    "Desc": "In a Super League match, earn 8 medal rewards."
+  },
+  "A0103": {
+    "Name": "Challenge: Tactics",
+    "Desc": "In a Super League match, play 15 cards of this Athlete."
+  },
+  "74": {
+    "Name": "Advance to World Championship",
+    "Desc": "World Championship begins."
+  },
+  "75": {
+    "Name": "The Beginning of a Legend",
+    "Desc": "Win the first match in the World Championship."
+  },
+  "76": {
+    "Name": "World Championship Quarterfinals",
+    "Desc": "The knockout stage of the World Championship begins."
+  },
+  "77": {
+    "Name": "Group Stage Winner",
+    "Desc": "Qualified as the first place in the World Championship group stage."
+  },
+  "78": {
+    "Name": "World Championship Semifinals",
+    "Desc": "Won the first round of the World Championship playoffs."
+  },
+  "79": {
+    "Name": "Second to None",
+    "Desc": "Achieved the runner-up position in the World Championship."
+  },
+  "80": {
+    "Name": "Champion",
+    "Desc": "Win the World Championship."
+  },
+  "81": {
+    "Name": "Defending Champion",
+    "Desc": "Win the World Championship for two consecutive years."
+  },
+  "82": {
+    "Name": "Hat Trick",
+    "Desc": "Win the World Championship three times."
+  },
+  "83": {
+    "Name": "Undisputed Champion",
+    "Desc": "Win the World Championship without any losses."
+  },
+  "A0104": {
+    "Name": "World Killer (I)",
+    "Desc": "In a World Championship, be the athlete with the most kills in your team, reaching at least 60 kills."
+  },
+  "A0105": {
+    "Name": "World's Immortal Legend (I)",
+    "Desc": "In a World Championship, be the athlete with the fewest deaths in your team, with no more than 10 deaths."
+  },
+  "A0106": {
+    "Name": "World's Top Engager (I)",
+    "Desc": "In a World Championship, be the athlete with the most engagements in your team, reaching at least 20 engagements."
+  },
+  "A0107": {
+    "Name": "World Bloodseeker (I)",
+    "Desc": "In a World Championship, be the athlete with the highest first blood participation rate in your team, reaching 50%."
+  },
+  "A0108": {
+    "Name": "Star of the World Championship",
+    "Desc": "Win MVP in the World Championship."
+  },
+  "A0109": {
+    "Name": "World Slayer (II)",
+    "Desc": "In a World Championship, be the athlete with the most kills in your team, reaching at least 100 kills."
+  },
+  "A0110": {
+    "Name": "World Immortal Legend (II)",
+    "Desc": "In a World Championship, be the athlete with the fewest deaths in your team, with no more than 5 deaths."
+  },
+  "A0111": {
+    "Name": "World Initiator (II)",
+    "Desc": "In a World Championship, be the athlete with the most engagements in your team, reaching at least 30 engagements."
+  },
+  "A0112": {
+    "Name": "World Bloodseeker (Part 2)",
+    "Desc": "In a World Championship, become the athlete with the highest first blood participation rate in the team, reaching 60%."
+  },
+  "A0113": {
+    "Name": "Path to Pro (Part 5)",
+    "Desc": "Enter the World Championship."
+  },
+  "A0114": {
+    "Name": "World Champion",
+    "Desc": "Win the World Championship."
+  },
+  "A0115": {
+    "Name": "FMVP",
+    "Desc": "Become the FMVP of the World Championship."
+  }
+}

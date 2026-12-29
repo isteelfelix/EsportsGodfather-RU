@@ -1,0 +1,437 @@
+{
+  "10001": {
+    "Desc": "Athletes here will decide to sign faster this period."
+  },
+  "10002": {
+    "Desc": "Only professional Athletes are available here this period."
+  },
+  "10003": {
+    "Desc": "Only academy Athletes are available here this period, but they have better potential."
+  },
+  "10004": {
+    "Desc": "There will be more top lane Athletes here this period."
+  },
+  "10005": {
+    "Desc": "There will be more jungler Athletes here this period."
+  },
+  "10006": {
+    "Desc": "There will be more mid lane Athletes here this period."
+  },
+  "10007": {
+    "Desc": "There will be more bot lane Athletes here this period."
+  },
+  "10008": {
+    "Desc": "There will be more support Athletes here this period."
+  },
+  "10009": {
+    "Desc": "Athletes here tend to focus on offense and mechanics this period."
+  },
+  "10010": {
+    "Desc": "Athletes here tend to focus on defense and reflex this period."
+  },
+  "10011": {
+    "Desc": "Athletes here tend to focus on farming and defense this period."
+  },
+  "10012": {
+    "Desc": "Athletes here tend to focus on mechanics and reflex this period."
+  },
+  "10013": {
+    "Desc": "Athletes here will have more fans this period."
+  },
+  "10014": {
+    "Desc": "Athletes here will have a higher influence signing line, and clubs that search for them will start with higher influence."
+  },
+  "10015": {
+    "Desc": "Athletes here will have a lower influence signing line this period."
+  },
+  "10016": {
+    "Desc": "When searching here this period, the search condition cost is reduced by 25%, and each search node discovery rate increases by 100%."
+  },
+  "10017": {
+    "Desc": "The signing fee and salary of Athletes here are reduced by 10%."
+  },
+  "10018": {
+    "Desc": "Athletes will have better attributes."
+  },
+  "10019": {
+    "Desc": "Athletes here will have higher hero proficiency this period."
+  },
+  "10020": {
+    "Desc": "Athletes here generally have a larger Hero Pool Limit this period."
+  },
+  "FD001": {
+    "Desc": "Offense potential guaranteed to be at least Level A. Number of candidates per week -1."
+  },
+  "FD002": {
+    "Desc": "Mechanics potential guaranteed to be at least Level A. Number of candidates per week -1."
+  },
+  "FD003": {
+    "Desc": "Offense potential guaranteed to be at least Level A. Probability of high defense potential slightly decreases."
+  },
+  "FD004": {
+    "Desc": "Mechanics potential guaranteed to be at least Level A. Probability of high Reflex potential slightly decreases."
+  },
+  "FD005": {
+    "Desc": "Offense potential guaranteed to be Level S. Only 1 candidate per week. Options to obtain additional athletes will no longer appear."
+  },
+  "FD006": {
+    "Desc": "Mechanics potential guaranteed to be Level S. Only 1 candidate per week. Options to obtain additional athletes will no longer appear."
+  },
+  "FD007": {
+    "Desc": "Offense potential guaranteed to be Level S. Probability of high defense, Farming, and Reflex potential slightly decreases."
+  },
+  "FD008": {
+    "Desc": "Mechanics potential guaranteed to be Level S. Probability of high defense, Farming, and Reflex potential slightly decreases."
+  },
+  "FD009": {
+    "Desc": "Assassin hero suitability guaranteed to be at least Level A."
+  },
+  "FD010": {
+    "Desc": "Marksman hero suitability guaranteed to be at least Level A."
+  },
+  "FD011": {
+    "Desc": "Gladiator hero suitability guaranteed to be at least Level A."
+  },
+  "FD012": {
+    "Desc": "Probability of high Offense potential increases, while probability of high Defense potential slightly decreases."
+  },
+  "FD013": {
+    "Desc": "Probability of high Offense potential increases, while probability of high Farming potential slightly decreases."
+  },
+  "FD014": {
+    "Desc": "Probability of high Mechanics potential increases, while probability of high Reflex potential slightly decreases."
+  },
+  "FD015": {
+    "Desc": "Probability of high Offense and Mechanics potential increases, Hero Pool Limit will not exceed 12."
+  },
+  "FD016": {
+    "Desc": "Probability of assassin, marksman, and gladiator hero suitability being A or S increases, while probability of high defense and Reflex potential slightly decreases."
+  },
+  "FD017": {
+    "Desc": "Hero Pool Limit will not be lower than 11, while probability of high defense and Reflex potential slightly decreases."
+  },
+  "FD018": {
+    "Desc": "Probability of high Offense and Farming potential increases, while probability of high Defense potential decreases."
+  },
+  "FD019": {
+    "Desc": "Probability of high Offense and Defense potential increases, while probability of high Farming potential decreases."
+  },
+  "FD020": {
+    "Desc": "Hero Pool Limit will not be lower than 10, and will include 1 assassin hero (if position allows)."
+  },
+  "FD021": {
+    "Desc": "Hero Pool Limit will not be lower than 10, and will include 1 marksman hero (if position allows)."
+  },
+  "FD022": {
+    "Desc": "Hero Pool Limit will not be lower than 10, and will include 1 gladiator hero (if position allows)."
+  },
+  "FD023": {
+    "Desc": "Match Traits limited to 5 random ones."
+  },
+  "FD024": {
+    "Desc": "Probability of assassin hero A or S Level suitability increases, but warrior suitability slightly decreases."
+  },
+  "FD025": {
+    "Desc": "Probability of marksman hero A or S Level suitability increases, but mage suitability slightly decreases."
+  },
+  "FD026": {
+    "Desc": "Probability of gladiator hero A or S Level suitability increases, but tank suitability slightly decreases."
+  },
+  "FD027": {
+    "Desc": "Probability of support hero A or S Level suitability increases, but tank suitability slightly decreases."
+  },
+  "FD028": {
+    "Desc": "Probability of assassin hero A or S Level suitability increases, Hero Pool Limit will not exceed 14."
+  },
+  "FD029": {
+    "Desc": "Probability of marksman hero A or S Level suitability increases, Hero Pool Limit will not exceed 14."
+  },
+  "FD030": {
+    "Desc": "Probability of gladiator hero A or S Level suitability increases, Hero Pool Limit will not exceed 14."
+  },
+  "FD031": {
+    "Desc": "Traits that increase Offense potential limits appear more frequently. Probability of high defense potential slightly decreases."
+  },
+  "FD032": {
+    "Desc": "Traits that increase Mechanics potential limits appear more frequently. Probability of high Reflex potential slightly decreases."
+  },
+  "FD033": {
+    "Desc": "The athlete includes a specific athlete card (if position allows)."
+  },
+  "FD034": {
+    "Desc": "Offense attributes receive a slight increase."
+  },
+  "FD035": {
+    "Desc": "Mechanics attributes receive a slight increase."
+  },
+  "FD036": {
+    "Desc": "Obtain an additional Aggresive-theme week."
+  },
+  "FD101": {
+    "Desc": "Defense potential guaranteed to be at least Level A. Number of candidates per week -1."
+  },
+  "FD102": {
+    "Desc": "Reflex potential guaranteed to be at least Level A. Number of candidates per week -1."
+  },
+  "FD103": {
+    "Desc": "Defense potential guaranteed to be at least Level A. Probability of high Offense potential slightly decreases."
+  },
+  "FD104": {
+    "Desc": "Reflex potential guaranteed to be at least Level A. Probability of high Mechanics potential slightly decreases."
+  },
+  "FD105": {
+    "Desc": "Defense potential guaranteed to be Level S. Only 1 candidate per week. Options to obtain additional athletes will no longer appear."
+  },
+  "FD106": {
+    "Desc": "Reflex potential guaranteed to be Level S. Only 1 candidate per week. Options to obtain additional athletes will no longer appear."
+  },
+  "FD107": {
+    "Desc": "Defense potential guaranteed to be Level S. Probability of high Offense, Mechanics, and Farming potential slightly decreases."
+  },
+  "FD108": {
+    "Desc": "Reflex potential guaranteed to be Level S. Probability of high Offense, Mechanics, and Farming potential slightly decreases."
+  },
+  "FD109": {
+    "Desc": "Tank hero suitability guaranteed to be at least Level A."
+  },
+  "FD110": {
+    "Desc": "Warrior hero suitability guaranteed to be at least Level A."
+  },
+  "FD111": {
+    "Desc": "Support hero suitability guaranteed to be at least Level A."
+  },
+  "FD112": {
+    "Desc": "Probability of high Defense potential increases, while probability of high Offense potential slightly decreases."
+  },
+  "FD113": {
+    "Desc": "Probability of high Defense potential increases, while probability of high Farming potential slightly decreases."
+  },
+  "FD114": {
+    "Desc": "Probability of high Reflex potential increases, while probability of high Mechanics potential slightly decreases."
+  },
+  "FD115": {
+    "Desc": "Probability of high Defense and Reflex potential increases, Hero Pool Limit will not exceed 12."
+  },
+  "FD116": {
+    "Desc": "Probability of tank, warrior, and gladiator hero suitability being A or S increases, while probability of high Offense and Mechanics potential slightly decreases."
+  },
+  "FD117": {
+    "Desc": "Hero Pool Limit will not be lower than 11, while probability of high Offense and Mechanics potential slightly decreases."
+  },
+  "FD118": {
+    "Desc": "Probability of high Farming and Defense potential increases, while probability of high Offense potential decreases."
+  },
+  "FD119": {
+    "Desc": "Probability of high Offense and Defense potential increases, while probability of high Farming potential decreases."
+  },
+  "FD120": {
+    "Desc": "Hero Pool Limit will not be lower than 10, and will include 1 tank hero (if position allows)."
+  },
+  "FD121": {
+    "Desc": "Hero Pool Limit will not be lower than 10, and will include 1 warrior hero (if position allows)."
+  },
+  "FD122": {
+    "Desc": "Hero Pool Limit will not be lower than 10, and will include 1 support hero (if position allows)."
+  },
+  "FD123": {
+    "Desc": "Match Traits limited to 5 random ones."
+  },
+  "FD124": {
+    "Desc": "Probability of tank hero A or S Level suitability increases, but gladiator suitability slightly decreases."
+  },
+  "FD125": {
+    "Desc": "Probability of warrior hero A or S Level suitability increases, but assassin suitability slightly decreases."
+  },
+  "FD126": {
+    "Desc": "Probability of support hero A or S Level suitability increases, but mage suitability slightly decreases."
+  },
+  "FD127": {
+    "Desc": "Probability of support hero A or S Level suitability increases, but tank suitability slightly decreases."
+  },
+  "FD128": {
+    "Desc": "Probability of tank hero A or S Level suitability increases, Hero Pool Limit will not exceed 14."
+  },
+  "FD129": {
+    "Desc": "Probability of warrior hero A or S Level suitability increases, Hero Pool Limit will not exceed 14."
+  },
+  "FD130": {
+    "Desc": "Probability of support hero A or S Level suitability increases, Hero Pool Limit will not exceed 14."
+  },
+  "FD131": {
+    "Desc": "Traits that increase Defense potential limits appear more frequently. Probability of high Offense potential slightly decreases."
+  },
+  "FD132": {
+    "Desc": "Traits that increase Reflex potential limits appear more frequently. Probability of high Mechanics potential slightly decreases."
+  },
+  "FD133": {
+    "Desc": "The athlete includes a specific athlete card (if position allows)."
+  },
+  "FD134": {
+    "Desc": "Defense attributes receive a slight increase."
+  },
+  "FD135": {
+    "Desc": "Reflex attributes receive a slight increase."
+  },
+  "FD136": {
+    "Desc": "Obtain an additional Defensive-theme week."
+  },
+  "FD201": {
+    "Desc": "Farming potential guaranteed to be at least Level A. Number of candidates per week -1."
+  },
+  "FD202": {
+    "Desc": "Defense potential guaranteed to be at least Level A. Number of candidates per week -1."
+  },
+  "FD203": {
+    "Desc": "Farming potential guaranteed to be at least Level A. Probability of high Mechanics potential slightly decreases."
+  },
+  "FD204": {
+    "Desc": "Defense potential guaranteed to be at least Level A. Probability of high Reflex potential slightly decreases."
+  },
+  "FD205": {
+    "Desc": "Farming potential guaranteed to be Level S. Only 1 candidate per week. Options to obtain additional athletes will no longer appear."
+  },
+  "FD206": {
+    "Desc": "Defense potential guaranteed to be Level S. Only 1 candidate per week. Options to obtain additional athletes will no longer appear."
+  },
+  "FD207": {
+    "Desc": "Farming potential guaranteed to be Level S. Probability of high Offense, Mechanics, and Reflex potential slightly decreases."
+  },
+  "FD208": {
+    "Desc": "Defense potential guaranteed to be Level S. Probability of high Offense, Mechanics, and Reflex potential slightly decreases."
+  },
+  "FD209": {
+    "Desc": "Marksman hero suitability guaranteed to be at least Level A."
+  },
+  "FD210": {
+    "Desc": "Warrior hero suitability guaranteed to be at least Level A."
+  },
+  "FD211": {
+    "Desc": "Mage hero suitability guaranteed to be at least Level A."
+  },
+  "FD212": {
+    "Desc": "Probability of high Farming potential increases, while probability of high Mechanics potential slightly decreases."
+  },
+  "FD213": {
+    "Desc": "Probability of high Farming potential increases, while probability of high Reflex potential slightly decreases."
+  },
+  "FD214": {
+    "Desc": "Probability of high Defense potential increases, while probability of high Offense potential slightly decreases."
+  },
+  "FD215": {
+    "Desc": "Probability of high Farming and Defense potential increases, Hero Pool Limit will not exceed 12."
+  },
+  "FD216": {
+    "Desc": "Probability of marksman, warrior, and mage hero suitability being A or S increases, while probability of high Mechanics and Reflex potential slightly decreases."
+  },
+  "FD217": {
+    "Desc": "Hero Pool Limit will not be lower than 11, while probability of high Mechanics and Reflex potential slightly decreases."
+  },
+  "FD218": {
+    "Desc": "Probability of high Farming and Offense potential increases, while probability of high Defense potential decreases."
+  },
+  "FD219": {
+    "Desc": "Probability of high Farming and Defense potential increases, while probability of high Offense potential decreases."
+  },
+  "FD220": {
+    "Desc": "Hero Pool Limit will not be lower than 10, and will include 1 marksman hero (if position allows)."
+  },
+  "FD221": {
+    "Desc": "Hero Pool Limit will not be lower than 10, and will include 1 warrior hero (if position allows)."
+  },
+  "FD222": {
+    "Desc": "Hero Pool Limit will not be lower than 10, and will include 1 mage hero (if position allows)."
+  },
+  "FD223": {
+    "Desc": "Match Traits limited to 5 random ones."
+  },
+  "FD224": {
+    "Desc": "Probability of marksman hero A or S Level suitability increases, but warrior suitability slightly decreases."
+  },
+  "FD225": {
+    "Desc": "Probability of warrior hero A or S Level suitability increases, but tank suitability slightly decreases."
+  },
+  "FD226": {
+    "Desc": "Probability of mage hero A or S Level suitability increases, but assassin suitability slightly decreases."
+  },
+  "FD227": {
+    "Desc": "Probability of gladiator hero A or S Level suitability increases, but tank suitability slightly decreases."
+  },
+  "FD228": {
+    "Desc": "Probability of marksman hero A or S Level suitability increases, Hero Pool Limit will not exceed 14."
+  },
+  "FD229": {
+    "Desc": "Probability of warrior hero A or S Level suitability increases, Hero Pool Limit will not exceed 14."
+  },
+  "FD230": {
+    "Desc": "Probability of mage hero A or S Level suitability increases, Hero Pool Limit will not exceed 14."
+  },
+  "FD231": {
+    "Desc": "Traits that increase Farming potential limits appear more frequently. Probability of high Mechanics potential slightly decreases."
+  },
+  "FD232": {
+    "Desc": "Traits that increase Farming potential limits appear more frequently. Probability of high Reflex potential slightly decreases."
+  },
+  "FD233": {
+    "Desc": "The athlete includes a specific athlete card (if position allows)."
+  },
+  "FD234": {
+    "Desc": "Farming attributes receive a slight increase."
+  },
+  "FD235": {
+    "Desc": "Defense attributes receive a slight increase."
+  },
+  "FD236": {
+    "Desc": "Obtain an additional Farming-theme week."
+  },
+  "FD301": {
+    "Desc": "Starting next week, receive 1 additional top lane athlete each week."
+  },
+  "FD302": {
+    "Desc": "Starting next week, receive 1 additional mid lane athlete each week."
+  },
+  "FD303": {
+    "Desc": "Starting next week, receive 1 additional bot lane athlete each week."
+  },
+  "FD304": {
+    "Desc": "Starting next week, receive 1 additional jungle athlete each week."
+  },
+  "FD305": {
+    "Desc": "Starting next week, receive 1 additional support athlete each week."
+  },
+  "FD306": {
+    "Desc": "Starting next week, increase the number of available opinion options by 1 each week."
+  },
+  "FD307": {
+    "Desc": "Restore 2 selection attempts this week."
+  },
+  "FD308": {
+    "Desc": "Restore 1 free reset attempt."
+  },
+  "FD309": {
+    "Desc": "Starting next week, 2 additional athletes will be generated each week."
+  },
+  "FD310": {
+    "Desc": "Next week, all athletes will be top lane athletes."
+  },
+  "FD311": {
+    "Desc": "Next week, all athletes will be mid lane athletes."
+  },
+  "FD312": {
+    "Desc": "Next week, all athletes will be bot lane athletes."
+  },
+  "FD313": {
+    "Desc": "Next week, all athletes will be jungle athletes."
+  },
+  "FD314": {
+    "Desc": "Next week, all athletes will be support athletes."
+  },
+  "FD315": {
+    "Desc": "Next week, 1 additional high-potential athlete will be generated, with a small chance of generating 1 more top-tier-potential athlete."
+  },
+  "FD316": {
+    "Desc": "Gain 2 green influence coins."
+  },
+  "FD317": {
+    "Desc": "Gain 1 purple influence coin."
+  }
+}

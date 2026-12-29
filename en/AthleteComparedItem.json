@@ -1,0 +1,74 @@
+{
+  "AC0001": {
+    "Name": "Unique Hero"
+  },
+  "AC0002": {
+    "Name": "Hero Pool Size"
+  },
+  "AC0003_1": {
+    "Name": "Good at Mage"
+  },
+  "AC0003_2": {
+    "Name": "Good at Worrior"
+  },
+  "AC0003_3": {
+    "Name": "Good at Tank"
+  },
+  "AC0003_4": {
+    "Name": "Good at Assassin"
+  },
+  "AC0003_5": {
+    "Name": "Good at Support"
+  },
+  "AC0003_6": {
+    "Name": "Good at Marksman"
+  },
+  "AC0004": {
+    "Name": "Total Attr."
+  },
+  "AC0005_1": {
+    "Name": "Offense"
+  },
+  "AC0005_2": {
+    "Name": "Defense"
+  },
+  "AC0005_3": {
+    "Name": "Farming"
+  },
+  "AC0005_4": {
+    "Name": "Mechanics"
+  },
+  "AC0005_5": {
+    "Name": "Reflex"
+  },
+  "AC0006": {
+    "Name": "Talent Limit"
+  },
+  "AC0007": {
+    "Name": "Elevated potential"
+  },
+  "AC0008": {
+    "Name": "Hero comprehension"
+  },
+  "AC0009": {
+    "Name": "Balanced development"
+  },
+  "AC0010": {
+    "Name": "Clear style"
+  },
+  "AC0011": {
+    "Name": "decision-making"
+  },
+  "AC0012": {
+    "Name": "Fan effect"
+  },
+  "AC0013_1": {
+    "Name": "Promising future"
+  },
+  "AC0013_2": {
+    "Name": "Practical experience"
+  },
+  "AC0014": {
+    "Name": "Psychological resilience"
+  }
+}

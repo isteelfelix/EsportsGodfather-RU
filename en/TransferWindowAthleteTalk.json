@@ -1,0 +1,83 @@
+{
+  "TS000": {
+    "MeetLow": "Thank you for your invitation, and I'm very interested in your club. However, I am currently seeking opportunities that align more closely with my career plans.",
+    "MeetNormal": "I appreciate the performance of your club, but I need more information to assess if it's suitable for me.",
+    "MeetHigh": "Thank you very much for the invitation to your club. I am extremely excited about your club's achievements and potential and hope to learn more about it.",
+    "MeetTwice": "It's great to see you all again. I'm excited about the proposal from your club and hope we can discuss it further today.",
+    "Thinking": "I need to seriously consider this decision because it could impact my future.",
+    "Success": "Let's go to victory together!",
+    "Failure": "Thank you for considering me, and I hope we'll have the opportunity to collaborate again in the future."
+  },
+  "TS001": {
+    "MeetLow": "I sincerely appreciate the invitation extended by your club, but I need to carefully consider my next career move.",
+    "MeetNormal": "I'm glad for the opportunity to connect with you. I have specific career goals, and I'm unsure if your club can help me achieve them.",
+    "MeetHigh": "Hello, I am very interested in the direction your club is heading. I hope that through today's discussion, I can gain a deeper understanding of your club.",
+    "MeetTwice": "Thank you for reaching out to me again. I'm open to the possibility of joining and look forward to hearing more about the advantages of your club.",
+    "Thinking": "Ah, the pressure of this decision is immense for me. I need some time to carefully think it over.",
+    "Success": "I'm honored to be part of your team, and I'll give it my all!",
+    "Failure": "It's an honor to discuss cooperation with you, and I look forward to future opportunities that may be more suitable."
+  },
+  "TS002": {
+    "MeetLow": "While I am optimistic about the prospects of your club, I need to weigh other factors before making a decision.",
+    "MeetNormal": "I'm grateful for your outreach. I have some specific expectations for future teams. Could we discuss this in detail?",
+    "MeetHigh": "I appreciate the opportunity for this meeting. I am curious about your club's future plans and hope to hear more details.",
+    "MeetTwice": "Hello, I was deeply impressed by our last discussion, and I'm looking forward to continuing our conversation.",
+    "Thinking": "This decision sounds like a step towards my dreams. I need time to ensure everything is perfect.",
+    "Success": "Thank you for your trust; I'll do my best for the club.",
+    "Failure": "I may not be able to join this time, but I'm looking forward to our potential cooperation in the future."
+  },
+  "TS003": {
+    "MeetLow": "I am interested in the projects your club is undertaking, but I must consider all options to find the best path for my development.",
+    "MeetNormal": "It's an honor to receive an invitation from your club, but I believe I need more information to make the best decision.",
+    "MeetHigh": "Hello, I have been following your club's performance closely and am looking forward to discussing potential collaborations today.",
+    "MeetTwice": "Hello, I've been thinking about the proposal from your club since our last meeting, and today I hope to gain a deeper understanding.",
+    "Thinking": "This decision is significant for me, and I need to contemplate it deeply to ensure it aligns with my ideals.",
+    "Success": "I believe we have a great team here, and I'm glad to join.",
+    "Failure": "I appreciate the invitation this time, and I hope we'll have the chance to collaborate in the near future."
+  },
+  "TS004": {
+    "MeetLow": "I appreciate the invitation from your club, but I need more time to think before making any decisions.",
+    "MeetNormal": "Thank you for the invitation. I'm grateful for all potential opportunities, but before deciding, I need to consider some personal career planning matters.",
+    "MeetHigh": "Hello coach, I am very interested in your club's tactical style and team building. I hope to learn more.",
+    "MeetTwice": "Thank you very much for inviting me again. I'm thrilled about the potential collaboration and hope to learn more about your club.",
+    "Thinking": "This decision is truly important, and I'm not sure what to do. I need more time to consider.",
+    "Success": "This is a new beginning, and I look forward to battling with you on the field.",
+    "Failure": "I have to decline this time, but I'm open to the possibility of future collaboration."
+  },
+  "TS005": {
+    "MeetLow": "While I have a keen interest in your club, I must ensure that my choices will help me achieve both personal and professional excellence.",
+    "MeetNormal": "Your invitation is an honor. I have specific considerations regarding my transfer decision and hope for an open conversation.",
+    "MeetHigh": "It's a great honor to sit down and discuss with your club. I am very interested in your club's long-term vision and goals.",
+    "MeetTwice": "I'm glad to sit down with your club again. I have a deeper understanding of your club now and hope we can explore further.",
+    "Thinking": "This decision is crucial for both of us. I will think carefully and make the best choice.",
+    "Success": "It marks a new chapter in my career, and I'll cherish every moment.",
+    "Failure": "Thank you for the opportunity, and I'll continue to keep an eye on the development of your club."
+  },
+  "TS006": {
+    "MeetLow": "I am grateful for the invitation from your club, but at this stage of my career, I am looking for clubs that can offer specific conditions.",
+    "MeetNormal": "I appreciate the opportunity to meet with you. I respect the achievements of your club and am simultaneously contemplating my long-term career plans.",
+    "MeetHigh": "Hello, I am impressed by your club's professionalism and competitive attitude. I hope to learn more about your club.",
+    "MeetTwice": "Thank you for giving me this opportunity again. I'm impressed by your club and hope today's discussion can help me make the best decision.",
+    "Thinking": "Um, this decision is really important to me. I may need some time to think about it.",
+    "Success": "Let's write the legend together and become the strongest team.",
+    "Failure": "It's unfortunate that I can't join this time, but I remain optimistic about our future possibilities."
+  },
+  "TS007": {
+    "MeetLow": "Thank you for considering me, and I hold all opportunities in high regard, but I must carefully consider my next steps.",
+    "MeetNormal": "Thank you very much for the invitation. I'm excited to learn more about the development vision of your club.",
+    "MeetHigh": "Hello coach, I admire your club's successful journey. I hope to hear about your expectations and plans for me.",
+    "MeetTwice": "It's an honor to receive another invitation from your club. I'm still very interested in your club.",
+    "Thinking": "This decision is very important to me, and I believe I can make the best choice. Please give me a little time.",
+    "Success": "I'll strive for the club's future and live up to everyone's expectations.",
+    "Failure": "I'll pass on this opportunity this time, but I'm hopeful for our future collaboration."
+  },
+  "TS008": {
+    "MeetLow": "To be honest, your club isn't my first choice, but there is potential for collaboration.",
+    "MeetNormal": "This meeting holds significant meaning for me. I hope to gain a deeper understanding of your club.",
+    "MeetHigh": "Thank you for giving me the opportunity to communicate with your club. I am very interested in your club's team.",
+    "MeetTwice": "Thank you for reaching out to me again. I'm very excited about the potential collaboration and hope to learn more about your club this time.",
+    "Thinking": "Let's be honest, this decision is crucial to me. I need to think about it carefully.",
+    "Success": "This is an important moment in my career, and I'll remember it.",
+    "Failure": "I've decided not to join this time, but I'm positive about our future cooperation."
+  }
+}

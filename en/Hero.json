@@ -1,0 +1,989 @@
+{
+  "1_0": {
+    "Name": "Bunu Shan",
+    "CodeName": "Tranquil Master",
+    "Description": "<img-In_LSrc>\n- At the start of the game, gain [buff_c]70[/color] stacks of [l_status:\"Hero_001_1\"].\n\n<img-Field_LSrc>\n- At the start of a Turn or when an allied hero's attack hits a hero, remove [debuff_c]1[/color] stack of [l_status:\"Hero_001_1\"].\n- When [l_status:\"Hero_001_1\"] stacks reach [key_c]0[/color], remove [l_status:\"Hero_001_1\"] and gain [l_status:\"Hero_001_3\"].",
+    "SpecialDes": ""
+  },
+  "1_1": {
+    "Name": "Bunu Shan",
+    "CodeName": "Tranquil Master",
+    "Description": "<img-In_LSrc>\n- At the start of the game, gain [buff_c]90[/color] stacks of [l_status:\"Hero_001_1\"].\n\n<img-Field_LSrc>\n- At the start of a Turn or when an allied hero's attack hits a hero, remove [debuff_c]1[/color] stack of [l_status:\"Hero_001_1\"].\n- When [l_status:\"Hero_001_1\"] stacks reach [key_c]0[/color], remove [l_status:\"Hero_001_1\"] and gain [l_status:\"Hero_001_3\"].",
+    "SpecialDes": ""
+  },
+  "1_2": {
+    "Name": "Bunu Shan",
+    "CodeName": "Tranquil Master",
+    "Description": "<img-In_LSrc>\n- At the start of the game, gain [buff_c]55[/color] stacks of [l_status:\"Hero_001_1\"].\n\n<img-Field_LSrc>\n- At the start of a Turn or when an allied hero's attack hits a hero, remove [debuff_c]1[/color] stack of [l_status:\"Hero_001_1\"].\n- When [l_status:\"Hero_001_1\"] stacks reach [key_c]0[/color], remove [l_status:\"Hero_001_1\"] and gain [l_status:\"Hero_001_3\"].",
+    "SpecialDes": ""
+  },
+  "2_0": {
+    "Name": "Wukong",
+    "CodeName": "Celestial Sage",
+    "Description": "<img-In_LSrc>\n- Immune to any <img-Buff_Src>Buff and <img-Debuff_Src>Debuff.\n- When inflicted by a <img-Debuff_Src>Debuff, this effect will be reflected to all enemy units.\n- Increases ATK by [buff_c]2%[/color] Max HP.",
+    "SpecialDes": ""
+  },
+  "2_1": {
+    "Name": "Wukong",
+    "CodeName": "Celestial Sage",
+    "Description": "<img-In_LSrc>\n- Immune to any <img-Buff_Src>Buff and <img-Debuff_Src>Debuff.\n- When inflicted by a <img-Debuff_Src>Debuff, this effect will be reflected to a random enemy units.\n- Increases ATK by [buff_c]5%[/color] Max HP.",
+    "SpecialDes": ""
+  },
+  "2_2": {
+    "Name": "Wukong",
+    "CodeName": "Celestial Sage",
+    "Description": "<img-In_LSrc>\n- Immune to any <img-Buff_Src>Buff and <img-Debuff_Src>Debuff.\n- When inflicted by a <img-Debuff_Src>Debuff, this effect will be reflected to all enemy units.\n- Increases ATK by [buff_c]1%[/color] Max HP.\n- Gain additional [buff_c]100[/color] Max HP per level.",
+    "SpecialDes": ""
+  },
+  "3_0": {
+    "Name": "Bart",
+    "CodeName": "Immovable Bat King",
+    "Description": "<img-In_LSrc>\n- Immune to the bonus damage from critical hits.\n- When taking Physical damage, deals [buff_c]30%[/color] of attacker's ATK damage to the attacker.",
+    "SpecialDes": ""
+  },
+  "3_1": {
+    "Name": "Bart",
+    "CodeName": "Immovable Bat King",
+    "Description": "<img-In_LSrc>\n- Immune to the bonus damage from critical hits.\n- When taking Physical damage, deals [buff_c]25%[/color] of attacker's ATK damage to the attacker, if the taking damage is critical, increase dealing damage by [buff_c]50%[/color].",
+    "SpecialDes": ""
+  },
+  "3_2": {
+    "Name": "Bart",
+    "CodeName": "Immovable Bat King",
+    "Description": "<img-In_LSrc>\n- Immune to the bonus damage from critical hits.\n- When taking physical damage, deal damage equal to [buff_c]25%[/color] of the attacker's Attack to the attacker.\n- When taking magic damage, deal damage equal to <hero/>'s Armor to the attacker.",
+    "SpecialDes": ""
+  },
+  "4_0": {
+    "Name": "Aurelio",
+    "CodeName": "Blazing Sword",
+    "Description": "<img-Fight_LSrc>\n- When attacking an enemy unit, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_004_2\"].\n- Gain up to [key_c]1[/color] stack from each enemy unit.",
+    "SpecialDes": ""
+  },
+  "4_1": {
+    "Name": "Aurelio",
+    "CodeName": "Blazing Sword",
+    "Description": "<img-Fight_LSrc>\n- When attacking an enemy unit, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_004_2\"].\n- Gain up to [key_c]1[/color] stack from each enemy unit.",
+    "SpecialDes": ""
+  },
+  "4_2": {
+    "Name": "Aurelio",
+    "CodeName": "Blazing Sword",
+    "Description": "<img-Fight_LSrc>\n- When attacking an enemy unit, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_004_2\"].",
+    "SpecialDes": ""
+  },
+  "5_0": {
+    "Name": "Bariel",
+    "CodeName": "Absorption Cannon",
+    "Description": "<img-In_LSrc>\n- Start with [buff_c]100[/color] Attack.\n\n<img-Fight_LSrc>\n- On the first attack, gain [buff_c]60%[/color] Critical Chance.\n- While shielded, gain [buff_c]40%[/color] Critical Chance.\n- When dealing damage, gain a shield equal to [buff_c]35%[/color] of damage dealt.",
+    "SpecialDes": ""
+  },
+  "5_1": {
+    "Name": "Bariel",
+    "CodeName": "Absorption Cannon",
+    "Description": "<img-In_LSrc>\n- Start with [buff_c]100[/color] Attack.\n- While shielded, shields applied to self are doubled.\n\n<img-Fight_LSrc>\n- On the first attack, gain [buff_c]60%[/color] Critical Chance.\n- While shielded, gain [buff_c]40%[/color] Critical Chance.\n- When dealing damage, gain a shield equal to [buff_c]20%[/color] of damage dealt.",
+    "SpecialDes": ""
+  },
+  "5_2": {
+    "Name": "Bariel",
+    "CodeName": "Absorption Cannon",
+    "Description": "<img-In_LSrc>\n- Start with [buff_c]100[/color] Attack.\n\n<img-Fight_LSrc>\n- On the first attack, gain [buff_c]80%[/color] Critical Chance.\n- While shielded, gain [buff_c]20%[/color] Critical Chance and [buff_c]30%[/color] Critical Damage.\n- When dealing damage, gain a shield equal to [buff_c]35%[/color] of damage dealt.",
+    "SpecialDes": ""
+  },
+  "6_0": {
+    "Name": "Peiniang Zhu",
+    "CodeName": "Electro Goddess",
+    "Description": "<img-Fight_LSrc>\n- Whenever an enemy unit takes an action, <hero/> applies [buff_c]1[/color] stack of [l_status:\"Hero_006_1\"] to it.",
+    "SpecialDes": ""
+  },
+  "6_1": {
+    "Name": "Peiniang Zhu",
+    "CodeName": "Electro Goddess",
+    "Description": "<img-Field_LSrc>\n- When playing <hero/>'s card, apply [key_c]1[/color] stack of [l_status:\"Hero_006_1\"] to a random enemy hero.\n\n<img-Fight_LSrc>\n- Whenever an enemy unit takes an action, <hero/> applies [key_c]1[/color] stack of [l_status:\"Hero_006_1\"] to it.",
+    "SpecialDes": ""
+  },
+  "6_2": {
+    "Name": "Peiniang Zhu",
+    "CodeName": "Electro Goddess",
+    "Description": "<img-Fight_LSrc>\n- Whenever an enemy unit takes an action, <hero/> applies [buff_c]1[/color] stack of [l_status:\"Hero_006_1\"] to it.\n- When attack hits, apply [buff_c]1[/color] stack of [l_status:\"Hero_006_1\"] to the target.",
+    "SpecialDes": ""
+  },
+  "7_0": {
+    "Name": "Tiger Boy",
+    "CodeName": "Annoying Prankster",
+    "Description": "<img-Fight_LSrc>\n- When dealing damage, apply [l_status:\"Hero_Utility_1\"] to the target.\n- Applies once to each enemy unit.",
+    "SpecialDes": ""
+  },
+  "7_1": {
+    "Name": "Tiger Boy",
+    "CodeName": "Annoying Prankster",
+    "Description": "<img-Fight_LSrc>\n- In rounds of odd numbers, if deals damage, apply [l_status:\"Hero_Utility_1\"] and [l_status:\"Hero_007_5\"] to the target.",
+    "SpecialDes": ""
+  },
+  "7_2": {
+    "Name": "Tiger Boy",
+    "CodeName": "Annoying Prankster",
+    "Description": "<img-Fight_LSrc>\n- When dealing damage, apply [l_status:\"Hero_Utility_1\"] to the target.\n- Last for first number of enemy units time(s) of attack.",
+    "SpecialDes": ""
+  },
+  "8_0": {
+    "Name": "Kid",
+    "CodeName": "Weak Flesh",
+    "Description": "<img-Fight_LSrc>\n- At the start, apply [l_status:\"Hero_008_1\"] to [key_c]1[/color] enemy unit (prioritizing melee).\n- When that unit dies, Kid immediately applies [l_status:\"Hero_008_1\"] to another unit (prioritizing melee).\n- When a unit dies, <hero/> restores HP equal to [buff_c]15%[/color] of the dead unit's Max HP.\n- When a unit dies, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_008_2\"].",
+    "SpecialDes": ""
+  },
+  "8_1": {
+    "Name": "Kid",
+    "CodeName": "Weak Flesh",
+    "Description": "<img-Fight_LSrc>\n- When a unit dies, <hero/> immediately restores [buff_c]500[/color] HP and gains [buff_c]1[/color] stack of [l_status:\"Hero_008_2\"].\n- At the start, apply the [l_status:\"Hero_008_1\"] effect to an enemy unit (prioritizing melee units).\n- When that unit dies, <hero/> immediately applies the [l_status:\"Hero_008_1\"] effect to another unit (prioritizing melee units).",
+    "SpecialDes": ""
+  },
+  "8_2": {
+    "Name": "Kid",
+    "CodeName": "Weak Flesh",
+    "Description": "<img-Fight_LSrc>\n- When a unit dies, <hero/> immediately restores [buff_c]15%[/color] Max HP and gains [buff_c]1[/color] stack of [l_status:\"Hero_008_2\"].\n- At the start, apply the [l_status:\"Hero_008_1\"] effect to an enemy unit (prioritizing melee units).\n- When that unit dies, <hero/> immediately applies the [l_status:\"Hero_008_1\"] effect to another unit (prioritizing melee units).",
+    "SpecialDes": ""
+  },
+  "9_0": {
+    "Name": "Shougong Lei",
+    "CodeName": "Thunder God",
+    "Description": "<img-Field_LSrc>\n- When a card attack hits, apply [buff_c]1[/color] stack of [l_status:\"Hero_009_1\"] to the target.\n\n<img-Fight_LSrc>\n- When attack hits, apply [buff_c]1[/color] stack of [l_status:\"Hero_009_1\"] to the target.",
+    "SpecialDes": ""
+  },
+  "9_1": {
+    "Name": "Shougong Lei",
+    "CodeName": "Thunder God",
+    "Description": "<img-In_LSrc>\n- Damage Type is Hybrid.\n\n<img-Field_LSrc>\n- When a card attack hits, apply [buff_c]1[/color] stack of [l_status:\"Hero_009_1\"] to the target.\n\n<img-Fight_LSrc>\n- When attack hits, apply [buff_c]1[/color] stack of [l_status:\"Hero_009_1\"] to the target.",
+    "SpecialDes": ""
+  },
+  "9_2": {
+    "Name": "Shougong Lei",
+    "CodeName": "Thunder God",
+    "Description": "<img-Field_LSrc>\n- When a card attack hits, apply [buff_c]2[/color] stacks of [l_status:\"Hero_009_1\"] to the target.\n\n<img-Fight_LSrc>\n- When an attack hits, apply [buff_c]1[/color] stack of [l_status:\"Hero_009_1\"] to the target.",
+    "SpecialDes": ""
+  },
+  "11_0": {
+    "Name": "Elemi",
+    "CodeName": "Moonshine Gunslinger",
+    "Description": "<img-Fight_LSrc>\n- Performs [buff_c]2[/color] attacks continuously per round.\n- The second attack deals [buff_c]80%[/color] damage if targeting the same unit, otherwise [buff_c]40%[/color] damage.",
+    "SpecialDes": ""
+  },
+  "11_1": {
+    "Name": "Elemi",
+    "CodeName": "Moonshine Gunslinger",
+    "Description": "<img-Fight_LSrc>\n- Performs [buff_c]2[/color] attacks continuously per round.\n- The second attack deals [buff_c]120%[/color] damage if targeting the same unit, otherwise [buff_c]20%[/color] damage.",
+    "SpecialDes": ""
+  },
+  "11_2": {
+    "Name": "Elemi",
+    "CodeName": "Moonshine Gunslinger",
+    "Description": "<img-Fight_LSrc>\n- Performs [buff_c]2[/color] attacks continuously per round.\n- The second attack deals [buff_c]60%[/color] damage if targeting the same unit, otherwise [buff_c]30%[/color] damage.\n- When the attack hits , apply [buff_c]7[/color] [l_status:\"Hero_Utility_4\"] to the target.",
+    "SpecialDes": ""
+  },
+  "12_0": {
+    "Name": "Beverly",
+    "CodeName": "Mecha Companion",
+    "Description": "<img-Field_LSrc>\n- At the start of the first action phase, generate [buff_c]1[/color] [l_card:\"23\"] in your hand.\n\n<img-Fight_LSrc>\n- After each action, dispel [buff_c]1[/color] random <img-Debuff_Src>debuff from [l_status:\"Card_HC00023_1\"].",
+    "SpecialDes": ""
+  },
+  "12_1": {
+    "Name": "Beverly",
+    "CodeName": "Mecha Companion",
+    "Description": "<img-Field_LSrc>\n- At the start of the first action phase, spawn [l_card:\"23\"] and add it to your hand.\n\n<img-Fight_LSrc>\n- After each action, restore [l_status:\"Card_HC00023_1\"] [buff_c]80%[/color] <hero/>'s ATK HP.",
+    "SpecialDes": ""
+  },
+  "12_2": {
+    "Name": "Beverly",
+    "CodeName": "Mecha Companion",
+    "Description": "<img-Field_LSrc>\n- At the start of the first action phase, spawn [l_card:\"23\"] and add it to your hand.\n\n<img-Fight_LSrc>\n- Increase [l_status:\"Card_HC00023_1\"] [buff_c]20[/color] Armor.",
+    "SpecialDes": ""
+  },
+  "13_0": {
+    "Name": "BaJie",
+    "CodeName": "Galactic Marshal",
+    "Description": "<img-In_LSrc>\n- For every [key_c]100[/color] Gold owned, <hero/> gains [buff_c]1%[/color] Critical Chance and [buff_c]0.3%[/color] Critical Damage.\n- When Critical Chance exceeds [key_c]100%[/color], provided Critical Damage is doubled.\n- <hero/> gains additional [buff_c]1%[/color] Critical Damage for each [key_c]1%[/color] Critical Chance exceeds [buff_c]150%[/color].",
+    "SpecialDes": ""
+  },
+  "13_1": {
+    "Name": "BaJie",
+    "CodeName": "Galactic Marshal",
+    "Description": "<img-In_LSrc>\n- For every [key_c]100[/color] Gold owned, <hero/> gains [buff_c]1%[/color] Critical Chance. \n- <hero/> gains additional [buff_c]2.5%[/color] Critical Damage for each [key_c]1%[/color] Critical Chance exceeds [buff_c]100%[/color].",
+    "SpecialDes": ""
+  },
+  "13_2": {
+    "Name": "BaJie",
+    "CodeName": "Galactic Marshal",
+    "Description": "<img-In_LSrc>\n- For every [key_c]100[/color] Gold owned, <hero/> gains [buff_c]0.5%[/color] Critical Chance. \n- <hero/> gains additional [buff_c]8%[/color] Critical Damage for each [key_c]1%[/color] Critical Chance exceeds [buff_c]100%[/color].",
+    "SpecialDes": ""
+  },
+  "14_0": {
+    "Name": "Manta",
+    "CodeName": "Ocean Overlord",
+    "Description": "<img-In_LSrc>\n- Gain [buff_c]25%[/color] Critical Chance.\n\n<img-Fight_LSrc>\n- On a critical hit, [buff_c]ignore the target's Armor[/color], Damage Reduction, and immunity to extra Critical Damage.\n- When only [key_c]1[/color] enemy unit remains alive, gain [buff_c]25%[/color] Critical Chance until the end of the fight.",
+    "SpecialDes": ""
+  },
+  "14_1": {
+    "Name": "Manta",
+    "CodeName": "Ocean Overlord",
+    "Description": "<img-In_LSrc>\n- Increases [buff_c]25%[/color] Critical Chance.\n- When kills the enemy hero , Gain [buff_c]10%[/color] Critical Chance, with a maximum of [key_c]3[/color] times.\n\n<img-Fight_LSrc>\n- When an attack results in a critical hit, ignores the target's damage reduction, Armor, and immunity to Critical Damage effects.",
+    "SpecialDes": ""
+  },
+  "14_2": {
+    "Name": "Manta",
+    "CodeName": "Ocean Overlord",
+    "Description": "<img-In_LSrc>\n- Increases [buff_c]50%[/color] Critical Chance.\n\n<img-Fight_LSrc>\n- When an attack results in a critical hit, ignores the target's damage reduction, Armor, and immunity to Critical Damage effects.\n- Each time after attacking, reduce Critical Chance by [debuff_c]15%[/color], with a maximum reduction of [debuff_c]3[/color] times, until the end of fight.",
+    "SpecialDes": ""
+  },
+  "15_0": {
+    "Name": "Big Foot",
+    "CodeName": "Frost Lord",
+    "Description": "<img-Fight_LSrc>\n- Whenever an enemy unit takes action, <hero/> applies [buff_c]1[/color] stack of [l_status:\"Hero_015_1\"] to it.",
+    "SpecialDes": ""
+  },
+  "15_1": {
+    "Name": "Big Foot",
+    "CodeName": "Frost Lord",
+    "Description": "<img-Fight_LSrc>\n- Whenever an enemy unit takes action, <hero/> applies [buff_c]1[/color] stack of [l_status:\"Hero_015_2\"] to it.",
+    "SpecialDes": ""
+  },
+  "15_2": {
+    "Name": "Big Foot",
+    "CodeName": "Frost Lord",
+    "Description": "<img-Fight_LSrc>\n- Whenever an enemy unit takes action, <hero/> applies [buff_c]1[/color] stack of [l_status:\"Hero_015_3\"] to it.",
+    "SpecialDes": ""
+  },
+  "16_0": {
+    "Name": "Kamaitachi",
+    "CodeName": "Fatal Sickle",
+    "Description": "<img-Field_LSrc>\n- Each time [key_c]5[/color] allied cards enter the Discard Pile, <hero/> immediately attacks [key_c]1[/color] random enemy hero within [key_c]1[/color] tile.\n\n<img-Fight_LSrc>\n- After every [key_c]5[/color] units attack, <hero/> makes [buff_c]1[/color] extra attack dealing [buff_c]75%[/color] damage.",
+    "SpecialDes": ""
+  },
+  "16_1": {
+    "Name": "Kamaitachi",
+    "CodeName": "Fatal Sickle",
+    "Description": "<img-Field_LSrc>\n- Each time [key_c]6[/color] allied cards enter the Discard Pile, <hero/> immediately attacks [key_c]1[/color] random enemy hero within [key_c]1[/color] tile.\n\n<img-Fight_LSrc>\n- After every [key_c]6[/color] units attack, <hero/> makes [buff_c]1[/color] extra attack dealing [buff_c]120%[/color] damage.",
+    "SpecialDes": ""
+  },
+  "16_2": {
+    "Name": "Kamaitachi",
+    "CodeName": "Fatal Sickle",
+    "Description": "<img-Field_LSrc>\n- Each time [key_c]4[/color] allied cards enter the Discard Pile, <hero/> immediately attacks [key_c]1[/color] random enemy hero within [key_c]1[/color] tile.\n\n<img-Fight_LSrc>\n- After every [key_c]4[/color] units attack, <hero/> makes [buff_c]1[/color] extra attack dealing [buff_c]55%[/color] damage.",
+    "SpecialDes": ""
+  },
+  "17_0": {
+    "Name": "Reinhardt",
+    "CodeName": "Lance of Radiance",
+    "Description": "<img-Fight_LSrc>\n- Immediately perform a special attack at the start: Attack all enemy melee units (or all ranged units if there are no melee units), if hit, apply [buff_c]25[/color] stacks of [l_status:\"Hero_Utility_2\"] to the target for [key_c]1[/color] round.\n- Except special attack, whenever hitting a melee unit with an attack, also deal [buff_c]30%[/color] damage to a random enemy ranged unit.",
+    "SpecialDes": ""
+  },
+  "17_1": {
+    "Name": "Reinhardt",
+    "CodeName": "Lance of Radiance",
+    "Description": "<img-Fight_LSrc>\n- Immediately perform a special attack at the start: Attack all enemy melee units (or all ranged units if there are no melee units), if hit, apply [buff_c]10[/color] stacks of [l_status:\"Hero_Utility_4\"] until the end of the fight.\n- Except special attack, whenever hitting a melee unit with an attack, also deal [buff_c]35%[/color] damage to a random enemy ranged unit.",
+    "SpecialDes": ""
+  },
+  "17_2": {
+    "Name": "Reinhardt",
+    "CodeName": "Lance of Radiance",
+    "Description": "<img-Fight_LSrc>\n- Immediately perform a special attack at the start: Attack all enemy melee units (or all ranged units if there are no melee units) and ignore [debuff_c]45[/color] Armor of the target.\n- Except special attack, whenever hitting a melee unit with an attack, also deal [buff_c]40%[/color] damage to a random enemy ranged unit.",
+    "SpecialDes": ""
+  },
+  "18_0": {
+    "Name": "Deep Space",
+    "CodeName": "Unmanned Jet",
+    "Description": "<img-In_LSrc>\n- Start with only [debuff_c]1[/color] Presence.\n\n<img-Fight_LSrc>\n- At the start, gain [buff_c]2[/color] stacks of [l_status:\"Hero_018_1\"].\n- At the end of each round, gain [buff_c]1[/color] stack of [l_status:\"Hero_018_1\"] if taking no damage this round.",
+    "SpecialDes": ""
+  },
+  "18_1": {
+    "Name": "Deep Space",
+    "CodeName": "Unmanned Jet",
+    "Description": "<img-In_LSrc>\n- Start with only [debuff_c]1[/color] Presence.\n- When resurrected, gain [buff_c]1[/color] stack of [l_status:\"Hero_018_5\"].\n\n<img-Fight_LSrc>\n- At the start, gain [buff_c]1[/color] stacks of [l_status:\"Hero_018_5\"].\n- At the end of each round, gain [buff_c]1[/color] stack of [l_status:\"Hero_018_5\"] buff if taking no damage this round.",
+    "SpecialDes": ""
+  },
+  "18_2": {
+    "Name": "Deep Space",
+    "CodeName": "Unmanned Jet",
+    "Description": "<img-In_LSrc>\n- Starts with only [key_c]1[/color] Presence.\n\n<img-Field_LSrc>\n- When [l_card:\"34\"] is played, gain [buff_c]1[/color] stack of [l_status:\"Hero_018_7\"].\n\n<img-Fight_LSrc>\n- At the start of the fight, gain [buff_c]1[/color] stack of [l_status:\"Hero_018_1\"].\n- At the end of each Round, if <hero/> took no damage, gain [buff_c]1[/color] stack of [l_status:\"Hero_018_1\"].",
+    "SpecialDes": ""
+  },
+  "19_0": {
+    "Name": "Lubos",
+    "CodeName": "Sword of Devotion",
+    "Description": "<img-Fight_LSrc>\n- At the start of a fight, make [key_c]1[/color] Special Attack: Choose its target.\n- It [buff_c]always hits[/color], deals [buff_c]135%[/color] damage, and applies [buff_c]15[/color] stacks of [l_status:\"Hero_Utility_2\"] to the target.\n- Skip your action in Round [key_c]1[/color].",
+    "SpecialDes": "- Choose the target of this special attack: [buff_c]always hits[/color], dealing [buff_c]135%[/color] damage and applying [buff_c]15[/color] stacks of [l_status:\"Hero_Utility_2\"]."
+  },
+  "19_1": {
+    "Name": "Lubos",
+    "CodeName": "Sword of Devotion",
+    "Description": "<img-Fight_LSrc>\n- At the start of a fight, make [key_c]1[/color] Special Attack: Choose its target.\n- It [buff_c]always hits[/color] and always critically hits.\n- Skip your action in Round [key_c]1[/color].",
+    "SpecialDes": "- Choose the target of this special attack: [buff_c]always hits[/color] and always critical hits."
+  },
+  "19_2": {
+    "Name": "Lubos",
+    "CodeName": "Sword of Devotion",
+    "Description": "<img-Fight_LSrc>\n- At the start of a fight, make [key_c]1[/color] Special Attack: Choose its target.\n- It [buff_c]always hits[/color], deals [buff_c]75%[/color] damage, and applies [buff_c]25[/color] stacks of [l_status:\"Hero_Utility_2\"] to the target.\n- Skip your action in Round [key_c]1[/color].",
+    "SpecialDes": "- Choose the target of this special attack: [buff_c]always hits[/color], dealing [buff_c]75%[/color] damage and applying [buff_c]25[/color] stacks of [l_status:\"Hero_Utility_2\"]."
+  },
+  "20_0": {
+    "Name": "Kaka",
+    "CodeName": "Ruthless Behemoth",
+    "Description": "<img-Field_LSrc>\n- Summon a Stone Hound with [l_card:\"38\"][l_card:\"39\"].\n\n- Stone Hound: Can join fights as a hero, but cannot automatically harass or move, and cannot be targeted by attacks. It can still be moved by card effects.\n- When not summoned, it is considered to be at the same position as <hero/>.\n\n<img-Fight_LSrc>\n- When the Stone Hound is killed, <hero/> also dies, and vice versa.\n- When <hero/> or the Stone Hound dies, transform one [l_card:\"165\"] in the deck into [l_card:\"38\"].\n- At the end of combat, set <hero/>'s current HP ratio to the average of <hero/>'s and the Stone Hound's current HP ratios.\n\n- Stone Hound: A melee summon dealing physical damage.\n- Has [buff_c]80[/color] Attack, [buff_c]500[/color]+[buff_c]150[/color]×<hero/> level HP (starts combat at the same current HP ratio as <hero/>), and [buff_c]50[/color] Armor.\n- On entering combat, apply [buff_c]10[/color] [l_status:\"Hero_Utility_4\"] to all enemy units.",
+    "SpecialDes": ""
+  },
+  "20_1": {
+    "Name": "Kaka",
+    "CodeName": "Ruthless Behemoth",
+    "Description": "<img-Field_LSrc>\n- Summon a Stone Hound with [l_card:\"38\"][l_card:\"39\"].\n\n- Stone Hound: Can join fights as a hero, but cannot automatically harass or move, and cannot be targeted by attacks. It can still be moved by card effects.\n- When not summoned, it is considered to be at the same position as <hero/>.\n\n<img-Fight_LSrc>\n- When the Stone Hound is killed, <hero/> also dies, and vice versa.\n- When <hero/> or the Stone Hound dies, transform one [l_card:\"165\"] in the deck into [l_card:\"38\"].\n- At the end of combat, set <hero/>'s current HP ratio to the average of <hero/>'s and the Stone Hound's current HP ratios.\n\n- Stone Hound: A melee summon dealing physical damage.\n- On attack hit, apply [buff_c]15[/color] [l_status:\"Hero_Utility_4\"] to the target.\n- Has [buff_c]80[/color] Attack, [buff_c]500[/color]+[buff_c]150[/color]×<hero/> level HP (starts combat at [buff_c]100%[/color] HP), and [buff_c]50[/color] Armor.",
+    "SpecialDes": ""
+  },
+  "20_2": {
+    "Name": "Kaka",
+    "CodeName": "Ruthless Behemoth",
+    "Description": "<img-Field_LSrc>\n- Summon a Stone Hound with [l_card:\"38\"][l_card:\"39\"].\n\n- Stone Hound: Can join fights as a hero, but cannot automatically harass or move, and cannot be targeted by attacks. It can still be moved by card effects.\n- When not summoned, it is considered to be at the same position as <hero/>.\n\n<img-Fight_LSrc>\n- When the Stone Hound is killed, <hero/> also dies, and vice versa.\n- When <hero/> or the Stone Hound dies, transform one [l_card:\"165\"] in the deck into [l_card:\"38\"].\n- At the end of combat, set <hero/>'s current HP ratio to the average of <hero/>'s and the Stone Hound's current HP ratios.\n\n- Stone Hound: A melee summon dealing physical damage.\n- Its attacks [buff_c]ignore the target's Armor[/color].\n- Has [buff_c]80[/color] Attack, [buff_c]500[/color]+[buff_c]150[/color]×<hero/> level HP (starts combat at the same current HP ratio as <hero/>), and [buff_c]50[/color] Armor.",
+    "SpecialDes": ""
+  },
+  "21_0": {
+    "Name": "Gillis",
+    "CodeName": "Dark Night Envoy",
+    "Description": "<img-Fight_LSrc>\n- In Round [key_c]1[/color], gain [debuff_c]99%[/color] Damage Reduction.\n- When attacked, gain stacks of [l_status:\"Hero_021_2\"] equal to [buff_c]75%[/color] of the attacker's ATK.",
+    "SpecialDes": ""
+  },
+  "21_1": {
+    "Name": "Gillis",
+    "CodeName": "Dark Night Envoy",
+    "Description": "<img-Fight_LSrc>\n- For the first [key_c]2[/color] Rounds, gain [debuff_c]40%[/color] Damage Reduction.\n- When attacked, gain stacks of [l_status:\"Hero_021_2\"] equal to [buff_c]40%[/color] of the attacker's ATK.",
+    "SpecialDes": ""
+  },
+  "21_2": {
+    "Name": "Gillis",
+    "CodeName": "Dark Night Envoy",
+    "Description": "<img-Fight_LSrc>\n- In Round [key_c]1[/color], gain [debuff_c]99%[/color] Damage Reduction.\n- When attacked, gain stacks of [l_status:\"Hero_021_5\"] equal to [buff_c]35%[/color] of the attacker's ATK.",
+    "SpecialDes": ""
+  },
+  "22_0": {
+    "Name": "Mo",
+    "CodeName": "Soul Hunter",
+    "Description": "<img-In_LSrc>\n- At the beginning of the game and at the start of each Dragon teamfight, grant each enemy hero [buff_c]50[/color] bounty.\n- When participating in a kill, gain an additional [buff_c]33%[/color] of the target's bounty.\n- For every [key_c]2[/color] bounty gold acquired, increase [buff_c]1[/color] ATK.\n\n<img-Fight_LSrc>\n- When attacked by a ranged unit, instantly attack ([buff_c]always hits[/color]) this unit.\n- Only once during each fight.",
+    "SpecialDes": ""
+  },
+  "22_1": {
+    "Name": "Mo",
+    "CodeName": "Soul Hunter",
+    "Description": "<img-In_LSrc>\n- At the beginning of the game, grant each enemy hero [buff_c]100[/color] bounty.\n- When assist in a kill, gain an additional [buff_c]33%[/color] bounty from the target.\n- For every [key_c]2[/color] bounty gold acquired, increase [buff_c]1[/color] ATK.\n\n<img-Fight_LSrc>\n- When attacked by a ranged unit, instantly attack ([buff_c]always hits[/color]) this unit, apply [buff_c]10[/color] stacks of [l_status:\"Hero_Utility_2\"] to the target.\n- Only once during each fight.",
+    "SpecialDes": ""
+  },
+  "22_2": {
+    "Name": "Mo",
+    "CodeName": "Soul Hunter",
+    "Description": "<img-In_LSrc>\n- Enemy heroes with Bounty below [key_c]50[/color] have it raised to [buff_c]50[/color].\n- When participating in a kill, gain an additional [buff_c]33%[/color] of the target's Bounty.\n- Every [key_c]2[/color] Bounty earned grants [buff_c]1[/color] ATK.\n\n<img-Fight_LSrc>\n- The first time a ranged unit attacks, immediately attack that unit.\n- [buff_c]Always hits[/color].",
+    "SpecialDes": ""
+  },
+  "23_0": {
+    "Name": "Blocker",
+    "CodeName": "Universal Silence",
+    "Description": "<img-In_LSrc>\n- At the start of the first action phase, spawn [l_card:\"45\"] and add it to your hand.\n- When taking damage, grant [l_card:\"45\"] target a [buff_c]6[/color]×<hero/>'s level shield.",
+    "SpecialDes": ""
+  },
+  "23_1": {
+    "Name": "Blocker",
+    "CodeName": "Universal Silence",
+    "Description": "<img-In_LSrc>\n- On the first action phase, generate [buff_c]1[/color] [l_card:\"45\"] and add it to your hand.\n\n<img-Fight_LSrc>\n- When taking damage, grant the target of [l_card:\"45\"] a [buff_c]35[/color] shield and [buff_c]1[/color] Armor until the end of combat.",
+    "SpecialDes": ""
+  },
+  "23_2": {
+    "Name": "Blocker",
+    "CodeName": "Universal Silence",
+    "Description": "<img-In_LSrc>\n- At the start of the first action phase, spawn [l_card:\"45\"] and add it to your hand.\n- [l_card:\"45\"] target increase [buff_c]15[/color] Armor(double In a fight).",
+    "SpecialDes": ""
+  },
+  "25_0": {
+    "Name": "Palulu",
+    "CodeName": "Free Traveler",
+    "Description": "<img-In_LSrc>\n- Level and gold only provide [debuff_c]80%[/color] ATK.\n\n<img-Fight_LSrc>\n- [debuff_c]Unable to attack[/color], instead, generate <hero/>'s ATK shields and distribute them evenly among all of ally melee units (if no melee units, then distribute among ally ranged units).",
+    "SpecialDes": ""
+  },
+  "25_1": {
+    "Name": "Palulu",
+    "CodeName": "Free Traveler",
+    "Description": "<img-In_LSrc>\n- Level and gold only provide [debuff_c]80%[/color] ATK.\n\n<img-Fight_LSrc>\n- [debuff_c]Unable to attack[/color], instead, generate <hero/>'s ATK shields and distribute them evenly among all of ally units.",
+    "SpecialDes": ""
+  },
+  "27_0": {
+    "Name": "Cubey",
+    "CodeName": "Infinite Proliferation",
+    "Description": "<img-Field_LSrc>\n- Each time [l_card:\"49\"] or [l_card:\"50\"] is played, gain [buff_c]1[/color] stack of [l_status:\"Hero_027_5\"].\n\n<img-Fight_LSrc>\n- When entering a fight, gain [l_status:\"Hero_027_1\"] stacks equal to [l_status:\"Hero_027_5\"] stacks.",
+    "SpecialDes": ""
+  },
+  "27_1": {
+    "Name": "Cubey",
+    "CodeName": "Infinite Proliferation",
+    "Description": "<img-Field_LSrc>\n- Every time play [l_card:\"49\"] or [l_card:\"50\"], gain [buff_c]1[/color] stack of [l_status:\"Hero_027_6\"].\n- At the beginning of each turn, increase [buff_c]3[/color] × stacks of [l_status:\"Hero_027_6\"] Max HP.\n\n<img-Fight_LSrc>\n- Upon entering battle, gain the [l_status:\"Hero_027_4\"] with the same number of stacks as [l_status:\"Hero_027_6\"].",
+    "SpecialDes": ""
+  },
+  "27_2": {
+    "Name": "Cubey",
+    "CodeName": "Infinite Proliferation",
+    "Description": "<img-In_LSrc>\n- Base Armor is [debuff_c]0[/color].\n- For every [key_c]1[/color] stack [l_status:\"Hero_027_5\"], increase [buff_c]6[/color] Armor.\n- When [l_status:\"Hero_027_5\"] reaches the [key_c]6[/color] stacks, the increased Armor doubles.\n\n<img-Field_LSrc>\n- Every time play [l_card:\"49\"] or [l_card:\"50\"], gain [buff_c]1[/color] stack of [l_status:\"Hero_027_5\"].\n\n<img-Fight_LSrc>\n- Upon entering battle, gain the [l_status:\"Hero_027_1\"] with the same number of stacks as [l_status:\"Hero_027_5\"].",
+    "SpecialDes": ""
+  },
+  "28_0": {
+    "Name": "Hakuna",
+    "CodeName": "Snow Chieftain",
+    "Description": "<img-Fight_LSrc>\n- The first attack becomes a special attack: Choose the target of this attack.\n- It [buff_c]is guaranteed to hit[/color], dealing additional damage equal to [buff_c]16%[/color] of the target's current HP, and [buff_c]50%[/color] of that damage to all other enemy units.",
+    "SpecialDes": "- Choose the target of this attack.\n- It [buff_c]is guaranteed to hit[/color], dealing additional damage equal to [buff_c]16%[/color] of the target's current HP, and [buff_c]50%[/color] of that damage to all other enemy units."
+  },
+  "28_1": {
+    "Name": "Hakuna",
+    "CodeName": "Snow Chieftain",
+    "Description": "<img-Fight_LSrc>\n- The first attack becomes a special attack: Choose the target of this attack.\n- It [buff_c]is guaranteed to hit[/color], dealing additional damage equal to [buff_c]26%[/color] of the target's current HP, and [buff_c]25%[/color] of that damage to all other enemy units.",
+    "SpecialDes": "- Choose the target of this attack.\n- It [buff_c]is guaranteed to hit[/color], dealing additional damage equal to [buff_c]26%[/color] of the target's current HP, and [buff_c]25%[/color] of that damage to all other enemy units."
+  },
+  "28_2": {
+    "Name": "Hakuna",
+    "CodeName": "Snow Chieftain",
+    "Description": "<img-Fight_LSrc>\n- The first attack becomes a special attack: Choose the target of this attack.\n- It [buff_c]is guaranteed to hit[/color] and [buff_c]ignores Armor[/color] and DMG Reduction, dealing additional damage equal to [buff_c]16%[/color] of the target's current HP, and [buff_c]25%[/color] of that damage to all other enemy units.",
+    "SpecialDes": "- Choose the target of this attack.\n- It [buff_c]is guaranteed to hit[/color] and [buff_c]ignores Armor[/color] and DMG Reduction, dealing additional damage equal to [buff_c]16%[/color] of the target's current HP, and [buff_c]25%[/color] of that damage to all other enemy units."
+  },
+  "29_0": {
+    "Name": "Frank",
+    "CodeName": "Modified Giant",
+    "Description": "<img-In_LSrc>\n- Starting Armor is [debuff_c]0[/color].\n- Gain an additional [buff_c]50[/color] Max HP per level.\n- Gain [buff_c]1[/color] Attack for every [key_c]10[/color] current HP lost.\n\n<img-Field_LSrc>\n- When taking damage, gain Max HP equal to [buff_c]25%[/color] of damage taken.",
+    "SpecialDes": ""
+  },
+  "29_1": {
+    "Name": "Frank",
+    "CodeName": "Modified Giant",
+    "Description": "<img-In_LSrc>\n- Starting Armor is [debuff_c]0[/color].\n- Gain [buff_c]1[/color] Attack for every [key_c]10[/color] current HP lost.\n\n<img-Field_LSrc>\n- When taking damage, gain Max HP equal to [buff_c]35%[/color] of damage taken.",
+    "SpecialDes": ""
+  },
+  "29_2": {
+    "Name": "Frank",
+    "CodeName": "Modified Giant",
+    "Description": "<img-In_LSrc>\n- Starting Armor is [debuff_c]0[/color].\n- Gain [buff_c]1[/color] Attack for every [key_c]10[/color] current HP lost.\n\n<img-Field_LSrc>\n- When taking damage, gain Max HP equal to [buff_c]25%[/color] of damage taken.\n- When dealing damage to enemy heroes, gain Max HP equal to [buff_c]25%[/color] of damage dealt.",
+    "SpecialDes": ""
+  },
+  "30_0": {
+    "Name": "Hass",
+    "CodeName": "Maniac Killer",
+    "Description": "<img-Fight_LSrc>\n- Always attack the enemy unit with the most <img-Buff_Src>Buffs.\n- When hitting, steal all of the target's <img-Buff_Src>Buffs and shield.",
+    "SpecialDes": ""
+  },
+  "30_1": {
+    "Name": "Hass",
+    "CodeName": "Maniac Killer",
+    "Description": "<img-Fight_LSrc>\n- Prioritize attacking the enemy unit with the most <img-Buff_Src>buffs.\n- When an attack hits, steal [key_c]1[/color] random <img-Buff_Src>buff from the target (prioritizing ones you lack) and all their Shield.\n- Each [key_c]1[/color] type of <img-Buff_Src>buff grants [buff_c]12%[/color] Damage Dealt.",
+    "SpecialDes": ""
+  },
+  "31_0": {
+    "Name": "Miki",
+    "CodeName": "False Knight",
+    "Description": "<img-In_LSrc>\n- <hero/> always participates in Dragon and Herald teamfights. \n\n<img-Fight_LSrc>\n- When <hero/> enters Objective Fights or Final Fight, apply [buff_c]10%[/color] of <hero/> Max HP shield to each ally unit.\n\n<img-Field_LSrc>\n- When winning Dragon and Herald teamfights, spawn [buff_c]1[/color] [l_card:\"61\"] card into the hand at next action phase.",
+    "SpecialDes": ""
+  },
+  "31_1": {
+    "Name": "Miki",
+    "CodeName": "False Knight",
+    "Description": "<img-In_LSrc>\n- <hero/> always participates in Dragon and Herald teamfights. \n\n<img-Fight_LSrc>\n- When <hero/> enters Objective Fights or Final Fight, increase [buff_c]7[/color] × <hero/>’s Level ATK to each ally unit, until the end of fight.\n\n<img-Field_LSrc>\n- When winning Dragon and Herald teamfights, spawn [buff_c]1[/color] [l_card:\"61\"] card into the hand at next action phase.",
+    "SpecialDes": ""
+  },
+  "34_0": {
+    "Name": "Peter",
+    "CodeName": "Great Shield",
+    "Description": "<img-In_LSrc>\n- <hero/> gains an additional [buff_c]20[/color] Armor.\n\n<img-Fight_LSrc>\n- At the start, gain [buff_c]3[/color] stacks of [l_status:\"Hero_034_1\"].",
+    "SpecialDes": ""
+  },
+  "34_1": {
+    "Name": "Peter",
+    "CodeName": "Great Shield",
+    "Description": "<img-In_LSrc>\n- <hero/> gains an additional [buff_c]20[/color] Armor.\n\n<img-Fight_LSrc>\n- At the start, gain [buff_c]3[/color] stacks of [l_status:\"Hero_034_2\"].",
+    "SpecialDes": ""
+  },
+  "35_0": {
+    "Name": "Justice",
+    "CodeName": "Absolute Justice",
+    "Description": "<img-Field_LSrc>\n- When an attack hits, gain [buff_c]1[/color] stack of [l_status:\"Hero_035_2\"].\n\n<img-Fight_LSrc>\n- When dealing damage, gain [buff_c]1[/color] stack of [l_status:\"Hero_035_2\"].\n- When an enemy unit falls below [key_c]25%[/color] Max HP, if <hero/> has [key_c]4[/color] stacks of [l_status:\"Hero_035_2\"], <hero/> immediately takes [buff_c]1[/color] extra action to kill that unit, then removes all [l_status:\"Hero_035_2\"].",
+    "SpecialDes": ""
+  },
+  "35_1": {
+    "Name": "Justice",
+    "CodeName": "Absolute Justice",
+    "Description": "<img-Field_LSrc>\n- When an attack hits, gain [buff_c]1[/color] stack of [l_status:\"Hero_035_2\"].\n\n<img-Fight_LSrc>\n- When dealing damage, gain [buff_c]1[/color] stack of [l_status:\"Hero_035_2\"].\n- When an enemy unit falls below [key_c]18%[/color] Max HP, if <hero/> has [key_c]4[/color] stacks of [l_status:\"Hero_035_2\"], <hero/> immediately takes [buff_c]1[/color] extra action to kill all enemy units below [key_c]25%[/color] Max HP, then removes all [l_status:\"Hero_035_2\"].",
+    "SpecialDes": ""
+  },
+  "36_0": {
+    "Name": "Enidi",
+    "CodeName": "World Superstar",
+    "Description": "<img-Field_LSrc>\n- Gain [buff_c]1[/color] stack of [l_status:\"Hero_036_1\"] when a card attack hits.",
+    "SpecialDes": ""
+  },
+  "36_1": {
+    "Name": "Enidi",
+    "CodeName": "World Superstar",
+    "Description": "<img-Field_LSrc>\n- Gain [buff_c]1[/color] stack of [l_status:\"Hero_036_2\"] when a card attack hits.",
+    "SpecialDes": ""
+  },
+  "37_0": {
+    "Name": "Digo",
+    "CodeName": "Supreme King",
+    "Description": "<img-In_LSrc>\n- Dealing damage ignores the target's damage reduction and Armor.\n<img-Fight_LSrc>\n- When there are other allied units still alive, <hero/> will not be targeted, and is immune to damage and debuff effects.",
+    "SpecialDes": ""
+  },
+  "37_1": {
+    "Name": "Digo",
+    "CodeName": "Supreme King",
+    "Description": "<img-In_LSrc>\n- Damage Type is Hybrid.\n\n<img-Fight_LSrc>\n- When there are other allied units still alive, <hero/> will not be targeted, and is immune to damage and debuff effects.\n- Gain [l_status:\"Hero_037_1\"] when entering fights.",
+    "SpecialDes": ""
+  },
+  "38_0": {
+    "Name": "Mihawk",
+    "CodeName": "Spiritual Bishop",
+    "Description": "<img-Field_LSrc>\n- When <hero/>'s automatic harass hits, it deals only [buff_c]50%[/color] damage, but deal additional [buff_c]8%[/color] of target's current HP damage; this additional damage [buff_c]ignores armor and damage reduction[/color].\n- At the beginning of each turn, add [buff_c]1[/color] token to each <hero/>'s hero card in hand.\n\n<img-Fight_LSrc>\n- When <hero/>'s attack hits, it deals additional [buff_c]18%[/color] of target's current HP damage; this additional damage [buff_c]ignores armor and damage reduction[/color].",
+    "SpecialDes": ""
+  },
+  "38_1": {
+    "Name": "Mihawk",
+    "CodeName": "Spiritual Bishop",
+    "Description": "<img-Field_LSrc>\n- At the start of a Turn, if no hero cards belonging to <hero/> are in hand, search for [buff_c]1[/color] random hero card belonging to <hero/> and add it to your hand.\n- At the start of a Turn, add [buff_c]1[/color] Token to <hero/>'s hero cards in hand.\n\n<img-Fight_LSrc>\n- When an attack hits, deal additional damage equal to [buff_c]18%[/color] of the target's current HP.\n- This extra damage [buff_c]ignores the target's Armor and Damage Reduction[/color].",
+    "SpecialDes": ""
+  },
+  "39_0": {
+    "Name": "Xiangxi Ke",
+    "CodeName": "Unstoppable Blade",
+    "Description": "<img-Field_LSrc>\n- When [l_card:\"77\"] enters the discard pile, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_039_1\"].\n\n<img-Fight_LSrc>\n- When an enemy unit dies, immediately perform an additional attack, prioritize attack the enemy unit with the lowest HP and dealing [buff_c]125%[/color] damage.\n- This additional attack does not remove [l_status:\"Hero_039_1\"].",
+    "SpecialDes": ""
+  },
+  "39_1": {
+    "Name": "Xiangxi Ke",
+    "CodeName": "Unstoppable Blade",
+    "Description": "<img-Field_LSrc>\n- When [l_card:\"77\"] enters the discard pile, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_039_1\"].\n\n<img-Fight_LSrc>\n- When a unit dies, immediately perform an additional attack, prioritize attack the enemy unit with the lowest HP and dealing [buff_c]80%[/color] damage.\n- This additional attack does not remove [l_status:\"Hero_039_1\"].",
+    "SpecialDes": ""
+  },
+  "39_2": {
+    "Name": "Xiangxi Ke",
+    "CodeName": "Unstoppable Blade",
+    "Description": "<img-Field_LSrc>\n- When [l_card:\"77\"] enters the discard pile, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_039_2\"].\n\n<img-Fight_LSrc>\n- When an enemy unit dies, immediately perform an additional attack, prioritize attack the enemy unit with the lowest HP.",
+    "SpecialDes": ""
+  },
+  "41_0": {
+    "Name": "Dylan",
+    "CodeName": "Mysterious Merchant",
+    "Description": "<img-Fight_LSrc>\n- At the start, choose an allied hero and apply the [l_status:\"Hero_041_2\"] buff to them.",
+    "SpecialDes": "- Choose an allied hero, they gain [buff_c]20%[/color] of <hero/>'s ATK, [buff_c]30%[/color] Critical Chance, and [buff_c]30%[/color] Critical Damage."
+  },
+  "41_1": {
+    "Name": "Dylan",
+    "CodeName": "Mysterious Merchant",
+    "Description": "<img-Fight_LSrc>\n- At the start of any fight (even if Dylan does not participate), choose [key_c]1[/color] allied hero and apply [l_status:\"Hero_041_2\"] to them.",
+    "SpecialDes": "- Choose an allied hero, they gain [buff_c]15%[/color] of <hero/>'s ATK, [buff_c]20%[/color] Critical Chance, and [buff_c]20%[/color] Critical Damage."
+  },
+  "43_0": {
+    "Name": "Zealot",
+    "CodeName": "Artificial Intellect",
+    "Description": "<img-In_LSrc>\n- Level and gold only provide [debuff_c]75%[/color] ATK.\n\n<img-Fight_LSrc>\n- At the start, Zealot summons [buff_c]2[/color] Clones.\n\n- Clone: A melee summon.\n- When summoned, set its ATK, Armor, Presence are the same as the Zealot.\n- The Zealot and clones always share HP.",
+    "SpecialDes": ""
+  },
+  "43_1": {
+    "Name": "Zealot",
+    "CodeName": "Artificial Intellect",
+    "Description": "<img-In_LSrc>\n- Level and gold only provide [debuff_c]75%[/color] ATK and [debuff_c]15%[/color] Max HP.\n\n<img-Fight_LSrc>\n- At the start, Zealot summons [buff_c]2[/color] Clones.\n\n- Clone: A melee summon.\n- When summoned, set its HP, ATK, Armor, Presence are the same as the Zealot. ",
+    "SpecialDes": ""
+  },
+  "44_0": {
+    "Name": "Lady Deadfire",
+    "CodeName": "Mistress of Dark Fire",
+    "Description": "<img-Field_LSrc>\n- When an enemy hero is moved due to a card effect (including effects from your card), apply [buff_c]1[/color] stack of [l_status:\"Hero_044_1\"] to it.\n- When dealing damage to an enemy hero by a card attack, apply [buff_c]1[/color] stack of [l_status:\"Hero_044_1\"] to it.\n- When attacked, apply [buff_c]2[/color] stacks of [l_status:\"Hero_044_1\"] to the attacker.\n\n<img-Fight_LSrc>\n- Prioritize attack the enemy unit with the most stacks of [l_status:\"Hero_044_1\"], and <hero/>'s attack will not remove [l_status:\"Hero_044_1\"].\n- When attacked or damaged, apply [buff_c]2[/color] stacks of [l_status:\"Hero_044_1\"] to the attacker.",
+    "SpecialDes": ""
+  },
+  "44_1": {
+    "Name": "Lady Deadfire",
+    "CodeName": "Mistress of Dark Fire",
+    "Description": "<img-Field_LSrc>\n- When an enemy hero is moved due to a card effect (including effects from your card), apply [buff_c]1[/color] stack of [l_status:\"Hero_044_2\"] to it.\n- When dealing damage to an enemy hero by a card attack, apply [buff_c]1[/color] stack of [l_status:\"Hero_044_2\"] to it.\n- When attacked, apply [buff_c]2[/color] stacks of [l_status:\"Hero_044_2\"] to the attacker.\n\n<img-Fight_LSrc>\n- Prioritize attack the enemy unit with the most stacks of [l_status:\"Hero_044_2\"], and <hero/>'s attack will not remove [l_status:\"Hero_044_2\"].\n- When attacked or damaged, apply [buff_c]2[/color] stacks of [l_status:\"Hero_044_2\"] to the attacker.",
+    "SpecialDes": ""
+  },
+  "45_0": {
+    "Name": "Acedia",
+    "CodeName": "Deep Slumber",
+    "Description": "<img-Field_LSrc>\n- Each time play a card that does not belong to <hero/>, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_045_2\"].\n\n<img-Fight_LSrc>\n- At the start, choose an enemy unit and apply the [l_status:\"Hero_045_1\"] debuff to it.",
+    "SpecialDes": "- Choose an enemy hero (ignore Taunt), apply [l_status:\"Hero_045_1\"] to them: [buff_c]Cannot take action[/color], [debuff_c]cannot be attacked[/color], lasts for [key_c]1[/color] round."
+  },
+  "45_1": {
+    "Name": "Acedia",
+    "CodeName": "Deep Slumber",
+    "Description": "<img-Field_LSrc>\n- At the beginning of even numbered turns, <hero/> gains [buff_c]1[/color] stack of [l_status:\"Hero_045_2\"].\n\n<img-Fight_LSrc>\n- At the start, choose an enemy unit and apply the [l_status:\"Hero_045_1\"] debuff to it.",
+    "SpecialDes": "- Choose an enemy hero (ignore Taunt), apply [l_status:\"Hero_045_1\"] to them: [buff_c]Cannot take action[/color], [debuff_c]cannot be attacked[/color], lasts for [key_c]1[/color] round."
+  },
+  "46_0": {
+    "Name": "Niels",
+    "CodeName": "Grand Archon",
+    "Description": "<img-In_LSrc>\n- Base Armor is [debuff_c]0[/color].\n\n<img-Fight_LSrc>\n- When taking action, attack all enemy units, then apply the [l_status:\"Hero_Utility_1\"] debuff to <hero/> self.",
+    "SpecialDes": ""
+  },
+  "46_1": {
+    "Name": "Niels",
+    "CodeName": "Grand Archon",
+    "Description": "<img-In_LSrc>\n- Starting Armor is [debuff_c]0[/color].\n\n<img-Fight_LSrc>\n- On action, attack all enemy units for ([buff_c]40[/color]+[buff_c]20[/color]×enemy unit count)% damage and apply [l_status:\"Hero_Utility_1\"] to self.",
+    "SpecialDes": ""
+  },
+  "47_0": {
+    "Name": "Charon",
+    "CodeName": "Keeper of Life Cycle",
+    "Description": "<img-Field_LSrc>\n- Whenever an allied hero dies, generate [buff_c]1[/color] [l_card:\"93\"] and add it to your hand at the start of the next action phase.\n\n<img-Fight_LSrc>\n- The first time an ally unit would die, apply [l_status:\"Hero_047_2\"] to all ally units."
+  },
+  "47_1": {
+    "Name": "Charon",
+    "CodeName": "Keeper of Life Cycle",
+    "Description": "<img-In_LSrc>\n- When an allied hero scores a kill, that hero gains [buff_c]15[/color] Attack, up to [key_c]5[/color] times per hero.\n\n<img-Field_LSrc>\n- Whenever an allied hero dies, generate [buff_c]1[/color] [l_card:\"93\"] and add it to your hand at the start of the next action phase.\n\n<img-Fight_LSrc>\n- The first time an ally unit would die, apply [l_status:\"Hero_047_2\"] to all ally units.",
+    "SpecialDes": ""
+  },
+  "49_0": {
+    "Name": "Merisi",
+    "CodeName": "Prison Overlord",
+    "Description": "<img-In_LSrc>\n- On a card attack hit, gain [buff_c]1[/color] stack of [l_status:\"Hero_049_3\"].\n- When attacked or damaged, gain [buff_c]1[/color] stack of [l_status:\"Hero_049_3\"].\n\n<img-Field_LSrc>\n- At [key_c]4[/color] stacks of [l_status:\"Hero_049_3\"], immediately remove all stacks of [l_status:\"Hero_049_3\"], then search for [key_c]1[/color] [l_card:\"96\"] and add it to your hand in the next action phase.\n\n<img-Fight_LSrc>\n- At [key_c]4[/color] stacks of [l_status:\"Hero_049_3\"], <hero/> immediately makes [buff_c]1[/color] attack against the last unit that damaged them, ignoring [buff_c]30[/color] Armor, then clears all stacks of [l_status:\"Hero_049_3\"].",
+    "SpecialDes": ""
+  },
+  "49_1": {
+    "Name": "Merisi",
+    "CodeName": "Prison Overlord",
+    "Description": "<img-In_LSrc>\n- On a card attack hit, gain [buff_c]1[/color] stack of [l_status:\"Hero_049_3\"].\n- When attacked or damaged, gain [buff_c]1[/color] stack of [l_status:\"Hero_049_3\"].\n\n<img-Field_LSrc>\n- At [key_c]4[/color] stacks of [l_status:\"Hero_049_3\"], immediately remove all stacks of [l_status:\"Hero_049_3\"], then search for [key_c]1[/color] [l_card:\"96\"] and add it to your hand in the next action phase.\n\n<img-Fight_LSrc>\n- At [key_c]4[/color] stacks of [l_status:\"Hero_049_3\"], <hero/> immediately makes [buff_c]1[/color] attack against the last unit that damaged them, applying [buff_c]10[/color] [l_status:\"Hero_Utility_4\"], then clears all stacks of [l_status:\"Hero_049_3\"].",
+    "SpecialDes": ""
+  },
+  "50_0": {
+    "Name": "Tivie",
+    "CodeName": "Goddess of Life",
+    "Description": "<img-In_LSrc>\n- Levels and gold only provide [debuff_c]60%[/color] ATK.\n\n<img-Fight_LSrc>\n- [debuff_c]Unable to attack[/color], instead, restore ATK + [buff_c]10[/color]/[buff_c]30[/color]/[buff_c]60[/color]/[buff_c]100[/color] health to the ally with the lowest health (at levels [key_c]1[/color]/[key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]) and dispel all <img-Debuff_Src>Debuff from the target.\n- At the end of the fight, restore [buff_c]30%[/color] Max HP to all ally units in fight (even <hero/> does not participate in the fight).",
+    "SpecialDes": ""
+  },
+  "50_1": {
+    "Name": "Tivie",
+    "CodeName": "Goddess of Life",
+    "Description": "<img-In_LSrc>\n- Levels and gold only provide [debuff_c]60%[/color] ATK.\n\n<img-Fight_LSrc>\n- [debuff_c]Unable to attack[/color], instead, restore ATK + [buff_c]10[/color]/[buff_c]30[/color]/[buff_c]60[/color]/[buff_c]100[/color] health to the ally with the lowest health (at levels [key_c]1[/color]/[key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]) and dispel all <img-Debuff_Src>Debuff from the target.\n- At the start of an Objective Fight or Showdown, restore [buff_c]30%[/color] Max HP to all ally units in fight (even <hero/> does not participate in the fight).",
+    "SpecialDes": ""
+  },
+  "51_0": {
+    "Name": "Babe",
+    "CodeName": "Halloween Revelry",
+    "Description": "<img-In_LSrc>\n- The first equipment can be activated with only [buff_c]20%[/color] of the price.\n- When participates in killing , searches for [l_card:\"100\"] and add it to the hand.\n- If [l_card:\"100\"] is already in the hand, move it to the left.",
+    "SpecialDes": ""
+  },
+  "51_1": {
+    "Name": "Babe",
+    "CodeName": "Halloween Revelry",
+    "Description": "<img-In_LSrc>\n- The first equipment can be activated with only [buff_c]20%[/color] of the price.\n- When equipment is activated , [l_card:\"99\"] cost is reduced by [buff_c]3[/color] for next time been played.",
+    "SpecialDes": ""
+  },
+  "52_0": {
+    "Name": "Bond",
+    "CodeName": "Code 07",
+    "Description": "<img-Fight_LSrc>\n- When attacking, for each [key_c]1%[/color] of the target's Max HP lost, the damage of this attack is increased by [buff_c]1%[/color].\n- This effect is doubled for the first attack in each fight.",
+    "SpecialDes": ""
+  },
+  "52_1": {
+    "Name": "Bond",
+    "CodeName": "Code 07",
+    "Description": "<img-Fight_LSrc>\n- When attacking, for each [key_c]1%[/color] of the target's Max HP lost, the damage of this attack is increased by [buff_c]1%[/color].\n- When a unit dies, gain [buff_c]1[/color] stack of [l_status:\"Hero_052_3\"].",
+    "SpecialDes": ""
+  },
+  "53_0": {
+    "Name": "Wolfgang",
+    "CodeName": "Death Knight",
+    "Description": "<img-Field_LSrc>\n- When an attack hits, steal [buff_c]10%[/color] of the target's ATK and [buff_c]15[/color] Armor.\n- Can affect each target at most [key_c]5[/color] times.\n- Lasts until the end of the current Turn.\n\n<img-Fight_LSrc>\n- When dealing damage, steal [buff_c]10%[/color] of the target's ATK and [buff_c]15[/color] Armor.\n- Can affect each target at most [key_c]5[/color] times.\n- Lasts until the end of the current fight.",
+    "SpecialDes": ""
+  },
+  "53_1": {
+    "Name": "Wolfgang",
+    "CodeName": "Death Knight",
+    "Description": "<img-In_LSrc>\n- When stealing, <hero/> gains ATK equal to [buff_c]1%[/color] of the target's ATK and [buff_c]15[/color] Max HP until the end of the current game.\n\n<img-Field_LSrc>\n- When an attack hits, steal [buff_c]8%[/color] of the target's ATK and [buff_c]10[/color] Armor.\n- Can affect each target at most [key_c]4[/color] times.\n- Lasts until the end of the current Turn.\n\n<img-Fight_LSrc>\n- When dealing damage, steal [buff_c]8%[/color] of the target's ATK and [buff_c]10[/color] Armor.\n- Can affect each target at most [key_c]4[/color] times.\n- Lasts until the end of the current fight.",
+    "SpecialDes": ""
+  },
+  "53_2": {
+    "Name": "Wolfgang",
+    "CodeName": "Death Knight",
+    "Description": "<img-Field_LSrc>\n- When an attack or automatic harass hits, <hero/> gains Attack equal to [buff_c]3%[/color] of the target's ATK, [buff_c]50[/color] Max HP, and [buff_c]1[/color] Armor until the end of the current game.\n\n<img-Fight_LSrc>\n- When an attack hits, <hero/> gains Attack equal to [buff_c]3%[/color] of the target's ATK, [buff_c]50[/color] Max HP, and [buff_c]1[/color] Armor until the end of the current game.",
+    "SpecialDes": ""
+  },
+  "54_0": {
+    "Name": "Crank",
+    "CodeName": "Vengeful Spirit",
+    "Description": "<img-Fight_LSrc>\n- When hitting with an attack, if the target does not have the [l_status:\"Hero_054_1\"], apply [buff_c]1[/color] stack of the [l_status:\"Hero_054_1\"].\n- [l_status:\"Hero_054_1\"] lasts until the end of combat.",
+    "SpecialDes": ""
+  },
+  "54_1": {
+    "Name": "Crank",
+    "CodeName": "Vengeful Spirit",
+    "Description": "<img-Fight_LSrc>\n- When hitting with an attack, if the target has [l_status:\"Hero_054_1\"], trigger [l_status:\"Hero_054_1\"]'s damage.\n- Otherwise, apply [key_c]1[/color] stack of the [l_status:\"Hero_054_1\"].\n- [l_status:\"Hero_054_1\"] lasts until the end of combat.",
+    "SpecialDes": ""
+  },
+  "55_0": {
+    "Name": "Paisai",
+    "CodeName": "Witch Doctor",
+    "Description": "<img-Fight_LSrc>\n- For every [key_c]5[/color] actions taken by units, <hero/> increases the ATK of all ally units by <hero/>'s level.",
+    "SpecialDes": ""
+  },
+  "55_1": {
+    "Name": "Paisai",
+    "CodeName": "Witch Doctor",
+    "Description": "<img-Fight_LSrc>\n- For every [key_c]5[/color] actions taken by units, <hero/> increases the Critical Chance of all ally units by [buff_c]0.5%[/color] × <hero/>'s Level.\n- If the Critical Chance of an ally unit already has [key_c]100%[/color], increase its [buff_c]0.2%[/color] x <hero/>'s Level Critical Damage.",
+    "SpecialDes": ""
+  },
+  "56_0": {
+    "Name": "Lan",
+    "CodeName": "Cyber Shadow",
+    "Description": "<img-In_LSrc>\n- <hero/> reduces [debuff_c]25%[/color] Critical Damage.\n\n<img-Fight_LSrc>\n- On the first attack hitting, gain [buff_c]50%[/color] Critical Chance.\n- If this attack crits, immediately perform another attack but reduce Critical Chance by half, repeating until there are no crits.",
+    "SpecialDes": ""
+  },
+  "56_1": {
+    "Name": "Lan",
+    "CodeName": "Cyber Shadow",
+    "Description": "<img-Fight_LSrc>\n- <hero/> increases [buff_c]50%[/color] Critical Damage at the first round.\n- When the attack hits and critical hits, immediately perform another attack but reduce Critical Chance by half, this can only take effect [key_c]1[/color] time per round.",
+    "SpecialDes": ""
+  },
+  "57_0": {
+    "Name": "Fatty White",
+    "CodeName": "Big Snowman",
+    "Description": "<img-Fight_LSrc>\n- At the start, apply [l_status:\"Hero_057_1\"] to all ally units. \n- After each action, apply [l_status:\"Hero_057_1\"] to the ally unit with the lowest health.",
+    "SpecialDes": ""
+  },
+  "57_1": {
+    "Name": "Fatty White",
+    "CodeName": "Big Snowman",
+    "Description": "<img-Fight_LSrc>\n- After each action, apply [l_status:\"Hero_057_1\"] to [buff_c]2[/color] allys unit with the lowest health.",
+    "SpecialDes": ""
+  },
+  "58_0": {
+    "Name": "Omaha",
+    "CodeName": "Highland Eagle",
+    "Description": "<img-Fight_LSrc>\n- At the start, summon the Wild Heart into fight.\n\n- Wild Heart: A melee summon with [buff_c]100%[/color] of <hero/>'s ATK and [buff_c]25%[/color] of <hero/>'s Max HP.\n- It applies <hero/>'s level stacks of [l_status:\"Hero_Utility_4\"] whenever its attack hits.",
+    "SpecialDes": ""
+  },
+  "58_1": {
+    "Name": "Omaha",
+    "CodeName": "Highland Eagle",
+    "Description": "<img-Fight_LSrc>\n- At the start, summon the Wild Heart into fight.\n\n- Wild Heart: A melee summon with [buff_c]100%[/color] of <hero/>'s ATK and [buff_c]25%[/color] of <hero/>'s Max HP.\n- It ignores target's [buff_c]2[/color] × <hero/>'s level Armor with each attack.",
+    "SpecialDes": ""
+  },
+  "59_0": {
+    "Name": "Gang",
+    "CodeName": "Sunset Renegade",
+    "Description": "<img-Field_LSrc>\n- Every [key_c]10[/color] Turns, generate [buff_c]1[/color] [l_card:\"136\"] in your hand.\n- Whenever an attack hits, gain [buff_c]6[/color] ATK.\n\n<img-Fight_LSrc>\n- When an attack hits, also deal [buff_c]15%[/color] additional damage to all other enemy units.",
+    "SpecialDes": ""
+  },
+  "59_1": {
+    "Name": "Gang",
+    "CodeName": "Sunset Renegade",
+    "Description": "<img-Field_LSrc>\n- Every [key_c]20[/color] Turns, generate [buff_c]1[/color] [l_card:\"136\"] in your hand.\n- After playing [l_card:\"136\"], generate [buff_c]1[/color] [l_card:\"135\"] in your hand.\n- Whenever an attack hits, gain [buff_c]6[/color] ATK.\n\n<img-Fight_LSrc>\n- When an attack hits, also deal [buff_c]15%[/color] additional damage to all other enemy units.",
+    "SpecialDes": ""
+  },
+  "60_0": {
+    "Name": "Ada",
+    "CodeName": "Ghost Agent",
+    "Description": "<img-In_LSrc>\n- If <hero/> does not participate in fight, she will support the fight in a special way: she will perform one attack at the end of the first round.\n- This attack can trigger effects as if she participates in the fight.\n\n<img-Fight_LSrc>\n- If you have [key_c]2[/color] effects among [l_status:\"Card_HC00137_1\"], [l_status:\"Card_HC00138_1\"], and [l_status:\"Card_HC00139_1\"], then increase [buff_c]15%[/color] ATK (or [buff_c]30%[/color] with all three), until the end of the first attack.",
+    "SpecialDes": ""
+  },
+  "60_1": {
+    "Name": "Ada",
+    "CodeName": "Ghost Agent",
+    "Description": "<img-In_LSrc>\n- If <hero/> does not participate in fight, she will support the fight in a special way: she will perform one attack at the start of this fight, which deals [buff_c]65%[/color] damage.\n- This attack can trigger effects as if she participates in the fight.\n\n<img-Fight_LSrc>\n- When first hitting with an attack, inflicts [l_status:\"Hero_060_5\"] to the target(s).\n- If you have [key_c]2[/color] effects among [l_status:\"Card_HC00137_1\"], [l_status:\"Card_HC00138_1\"], and [l_status:\"Card_HC00139_1\"], then increase effect of [l_status:\"Hero_060_5\"] by [buff_c]10%[/color] (or [buff_c]20%[/color] with all three).",
+    "SpecialDes": ""
+  },
+  "61": {
+    "Name": "Rune",
+    "CodeName": "Deep Sea Blacksmith",
+    "Description": "- At the start of a fight, select an allied hero with a Talisman effect and double that effect.",
+    "SpecialDes": ""
+  },
+  "62_0": {
+    "Name": "Qube",
+    "CodeName": "Gangster Detective",
+    "Description": "<img-Field_LSrc>\n- When card attack hits, apply [key_c]1[/color] stack of [l_status:\"Hero_062_1\"] to the target.\n\n<img-Fight_LSrc>\n- Performs [buff_c]2[/color] attacks continuously per round. \n- The first attack deals [buff_c]70%[/color] damage, if attack hits, apply [key_c]1[/color] stack of [l_status:\"Hero_062_1\"] to the target.\n- The second attack attacks all enemies with [l_status:\"Hero_062_1\"], deals target's [l_status:\"Hero_062_1\"]'s number of stacks × [buff_c]30%[/color] damage.",
+    "SpecialDes": ""
+  },
+  "62_1": {
+    "Name": "Qube",
+    "CodeName": "Gangster Detective",
+    "Description": "<img-Field_LSrc>\n- When card attack hits, apply [key_c]1[/color] stack of [l_status:\"Hero_062_1\"] to the target.\n\n<img-Fight_LSrc>\n- Performs [buff_c]2[/color] attacks continuously per round. \n- The first attack deals [buff_c]70%[/color] damage, if attack hits, apply [key_c]1[/color] stack of [l_status:\"Hero_062_1\"] to the target.\n- The second attack attacks all enemies with [l_status:\"Hero_062_1\"], deals target's [l_status:\"Hero_062_1\"]'s number of stacks × [buff_c]15%[/color] damage.",
+    "SpecialDes": ""
+  },
+  "63_0": {
+    "Name": "Felyn",
+    "CodeName": "Energetic Assaulter",
+    "Description": "<img-In_LSrc>\n- <hero/> gains Energy to increase Energy Level and deal more damage.\n- When Energy reaches [key_c]7[/color] or more, <hero/> gains [buff_c]1[/color] Energy Level and generates [buff_c]1[/color] [l_card:\"175\"] in your hand, then removes all Energy.\n\n<img-Field_LSrc>\n- Gain [buff_c]2[/color] Energy when gaining a Shield.\n- Each attack and automatic harass deals [buff_c]10[/color] × Energy Level bonus damage that [buff_c]ignores the target's Armor and damage reduction[/color].\n\n<img-Fight_LSrc>\n- Gain [buff_c]3[/color] Energy when entering a fight.\n- Gain [buff_c]1[/color] Energy after each attack.\n- Each attack deals [buff_c]10[/color] × Energy Level bonus damage that [buff_c]ignores the target's Armor and damage reduction[/color].\n- After the first attack, immediately make extra attacks equal to Energy Level (up to [key_c]10[/color]).\n- They prioritize attacking the unit with the highest current HP, deal only [buff_c]15%[/color] damage, and do not grant Energy.",
+    "SpecialDes": ""
+  },
+  "64_0": {
+    "Name": "Qin Hu",
+    "CodeName": "Empire Marshal",
+    "Description": "<img-In_LSrc>\n- <hero/> starts with [key_c]1[/color] Shieldguard charge, with a maximum of [debuff_c]1[/color].\n- When charged: summon a Warden at the start of fight (regardless of whether <hero/> participates).\n- When a Warden dies, the charge decreases by [debuff_c]1[/color].\n\n<img-Fight_LSrc>\n- At the start, choose an enemy unit to apply the [l_status:\"Hero_064_1\"] debuff.\n- When target unit dies, all allied heroes gain the [l_status:\"Hero_064_2\"] buff.\n- At the start of Final Fight, summon a Warden even without charges.\n\n- Warden: Melee summon, unable to act.\n- It has [buff_c]30[/color] × <hero/>'s Level + <hero/>'s ATK×[buff_c]250%[/color] Max HP, [buff_c]50[/color] Armor, and [key_c]6[/color] Presence.",
+    "SpecialDes": "- Choose an enemy unit (ignore Taunt) to apply the [l_status:\"Hero_064_1\"] debuff, reducing its Armor.\n- When target unit dies, all allied heroes gain the [l_status:\"Hero_064_2\"] buff, increasing their ATK."
+  },
+  "65_0": {
+    "Name": "Nihil",
+    "CodeName": "Ethereal Blade",
+    "Description": "<img-In_LSrc>\n- Base Armor is [debuff_c]10[/color].\n- The weapon of <hero/> changes its form based on the current HP percentage: when the health drops below [key_c]60%[/color], it transforms into Azure.\n- Otherwise, it transforms into Crimson.\n\n<img-Field_LSrc>\n- Each time dealing damage to an enemy hero or eliminating a monster by card effect, based on the weapon's form: gain [buff_c]2[/color] stacks of [l_status:\"Hero_065_3\"] (Crimson), or restore [buff_c]5%[/color] of Max HP (Azure).\n\n<img-Fight_LSrc>\n- When entering fights, Gain [buff_c]1[/color] stack of [l_status:\"Hero_065_2\"].\n- Based on the weapon's form: prioritize attacking the target with the lowest HP (Crimson), or gain [l_status:\"Hero_065_3\"] number of stacks × [buff_c]2%[/color] Lifesteal (Azure).\n- At the end of each round, gain number of units damaged this round stacks of [l_status:\"Hero_065_3\"].",
+    "SpecialDes": ""
+  },
+  "65_1": {
+    "Name": "Nihil",
+    "CodeName": "Ethereal Blade",
+    "Description": "<img-In_LSrc>\n- Base Armor is [debuff_c]10[/color].\n- The weapon of <hero/> changes its form based on the current HP percentage: when the health drops below [key_c]60%[/color], it transforms into Azure.\n- Otherwise, it transforms into Crimson.\n\n<img-Field_LSrc>\n- Each time dealing damage to an enemy hero or eliminating a monster by card effect, based on the weapon's form: gain [buff_c]2[/color] stacks of [l_status:\"Hero_065_3\"] (Crimson), or restore [buff_c]5%[/color] of Max HP (Azure).\n\n<img-Fight_LSrc>\n- When entering fights, Gain [buff_c]1[/color] stack of [l_status:\"Hero_065_2\"].\n- Based on the weapon's form: gain [l_status:\"Hero_065_3\"] number of stacks × [buff_c]4[/color] ATK (Crimson), or gain [l_status:\"Hero_065_3\"] number of stacks × [buff_c]2%[/color] Lifesteal (Azure).\n- At the end of each round, gain number of units damaged this round stacks of [l_status:\"Hero_065_3\"].",
+    "SpecialDes": ""
+  },
+  "66_0": {
+    "Name": "Raven",
+    "CodeName": "Dusky Feather",
+    "Description": "<img-In_LSrc>\n- <hero/> has [key_c]1[/color] Feather in each direction.\n- Some hero abilities and card effects consume them.\n- When [key_c]2[/color] Feathers remain, restore all consumed Feathers.\n- Whenever <hero/> consumes a Feather, gain [buff_c]1[/color] stack of [l_status:\"Hero_066_1\"].\n\n<img-Field_LSrc>\n- After each move caused by a card effect, if an adjacent tile contains an enemy hero, consume the Feather in that direction and attack [key_c]1[/color] random enemy hero on that tile.\n\n<img-Fight_LSrc>\n- On entering a fight, gain [buff_c]2[/color] stacks of [l_status:\"Hero_066_1\"].\n- When attacking, if <hero/>'s Armor Penetration exceeds the target's Armor, the attack always critically hits.",
+    "SpecialDes": ""
+  },
+  "67_0": {
+    "Name": "Quinn",
+    "CodeName": "Heart Queen",
+    "Description": "<img-Fight_LSrc> \n- If the attack kills the target unit, immediately deal an overflow kill damage to all remaining enemy units. \n- When entering fights, gain [l_status:\"Hero_067_1\"].",
+    "SpecialDes": ""
+  },
+  "67_1": {
+    "Name": "Quinn",
+    "CodeName": "Heart Queen",
+    "Description": "<img-In_LSrc> \n- When participating in a kill, increase [buff_c]4%[/color] Critical Damage, up to [key_c]5[/color] times.\n\n<img-Fight_LSrc> \n- When entering fights, gain [l_status:\"Hero_067_1\"]. \n- When an enemy unit dies, [l_status:\"Hero_067_1\"] transforms into Heart.",
+    "SpecialDes": ""
+  },
+  "68_0": {
+    "Name": "Foso",
+    "CodeName": "Astral Sorcerer",
+    "Description": "<img-In_LSrc> \n- When having a shield, increase [buff_c]10[/color] armor. \n- When having a shield, increase (Shield/Max HP)×[buff_c]100%[/color] ATK.\n\n<img-Fight_LSrc> \n- When attacking, attack [key_c]2[/color] enemy heroes and all summoned units. \n- When an enemy unit dies, dispel all <img-Debuff_Src>debuffs on self, and gain [buff_c]8%[/color] of the current HP of the highest HP hero on the field as a shield.",
+    "SpecialDes": ""
+  },
+  "69_0": {
+    "Name": "Matata",
+    "CodeName": "Polar Hunter",
+    "Description": "<img-In_LSrc> \n- When stacking [key_c]3[/color] layers of [l_status:\"Hero_069_1\"], the next hero card or attack during fights will trigger an additional Combat Rhythm effect, and after triggering, remove the stacks of [l_status:\"Hero_069_1\"].\n\n<img-Field_LSrc> \n- When playing the card of <hero/>, gain [buff_c]1[/color] layer of [l_status:\"Hero_069_1\"].\n\n<img-Fight_LSrc> \n- When attacking, gain [buff_c]1[/color] layer of [l_status:\"Hero_069_1\"]. \n- When attacking hits, if the target's current HP is lower than <hero/>, apply [key_c]1[/color] stack of [l_status:\"Hero_069_2\"] to the target.\n- (Combat Rhythm: When attacking hits, deal [buff_c]30[/color] [l_status:\"Hero_Utility_4\"]).",
+    "SpecialDes": ""
+  },
+  "70_0": {
+    "Name": "Anna",
+    "CodeName": "Garden Scholar",
+    "Description": "<img-Fight_LSrc>\n- At the start of any fight (even if <hero/> is absent), apply [l_status:\"Hero_070_1\"] to all allied heroes.\n- At the start of any fight (even if <hero/> is absent), choose [key_c]1[/color] enemy hero and apply [l_status:\"Hero_070_2\"], reducing their Armor by [debuff_c]15[/color] during the first round.",
+    "SpecialDes": "- Choose [key_c]1[/color] enemy hero (ignoring Taunt) and apply [l_status:\"Hero_070_2\"], reducing their Armor by [debuff_c]15[/color] during the first round of this fight."
+  },
+  "71_0": {
+    "Name": "Leon",
+    "CodeName": "Slender Man",
+    "Description": "<img-In_LSrc>\n- At the start of the game and each time the equipment is activated, spawn [buff_c]1[/color] [l_card:\"199\"] into your hand.\n\n<img-Fight_LSrc>\n- Prioritize attacking enemy Hero who has the most stacks of [l_status:\"Hero_071_1\"].\n- When the execution effect of [l_status:\"Hero_071_1\"] is triggered, immediately perform a attack.",
+    "SpecialDes": ""
+  },
+  "72_0": {
+    "Name": "Chen Fengcheng",
+    "CodeName": "Pirate Captain",
+    "Description": "<img-In_LSrc>\n- Each time the equipment is activated, spawn [buff_c]1[/color] [l_card:\"203\"] into the draw pile.\n\n<img-Field_LSrc>\n- Gain [buff_c]20[/color] [Ship Coins] each turn.\n\n<img-Fight_LSrc>\n- At the start of the first round of an Objective Fight or Showdown, perform a special attack: attack all enemy Heroes, dealing a total of ([Ship Coins] + [buff_c]100[/color] × level) damage, divided among all targets.",
+    "SpecialDes": ""
+  },
+  "73_0": {
+    "Name": "Felicity",
+    "CodeName": "Happiness Bringer",
+    "Description": "<img-Fight_LSrc>\n- At the start of the Fight, select [key_c]1[/color] enemy Hero and apply [l_status:\"Hero_073_1\"] to them.\n- When attacking, dispel all <img-Debuff_Src>debuffs on the target.\n- If no unit on the field has [l_status:\"Hero_073_1\"], apply [l_status:\"Hero_073_1\"] to the target when attacking.",
+    "SpecialDes": "- Choose an enemy Hero and apply [l_status:\"Hero_073_1\"] to them."
+  },
+  "74_0": {
+    "Name": "Fernan",
+    "CodeName": "Memory Thief",
+    "Description": "<img-Fight_LSrc>\n- When attacking an enemy Hero without [l_status:\"Hero_074_2\"], gain [buff_c]1[/color] stack of [l_status:\"Hero_074_1\"] and apply [l_status:\"Hero_074_2\"] to the target.\n- When an enemy Hero dies, remove all [l_status:\"Hero_074_2\"] effects.",
+    "SpecialDes": ""
+  },
+  "58_1_1": {
+    "Name": "Wild Heart",
+    "CodeName": "",
+    "Description": "",
+    "SpecialDes": ""
+  },
+  "43_1_1": {
+    "Name": "Clone",
+    "CodeName": "",
+    "Description": "",
+    "SpecialDes": ""
+  },
+  "20_1_1": {
+    "Name": "Stone Hound",
+    "CodeName": "",
+    "Description": "",
+    "SpecialDes": ""
+  },
+  "70_1": {
+    "Name": "Anna",
+    "CodeName": "Garden Scholar",
+    "Description": "<img-Fight_LSrc>\n- At the start of any fight (even if Anna is not participating), select [key_c]1[/color] enemy hero and apply [l_status:\"Hero_070_2\"].\n- The target loses [debuff_c]15[/color] Armor for the first round of that fight.",
+    "SpecialDes": "- Select [key_c]1[/color] enemy hero (ignoring Taunt) and apply [l_status:\"Hero_070_2\"].\n- The target loses [debuff_c]15[/color] Armor for the first round of that fight."
+  },
+  "70_2": {
+    "Name": "Anna",
+    "CodeName": "Garden Scholar",
+    "Description": "<img-In_LSrc>\n- [l_card:\"195\"] costs [buff_c]3[/color] less before it is played for the first time.\n\n<img-Fight_LSrc>\n- At the start of any fight (even if <hero/> is not participating), apply [l_status:\"Hero_070_1\"] to all allied heroes.\n- At the start of any fight (even if <hero/> is not participating), select [key_c]1[/color] enemy hero and apply [l_status:\"Hero_070_2\"].\n- The target loses [debuff_c]15[/color] Armor for the first round of that fight.",
+    "SpecialDes": "- Select [key_c]1[/color] enemy hero (ignoring Taunt) and apply [l_status:\"Hero_070_2\"].\n- The target loses [debuff_c]15[/color] Armor for the first round of that fight."
+  },
+  "72_1": {
+    "Name": "Chen Fengcheng",
+    "CodeName": "Pirate Captain",
+    "Description": "<img-In_LSrc>\n- Whenever equipment is activated, generate [buff_c]1[/color] [l_card:\"203\"] in the Draw Pile.\n\n<img-Field_LSrc>\n- Gain [buff_c]20[/color] Ship Coins each turn.\n- When playing this hero's Hero Cards, gain Ship Coins equal to [buff_c]50[/color] × the card's cost.\n\n<img-Fight_LSrc>\n- At the start of round [key_c]1[/color] of an Objective Fight or the Showdown, perform a Special Attack on all enemy heroes.\n- Deal a total of (Ship Coins + [buff_c]50[/color] × Level) DMG, shared among all targets hit."
+  },
+  "74_1": {
+    "Name": "Fernan",
+    "CodeName": "Memory Thief",
+    "Description": "<img-In_LSrc>\n- Base Armor is reduced to [debuff_c]30[/color].\n- Gain additional Attack equal to Hero Mastery Level per level.\n\n<img-Fight_LSrc>\n- When attacking an enemy hero without [l_status:\"Hero_074_2\"], gain [buff_c]1[/color] stack of [l_status:\"Hero_074_1\"] and apply [l_status:\"Hero_074_2\"] to the target.\n- When an enemy hero dies, remove all [l_status:\"Hero_074_2\"] effects."
+  },
+  "74_2": {
+    "Name": "Fernan",
+    "CodeName": "Memory Thief",
+    "Description": "<img-In_LSrc>\n- Reduce the cost of [l_card:\"211\"] by [buff_c]1[/color].\n\n<img-Fight_LSrc>\n- When attacking an enemy hero without [l_status:\"Hero_074_2\"], gain [buff_c]1[/color] stack of [l_status:\"Hero_074_1\"] and apply [l_status:\"Hero_074_2\"] to the target.\n- When an enemy hero dies, remove all [l_status:\"Hero_074_2\"] effects."
+  },
+  "75_0": {
+    "Name": "Ares",
+    "CodeName": "Crimson God of War",
+    "Description": "<img-Field_LSrc>\n- When attacking through a card, gain [buff_c]1[/color] stack of [l_status:\"Hero_075_1\"].\n- When playing [key_c]1[/color] of this hero's non-Battle Hero Cards, Attack each enemy hero on the same tile once (counts as a card attack).\n\n<img-Fight_LSrc>\n- When attacking, gain [buff_c]1[/color] stack of [l_status:\"Hero_075_1\"].\n- The bonus DMG from [l_status:\"Hero_075_1\"] ignores Armor and DMG Reduction only in Battle."
+  },
+  "75_1": {
+    "Name": "Ares",
+    "CodeName": "Crimson God of War",
+    "Description": "<img-In_LSrc>\n- The minimum cost of [l_card:\"217\"] is [debuff_c]1[/color].\n\n<img-Field_LSrc>\n- When attacking through a card, gain [buff_c]1[/color] stack of [l_status:\"Hero_075_1\"].\n- When playing [key_c]1[/color] of this hero's non-Battle Hero Cards, Attack each enemy hero on the same tile once (counts as a card attack).\n\n<img-Fight_LSrc>\n- When attacking, gain [buff_c]1[/color] stack of [l_status:\"Hero_075_1\"]."
+  },
+  "76_0": {
+    "Name": "Chacha",
+    "CodeName": "The Enforcer",
+    "Description": "<img-In_LSrc>\n- [l_status:\"Hero_076_1\"], [l_status:\"Hero_076_2\"], [l_status:\"Hero_076_3\"], and [l_status:\"Hero_076_4\"] each track a Martial Law Level from [key_c]0[/color] to [key_c]3[/color].\n- [l_card:\"219\"], [l_card:\"220\"], and [l_card:\"221\"] cost less by their Martial Law Level.\n- After being played, their Martial Law Level resets to zero."
+  },
+  "76_1": {
+    "Name": "Chacha",
+    "CodeName": "The Enforcer",
+    "Description": "<img-In_LSrc>\n- [l_status:\"Hero_076_1\"], [l_status:\"Hero_076_2\"], [l_status:\"Hero_076_3\"], and [l_status:\"Hero_076_4\"] each track a Martial Law Level from [key_c]0[/color] to [key_c]3[/color].\n- [l_card:\"219\"], [l_card:\"220\"], and [l_card:\"221\"] cost less by their Martial Law Level + [buff_c]1[/color].\n- They cannot be played when their Martial Law Level is [key_c]0[/color].\n- Only actions by your team increase their Martial Law Level.\n- After being played, their Martial Law Level resets to zero."
+  },
+  "77_0": {
+    "Name": "Salvi",
+    "CodeName": "Deep Blue Shadow",
+    "Description": "<img-Field_LSrc>\n- After moving, if there are no enemy heroes or only [key_c]1[/color] within [key_c]1[/color] tile, gain [buff_c]1[/color] stack of [l_status:\"Hero_077_1\"] and Search for [l_card:\"223\"] to add to your hand.\n\n<img-Fight_LSrc>\n- At the start of an Objective Fight or the Showdown, gain [buff_c]1[/color] stack of [l_status:\"Hero_077_1\"].\n- Attacks against the enemy hero with the lowest HP are [buff_c]guaranteed critical[/color] hits."
+  },
+  "78_0": {
+    "Name": "Nomark",
+    "CodeName": "Ace Hunter",
+    "Description": "<img-Fight_LSrc>\n- At the start of a fight, gain [buff_c]1[/color] stack of [l_status:\"Hero_078_1\"].\n- When an enemy unit dies, gain [buff_c]1[/color] stack of [l_status:\"Hero_078_1\"].\n- If at least [key_c]1[/color] stack of [l_status:\"Hero_078_1\"] remains when the fight ends, generate [buff_c]1[/color] [l_card:\"226\"] in the Discard Pile."
+  },
+  "78_1": {
+    "Name": "Nomark",
+    "CodeName": "Ace Hunter",
+    "Description": "<img-In_LSrc>\n- The cost of [l_card:\"227\"] is reduced by [buff_c]1[/color], and its DMG becomes ([buff_c]50%[/color] + the number of [l_card:\"226\"] cards × [buff_c]6%[/color]) of <hero/>'s Attack.\n- After recovering Strategy Points from a kill, it no longer moves all [l_card:\"226\"] cards in the Draw Pile to the Exile Pile.\n\n<img-In_LSrc>\n- At the start of the match, apply [l_status:\"Card_228_1\"] to the enemy hero in the same lane.\n- After killing an enemy hero with [l_status:\"Card_228_1\"], apply [l_status:\"Card_228_1\"] to a random enemy hero who does not have it.\n\n<img-Fight_LSrc>\n- At the start of a fight, gain [buff_c]1[/color] stack of [l_status:\"Hero_078_1\"].\n- When an enemy unit dies, gain [buff_c]1[/color] stack of [l_status:\"Hero_078_1\"].\n- If at least [key_c]1[/color] stack of [l_status:\"Hero_078_1\"] remains when the fight ends, generate [buff_c]1[/color] [l_card:\"226\"] in the Discard Pile."
+  },
+  "79_0": {
+    "Name": "Mara",
+    "CodeName": "Godmother of Chaos",
+    "Description": "<img-Fight_LSrc>\n- At the start of any fight (even if <hero/> is not participating), apply stacks of [l_status:\"Hero_079_1\"] equal to the number of fight rounds to all participating heroes.\n- If the fight has no fixed duration, apply [buff_c]5[/color] stacks instead."
+  },
+  "79_1": {
+    "Name": "Mara",
+    "CodeName": "Godmother of Chaos",
+    "Description": "<img-In_LSrc>\n- When a hero with [l_status:\"Hero_079_1\"] dies, reduce the counters on [l_card:\"232\"] by [debuff_c]3[/color].\n\n<img-Fight_LSrc>\n- At the start of any fight (even if <hero/> is not participating), apply stacks of [l_status:\"Hero_079_1\"] equal to the number of fight rounds to all participating heroes.\n- If the fight has no fixed duration, apply [buff_c]5[/color] stacks instead.\n- [l_status:\"Hero_079_1\"] cannot fall below [key_c]1[/color] stack."
+  },
+  "80_0": {
+    "Name": "Bill",
+    "CodeName": "Glorious Gladiator",
+    "Description": "<img-Fight_LSrc>\n- Attack [key_c]2[/color] times per round.\n- The first attack deals [buff_c]15%[/color] DMG.\n- If the second attack hits the first attack's target, gain [buff_c]1[/color] stack of [l_status:\"Hero_080_2\"]."
+  },
+  "80_1": {
+    "Name": "Bill",
+    "CodeName": "Glorious Gladiator",
+    "Description": "<img-Fight_LSrc>\n- Attack [buff_c]2[/color] times per round, each dealing [buff_c]40%[/color] DMG.\n- When an attack hits the target of the previous attack, gain [buff_c]1[/color] stack of [l_status:\"Hero_080_2\"]."
+  }
+}

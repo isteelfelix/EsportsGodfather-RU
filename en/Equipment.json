@@ -1,0 +1,978 @@
+{
+  "0": {
+    "Name": "Totem Seven",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When this hero's HP first drops to [key_c]0[/color], recover [buff_c]500[/color] HP.",
+    "Description": "Why use the number 7 as a totem? This offends me. Can't numbers 6 and 8 be totems too? This is discrimination against other numbers!"
+  },
+  "1": {
+    "Name": "Psychic Glove",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "Gain [buff_c]50[/color] Shield when dealing DMG.",
+    "Description": "High-tech equipment without lights is like a supermarket without cashiers, a novel without a protagonist, or love without you."
+  },
+  "2": {
+    "Name": "Height Detector",
+    "EffectUniversal": "From the moment this equipment is activated, for every turn passed, increase [buff_c]2[/color] Attack and [buff_c]10[/color] Max HP.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Those who can't be good grandsons will never become ancestors."
+  },
+  "3": {
+    "Name": "Mutual Aid Medal",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "While this Hero is alive, other ally units gain [buff_c]30[/color] Attack.",
+    "Description": "You should have a friend, I mean a real one, the kind that moves."
+  },
+  "4": {
+    "Name": "Charged Barrel",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "At the start of each round, this Hero gains [buff_c]20[/color] Attack. Stacks up to [key_c]6[/color] times, doubling when reaching [key_c]6[/color] stacks.",
+    "Description": ""
+  },
+  "5": {
+    "Name": "Isabelle",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "For the first [key_c]3[/color] attacks, increases [buff_c]50%[/color] Critical Chance.",
+    "Description": "Legend has it that if you make a wish to Isabelle, a moth with only three days to live, it will carry your wish to heaven."
+  },
+  "6": {
+    "Name": "Carnivore's Medical Record",
+    "EffectUniversal": "Increases Critical Chance by kills ×[buff_c]5%[/color], up to [key_c]25%[/color].",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Honestly, this medical record is no different from others from a medical perspective."
+  },
+  "7": {
+    "Name": "Limitless Chip",
+    "EffectUniversal": "For every [key_c]1%[/color] Critical Chance, increase [buff_c]1[/color] ATK.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "8": {
+    "Name": "Secondary Reactor",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "If the attack hits, increase [buff_c]5%[/color] ATK from the next round.",
+    "Description": "Saltpeter, sulfur, and charcoal have revived the magic."
+  },
+  "9": {
+    "Name": "Temporary Shield",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When attacked, this Hero gains [buff_c]20[/color] Armor, which is removed after each action.",
+    "Description": "The shield lasts for five minutes, enough time for you to brew a good cup of tea."
+  },
+  "10": {
+    "Name": "Dirty Little Pistol",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "After the first attack hits, the ATK provided by this equipment is halved until the battle ends.",
+    "Description": "Those arrogant big shots often die at the hands of the little guys."
+  },
+  "11": {
+    "Name": "Sharp Piercer",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "The first attack that hits gains [buff_c]30[/color] Armor Penetration until that attack ends.",
+    "Description": ""
+  },
+  "12": {
+    "Name": "Sacrificial Pet Sparrow",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "First damage taken is reduced by [buff_c]80%[/color].",
+    "Description": "It's frustrating, isn't it? Just because we're small and cute, why are we only seen as pets by those we like?"
+  },
+  "13": {
+    "Name": "\"Mockery\" Textbook",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "\"Look at his unlucky face, must be because all his insurance policies are profitable.\""
+  },
+  "14": {
+    "Name": "Boxing Gloves",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Tigers have claws, T-Rex has teeth, but don't worry, you have boxing gloves when you enter the arena!"
+  },
+  "15": {
+    "Name": "Mandrake Elixir",
+    "EffectUniversal": "",
+    "EffectBattle": "At the end of each turn, recover [buff_c]1%[/color] of Max HP.",
+    "EffectFight": "At the end of each round, recover [buff_c]10%[/color] of lost HP.",
+    "Description": "The black mandrake symbolizes darkness, terror, and death, while the green mandrake represents hope. Guess which color this elixir uses."
+  },
+  "16": {
+    "Name": "Yulu",
+    "EffectUniversal": "",
+    "EffectBattle": "At the end of each turn, recover [buff_c]60[/color] HP.",
+    "EffectFight": "At the end of each round, recover [buff_c]120[/color] HP.",
+    "Description": ""
+  },
+  "17": {
+    "Name": "Potion Pouch",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "At the start of battle, all ally units recover [buff_c]15%[/color] of the equipped hero's Max HP.",
+    "Description": ""
+  },
+  "18": {
+    "Name": "Vampire's Fang",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "For the first [key_c]3[/color] Rounds: Each time you deal DMG, recover [buff_c]30%[/color] of the DMG dealt. Excess recovery is converted into shield.",
+    "Description": "Pandas eat bamboo because of the absence of the t1r1 gene, which makes them unable to taste; vampires crave blood solely because of these two front teeth."
+  },
+  "19": {
+    "Name": "Locust Swarm",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "At the start of combat, randomly apply [l_status:\"Equip_019_1\"] to an enemy unit.\n\n[l_status:\"Equip_019_1\"]: When taking DMG, suffer an additional [buff_c]6%[/color] of the equipped hero's ATK as magic DMG, then pass this status to another unit in the same team. Instances from the same item [debuff_c]do not stack[/color]. Reapplying it replaces that item's existing instance. Instances from different items take effect separately.",
+    "Description": "\"They spew oil from their mouths, devouring all the food!\""
+  },
+  "20": {
+    "Name": "Blue Monolith",
+    "EffectUniversal": "Reduces [debuff_c]400[/color] Max HP and increases [buff_c]30%[/color] ATK.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Using blue to represent magic is a conventional rule."
+  },
+  "21": {
+    "Name": "Gravity Converter",
+    "EffectUniversal": "For every [key_c]100[/color] Max HP, this hero gains [buff_c]1%[/color] Critical Chance.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Mom no longer needs to worry about my weight!"
+  },
+  "22": {
+    "Name": "Stealth Dagger",
+    "EffectUniversal": "This hero's presence is reduced by [debuff_c]3[/color], but cannot be lower than [debuff_c]1[/color].",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "There are no female bathhouses on the world map."
+  },
+  "23": {
+    "Name": "Recyclable Trash Bin",
+    "EffectUniversal": "Gain an additional [buff_c]150[/color] gold for kills and [buff_c]50[/color] gold for assists.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "A trash game doesn't count as recyclable."
+  },
+  "24": {
+    "Name": "Handcuffs",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "If the target's HP is below [key_c]15%[/color] of Max HP after being hit, execute the target directly.",
+    "Description": "The last one it cuffed was the guy who went to the police station saying he wanted to rob a bank."
+  },
+  "25": {
+    "Name": "Hot Cocoa",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "Increase equipped hero level × [buff_c]12[/color] ATK until the first attack ends.",
+    "Description": "Strangely enough, the world's three major beverages—cocoa, tea, and coffee—are all bitter."
+  },
+  "26": {
+    "Name": "Dimensional Stone",
+    "EffectUniversal": "",
+    "EffectBattle": "At each action phase, generate [buff_c]1[/color] [l_card:\"RU00010\"] in your hand.",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "27": {
+    "Name": "Propeller",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "Only melee heroes can equip.",
+    "Description": ""
+  },
+  "28": {
+    "Name": "Lonely Penguin",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "Deals DMG and applies [l_status:\"Equip_028_1\"] to the target.\nIf the target already has [l_status:\"Equip_028_1\"], deals an additional [buff_c]25%[/color] DMG instead.",
+    "Description": "People with guilt often fear kindness from others, let alone a penguin."
+  },
+  "29": {
+    "Name": "Armor-Piercing Round",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When an attack hits, apply [l_status:\"Equip_029_1\"] to the target, reducing Armor by [debuff_c]30[/color]. This effect applies once to each enemy unit.",
+    "Description": ""
+  },
+  "30": {
+    "Name": "Chicken Rib",
+    "EffectUniversal": "Can only be equipped as the first item.\nAfter activating all remaining equipment, it upgrades to Golden Chicken Rib.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Tasteless to eat, but a pity to discard."
+  },
+  "31": {
+    "Name": "Golden Chicken Rib",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Banknotes are valued by denomination, gold is weighed by mass."
+  },
+  "32": {
+    "Name": "Herd Immunity Flyer",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "At the start of battle, all ally units gain [buff_c]12[/color] Armor. Effects from the same or different sources [debuff_c]do not stack[/color]. Reapplying this effect replaces the existing effect.",
+    "Description": "The propaganda of Darwinism is a betrayal of humanitarianism."
+  },
+  "33": {
+    "Name": "Mechanical Arm",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "At the start of a Fight, gain [buff_c]3%[/color] of this Hero's ATK as Armor.",
+    "Description": "A third hand! Now you can snack while gaming without affecting your performance."
+  },
+  "34": {
+    "Name": "Concert Ticket",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When there are more than [key_c]6[/color] Heroes on the field, increase ATK by [buff_c]60[/color].",
+    "Description": "Concerts will eventually turn into a chorus, and every song is a memory for fans."
+  },
+  "35": {
+    "Name": "Golden Touch",
+    "EffectUniversal": "",
+    "EffectBattle": "Spawn a [l_card:\"RU00012\"] and add it to the draw pile.",
+    "EffectFight": "",
+    "Description": "The financial market collapse is imminent!"
+  },
+  "36": {
+    "Name": "Overdraft Pill",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "In the first round, increase [buff_c]80%[/color] Critical Chance and [buff_c]100[/color] ATK.",
+    "Description": "Overdose pills and thermos cups are sold as a bundle, now only 198 yuan, hurry up and call to order!"
+  },
+  "37": {
+    "Name": "Dissonance",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When this hero's HP first drops to [key_c]0[/color], immediately perform an additional normal attack: if it results in a kill, the hero recovers to [buff_c]30%[/color] Max HP.",
+    "Description": "At the start of the concert, a guy in the audience picked up a suona."
+  },
+  "38": {
+    "Name": "Red Envelope",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When this hero's HP first drops below [key_c]50%[/color] of Max HP, increase [buff_c]25%[/color] ATK and [buff_c]50%[/color] Lifesteal for [key_c]3[/color] rounds.",
+    "Description": "During the Spring Festival, do those kids who hesitate to accept red envelopes really dislike the tradition of receiving lucky money from elders?"
+  },
+  "39": {
+    "Name": "Scallion Oil Noodles",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When this hero applies a shield, heal, or buff, the target gains an additional [buff_c]20[/color] Armor. Effects from the same or different sources [debuff_c]do not stack[/color]. Reapplying this effect replaces the existing effect.",
+    "Description": "For this simple meal, the Lanzhou Hand-Pulled Noodles at the door is much better than the Shaxian Snacks at the corner."
+  },
+  "40": {
+    "Name": "Stimulant",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When this Hero applies a shield, heal, or buff, the target unit gains an additional [buff_c]25[/color] ATK, stacking up to [key_c]3[/color] layers.",
+    "Description": "What's detected is stimulants, what's not is high-tech"
+  },
+  "41": {
+    "Name": "Laser Sword",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When attacking, if the target's HP is below [key_c]50%[/color] Max HP, deal an additional [buff_c]25%[/color] DMG.",
+    "Description": "Laser swords are indeed inefficient, not as satisfying as bullets, but they look cool."
+  },
+  "42": {
+    "Name": "Emergency Airbag",
+    "EffectUniversal": "",
+    "EffectBattle": "Spawn a [l_card:\"RU00013\"] and add it to the draw pile.",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "43": {
+    "Name": "Handheld Telescope",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When attacking, if the target's HP is above [key_c]50%[/color] of Max HP, deal an additional [buff_c]20%[/color] DMG.",
+    "Description": "Truth only exists within firing range."
+  },
+  "44": {
+    "Name": "Talisman",
+    "EffectUniversal": "Gain [buff_c]3[/color] stacks of [l_status:\"Equip_044_1\"] effect.\n\n[l_status:\"Equip_044_1\"]: Each stack increases [buff_c]15[/color] Armor and [buff_c]2[/color] Presence. Remove [debuff_c]1[/color] stack when attacked in battle or combat. Restore to [buff_c]3[/color] stacks at the start of every [key_c]10[/color]th turn.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "The words on it are crooked: Divine protection, invulnerable to swords and spears."
+  },
+  "45": {
+    "Name": "Imperial Seal",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "Whenever a unit dies, this Hero gains [buff_c]30[/color] Attack and [buff_c]5[/color] Armor. Lasts until the end of the battle.",
+    "Description": "The ancients did not deceive us. History serves as a mirror: Bian He's leg and Yuan Shu's head prove that a common man is innocent, but his treasure makes him guilty."
+  },
+  "46": {
+    "Name": "Conversion Gear",
+    "EffectUniversal": "This Hero has [debuff_c]25[/color] less Armor.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Q: Among the three options, which has the highest transmission efficiency? A. Chain B. Gear C. Belt"
+  },
+  "47": {
+    "Name": "Handy Knife",
+    "EffectUniversal": "Each time an enemy Hero dies, the equipped Hero gains [buff_c]10[/color] ATK. When stacked to [key_c]6[/color] layers, additionally gains [buff_c]20%[/color] Critical Chance.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "48": {
+    "Name": "Smoke Bomb",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "49": {
+    "Name": "Colossus Helm",
+    "EffectUniversal": "Can only be equipped as the last item.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Giants are low-level creatures that walk and excrete at the same time..."
+  },
+  "50": {
+    "Name": "Piggy Bank",
+    "EffectUniversal": "",
+    "EffectBattle": "Spawn a [l_card:\"RU00014\"] and add it to the draw pile.",
+    "EffectFight": "",
+    "Description": "Is there a job where you can earn money without working? Come be a little piggy bank."
+  },
+  "51": {
+    "Name": "Terror Anthology",
+    "EffectUniversal": "",
+    "EffectBattle": "When dealing DMG, apply [l_status:\"Equip_051_1\"], reducing Armor by [debuff_c]3[/color], lasting for [key_c]1[/color] turn.",
+    "EffectFight": "When dealing DMG, apply [l_status:\"Equip_051_2\"], reducing Armor by [debuff_c]3[/color].",
+    "Description": "Every story in this book has a death toll of at least two digits."
+  },
+  "52": {
+    "Name": "Inherent Shield",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "53": {
+    "Name": "Lunchbox",
+    "EffectUniversal": "This Hero receives or applies [buff_c]20%[/color] more healing.\nThis Hero receives or applies [buff_c]20%[/color] more shield.",
+    "EffectBattle": "This hero receives or applies additional [buff_c]20%[/color] healing.\nThis hero receives or applies additional [buff_c]20%[/color] shields.",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "54": {
+    "Name": "Link Line",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "This Hero gains [buff_c]10[/color] × the number of allied Heroes Armor.",
+    "Description": ""
+  },
+  "55": {
+    "Name": "Sakura Slash",
+    "EffectUniversal": "After unlocking the equipment, this hero gains ([buff_c]5[/color] × kills + [buff_c]2[/color] × assists)% Critical Damage.",
+    "EffectFight": "",
+    "Description": "This knife is a gift from the elder brother to his younger sister. The brother is fierce, while the sister is as beautiful as a flower."
+  },
+  "56": {
+    "Name": "Double-Layered Armor",
+    "EffectUniversal": "When HP is above [key_c]50%[/color] Max HP, gain [buff_c]80[/color] Armor.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Yes, you guessed it right, this armor comes with a buy-one-get-one-free deal."
+  },
+  "57": {
+    "Name": "Glorious Shield",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When HP is above [key_c]50%[/color] Max HP, gain [buff_c]10[/color] presence.",
+    "Description": "The designer wanted a cool and powerful shield, so here it is—something every tank desires."
+  },
+  "58": {
+    "Name": "Interest Note",
+    "EffectUniversal": "When this equipment is activated, for every [key_c]100[/color] gold the hero gains, other allied heroes gain [buff_c]6[/color] gold.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Never underestimate an 80-year fixed deposit, even if it's just 100 bucks!"
+  },
+  "59": {
+    "Name": "Monster Manual",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "In battle, [key_c]40%[/color] of the DMG this hero takes is converted into Bleed effect. Bleed triggers at the end of each round and is removed upon kill participation.",
+    "Description": "Dragon thigh meat contains 1350 kJ of calories, 80g of protein, and 100g of fat per 100g."
+  },
+  "60": {
+    "Name": "Meteorite Fragment",
+    "EffectUniversal": "Can only be equipped as the last item.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "61": {
+    "Name": "Towering Straw",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": "Many camels are crushed by a single straw, not because of a long buildup, but because that straw weighs five hundred kilograms."
+  },
+  "62": {
+    "Name": "Power Backpack",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "Subsequent purchases of physical equipment are allowed.",
+    "Description": ""
+  },
+  "63": {
+    "Name": "Spell Activator",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "Can purchase magic equipment later.",
+    "Description": ""
+  },
+  "64": {
+    "Name": "Brain in a Vat",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "At the start of the fight, this hero gains [buff_c]25%[/color] ATK. The effect is lost upon taking DMG. The hero regains this effect after attacking.",
+    "Description": "The cave allegory of 1981 is the brain in a vat from 300 AD."
+  },
+  "65": {
+    "Name": "Fragile Sticker",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When an attack hits, the target takes [buff_c]10%[/color] increased DMG. Effects from the same or different sources [debuff_c]do not stack[/color]. Reapplying this effect replaces the existing effect.",
+    "Description": ""
+  },
+  "66": {
+    "Name": "Trash Game Released on Time",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "In the [key_c]3[/color]rd round of battle, this hero deals an additional [buff_c]100%[/color] DMG.",
+    "Description": ""
+  },
+  "67": {
+    "Name": "Cubist Self-Illuminating Sphere",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When an ally unit dies on the field, this hero gains [buff_c]35[/color] ATK.",
+    "Description": ""
+  },
+  "68": {
+    "Name": "Fake Relic",
+    "EffectUniversal": "",
+    "EffectBattle": "When this hero's HP is below [key_c]50%[/color] of Max HP, this equipment no longer provides ATK.",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "69": {
+    "Name": "Innate Shield",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "70": {
+    "Name": "Giant Warhammer",
+    "EffectUniversal": "Increases ATK by [buff_c]1.5%[/color] of Max HP.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "71": {
+    "Name": "Self-Increasing Dumbbell",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "At the start of each Round, gain [buff_c]1[/color] stack of [l_status:\"Equip_071_1\"].",
+    "Description": ""
+  },
+  "72": {
+    "Name": "Plate of Agony",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When taking damage, resolve only [key_c]50%[/color] immediately. Store the rest, then resolve [key_c]50%[/color] of the stored damage after each of the next [buff_c]2[/color] actions.\nClear all stored damage after kill participation or when the fight ends.",
+    "Description": ""
+  },
+  "73": {
+    "Name": "Fearless Headband",
+    "EffectUniversal": "",
+    "EffectBattle": "When an attack or automatic harass hits, increase [buff_c]1[/color] ATK.\nWhen hit by an attack or automatic harass, increase [buff_c]1[/color] ATK.",
+    "EffectFight": "When an attack hits, increase [buff_c]1[/color] ATK.\nWhen hit by an attack, increase [buff_c]1[/color] ATK.",
+    "Description": ""
+  },
+  "74": {
+    "Name": "",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When attacking a target more than [key_c]3[/color] times, increase DMG dealt by [buff_c]20%[/color].",
+    "Description": ""
+  },
+  "75": {
+    "Name": "Extendable Sword",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When an attack hits a melee hero, gain Max HP equal to [buff_c]2%[/color] of the target's Max HP until the fight ends, and recover the same amount of HP.\nWhen an attack hits a ranged hero, gain Attack equal to [buff_c]4%[/color] of the target's Attack until the fight ends.",
+    "Description": ""
+  },
+  "76": {
+    "Name": "Ghost Claw",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When attacking hits, steals [buff_c]3[/color] points of Armor from the target.",
+    "Description": ""
+  },
+  "77": {
+    "Name": "Family Sharing Chips",
+    "EffectUniversal": "",
+    "EffectBattle": "At the end of the Turn, all surviving allied heroes recover [buff_c]2%[/color] of the equipped hero's Max HP.",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "78": {
+    "Name": "Big Guy Vest",
+    "EffectUniversal": "For each equipment, increase Max HP by [buff_c]500[/color].",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "79": {
+    "Name": "Emblem of Courage",
+    "EffectUniversal": "Based on your currently missing HP, gain [buff_c]1[/color] Armor per [key_c]200[/color] missing HP. This Armor bonus decreases accordingly as HP is restored.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "80": {
+    "Name": "Kitten Ding's Lucky Dice",
+    "EffectUniversal": "For each other equipment, reduce [debuff_c]10%[/color] Critical Chance, increase [buff_c]20%[/color] Critical Damage.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "81": {
+    "Name": "Hundred ATK Sword",
+    "EffectBattle": "",
+    "EffectFight": ""
+  },
+  "82": {
+    "Name": "Aluminum Lump",
+    "EffectBattle": "",
+    "EffectFight": "At the start of a Fight, gain [buff_c]3%[/color] of the equipped hero's ATK as Armor."
+  },
+  "83": {
+    "Name": "Obedient Whip",
+    "EffectUniversal": "Attacks ignore [buff_c]20[/color] points of the target's Armor.",
+    "EffectBattle": "",
+    "EffectFight": ""
+  },
+  "84": {
+    "Name": "Iron Tire",
+    "EffectBattle": "Gains [buff_c]1[/color] Armor each time taking damage.",
+    "EffectFight": "Gains [buff_c]1[/color] Armor each time hit by an attack."
+  },
+  "85": {
+    "Name": "Bounty",
+    "EffectUniversal": "When equipped, increase bounty for all enemy heroes by [debuff_c]150[/color].",
+    "EffectBattle": "",
+    "EffectFight": ""
+  },
+  "86": {
+    "Name": "Mask of Rage",
+    "EffectFight": "On crit, increase Critical Damage by [buff_c]15%[/color], stacking up to [key_c]3[/color] times."
+  },
+  "87": {
+    "Name": "Sword of Heaven",
+    "EffectFight": "When attacking a target with higher current HP than yourself, increase DMG by [buff_c]35%[/color]."
+  },
+  "88": {
+    "Name": "Dragon Slayer",
+    "EffectFight": "When attacking a target with Max HP less than your own, increase [buff_c]40[/color] ATK. Can stack up to [key_c]5[/color] times, with a maximum of [buff_c]1[/color] stack per round."
+  },
+  "89": {
+    "Name": "Phoenix Feather",
+    "EffectFight": "When this hero's HP first drops to [key_c]0[/color], recover [buff_c]500[/color] HP."
+  },
+  "90": {
+    "Name": "Shockwave",
+    "EffectBattle": "Add a [l_card:\"RU00022\"] to your hand."
+  },
+  "91": {
+    "Name": "Demon's Scythe",
+    "EffectFight": "Each successful attack deals an additional [buff_c]4%[/color] of the target's current HP as DMG, [buff_c]ignoring Armor[/color]."
+  },
+  "92": {
+    "Name": "Jar of Doom",
+    "EffectFight": "Deals an additional [buff_c]30%[/color] DMG to the first attack target (or a random target for AoE attacks), once per round."
+  },
+  "93": {
+    "Name": "Source of Corruption",
+    "EffectUniversal": "After activating this equipment, gain [l_status:\"Equip_093_0\"].",
+    "EffectBattle": "After activating this equipment, gain [l_status:\"Equip_093_0\"]."
+  },
+  "94": {
+    "Name": "Nice Guy Card",
+    "EffectBattle": "Spawn a [l_card:\"RU00023\"] and add it to your hand."
+  },
+  "95": {
+    "Name": "Heart Piercer"
+  },
+  "96": {
+    "Name": "Angel Sister's Redemption",
+    "EffectUniversal": "When equipped hero participates in a kill, all ally surviving heroes share [buff_c]50[/color]×level shield evenly.",
+    "EffectBattle": "When participating in a kill, allied Heroes share [buff_c]50[/color]*Hero level shield.",
+    "EffectFight": "When participating in a kill, allied Heroes in the battle share [buff_c]50[/color]*Hero level shield."
+  },
+  "97": {
+    "Name": "Heart Mirror",
+    "EffectUniversal": "",
+    "EffectBattle": "When taking damage, reduce it by your Armor, up to [debuff_c]200[/color] damage.",
+    "EffectFight": "When taking damage, reduce it by your Armor, up to [debuff_c]200[/color] damage.",
+    "Description": ""
+  },
+  "98": {
+    "Name": "Little Lightning",
+    "EffectUniversal": "Can only be equipped as the first item.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "99": {
+    "Name": "Bunny Dagger",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "At the start of combat, gain [buff_c]10[/color] stacks of [l_status:\"Equip_099_0\"].",
+    "Description": ""
+  },
+  "100": {
+    "Name": "Growth Bell",
+    "EffectUniversal": "Can only be equipped as the first item.\nIncreases [buff_c]15%[/color] Farming Efficiency. After all equipment is unlocked, this item additionally provides [buff_c]300[/color] Max HP and [buff_c]30[/color] attack.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "101": {
+    "Name": "Archmage Hat",
+    "EffectUniversal": "",
+    "EffectBattle": "Spawns a [l_card:\"RU00024\"] and adds it to your hand.",
+    "EffectFight": "Attacks ignore [buff_c]10[/color] Armor.",
+    "Description": ""
+  },
+  "102": {
+    "Name": "Brave Bracers",
+    "EffectUniversal": "",
+    "EffectBattle": "When taking DMG, gain [buff_c]1[/color] stack of [l_status:\"Equip_102_0\"].",
+    "EffectFight": "When taking DMG, gain [buff_c]1[/color] stack of [l_status:\"Equip_102_0\"].",
+    "Description": ""
+  },
+  "103": {
+    "Name": "Aurora Cloak",
+    "EffectUniversal": "Gain (Kills - Deaths)×[buff_c]5[/color] (minimum [key_c]0[/color]) Penetration.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "104": {
+    "Name": "Battle Flag",
+    "EffectUniversal": "",
+    "EffectFight": "When an enemy unit dies, apply [l_status:\"Equip_104_1\"] to other enemy Heroes. Takes effect once per battle.",
+    "Description": ""
+  },
+  "105": {
+    "Name": "Portable Robot",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "Gain [buff_c]120[/color] Shield after attacking.",
+    "Description": ""
+  },
+  "106": {
+    "Name": "Unicorn Crown",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When gaining a shield, additionally gain level*[buff_c]15[/color] shield. Takes effect once per round.",
+    "Description": ""
+  },
+  "107": {
+    "Name": "Golden Ticket",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When this hero's HP first drops below [key_c]50%[/color] of Max HP, gain [buff_c]40[/color] Armor and [buff_c]30%[/color] lifesteal, lasting [key_c]3[/color] rounds.",
+    "Description": ""
+  },
+  "108": {
+    "Name": "Classified Briefcase",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When a unit dies, increase [buff_c]10%[/color] Critical Damage, lasting until the end of the battle.",
+    "Description": ""
+  },
+  "109": {
+    "Name": "Giant Knob",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "For every [key_c]1%[/color] Max HP lost, gain [buff_c]2[/color] ATK. When HP is below [key_c]25%[/color], the ATK gained is doubled.",
+    "Description": ""
+  },
+  "110": {
+    "Name": "Demon Blade",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When killing an enemy Hero, recover [buff_c]25%[/color] Max HP.",
+    "Description": ""
+  },
+  "111": {
+    "Name": "Physics Textbook",
+    "EffectUniversal": "From the activation of this equipment, increase [buff_c]0.5%[/color] Critical Chance every turn. If the increased Critical Chance exceeds [key_c]10%[/color], gain an additional [buff_c]0.5%[/color] Critical Chance.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "112": {
+    "Name": "Protein Powder",
+    "EffectUniversal": "From the activation of this equipment, increase [buff_c]30[/color] Max HP every turn. If the increased Max HP exceeds [key_c]900[/color], gain [buff_c]4[/color] Presence.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "113": {
+    "Name": "Ultimate Iron Fist",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "114": {
+    "Name": "Helium Tank",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When an attack hits, deals an additional [buff_c]120[/color] DMG, which [buff_c]ignores Armor[/color].",
+    "Description": ""
+  },
+  "115": {
+    "Name": "Acceleration Coil",
+    "EffectUniversal": "",
+    "EffectBattle": "",
+    "EffectFight": "When an attack hits, deals an additional [buff_c]60[/color] DMG. After each attack, this additional DMG increases by [buff_c]30[/color]. Lasts until the end of the Fight.",
+    "Description": ""
+  },
+  "116": {
+    "Name": "One-Way Ticket",
+    "EffectFight": "Critical hits increase Critical Damage by [buff_c]2%[/color], up to [key_c]20%[/color] until the end of the current game."
+  },
+  "117": {
+    "Name": "SDF Mixture",
+    "EffectUniversal": "The equipped hero cannot deal critical hits.\nIncrease Attack by [buff_c]20%[/color]."
+  },
+  "118": {
+    "Name": "Map of Caligula Island",
+    "EffectUniversal": "After this equipment is activated, the next [buff_c]2[/color] fights initiated by this hero last [key_c]1[/color] additional round."
+  },
+  "119": {
+    "Name": "GCC Employee Handbook",
+    "EffectUniversal": "Base stats from equipment are multiplied by [buff_c]200%[/color] (excluding Presence)."
+  },
+  "120": {
+    "Name": "Top Secret Files",
+    "EffectUniversal": "After activating this equipment, gain [buff_c]25[/color] stacks of [l_status:\"Equip_120_0\"].",
+    "EffectBattle": "Each successful attack grants [buff_c]2[/color] stacks of [l_status:\"Equip_120_0\"]. Participating in a kill grants [buff_c]10[/color] stacks.",
+    "EffectFight": "Each successful attack grants [buff_c]2[/color] stacks of [l_status:\"Equip_120_0\"]. Participating in a kill grants [buff_c]10[/color] stacks."
+  },
+  "121": {
+    "Name": "Reginald's Gate",
+    "EffectFight": "Your Armor cannot fall below its value at the start of the fight."
+  },
+  "122": {
+    "Name": "Infected Hand",
+    "EffectFight": "Attacks ignore [buff_c]50%[/color] of the target's Armor."
+  },
+  "123": {
+    "Name": "Riot Shield",
+    "EffectFight": "[buff_c]30%[/color] of DMG dealt in the first round becomes a shield."
+  },
+  "124": {
+    "Name": "Family Crest",
+    "EffectFight": "Attacks [buff_c]ignore Armor[/color] equal to [buff_c]4%[/color] of Attack."
+  },
+  "125": {
+    "Name": "Dragon Bless",
+    "EffectFight": "During a fight, each time you are attacked, gain [buff_c]5[/color] Armor, up to [key_c]70[/color], until the fight ends."
+  },
+  "126": {
+    "Name": "Brown Sugar Beer",
+    "EffectFight": "During the Showdown, the stats provided by this equipment increase by [buff_c]200%[/color]."
+  },
+  "127": {
+    "Name": "Chicken Wing",
+    "EffectUniversal": "Can only be your first piece of equipment.\nAfter all remaining equipment is unlocked, upgrade to a Golden Chicken Wing.",
+    "EffectBattle": ""
+  },
+  "128": {
+    "Name": "Golden Chicken Wing"
+  },
+  "129": {
+    "Name": "Overloaded Battery",
+    "EffectFight": "In the first round, gain [buff_c]100%[/color] Attack but lose [debuff_c]100%[/color] Critical Chance."
+  },
+  "130": {
+    "Name": "Volcanic Ash",
+    "EffectUniversal": "When you score a kill, recover HP equal to your Attack.",
+    "EffectBattle": "",
+    "EffectFight": ""
+  },
+  "131": {
+    "Name": "Off-Center Weight",
+    "EffectFight": "During a fight, consecutive attacks on the same enemy hero deal [debuff_c]30%[/color] more DMG starting from the second attack."
+  },
+  "132": {
+    "Name": "Weighted Insoles",
+    "EffectFight": "At the start of a fight, gain [buff_c]3%[/color] Attack for every [key_c]1[/color] Presence you have, until the fight ends."
+  },
+  "133": {
+    "Name": "Old Capacitor",
+    "EffectFight": "During a fight, at the start of each of your own actions, consume [debuff_c]25%[/color] of your current shield. For every [key_c]10[/color] shield consumed, gain [buff_c]1[/color] Attack until the fight ends."
+  },
+  "134": {
+    "Name": "Free Sample",
+    "EffectUniversal": "Can only be your first piece of equipment. After your second piece of equipment is unlocked, halve this equipment's base stats.",
+    "EffectBattle": ""
+  },
+  "135": {
+    "Name": "Splitter Plug",
+    "EffectFight": "During a fight, whenever you grant another allied hero a shield, gain a shield equal to [buff_c]30%[/color] of the shield granted."
+  },
+  "136": {
+    "Name": "Compressed Rations",
+    "EffectFight": "At the start of a fight, lose [debuff_c]20%[/color] of your current HP and gain a shield equal to [buff_c]150%[/color] of the HP lost."
+  },
+  "137": {
+    "Name": "Gilded Exclamation Mark"
+  },
+  "138": {
+    "Name": "Half-Baked Dice",
+    "EffectFight": "At the end of each round, the Critical Chance from this equipment decreases by [debuff_c]5%[/color] and you gain [buff_c]10%[/color] Critical Damage. Converts up to [key_c]6[/color] times. Lasts until the fight ends."
+  },
+  "139": {
+    "Name": "Cheering Glow Stick",
+    "EffectFight": "Whenever another allied hero deals a critical hit, gain [buff_c]10%[/color] Critical Damage, up to [key_c]30%[/color], until the fight ends."
+  },
+  "140": {
+    "Name": "Perfect Score Certificate",
+    "EffectFight": "When your Critical Chance reaches [key_c]100%[/color], gain [buff_c]50%[/color] Critical Damage."
+  },
+  "141": {
+    "Name": "Bandaged Gloves",
+    "EffectFight": "After each attack, gain [buff_c]4[/color] Armor until the fight ends."
+  },
+  "142": {
+    "Name": "Recovery Certificate",
+    "EffectFight": "For every [key_c]200[/color] HP actually recovered, gain [buff_c]10[/color] Attack until the fight ends. There is no growth cap."
+  },
+  "143": {
+    "Name": "Fitness Assessment",
+    "EffectFight": "At the start of each round, gain [buff_c]5%[/color] Lifesteal until the fight ends."
+  },
+  "144": {
+    "Name": "Barbed Grip",
+    "EffectFight": "Before each attack, lose [debuff_c]5%[/color] of your current HP and gain [buff_c]60[/color] Attack for that attack. The bonus is removed afterward."
+  },
+  "145": {
+    "Name": "Tour Pass",
+    "EffectFight": "The first time you deal DMG to each enemy hero, gain [buff_c]15[/color] Attack until the fight ends."
+  },
+  "146": {
+    "Name": "Relay Armband",
+    "EffectFight": "Whenever you actually restore another allied hero's HP, grant that hero [buff_c]80[/color] additional Attack for their next attack. Effects from the same or different sources [debuff_c]do not stack[/color]. Reapplying it replaces the previous bonus with the new bonus, which still applies only to the next attack."
+  },
+  "147": {
+    "Name": "Shift Pass",
+    "EffectFight": "Gain [buff_c]30[/color] Armor in the first round. From the second round onward, remove that [buff_c]30[/color] Armor and gain [buff_c]60[/color] Attack instead, until the fight ends."
+  },
+  "148": {
+    "Name": "Refill Coupon",
+    "EffectFight": "At the start of each of your own actions, refresh [buff_c]1[/color] bonus-healing opportunity. The first heal you receive afterward restores an additional [buff_c]50[/color] + [buff_c]5%[/color] of your Max HP."
+  },
+  "149": {
+    "Name": "Triplicate Receipt",
+    "EffectFight": "Every [key_c]3[/color]rd attack grants [buff_c]150[/color] additional Attack until that attack ends."
+  },
+  "150": {
+    "Name": "Wedge Hammer",
+    "EffectFight": "Each successful attack increases DMG dealt by [buff_c]5%[/color]. Stacks until the fight ends.",
+    "Description": "The first blow takes strength. Every blow after that builds on the last."
+  },
+  "151": {
+    "Name": "Reverse-Tooth Saw",
+    "EffectFight": "Each time you receive healing, gain [buff_c]5%[/color] Attack until the current round ends. Stacks.",
+    "Description": "The doctor says recovery is going well. The enemy has reservations."
+  },
+  "152": {
+    "Name": "Starting Pistol",
+    "EffectFight": "When attacking a target that has not acted this round, gain [buff_c]20[/color] Armor Penetration for that attack.",
+    "Description": "Some wait for the starting signal. Others give it."
+  },
+  "153": {
+    "Name": "Curtain Call Cannon",
+    "EffectFight": "At the start of every [key_c]4[/color]th round, increase DMG dealt by [buff_c]50%[/color] until the round ends.",
+    "Description": "The curtain call can come late, as long as it goes out with a bang."
+  },
+  "154": {
+    "Name": "Recycling Shotgun",
+    "EffectFight": "After an attack kills an enemy hero, store [buff_c]50%[/color] of its excess DMG after shield absorption. Stored amounts [debuff_c]do not stack[/color].\nThe first hit of your next attack consumes the stored amount to deal that much additional DMG, [buff_c]ignoring Armor[/color] and DMG Reduction.",
+    "Description": "Shell casings can be recycled. So can leftover aggression."
+  },
+  "155": {
+    "Name": "Residual Heat Stove",
+    "EffectBattle": "After playing this hero's card, for each [key_c]1[/color] Strategy Point actually spent, gain stacks of [l_status:\"Equip_155_1\"] equal to Hero Level × [buff_c]20[/color].",
+    "Description": "Do not touch, even after unplugging. The manual puts that part in bold."
+  },
+  "156": {
+    "Name": "Cracked Lens",
+    "EffectFight": "For each [key_c]1[/color] distinct Debuff on the target, increase Physical and Magic DMG dealt to them by [buff_c]5%[/color], with no cap. Different stacks or sources of the same status do not count separately.",
+    "Description": "The lens may be cracked, but weaknesses come through crystal clear."
+  },
+  "157": {
+    "Name": "Compartment Armor",
+    "EffectFight": "At the start of a fight, for each [key_c]1[/color] Armor you have, gain a shield equal to [buff_c]0.5%[/color] of your Max HP.",
+    "Description": "Peace of mind comes in compartments, too."
+  },
+  "158": {
+    "Name": "Ratchet Belt",
+    "EffectFight": "Store [buff_c]25%[/color] of HP actually lost as healing.\nAt the start of your next fight, consume the healing stored before entering to recover that much HP.",
+    "Description": "Take today's beating. Sleep on it. Feel better tomorrow."
+  },
+  "159": {
+    "Name": "Honeycomb Padding",
+    "EffectFight": "For every [key_c]2[/color] shields received, the [key_c]2[/color]nd shield is [buff_c]30%[/color] stronger.",
+    "Description": "The honeycomb can take the pressure. Honey sold separately."
+  },
+  "160": {
+    "Name": "Lead-Sealed Coat",
+    "EffectFight": "At the start of each round, consume [debuff_c]5%[/color] of your current HP and gain [buff_c]25[/color] Armor until the fight ends. Stacks.",
+    "Description": "The seal guarantees it's new. The weight guarantees it's real."
+  },
+  "161": {
+    "Name": "Triage Ticket",
+    "EffectFight": "When healing another allied hero, increase the healing by [buff_c]30%[/color] if their HP percentage is the lowest among all other living allied heroes on the field.",
+    "Description": "Patients are called by severity. No holding places or cutting in line."
+  },
+  "162": {
+    "Name": "Relay Whistle",
+    "EffectFight": "Increase Shield Strength by [buff_c]50%[/color] in the first round.",
+    "Description": "When the whistle blows, protect your teammates first."
+  }
+}

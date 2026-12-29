@@ -1,0 +1,23 @@
+{
+  "0": {
+    "Desc": "Hopeless\nAll attributes gain -5."
+  },
+  "1": {
+    "Desc": "Very Sad\nAll attributes gain -3."
+  },
+  "2": {
+    "Desc": "Slightly Sad\nAll attributes gain -1."
+  },
+  "3": {
+    "Desc": "Everything as Usual"
+  },
+  "4": {
+    "Desc": "Energetic\nAll attributes gain +1."
+  },
+  "5": {
+    "Desc": "Emotionally Excited\nAll attributes gain +2. Extra 8% Attributes EXP Gain."
+  },
+  "6": {
+    "Desc": "Adrenaline Surge\nAll attributes gain +3. Extra 20% Attributes EXP Gain"
+  }
+}

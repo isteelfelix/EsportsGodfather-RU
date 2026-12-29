@@ -1,0 +1,1784 @@
+{
+  "PU000_0": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2.5[/color] ATK, [buff_c]26[/color] Max HP per level.",
+    "Name": "Balanced Training"
+  },
+  "PU000_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2.25[/color] ATK, [buff_c]30[/color] Max HP per level.",
+    "Name": "Stalwart Roots"
+  },
+  "PU000_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3.75[/color] ATK, [buff_c]17[/color] Max HP per level.",
+    "Name": "Rising Edge"
+  },
+  "PU000_3": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1.5[/color] ATK, [buff_c]38.5[/color] Max HP per level.",
+    "Name": "Iron Physique"
+  },
+  "PU000_4": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK, [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Martial Growth"
+  },
+  "PU000_5": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK, [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Battle Tempered"
+  },
+  "PU000_6": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3.5[/color] ATK, [buff_c]17.5[/color] Max HP per level.",
+    "Name": "Bold Advance"
+  },
+  "PU001_1_1": {
+    "Type": "[l_status:\"Hero_001_3\"]",
+    "Description": "After [l_status:\"Hero_001_3\"], Gain [buff_c]2[/color] ATK per turn.",
+    "Name": "Rising Fury"
+  },
+  "PU001_2_1": {
+    "Type": "[l_card:\"159\"]",
+    "Description": "After [l_card:\"159\"] hits, remove [buff_c]2[/color] stacks of [l_status:\"Hero_001_1\"].",
+    "Name": "Restless Flame"
+  },
+  "PU001_2_2": {
+    "Type": "[l_status:\"Hero_001_3\"]",
+    "Description": "Increase the damage multiplier of each of [l_status:\"Hero_001_3\"]'s three attacks by [buff_c]5%[/color]. This bonus does not accumulate with the number of attacks.",
+    "Name": "Triple Fury"
+  },
+  "PU001_3_1": {
+    "Type": "[l_status:\"Hero_001_3\"]",
+    "Description": "Increase the damage multiplier of each of [l_status:\"Hero_001_3\"]'s three attacks by [buff_c]5%[/color]. This bonus does not accumulate with the number of attacks.",
+    "Name": "Triple Fury"
+  },
+  "PU001_3_2": {
+    "Type": "[l_card:\"159\"]",
+    "Description": "After [l_card:\"159\"] hits, remove [buff_c]2[/color] stacks of [l_status:\"Hero_001_1\"].",
+    "Name": "Restless Flame"
+  },
+  "PU002_1_1": {
+    "Type": "[l_card:\"3\"]",
+    "Description": "[l_card:\"3\"]: Increase additional [buff_c]100[/color] Max HP.",
+    "Name": "Golden Body"
+  },
+  "PU002_1_2": {
+    "Type": "[l_card:\"5\"]",
+    "Description": "[l_card:\"5\"]: Additionally apply [buff_c]10[/color] [l_status:\"Hero_Utility_3\"].",
+    "Name": "Skybreaker"
+  },
+  "PU002_2_1": {
+    "Type": "",
+    "Description": "Additionally increase ATK by [buff_c]1%[/color] Max HP.",
+    "Name": "Sage's Might"
+  },
+  "PU002_2_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Armor per level.",
+    "Name": "Adamant Form"
+  },
+  "PU002_3_1": {
+    "Type": "",
+    "Description": "Add [buff_c]1[/color] copy of [l_card:\"3\"] to the deck.",
+    "Name": "Adamant Return"
+  },
+  "PU002_3_2": {
+    "Type": "",
+    "Description": "Increase Presence by [buff_c]1[/color]. \nGain additional [buff_c]35[/color] Max HP per level.",
+    "Name": "Heaven's Equal"
+  },
+  "PU003_1_1": {
+    "Type": "[l_status:\"Hero_003_1\"][l_status:\"Hero_003_2\"][l_status:\"Hero_003_3\"]",
+    "Description": "Increase Presence by [buff_c]1[/color]. \nWhen taking Physical DMG, deals additional [buff_c]5%[/color] of attacker's ATK DMG to the attacker.",
+    "Name": "Bat King's Reprisal"
+  },
+  "PU003_1_2": {
+    "Type": "[l_card:\"7\"]",
+    "Description": "[l_card:\"7\"]: The shield increases by [buff_c]10%[/color] current HP of <hero/>.",
+    "Name": "Mountain Guard"
+  },
+  "PU003_2_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Armor per level.",
+    "Name": "Dark Carapace"
+  },
+  "PU003_2_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2[/color] Presence and [buff_c]200[/color] Max HP.",
+    "Name": "Bat King's Presence"
+  },
+  "PU003_3_1": {
+    "Type": "[l_status:\"Hero_003_1\"][l_status:\"Hero_003_2\"][l_status:\"Hero_003_3\"]",
+    "Description": "When taking Physical DMG, deals additional [buff_c]7.5%[/color] of attacker's ATK DMG to the attacker.",
+    "Name": "Thorn Echo"
+  },
+  "PU003_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Presence. \nGain additional [buff_c]35[/color] Max HP per level.",
+    "Name": "Stone Body"
+  },
+  "PU004_1_1": {
+    "Type": "[l_card:\"9\"]",
+    "Description": "[l_card:\"9\"]:[l_status:\"Card_HC00009_1\"] apply additional [buff_c]1[/color] stack of [l_status:\"Hero_004_2\"].",
+    "Name": "Kindled Flame"
+  },
+  "PU004_1_2": {
+    "Type": "[l_card:\"131\"]",
+    "Description": "[l_card:\"131\"]: Cost reduces by [buff_c]1[/color].",
+    "Name": "Blazing March"
+  },
+  "PU004_2_1": {
+    "Type": "[l_status:\"Hero_004_2\"]",
+    "Description": "[l_status:\"Hero_004_2\"]: Each stack additionally provides [buff_c]6[/color] Armor.",
+    "Name": "Flame Armor"
+  },
+  "PU004_2_2": {
+    "Type": "[l_status:\"Hero_004_2\"]",
+    "Description": "[l_status:\"Hero_004_2\"]: Each stack additionally provides [buff_c]8%[/color] Critical Damage.",
+    "Name": "Blazing Edge"
+  },
+  "PU004_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3%[/color] Critical Damage per level.",
+    "Name": "Wildfire Blade"
+  },
+  "PU004_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Presence. \nGain additional [buff_c]35[/color] Max HP per level.",
+    "Name": "Undying Flame"
+  },
+  "PU005_1_1": {
+    "Type": "",
+    "Description": "Add [buff_c]1[/color] [l_card:\"11\"] to the Hero Deck.\nEach [key_c]1[/color] [l_card:\"11\"] played grants [buff_c]8[/color] ATK.",
+    "Name": "Charged Chamber"
+  },
+  "PU005_1_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3.75[/color] ATK, [buff_c]17[/color] Max HP per level.",
+    "Name": "Cannon Calibration"
+  },
+  "PU005_2_1": {
+    "Type": "[l_card:\"140\"]",
+    "Description": "[l_card:\"140\"]: Gain additional [buff_c]100%[/color] monster gold.",
+    "Name": "Loaded Haul"
+  },
+  "PU005_2_2": {
+    "Type": "[l_card:\"140\"]",
+    "Description": "[l_card:\"140\"]: Deal additional [buff_c]1[/color] DMG to turrets.",
+    "Name": "Siege Specialist"
+  },
+  "PU005_3_1": {
+    "Type": "",
+    "Description": "Gain [buff_c]20%[/color] Critical Damage when having a shield.",
+    "Name": "Shield Overload"
+  },
+  "PU005_3_2": {
+    "Type": "",
+    "Description": "Shield gained increases by [buff_c]20%[/color].",
+    "Name": "Energy Bulwark"
+  },
+  "PU006_1_1": {
+    "Type": "",
+    "Description": "[l_status:\"Hero_006_1\"]: DMG increases by [buff_c]30%[/color].",
+    "Name": "Thunder Seal"
+  },
+  "PU006_1_2": {
+    "Type": "[l_card:\"12\"]",
+    "Description": "[l_card:\"12\"]: Additionally inflict [buff_c]2[/color] stacks of [l_status:\"Hero_006_1\"].",
+    "Name": "Arcing Current"
+  },
+  "PU006_2_1": {
+    "Type": "",
+    "Description": "[l_status:\"Hero_006_1\"]: DMG per stack increases by [buff_c]5[/color].",
+    "Name": "Thunderclap"
+  },
+  "PU006_2_2": {
+    "Type": "",
+    "Description": "[l_status:\"Hero_006_1\"]: DMG increases by [buff_c]30%[/color].",
+    "Name": "Thunder's Wrath"
+  },
+  "PU006_3_1": {
+    "Type": "[l_card:\"13\"]",
+    "Description": "[l_card:\"13\"]: Cost increases by [debuff_c]1[/color], inflict additional [buff_c]3[/color] stack of [l_status:\"Hero_006_1\"].",
+    "Name": "Static Storm"
+  },
+  "PU006_3_2": {
+    "Type": "",
+    "Description": "When attack hits during fights, inflict [buff_c]2[/color] stacks of [l_status:\"Hero_006_1\"] to the target.",
+    "Name": "Electric Strike"
+  },
+  "PU007_1_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK, [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Tiger Spirit"
+  },
+  "PU007_1_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1.5[/color] ATK, [buff_c]38.5[/color] Max HP per level.",
+    "Name": "Tough Little Imp"
+  },
+  "PU007_2_1": {
+    "Type": "[l_card:\"146\"]",
+    "Description": "[l_card:\"146\"] grants an additional [buff_c]5[/color]×<hero/> level Attack.",
+    "Name": "Double Mischief"
+  },
+  "PU007_2_2": {
+    "Type": "[l_card:\"15\"]",
+    "Description": "[l_card:\"15\"]: Additionally draw [buff_c]1[/color] card from draw pile.",
+    "Name": "Bright Idea"
+  },
+  "PU007_3_1": {
+    "Type": "",
+    "Description": "When applying [l_status:\"Hero_Utility_1\"], also apply [l_status:\"Hero_007_5\"] to the target.",
+    "Name": "Prankster"
+  },
+  "PU007_3_2": {
+    "Type": "",
+    "Description": "Add [buff_c]1[/color] copy of [l_card:\"15\"] to the deck.",
+    "Name": "Sneaky Idea"
+  },
+  "PU008_1_1": {
+    "Type": "",
+    "Description": "When a unit dies in fight, Recovery effect improved by [buff_c]35%[/color].",
+    "Name": "Flesh Reclaimed"
+  },
+  "PU008_1_2": {
+    "Type": "",
+    "Description": "When a unit dies in fight, Gaining ATK improved by [buff_c]35%[/color].",
+    "Name": "Death Amplifier"
+  },
+  "PU008_2_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Armor per level.",
+    "Name": "Alloy Shell"
+  },
+  "PU008_2_2": {
+    "Type": "[l_status:\"Hero_008_1\"]",
+    "Description": "When an enemy hero affected by [l_status:\"Hero_008_1\"] dies, <hero/> gains [buff_c]4[/color] Armor until the end of the match. Stacks.",
+    "Name": "Judgment Armor"
+  },
+  "PU008_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Presence. \nGain additional [buff_c]35[/color] Max HP per level.",
+    "Name": "Iron Presence"
+  },
+  "PU008_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2.25[/color] ATK, [buff_c]30[/color] Max HP per level.",
+    "Name": "Machine Ascension"
+  },
+  "PU009_1_1": {
+    "Type": "[l_card:\"123\"]",
+    "Description": "[l_card:\"123\"]: Cost reduces by [buff_c]1[/color].",
+    "Name": "Swift Thunder"
+  },
+  "PU009_1_2": {
+    "Type": "",
+    "Description": "[l_status:\"Hero_009_1\"]: Effect increases by [buff_c]5%[/color].",
+    "Name": "Heaven's Brand"
+  },
+  "PU009_2_1": {
+    "Type": "[l_card:\"19\"]",
+    "Description": "[l_card:\"19\"]: Cost reduces by [buff_c]1[/color].",
+    "Name": "Thunder Calling"
+  },
+  "PU009_2_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK per level.",
+    "Name": "Thunder God's Might"
+  },
+  "PU009_3_1": {
+    "Type": "",
+    "Description": "When entering the first action phase, search for [buff_c]1[/color] [l_card:\"18\"] and add it to your hand.",
+    "Name": "Thunder's Herald"
+  },
+  "PU009_3_2": {
+    "Type": "[l_card:\"19\"]",
+    "Description": "[l_card:\"19\"]: Cost increases by [debuff_c]1[/color], inflict additional [buff_c]1[/color] stack of [l_status:\"Hero_009_1\"].",
+    "Name": "Heavenly Thunder"
+  },
+  "PU011_1_1": {
+    "Type": "",
+    "Description": "If the attack hits the same target, increase this attack's damage multiplier by [buff_c]15[/color] percentage points.",
+    "Name": "Moonlit Pursuit"
+  },
+  "PU011_1_2": {
+    "Type": "",
+    "Description": "If the attack hits a different target, increase this attack's damage multiplier by [buff_c]7[/color] percentage points.",
+    "Name": "Twin Gun Dance"
+  },
+  "PU011_2_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]4.5[/color] ATK per level.",
+    "Name": "Silver Rounds"
+  },
+  "PU011_2_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]0.2[/color] ATK per [key_c]25[/color] Gold.",
+    "Name": "Silver Magazine"
+  },
+  "PU011_3_1": {
+    "Type": "",
+    "Description": "If the attack hits the same target, increase this attack's damage multiplier by [buff_c]15[/color] percentage points.",
+    "Name": "Moonlit Pursuit"
+  },
+  "PU011_3_2": {
+    "Type": "",
+    "Description": "If the attack hits a different target, increase this attack's damage multiplier by [buff_c]7[/color] percentage points.",
+    "Name": "Twin Gun Dance"
+  },
+  "PU012_1_1": {
+    "Type": "[l_card:\"22\"]",
+    "Description": "[l_card:\"22\"]: Additionally provide [buff_c]3[/color] ATK.",
+    "Name": "Weapon Retrofit"
+  },
+  "PU012_1_2": {
+    "Type": "[l_card:\"22\"]",
+    "Description": "[l_card:\"22\"]: Additionally provide [buff_c]30[/color] Max HP.",
+    "Name": "Reinforced Armor"
+  },
+  "PU012_2_1": {
+    "Type": "[l_card:\"22\"]",
+    "Description": "[l_card:\"22\"]: Additionally provide [buff_c]2[/color] ATK each stack of [l_status:\"Hero_012_1\"].",
+    "Name": "Fine Tuning"
+  },
+  "PU012_2_2": {
+    "Type": "[l_card:\"22\"]",
+    "Description": "[l_card:\"22\"]: Additionally provide [buff_c]20[/color] Max HP each stack of [l_status:\"Hero_012_1\"].",
+    "Name": "Frame Upgrade"
+  },
+  "PU012_3_1": {
+    "Type": "[l_card:\"24\"]",
+    "Description": "[l_card:\"24\"] additionally searches for [buff_c]1[/color] [l_card:\"22\"] and adds it to your hand.",
+    "Name": "Upgrade Blueprint"
+  },
+  "PU012_3_2": {
+    "Type": "[l_card:\"25\"]",
+    "Description": "[l_card:\"25\"]: Cost increases by [debuff_c]1[/color]. Restore additional [debuff_c]3[/color] HP and increase [buff_c]3[/color] Max HP.",
+    "Name": "Tower Craftsman"
+  },
+  "PU013_1_1": {
+    "Type": "[l_card:\"27\"]",
+    "Description": "[l_card:\"27\"]: Gain additional [buff_c]5[/color] Gold.",
+    "Name": "More the Merrier"
+  },
+  "PU013_1_2": {
+    "Type": "[l_card:\"27\"]",
+    "Description": "When [l_card:\"27\"] enters your hand, <hero/> gains [buff_c]30[/color] Gold.",
+    "Name": "Lucky Windfall"
+  },
+  "PU013_2_1": {
+    "Type": "[l_card:\"27\"]",
+    "Description": "[l_card:\"27\"]: <hero/> gains [buff_c]5%[/color] Critical Damage when this card earn [key_c]400[/color] Gold.",
+    "Name": "Wealthy Might"
+  },
+  "PU013_2_2": {
+    "Type": "[l_card:\"27\"]",
+    "Description": "[l_card:\"27\"]: <hero/> gains [buff_c]0.5%[/color](max:[buff_c]5%[/color]) Critical Chance for each [key_c]100[/color] Gold this card earns.",
+    "Name": "Golden Touch"
+  },
+  "PU013_3_1": {
+    "Type": "[l_card:\"26\"]",
+    "Description": "[l_card:\"26\"]: Range increases to the Whole Field, DMG dealing to turrets increases by [buff_c]1[/color].",
+    "Name": "Marshal's Fist"
+  },
+  "PU013_3_2": {
+    "Type": "[l_card:\"26\"]",
+    "Description": "[l_card:\"26\"]: Cost reduces by [buff_c]1[/color].",
+    "Name": "Effortless Fist"
+  },
+  "PU014_1_1": {
+    "Type": "[l_card:\"125\"]",
+    "Description": "While [l_card:\"125\"] is in hand, it gains [buff_c]1[/color] counter each Turn.",
+    "Name": "Gathering Tide"
+  },
+  "PU014_1_2": {
+    "Type": "[l_card:\"125\"]",
+    "Description": "[l_card:\"125\"]: Gain additional [buff_c]2[/color]×token% ATK.",
+    "Name": "Abyssal Surge"
+  },
+  "PU014_2_1": {
+    "Type": "[l_card:\"28\"]",
+    "Description": "When playing [l_card:\"28\"], [l_card:\"125\"] gains [buff_c]1[/color] token for each [key_c]1[/color] attack made.",
+    "Name": "Relentless Waves"
+  },
+  "PU014_2_2": {
+    "Type": "[l_card:\"28\"]",
+    "Description": "[l_card:\"28\"]: Range increases by [buff_c]1[/color].",
+    "Name": "Wave Rider"
+  },
+  "PU014_3_1": {
+    "Type": "[l_card:\"29\"]",
+    "Description": "[l_card:\"29\"]: Range increases by [buff_c]1[/color] and it [buff_c]can crit[/color]ical hit.",
+    "Name": "Sea King's Might"
+  },
+  "PU014_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]10%[/color] Critical Chance.",
+    "Name": "Ocean Predator"
+  },
+  "PU015_1_1": {
+    "Type": "[l_card:\"119\"]",
+    "Description": "[l_card:\"119\"]: Cost increases by [debuff_c]1[/color]. Inflict additional [debuff_c]2[/color] stacks of [l_status:\"Hero_015_1\"].",
+    "Name": "Arctic Invasion"
+  },
+  "PU015_1_2": {
+    "Type": "[l_card:\"119\"]",
+    "Description": "[l_card:\"119\"] [l_status:\"Card_HC00119_1\"] deals additional damage equal to [buff_c]5%[/color] of <hero/>'s Max HP.",
+    "Name": "Glacial Impact"
+  },
+  "PU015_2_1": {
+    "Type": "[l_status:\"Hero_015_1\"]",
+    "Description": "Aplly [buff_c]1[/color] stack of <heroAbility key=\"15\" con=\"15_0\">[l_status:\"Hero_015_1\"]</heroAbility><heroAbility key=\"15\" con=\"15_1\">[l_status:\"Hero_015_2\"]</heroAbility><heroAbility key=\"15\" con=\"15_2\">[l_status:\"Hero_015_3\"]</heroAbility> to all enemy units at start of fight.",
+    "Name": "Frostfall"
+  },
+  "PU015_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Presence. \nGain additional [buff_c]35[/color] Max HP per level.",
+    "Name": "Tundra Colossus"
+  },
+  "PU015_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2[/color] Presence. \nGain additional [buff_c]200[/color] Max HP.",
+    "Name": "Winter's Majesty"
+  },
+  "PU016_1_1": {
+    "Type": "",
+    "Description": "When <hero/> enters a fight, start with [buff_c]2[/color] stacks of [l_status:\"Hero_016_1\"].",
+    "Name": "Rising Gale"
+  },
+  "PU016_1_2": {
+    "Type": "[l_card:\"31\"]",
+    "Description": "[l_card:\"31\"]: Additionally draw [buff_c]1[/color] card.",
+    "Name": "Fleet Wind"
+  },
+  "PU016_2_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3.5[/color] ATK, [buff_c]17.5[/color] Max HP per level.",
+    "Name": "Honed Scythes"
+  },
+  "PU016_2_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1.5[/color] ATK, [buff_c]38.5[/color] Max HP per level.",
+    "Name": "Windborne Resolve"
+  },
+  "PU016_3_1": {
+    "Type": "[l_card:\"151\"]",
+    "Description": "[l_card:\"151\"]: When discard at least [key_c]5[/color] cards, draw additional [buff_c]2[/color] cards.",
+    "Name": "Tranquil Mind"
+  },
+  "PU016_3_2": {
+    "Type": "[l_card:\"151\"]",
+    "Description": "[l_card:\"151\"]: When discard at least [key_c]3[/color] cards, draw additional [buff_c]1[/color] cards.",
+    "Name": "Wind in Stillness"
+  },
+  "PU017_1_1": {
+    "Type": "[l_card:\"33\"]",
+    "Description": "[l_card:\"33\"]: Cost reduces by [buff_c]1[/color], move range increases by [buff_c]1[/color].",
+    "Name": "Lightbound Charge"
+  },
+  "PU017_1_2": {
+    "Type": "[l_card:\"33\"]",
+    "Description": "[l_card:\"33\"]: Amount of cards searched increases by [buff_c]1[/color].",
+    "Name": "Tactical Resonance"
+  },
+  "PU017_2_1": {
+    "Type": "",
+    "Description": "Special attack increase [l_status:\"Hero_Utility_2\"]/[l_status:\"Hero_Utility_4\"] or Armor Ignorance by [buff_c]10[/color].",
+    "Name": "Radiant Piercer"
+  },
+  "PU017_2_2": {
+    "Type": "",
+    "Description": "Special attack attacks all enemy units.",
+    "Name": "Army of Light"
+  },
+  "PU017_3_1": {
+    "Type": "",
+    "Description": "When an attack (excluding Special Attacks) hits a melee unit, deal an additional [buff_c]20%[/color] damage to [buff_c]1[/color] random enemy ranged unit.",
+    "Name": "Piercing Radiance"
+  },
+  "PU017_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Presence. \nGain additional [buff_c]35[/color] Max HP per level.",
+    "Name": "Lightforged Body"
+  },
+  "PU018_1_1": {
+    "Type": "[l_card:\"34\"]",
+    "Description": "[l_card:\"34\"]: Deal additional [buff_c]80[/color] DMG.",
+    "Name": "Explosive Warhead"
+  },
+  "PU018_1_2": {
+    "Type": "[l_card:\"34\"]",
+    "Description": "[l_card:\"34\"]: Deal additional [buff_c]10[/color]×<hero/>'s level DMG.",
+    "Name": "Guidance Upgrade"
+  },
+  "PU018_2_1": {
+    "Type": "[l_status:\"Hero_018_1\"][l_status:\"Hero_018_4\"]",
+    "Description": "Each stack of <heroAbility key=\"18\" con=\"18_0\">[l_status:\"Hero_018_1\"]</heroAbility><heroAbility key=\"18\" con=\"18_1\">[l_status:\"Hero_018_5\"]</heroAbility><heroAbility key=\"18\" con=\"18_2\">[l_status:\"Hero_018_1\"]</heroAbility> grants extra ATK equal to [buff_c]1.5[/color] × current game Turn.\nWhen [l_status:\"Hero_018_4\"] is applied, gain [buff_c]10[/color] × <hero/>'s level extra stacks.",
+    "Name": "Arsenal Overload"
+  },
+  "PU018_3_1": {
+    "Type": "[l_card:\"35\"]",
+    "Description": "[l_card:\"35\"]: If achieve at least [key_c]1[/color] kill, gain [buff_c]6[/color] SP.",
+    "Name": "Combat Salvage"
+  },
+  "PU018_3_2": {
+    "Type": "[l_card:\"126\"]",
+    "Description": "[l_card:\"126\"]: Spawn additional [buff_c]1[/color] copy of [l_card:\"34\"].\nWhenever [l_status:\"Hero_018_4\"] is applied, gain an additional [buff_c]10[/color] × <hero/>'s level stacks.",
+    "Name": "Saturation Strike"
+  },
+  "PU019_1_1": {
+    "Type": "",
+    "Description": "Special attack ignores target's [buff_c]15[/color] Armor.",
+    "Name": "Heart Piercer"
+  },
+  "PU019_2_1": {
+    "Type": "",
+    "Description": "Special attack deals additional [buff_c]20%[/color] DMG.",
+    "Name": "Passion's Edge"
+  },
+  "PU019_3_1": {
+    "Type": "",
+    "Description": "Special attack deals additional [buff_c]20%[/color] DMG.",
+    "Name": "Devoted Strike"
+  },
+  "PU020_1_1": {
+    "Type": "[l_card:\"40\"]",
+    "Description": "After [l_card:\"40\"] has taken effect [key_c]2[/color] times, Stone Hound gains [buff_c]30[/color] Armor.",
+    "Name": "Stone Armor Seal"
+  },
+  "PU020_1_2": {
+    "Type": "[l_card:\"40\"]",
+    "Description": "After [l_card:\"40\"] has taken effect [key_c]2[/color] times, it reduces [debuff_c]1[/color] SP instead.",
+    "Name": "Curse Reflux"
+  },
+  "PU020_2_1": {
+    "Type": "[l_card:\"166\"]",
+    "Description": "[l_card:\"166\"]: Move range is increased by [buff_c]1[/color].",
+    "Name": "Beast in Shadow"
+  },
+  "PU020_2_2": {
+    "Type": "[l_card:\"166\"]",
+    "Description": "[l_card:\"166\"]: Cost is reduced by [buff_c]1[/color].",
+    "Name": "Silent Tracker"
+  },
+  "PU020_3_1": {
+    "Type": "[l_card:\"40\"]",
+    "Description": "[l_card:\"40\"]: Provide additional [buff_c]20[/color] ATK and <hero/>'s level × [buff_c]60[/color] Max HP.",
+    "Name": "Beast's Fortitude"
+  },
+  "PU020_3_2": {
+    "Type": "[l_card:\"40\"]",
+    "Description": "[l_card:\"40\"]: Provide additional [buff_c]40[/color] ATK and <hero/>'s level × [buff_c]25[/color] Max HP.",
+    "Name": "Growing Fangs"
+  },
+  "PU020_0_1": {
+    "Type": "",
+    "Description": "<hero/> and Stone Hound gain additional [buff_c]2[/color] ATK and [buff_c]13[/color] Max HP per level.",
+    "Name": "Symbiotic Body"
+  },
+  "PU020_0_2": {
+    "Type": "",
+    "Description": "<hero/> and Stone Hound gain additional [buff_c]2[/color] ATK and [buff_c]13[/color] Max HP per level.",
+    "Name": "Symbiotic Body"
+  },
+  "PU020_0_3": {
+    "Type": "",
+    "Description": "<hero/> and Stone Hound gain additional [buff_c]2[/color] ATK and [buff_c]13[/color] Max HP per level.",
+    "Name": "Symbiotic Body"
+  },
+  "PU021_1_1": {
+    "Type": "",
+    "Description": "During Round [key_c]1[/color] of a fight, <hero/> gains [buff_c]6[/color] Presence.",
+    "Name": "Night's Allure"
+  },
+  "PU021_1_2": {
+    "Type": "[l_card:\"41\"]",
+    "Description": "[l_card:\"41\"] costs [debuff_c]1[/color] more and lasts [key_c]2[/color] more Turns.",
+    "Name": "Endless Company"
+  },
+  "PU021_2_1": {
+    "Type": "[l_card:\"145\"]",
+    "Description": "[l_card:\"145\"]: When it is played, Search for [l_card:\"42\"] and add it to your hand.",
+    "Name": "Phantom Invitation"
+  },
+  "PU021_2_2": {
+    "Type": "[l_card:\"145\"]",
+    "Description": "If [l_card:\"145\"] targets an enemy hero, that hero prioritizes attacking <hero/> the next time they enter a fight.",
+    "Name": "Captive Gaze"
+  },
+  "PU021_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]15%[/color] of the attacker's ATK stacks of <heroAbility key=\"21\" con=\"21_0\">[l_status:\"Hero_021_2\"]</heroAbility><heroAbility key=\"21\" con=\"21_1\">[l_status:\"Hero_021_2\"]</heroAbility><heroAbility key=\"21\" con=\"21_2\">[l_status:\"Hero_021_5\"]</heroAbility>.",
+    "Name": "Surging Desire"
+  },
+  "PU022_1_1": {
+    "Type": "",
+    "Description": "At the beginning of a game, grant each enemy hero additional [debuff_c]50[/color] bounty.",
+    "Name": "Bounty Season"
+  },
+  "PU022_2_1": {
+    "Type": "[l_card:\"43\"][l_card:\"44\"]",
+    "Description": "When <hero/> has gained at least [key_c]200[/color] gold from bounty: [l_card:\"43\"]'s cost reduces by [key_c]1[/color], [l_card:\"44\"]'s range increases by [buff_c]1[/color].",
+    "Name": "Soul Compass"
+  },
+  "PU022_3_1": {
+    "Type": "",
+    "Description": "When <hero/> has gained at least [key_c]400[/color] gold from bounty: If <hero/> attack hits and target's HP is reduced below [key_c]50%[/color] <hero/>'s ATK, target unit will be eliminated.",
+    "Name": "Reaper's Claim"
+  },
+  "PU023_1_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2[/color] Presence. \nGain additional [buff_c]200[/color] Max HP.",
+    "Name": "Silent Bulwark"
+  },
+  "PU023_1_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Presence. \nGain additional [buff_c]35[/color] Max HP per level.",
+    "Name": "Blockade Line"
+  },
+  "PU023_2_1": {
+    "Type": "[l_card:\"45\"]",
+    "Description": "[l_card:\"45\"] costs [buff_c]1[/color] less.",
+    "Name": "Efficient Field"
+  },
+  "PU023_2_2": {
+    "Type": "[l_card:\"45\"]",
+    "Description": "[l_card:\"45\"]: When target's HP is below [key_c]60%[/color] Max HP, <hero/> increase target's Armor by additional [buff_c]15[/color].",
+    "Name": "Emergency Barrier"
+  },
+  "PU023_3_1": {
+    "Type": "[l_card:\"45\"]",
+    "Description": "[l_card:\"45\"]: Target increase <hero/>'s Level×[buff_c]30[/color] Max Hp.",
+    "Name": "Enduring Barrier"
+  },
+  "PU025_1_1": {
+    "Type": "[l_card:\"143\"]",
+    "Description": "[l_card:\"143\"]: Cost increases by [debuff_c]1[/color]. Apply additional [debuff_c]100%[/color] <hero/>'s ATK shield, [l_status:\"Card_HC00143_1\"] extra DMG increases by [buff_c]10%[/color].",
+    "Name": "Traveler's Shelter"
+  },
+  "PU025_1_2": {
+    "Type": "[l_card:\"143\"]",
+    "Description": "[l_card:\"143\"]: Restore additional [buff_c]5%[/color] Max HP each turn. When HP equals to Max HP, increases Farming Efficiency by [buff_c]15%[/color].",
+    "Name": "Bountiful Journey"
+  },
+  "PU025_2_1": {
+    "Type": "[l_card:\"47\"]",
+    "Description": "[l_card:\"47\"]: Apply additional [buff_c]20%[/color] shield.",
+    "Name": "Rune Watch"
+  },
+  "PU025_2_2": {
+    "Type": "[l_card:\"47\"]",
+    "Description": "[l_card:\"47\"]: DMG increases by [buff_c]15%[/color].",
+    "Name": "Rune Burst"
+  },
+  "PU025_3_1": {
+    "Type": "",
+    "Description": "Level and Gold can provide [buff_c]100%[/color] ATK.",
+    "Name": "Wings of Freedom"
+  },
+  "PU027_1_1": {
+    "Type": "",
+    "Description": "Gain [buff_c]18[/color] extra HP per level.\nWhile <heroAbility key=\"27\" con=\"27_0\">[l_status:\"Hero_027_3\"]</heroAbility><heroAbility key=\"27\" con=\"27_1\">[l_status:\"Hero_027_6\"]</heroAbility><heroAbility key=\"27\" con=\"27_2\">[l_status:\"Hero_027_5\"]</heroAbility> exceeds [key_c]3[/color] stacks, <hero/> gains Lifesteal equal to [buff_c]1%[/color] × stacks.",
+    "Name": "Flesh Evolution"
+  },
+  "PU027_2_1": {
+    "Type": "[l_card:\"50\"]",
+    "Description": "<Oh>Gain [buff_c]18[/color] extra HP per level.\n</Oh>When [l_card:\"50\"] transforms into [l_card:\"49\"], <hero> gains [buff_c]3[/color] stacks of <heroAbility key=\"27\" con=\"27_0\">[l_status:\"Hero_027_3\"]</heroAbility><heroAbility key=\"27\" con=\"27_1\">[l_status:\"Hero_027_6\"]</heroAbility><heroAbility key=\"27\" con=\"27_2\">[l_status:\"Hero_027_5\"]</heroAbility>.",
+    "Name": "Cellular Leap"
+  },
+  "PU027_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]45[/color] Max HP per level.",
+    "Name": "Endless Growth"
+  },
+  "PU028_1_1": {
+    "Type": "",
+    "Description": "Special attack dealing DMG increases by [buff_c]4%[/color] of the target's current HP.",
+    "Name": "Icebreaker Blow"
+  },
+  "PU028_2_1": {
+    "Type": "[l_card:\"52\"]",
+    "Description": "[l_card:\"52\"] now moves [buff_c]3[/color] tiles in a chosen direction.",
+    "Name": "Avalanche Charge"
+  },
+  "PU028_2_2": {
+    "Type": "[l_card:\"52\"]",
+    "Description": "[l_card:\"52\"]: DMG dealing to hero increases by [buff_c]10%[/color] target's Max HP.",
+    "Name": "Mountain Ram"
+  },
+  "PU028_3_1": {
+    "Type": "",
+    "Description": "Increase the special attack's damage to all other enemy units by [debuff_c]10%[/color].",
+    "Name": "Tundra Tremor"
+  },
+  "PU029_1_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Presence. \nGain additional [buff_c]35[/color] Max HP per level.",
+    "Name": "Giant's Frame"
+  },
+  "PU029_1_2": {
+    "Type": "",
+    "Description": "When taking damage, additionally increase Max HP by [buff_c]5%[/color] of DMG taken.",
+    "Name": "Living Retrofit"
+  },
+  "PU029_2_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] Max HP per [key_c]25[/color] Gold.",
+    "Name": "Golden Frame"
+  },
+  "PU029_2_2": {
+    "Type": "",
+    "Description": "Below [key_c]50%[/color] current HP, lose [debuff_c]1[/color] Presence.\nAbove [key_c]50%[/color] current HP, gain [buff_c]2[/color] Presence.",
+    "Name": "Giant's Guile"
+  },
+  "PU029_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]350[/color] Max HP.",
+    "Name": "Ultimate Upgrade"
+  },
+  "PU030_1_1": {
+    "Type": "[l_card:\"57\"]",
+    "Description": "[l_card:\"57\"]: Gain additional [buff_c]15%[/color] ATK, Max HP, and Armor of the target.",
+    "Name": "Dark Mimicry"
+  },
+  "PU030_2_1": {
+    "Type": "[l_card:\"56\"]",
+    "Description": "After [l_card:\"56\"] hits, steal all of the target's <img-Buff_Src>Buff and shield.",
+    "Name": "Shadow Theft"
+  },
+  "PU030_3_1": {
+    "Type": "[l_card:\"58\"]",
+    "Description": "[l_card:\"58\"]: Cost is reduced by [buff_c]2[/color].",
+    "Name": "Swift Shadow"
+  },
+  "PU030_3_2": {
+    "Type": "[l_card:\"58\"]",
+    "Description": "[l_card:\"58\"]: In this fight, <hero/> deals additional [buff_c]30%[/color] DMG to the target.",
+    "Name": "Relentless Hunt"
+  },
+  "PU031_1_1": {
+    "Type": "[l_card:\"61\"]",
+    "Description": "[l_card:\"61\"]: Gain additional [buff_c]1[/color] SP.",
+    "Name": "Cluck of Luck"
+  },
+  "PU031_1_2": {
+    "Type": "[l_card:\"61\"]",
+    "Description": "[l_card:\"61\"]: Draw additional [buff_c]2[/color] cards.",
+    "Name": "Clucky Wit"
+  },
+  "PU031_2_1": {
+    "Type": "[l_card:\"59\"]",
+    "Description": "[l_card:\"59\"] can move up to [key_c]3[/color] tiles and grants an additional Shield equal to [buff_c]5%[/color] of <hero/>'s Max HP (increasing the base 10% to 15%).",
+    "Name": "Chicken Escape"
+  },
+  "PU031_3_1": {
+    "Type": "",
+    "Description": "<hero/>'s ability effect during fights increased by [buff_c]75%[/color].",
+    "Name": "Knightly Ambition"
+  },
+  "PU034_1_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2[/color] stacks of <heroAbility key=\"34\" con=\"34_0\">[l_status:\"Hero_034_1\"]</heroAbility><heroAbility key=\"34\" con=\"34_1\">[l_status:\"Hero_034_2\"]</heroAbility> at start of fight.",
+    "Name": "Shields Up"
+  },
+  "PU034_2_1": {
+    "Type": "[l_card:\"128\"]",
+    "Description": "[l_card:\"128\"]: Restore additional [buff_c]20%[/color] Max HP.",
+    "Name": "Emergency Refill"
+  },
+  "PU034_2_2": {
+    "Type": "[l_card:\"128\"]",
+    "Description": "[l_card:\"128\"]: Restore additional [buff_c]5%[/color] Max HP，Attack range increases by [buff_c]1[/color].",
+    "Name": "Far-Reaching Guard"
+  },
+  "PU034_3_1": {
+    "Type": "",
+    "Description": "Increase Presence by [buff_c]1[/color]. \nGain additional [buff_c]35[/color] Max HP per level.",
+    "Name": "Stalwart Defender"
+  },
+  "PU034_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] Max HP per [key_c]25[/color] Gold.",
+    "Name": "Heavy Resupply"
+  },
+  "PU035_1_1": {
+    "Type": "",
+    "Description": "Gain an additional [buff_c]2.25[/color] Attack and [buff_c]30[/color] Max HP per level.",
+    "Name": "Body of Justice"
+  },
+  "PU035_1_2": {
+    "Type": "",
+    "Description": "Gain an additional [buff_c]3[/color] Attack and [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Verdict's Edge"
+  },
+  "PU035_2_1": {
+    "Type": "[l_card:\"65\"]",
+    "Description": "[l_card:\"65\"]: Apply additional [buff_c]10%[/color] Max HP shield, gains additional [buff_c]5%[/color] ATK.",
+    "Name": "Radiant Avatar"
+  },
+  "PU035_3_1": {
+    "Type": "[l_status:\"Hero_035_2\"]",
+    "Description": "For every [key_c]1[/color] stack of [l_status:\"Hero_035_2\"], <hero/> gains [buff_c]5[/color] Armor.",
+    "Name": "Blade and Armor"
+  },
+  "PU036_1_1": {
+    "Type": "[l_card:\"66\"]",
+    "Description": "[l_card:\"66\"]: Token needs reduced by [debuff_c]1[/color].",
+    "Name": "Shining Entrance"
+  },
+  "PU036_1_2": {
+    "Type": "[l_card:\"66\"]",
+    "Description": "[l_card:\"66\"]: Token needs increased by [buff_c]1[/color], instead, <hero/> attacks all enemy heroes.",
+    "Name": "All Eyes on Me"
+  },
+  "PU036_2_1": {
+    "Type": "[l_card:\"130\"]",
+    "Description": "[l_card:\"130\"] costs [buff_c]1[/color] less. When it hits [key_c]3[/color] or more heroes, gain [buff_c]2[/color] extra stacks of <heroAbility key=\"36\" con=\"36_0\">[l_status:\"Hero_036_1\"]</heroAbility><heroAbility key=\"36\" con=\"36_1\">[l_status:\"Hero_036_2\"]</heroAbility>.",
+    "Name": "Thunderous Applause"
+  },
+  "PU036_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]4.5[/color] ATK per level.",
+    "Name": "Star Power"
+  },
+  "PU037_1_1": {
+    "Type": "[l_card:\"69\"]",
+    "Description": "[l_card:\"69\"]: Deal additional [buff_c]1[/color] DMG/recovery.",
+    "Name": "Eternal Kingdom"
+  },
+  "PU037_1_2": {
+    "Type": "[l_card:\"69\"]",
+    "Description": "[l_card:\"69\"]: Cost is reduced by [buff_c]1[/color].",
+    "Name": "Swift Decree"
+  },
+  "PU037_2_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK per level.",
+    "Name": "Royal Might"
+  },
+  "PU037_3_1": {
+    "Type": "",
+    "Description": "Add [buff_c]1[/color] copy of [l_card:\"70\"] to the deck.",
+    "Name": "Royal Audience"
+  },
+  "PU038_1_1": {
+    "Type": "[l_card:\"72\"]",
+    "Description": "[l_card:\"72\"]: Cost is reduced by [buff_c]2[/color].",
+    "Name": "Mana Cycle"
+  },
+  "PU038_1_2": {
+    "Type": "[l_card:\"72\"]",
+    "Description": "[l_card:\"72\"]: Tokens are not removed when enter discard pile (still removed when played).",
+    "Name": "Lingering Souls"
+  },
+  "PU038_2_1": {
+    "Type": "[l_card:\"73\"]",
+    "Description": "[l_card:\"73\"]: Deal additional [buff_c]2%[/color] DMG.",
+    "Name": "Soul Press"
+  },
+  "PU038_3_1": {
+    "Type": "",
+    "Description": "Deal additional [buff_c]2%[/color] pure DMG on the battlefield.",
+    "Name": "Soul Shepherd"
+  },
+  "PU038_3_2": {
+    "Type": "",
+    "Description": "Deal additional [buff_c]3%[/color] pure DMG In a fight.",
+    "Name": "Bishop's Verdict"
+  },
+  "PU039_1_1": {
+    "Type": "[l_card:\"77\"]",
+    "Description": "When [l_card:\"77\"] is discarded by a card, <hero/> attacks the nearest [key_c]1[/color] enemy hero or Turret.",
+    "Name": "Severed Memory"
+  },
+  "PU039_2_1": {
+    "Type": "",
+    "Description": "Add [buff_c]1[/color] copy of [l_card:\"77\"] to the deck.",
+    "Name": "Past Revisited"
+  },
+  "PU039_3_1": {
+    "Type": "[l_card:\"77\"]",
+    "Description": "Each time discard [l_card:\"77\"] with card effect, draw [buff_c]1[/color] card.",
+    "Name": "Memory's Cycle"
+  },
+  "PU041_1_1": {
+    "Type": "[l_card:\"78\"][l_card:\"79\"][l_card:\"80\"]",
+    "Description": "[l_card:\"78\"], [l_card:\"79\"], [l_card:\"80\"]: Gold cost reduces by [buff_c]50[/color].",
+    "Name": "Shrewd Bargain"
+  },
+  "PU041_1_2": {
+    "Type": "[l_card:\"78\"][l_card:\"79\"][l_card:\"80\"]",
+    "Description": "[l_card:\"78\"], [l_card:\"79\"], [l_card:\"80\"]: Effect increases by [buff_c]25%[/color].",
+    "Name": "Potent Elixir"
+  },
+  "PU041_2_1": {
+    "Type": "[l_card:\"81\"]",
+    "Description": "[l_card:\"81\"]: When this card is in the hand, playing [l_card:\"78\"], [l_card:\"79\"], [l_card:\"80\"] would add [buff_c]1[/color] token to this card. Gain [buff_c]4%[/color] Farming Efficiency for each token.",
+    "Name": "Flowing Fortune"
+  },
+  "PU041_2_2": {
+    "Type": "[l_card:\"81\"]",
+    "Description": "[l_card:\"81\"]: When this card is in the hand, playing [l_card:\"78\"], [l_card:\"79\"], [l_card:\"80\"] would add [buff_c]1[/color] token to this card. <hero/> provides other allied heroes with [buff_c]0.5%[/color] Farming Efficiency for each token.",
+    "Name": "Trade Network"
+  },
+  "PU041_3_1": {
+    "Type": "[l_status:\"Hero_041_2\"]",
+    "Description": "[l_status:\"Hero_041_2\"]: Increase additional [buff_c]5%[/color] <hero/> ATK, [buff_c]5%[/color] Critical Chance and [buff_c]5%[/color] Critical Damage.",
+    "Name": "Refined Formula"
+  },
+  "PU043_1_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2.25[/color] ATK, [buff_c]30[/color] Max HP per level.",
+    "Name": "Armor Protocol"
+  },
+  "PU043_1_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK, [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Assault Protocol"
+  },
+  "PU043_2_1": {
+    "Type": "",
+    "Description": "Add [buff_c]1[/color] copy of [l_card:\"86\"] to the deck.",
+    "Name": "Assimilation Order"
+  },
+  "PU043_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Armor per level.",
+    "Name": "Defense Iteration"
+  },
+  "PU043_3_2": {
+    "Type": "",
+    "Description": "Increase the Attack provided by level and Gold by [buff_c]10%[/color].",
+    "Name": "Overclock Evolution"
+  },
+  "PU044_1_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1.5[/color] ATK, [buff_c]38.5[/color] Max HP per level.",
+    "Name": "Netherflame Guard"
+  },
+  "PU044_1_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK, [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Ghostfire Edge"
+  },
+  "PU044_2_1": {
+    "Type": "[l_status:\"Hero_044_1\"][l_status:\"Hero_044_2\"]",
+    "Description": "Effect of <heroAbility key=\"44\" con=\"44_0\">[l_status:\"Hero_044_1\"]</heroAbility><heroAbility key=\"44\" con=\"44_1\">[l_status:\"Hero_044_2\"]</heroAbility> is increased by [buff_c]5%[/color].",
+    "Name": "Netherblaze"
+  },
+  "PU044_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1.5[/color] ATK, [buff_c]38.5[/color] Max HP per level.",
+    "Name": "Undying Embers"
+  },
+  "PU044_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK, [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Soul Scorcher"
+  },
+  "PU045_1_1": {
+    "Type": "",
+    "Description": "<hero/> start with [buff_c]5[/color] stacks of [l_status:\"Hero_045_2\"].",
+    "Name": "Sweet Slumber"
+  },
+  "PU045_2_1": {
+    "Type": "[l_status:\"Hero_045_2\"]",
+    "Description": "If [l_status:\"Hero_045_2\"] has reached [key_c]10[/color] stacks, [l_card:\"88\"] grants [buff_c]5[/color] additional Gold per stack of [l_status:\"Hero_045_2\"].",
+    "Name": "Dream Fortune"
+  },
+  "PU045_2_2": {
+    "Type": "[l_status:\"Hero_045_2\"]",
+    "Description": "[l_card:\"88\"]: If [l_status:\"Hero_045_2\"] reaches [key_c]10[/color] stacks, cost reduces to [buff_c]0[/color].",
+    "Name": "Gentle Awakening"
+  },
+  "PU045_3_1": {
+    "Type": "[l_status:\"Hero_045_2\"]",
+    "Description": "[l_card:\"87\"]: If [l_status:\"Hero_045_2\"] reaches [key_c]5[/color] stacks, gain additional [buff_c]1[/color] SP.",
+    "Name": "Dreaming Muse"
+  },
+  "PU046_1_1": {
+    "Type": "[l_card:\"92\"]",
+    "Description": "[l_card:\"92\"]: This card will be discarded when triggered but DMG increases by [buff_c]75%[/color].",
+    "Name": "Burning Revelation"
+  },
+  "PU046_1_2": {
+    "Type": "[l_card:\"92\"]",
+    "Description": "[l_card:\"92\"]: DMG increases by [buff_c]15%[/color].",
+    "Name": "Light of Truth"
+  },
+  "PU046_2_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]4.5[/color] ATK per level.",
+    "Name": "Regent's Majesty"
+  },
+  "PU046_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]4.5[/color] ATK per level.",
+    "Name": "Supreme Edict"
+  },
+  "PU047_1_1": {
+    "Type": "[l_status:\"Hero_047_2\"]",
+    "Description": "[l_status:\"Hero_047_2\"]: provides allied heroes with an additional [buff_c]25%[/color] ATK.",
+    "Name": "Dead Reinforcements"
+  },
+  "PU047_2_1": {
+    "Type": "[l_card:\"94\"]",
+    "Description": "[l_card:\"94\"]: Increase DMG taken by additional [buff_c]8%[/color] , apply additional [buff_c]50[/color] bounty.",
+    "Name": "Styx Collector"
+  },
+  "PU047_2_2": {
+    "Type": "[l_card:\"94\"]",
+    "Description": "Add [buff_c]1[/color] copy of [l_card:\"94\"] to the deck.\n[l_card:\"94\"]: Cost reduces by [buff_c]1[/color].",
+    "Name": "Death Summons"
+  },
+  "PU047_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1.5[/color] ATK, [buff_c]38.5[/color] Max HP per level.",
+    "Name": "Ferryman's Frame"
+  },
+  "PU047_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK, [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Ferryman's Blade"
+  },
+  "PU049_1_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1.5[/color] ATK, [buff_c]38.5[/color] Max HP per level.",
+    "Name": "Prison-Hardened"
+  },
+  "PU049_1_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK, [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Prison King's Fury"
+  },
+  "PU049_2_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1.5[/color] ATK, [buff_c]38.5[/color] Max HP per level.",
+    "Name": "Tempered Shackles"
+  },
+  "PU049_2_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK, [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Outlaw's Might"
+  },
+  "PU049_3_1": {
+    "Type": "[l_card:\"95\"]",
+    "Description": "[l_card:\"95\"]: Provide an additional [buff_c]8[/color] ATK for each token.",
+    "Name": "Cornered Beast"
+  },
+  "PU050_1_1": {
+    "Type": "[l_card:\"98\"]",
+    "Description": "[l_card:\"98\"]: When the number of tokens reaches [key_c]3[/color] instead, the target changes to all allied heroes.",
+    "Name": "Life for All"
+  },
+  "PU050_1_2": {
+    "Type": "[l_card:\"98\"]",
+    "Description": "[l_card:\"98\"]: Restore additional [buff_c]50%[/color] <hero/>'s ATK HP.",
+    "Name": "Abundant Dew"
+  },
+  "PU050_2_1": {
+    "Type": "[l_card:\"150\"]",
+    "Description": "[l_card:\"150\"]: Cost reduces by [buff_c]1[/color].",
+    "Name": "Gentle Rain"
+  },
+  "PU050_3_1": {
+    "Type": "[l_card:\"121\"]",
+    "Description": "[l_card:\"121\"]: Cost reduces by [buff_c]1[/color].",
+    "Name": "Endless Spring"
+  },
+  "PU050_3_2": {
+    "Type": "[l_card:\"121\"]",
+    "Description": "[l_card:\"121\"]: Cost increases by [debuff_c]1[/color], respawned monsters provide additional [buff_c]35%[/color] gold.",
+    "Name": "Bountiful Spring"
+  },
+  "PU051_1_1": {
+    "Type": "[l_card:\"99\"]",
+    "Description": "[l_card:\"99\"]: Cost is reduced by [buff_c]2[/color].",
+    "Name": "Party Invitation"
+  },
+  "PU051_1_2": {
+    "Type": "[l_card:\"99\"]",
+    "Description": "[l_card:\"99\"]: Duration is increased by [buff_c]1[/color] fight round.",
+    "Name": "All-Night Party"
+  },
+  "PU051_2_1": {
+    "Type": "[l_card:\"100\"]",
+    "Description": "[l_card:\"100\"]: No token amount limitation.",
+    "Name": "Endless Surprises"
+  },
+  "PU051_2_2": {
+    "Type": "[l_card:\"100\"]",
+    "Description": "[l_card:\"100\"]: Provide additional [buff_c]2[/color] ATK and [buff_c]13[/color] Max HP per token.",
+    "Name": "Grand Gift"
+  },
+  "PU051_3_1": {
+    "Type": "[l_card:\"99\"]",
+    "Description": "Search [buff_c]1[/color] [l_card:\"99\"] at the first action phase.",
+    "Name": "First Invitation"
+  },
+  "PU052_1_1": {
+    "Type": "[l_card:\"156\"]",
+    "Description": "[l_card:\"156\"]: Cost reduces by [buff_c]1[/color].",
+    "Name": "Silent Entry"
+  },
+  "PU052_1_2": {
+    "Type": "",
+    "Description": "Add [buff_c]1[/color] copy of [l_card:\"156\"] to the deck.",
+    "Name": "Spare Identity"
+  },
+  "PU052_2_1": {
+    "Type": "",
+    "Description": "<hero/>'s damage bonus effect also takes effect on the battlefield.\nGain additional [buff_c]2[/color] ATK per level.",
+    "Name": "Field Operative"
+  },
+  "PU052_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]0.2[/color] ATK per [key_c]25[/color] Gold.",
+    "Name": "Secret Funding"
+  },
+  "PU052_3_2": {
+    "Type": "[l_card:\"103\"]",
+    "Description": "[l_card:\"103\"]: If attack miss, gain additional [buff_c]2[/color] SP.",
+    "Name": "Escape Plan"
+  },
+  "PU053_1_1": {
+    "Type": "[l_card:\"158\"]",
+    "Description": "[l_card:\"158\"]: If attack hits, Gain [buff_c]1[/color] Steal for each hits.",
+    "Name": "Soul Reaver"
+  },
+  "PU053_1_2": {
+    "Type": "[l_card:\"158\"]",
+    "Description": "[l_card:\"158\"]: If attack hits hero, add additional [buff_c]1[/color] token to [l_card:\"105\"].",
+    "Name": "Deepening Chains"
+  },
+  "PU053_2_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1.5[/color] ATK, [buff_c]38.5[/color] Max HP per level.",
+    "Name": "Spectral Armor"
+  },
+  "PU053_2_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK, [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Undead Edge"
+  },
+  "PU053_3_1": {
+    "Type": "[l_card:\"105\"]",
+    "Description": "[l_card:\"105\"]: Cost increases by [debuff_c]1[/color]. Token increases for each [key_c]12[/color] turns instead.",
+    "Name": "Eternal Soul Chain"
+  },
+  "PU053_3_2": {
+    "Type": "[l_card:\"104\"]",
+    "Description": "[l_card:\"104\"]: Search for [l_card:\"105\"] and add it to the hand.",
+    "Name": "Ghostly Guide"
+  },
+  "PU054_1_1": {
+    "Type": "[l_card:\"107\"]",
+    "Description": "[l_card:\"107\"]: Increase additional [buff_c]5%[/color] <hero/>'s ATK DMG.",
+    "Name": "Grudge of Ruin"
+  },
+  "PU054_2_1": {
+    "Type": "[l_card:\"106\"]",
+    "Description": "After playing [l_card:\"106\"], search for [buff_c]1[/color] of <hero/>'s Hero Cards and add it to your hand.",
+    "Name": "Vengeance Echo"
+  },
+  "PU054_2_2": {
+    "Type": "[l_card:\"106\"]",
+    "Description": "After playing [l_card:\"106\"], search for [buff_c]1[/color] of the target hero's Hero Cards and add it to your hand.",
+    "Name": "Rival's Shadow"
+  },
+  "PU054_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]4.5[/color] ATK per level.",
+    "Name": "Vengeful Blade"
+  },
+  "PU055_1_1": {
+    "Type": "",
+    "Description": "Effect of Hero Feat increases by [buff_c]50%[/color].",
+    "Name": "Savage Prayer"
+  },
+  "PU055_2_1": {
+    "Type": "[l_card:\"109\"]",
+    "Description": "[l_card:\"109\"]: Draw additional [buff_c]1[/color] card(whether hitting or not).",
+    "Name": "Bone Inspiration"
+  },
+  "PU055_2_2": {
+    "Type": "[l_card:\"109\"]",
+    "Description": "[l_card:\"109\"] gains [buff_c]1[/color] attack Range.",
+    "Name": "Ancient Hex"
+  },
+  "PU055_3_1": {
+    "Type": "",
+    "Description": "Effect of Hero Feat increases by [buff_c]50%[/color].",
+    "Name": "Spirit's Descent"
+  },
+  "PU056_1_1": {
+    "Type": "",
+    "Description": "Gain [buff_c]1.5%[/color] Critical Chance per level.",
+    "Name": "Weakness Scan"
+  },
+  "PU056_1_2": {
+    "Type": "",
+    "Description": "Increase Critical Damage by [buff_c]20%[/color] while <hero/>'s Critical Chance is at least [key_c]100%[/color].",
+    "Name": "Lethal Algorithm"
+  },
+  "PU056_2_1": {
+    "Type": "[l_card:\"113\"]",
+    "Description": "[l_card:\"113\"] no longer grants [buff_c]50%[/color] Critical Damage only after all upgrades are complete. Instead, playing it [key_c]1[/color]/[key_c]2[/color]/[key_c]3[/color] times grants [buff_c]10[/color]/[buff_c]15[/color]/[buff_c]25%[/color] Critical Damage.",
+    "Name": "Phased Upgrade"
+  },
+  "PU056_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]4.5[/color] ATK per level.",
+    "Name": "Shadow Overclock"
+  },
+  "PU057_1_1": {
+    "Type": "[l_status:\"Hero_057_1\"]",
+    "Description": "[l_status:\"Hero_057_1\"] provides additional [buff_c]10[/color] armor.",
+    "Name": "Snowman Coat"
+  },
+  "PU057_2_1": {
+    "Type": "[l_card:\"115\"]",
+    "Description": "[l_card:\"115\"]: If hitting enemy heroes, inflict [buff_c]10[/color] stacks of [l_status:\"Hero_Utility_3\"], lasting for [key_c]10[/color] turns.",
+    "Name": "Armor-Breaking Hail"
+  },
+  "PU057_2_2": {
+    "Type": "[l_card:\"115\"]",
+    "Description": "[l_card:\"115\"]: Additionally take effect for [buff_c]1[/color] time.",
+    "Name": "Double Hail"
+  },
+  "PU057_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] Presence. \nGain additional [buff_c]35[/color] Max HP per level.",
+    "Name": "Mountain of Snow"
+  },
+  "PU057_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2[/color] Presence. \nGain additional [buff_c]200[/color] Max HP.",
+    "Name": "Snowy Presence"
+  },
+  "PU058_1_1": {
+    "Type": "",
+    "Description": "Before Wild Heart's attack hits, apply [buff_c]5[/color] [l_status:\"Hero_Utility_4\"] to the target.",
+    "Name": "Rending Talons"
+  },
+  "PU058_2_1": {
+    "Type": "[l_card:\"118\"]",
+    "Description": "[l_card:\"118\"]: Effective duration increases by [buff_c]3[/color] turns.",
+    "Name": "Sky Watch"
+  },
+  "PU058_2_2": {
+    "Type": "[l_card:\"117\"]",
+    "Description": "[l_card:\"117\"]: Cost reduces by [buff_c]1[/color].",
+    "Name": "Wind Soarer"
+  },
+  "PU058_3_1": {
+    "Type": "",
+    "Description": "<hero/> and Wild Heart gain an additional [buff_c]2.5[/color] Attack and [buff_c]10[/color] Max HP per level.",
+    "Name": "Wild Kinship"
+  },
+  "PU058_3_2": {
+    "Type": "",
+    "Description": "Before Wild Heart's attack hits its target, apply [buff_c]5[/color] stacks of [l_status:\"Hero_Utility_4\"] to the target.",
+    "Name": "Rending Talons"
+  },
+  "PU058_0_1": {
+    "Type": "",
+    "Description": "<hero/> and Wild Heart gain additional [buff_c]2.5[/color] ATK and [buff_c]10[/color] Max HP per level.",
+    "Name": "Wild Kinship"
+  },
+  "PU058_0_2": {
+    "Type": "",
+    "Description": "<hero/> and Wild Heart gain additional [buff_c]2.5[/color] ATK and [buff_c]10[/color] Max HP per level.",
+    "Name": "Wild Kinship"
+  },
+  "PU058_0_3": {
+    "Type": "",
+    "Description": "<hero/> and Wild Heart gain additional [buff_c]2.5[/color] ATK and [buff_c]10[/color] Max HP per level.",
+    "Name": "Wild Kinship"
+  },
+  "PU059_1_1": {
+    "Type": "",
+    "Description": "Each time hits with an attack, gain additional [buff_c]2[/color] ATK.",
+    "Name": "Rising Rampage"
+  },
+  "PU059_2_1": {
+    "Type": "[l_card:\"147\"]",
+    "Description": "[l_card:\"147\"]: Range increases by [buff_c]1[/color].",
+    "Name": "Firework Feast"
+  },
+  "PU059_2_2": {
+    "Type": "[l_card:\"147\"]",
+    "Description": "[l_card:\"147\"]: Reduce DMG dealing to allied heroes by [debuff_c]50%[/color].",
+    "Name": "Friendly Fireworks"
+  },
+  "PU059_3_1": {
+    "Type": "",
+    "Description": "<hero/>'s splash damage increases by [debuff_c]5%[/color].",
+    "Name": "Spreading Fire"
+  },
+  "PU059_3_2": {
+    "Type": "",
+    "Description": "Each time hits with an attack, gain additional [buff_c]2[/color] ATK.",
+    "Name": "Outlaw's Spirit"
+  },
+  "PU060_1_1": {
+    "Type": "[l_card:\"157\"]",
+    "Description": "[l_card:\"157\"]: Cost reduces by [buff_c]2[/color].",
+    "Name": "Rapid Iteration"
+  },
+  "PU060_2_1": {
+    "Type": "[l_card:\"138\"]",
+    "Description": "[l_card:\"138\"]: produced shield increases by [buff_c]33%[/color]<hero/>'s ATK.",
+    "Name": "Shield Amplifier"
+  },
+  "PU060_2_2": {
+    "Type": "[l_card:\"139\"]",
+    "Description": "[l_card:\"139\"]: Attack additional [buff_c]1[/color] target.",
+    "Name": "Chain Strike"
+  },
+  "PU060_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]4.5[/color] ATK per level.",
+    "Name": "Ghost Firepower"
+  },
+  "PU062_1_1": {
+    "Type": "[l_card:\"162\"]",
+    "Description": "[l_card:\"162\"]: Will search card even if attack missed.",
+    "Name": "Probing Questions"
+  },
+  "PU062_1_2": {
+    "Type": "[l_card:\"163\"]",
+    "Description": "[l_card:\"163\"]: Will search card even if attack missed.",
+    "Name": "Hidden Clues"
+  },
+  "PU062_2_1": {
+    "Type": "[l_status:\"Hero_062_1\"]",
+    "Description": "[l_status:\"Hero_062_1\"]:When attacked by <hero/>, <hero/> ignore [buff_c]3[/color] Armor each stack.",
+    "Name": "Exposed Weakness"
+  },
+  "PU062_3_1": {
+    "Type": "",
+    "Description": "Add [buff_c]1[/color] copy of [l_card:\"161\"] to the deck.",
+    "Name": "Second Testimony"
+  },
+  "PU062_3_2": {
+    "Type": "[l_card:\"162\"]",
+    "Description": "[l_card:\"162\"]: Spawn [l_card:\"161\"] and add it to the draw pile, instead the discard pile.",
+    "Name": "Evidence Trail"
+  },
+  "PU063_1_1": {
+    "Type": "",
+    "Description": "Extra DMG of hero feat is increased by [buff_c]5[/color] per Energy Level and max extra attack time is increased by [buff_c]2[/color]. Improve [buff_c]1[/color] Energy Level at the start of a game.",
+    "Name": "High-Energy Warmup"
+  },
+  "PU063_1_2": {
+    "Type": "",
+    "Description": "Extra DMG of hero feat is increased by [buff_c]5[/color] per Energy Level and max extra attack time is increased by [buff_c]2[/color]. Increase [buff_c]1[/color] Energy when gaining shield on the field.",
+    "Name": "Kinetic Feedback"
+  },
+  "PU063_2_1": {
+    "Type": "",
+    "Description": "Extra DMG of hero feat is increased by [buff_c]5[/color] per Energy Level and max extra attack time is increased by [buff_c]2[/color]. Gain additional [buff_c]10[/color]×<hero/>'s level shield when gaining shield on the field.",
+    "Name": "Energy Barrier"
+  },
+  "PU063_3_1": {
+    "Type": "",
+    "Description": "Extra DMG of hero feat is increased by [buff_c]5[/color] per Energy Level and max extra attack time is increased by [buff_c]1[/color]. Increase [buff_c]1[/color] Energy when participating in a kill (after fights).",
+    "Name": "Victory Charge"
+  },
+  "PU063_3_2": {
+    "Type": "",
+    "Description": "Extra DMG of hero feat is increased by [buff_c]5[/color] per Energy Level and max extra attack time is increased by [buff_c]1[/color]. Improve [buff_c]1[/color] Energy Level at the start of a game.",
+    "Name": "Peak Energy"
+  },
+  "PU064_1_1": {
+    "Type": "[l_card:\"181\"]",
+    "Description": "Warden gains additional [buff_c]25[/color] Armor.\n[l_card:\"181\"]: Provide additional [buff_c]25%[/color]<hero/>'s ATK Shield.",
+    "Name": "Nation's Bulwark"
+  },
+  "PU064_1_2": {
+    "Type": "[l_card:\"180\"]",
+    "Description": "[l_card:\"180\"]: Cost reduces by [buff_c]1[/color].\n[l_status:\"Hero_064_2\"] provides additional [buff_c]5%[/color] ATK of died unit.",
+    "Name": "Iron Command"
+  },
+  "PU064_2_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]4.5[/color] ATK per level.",
+    "Name": "Tiger General"
+  },
+  "PU064_2_2": {
+    "Type": "",
+    "Description": "Warden gains additional [buff_c]2[/color] Presense and [buff_c]300[/color] Max HP.",
+    "Name": "Shield Formation"
+  },
+  "PU064_3_1": {
+    "Type": "",
+    "Description": "[l_status:\"Hero_064_2\"] provides additional [buff_c]5%[/color] ATK of <hero/>.\nWarden gains additional [buff_c]10[/color] Armor and [buff_c]150[/color] Max HP.",
+    "Name": "Veteran Army"
+  },
+  "PU065_1_1": {
+    "Type": "[l_status:\"Hero_065_3\"]",
+    "Description": "<hero/> always has at least [key_c]5[/color] stacks of [l_status:\"Hero_065_3\"].",
+    "Name": "Undying Intent"
+  },
+  "PU065_2_1": {
+    "Type": "",
+    "Description": "Gain [buff_c]3[/color] stacks of [l_status:\"Hero_065_3\"] for each attack hitting during fights.",
+    "Name": "Bloodblade Fury"
+  },
+  "PU065_2_2": {
+    "Type": "",
+    "Description": "In the Crimson form, <hero/> gains an additional [buff_c]1[/color] stack of [l_status:\"Hero_065_3\"] each time dealing DMG to an enemy hero.",
+    "Name": "Crimson Thirst"
+  },
+  "PU065_3_1": {
+    "Type": "",
+    "Description": "The armor penetration effect of [l_status:\"Hero_065_3\"] is increased by [buff_c]50%[/color].",
+    "Name": "Void Piercer"
+  },
+  "PU065_3_2": {
+    "Type": "",
+    "Description": "[l_status:\"Hero_065_2\"] provides additional [buff_c]5[/color] Armor per stack.",
+    "Name": "Soul Shroud"
+  },
+  "PU066_1_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] stack of [l_status:\"Hero_066_1\"] when entering Objective Fight or Final Fight.",
+    "Name": "Abyssal Call"
+  },
+  "PU066_1_2": {
+    "Type": "",
+    "Description": "Restore all Feathers when [key_c]3[/color] Feathers left instead of [key_c]2[/color].\nGain additional [buff_c]2[/color] ATK per level.",
+    "Name": "Blackwing Rebirth"
+  },
+  "PU066_2_1": {
+    "Type": "",
+    "Description": "Gain [buff_c]3[/color] ATK per level.",
+    "Name": "Raven's Edge"
+  },
+  "PU066_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2%[/color] Critical Damage per level.",
+    "Name": "Dark Omen"
+  },
+  "PU066_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]1[/color] stack of [l_status:\"Hero_066_1\"] when entering Objective Fight or Final Fight.",
+    "Name": "Abyssal Call"
+  },
+  "PU067_1_1": {
+    "Type": "[l_card:\"187\"]",
+    "Description": "[l_card:\"187\"]: Deal [buff_c]125%[/color] DMG.",
+    "Name": "Queen's Greeting"
+  },
+  "PU067_1_2": {
+    "Type": "[l_card:\"187\"]",
+    "Description": "[l_card:\"187\"]: If achieve a kill, restore [buff_c]1[/color] SP.",
+    "Name": "Royal Execution"
+  },
+  "PU067_2_1": {
+    "Type": "",
+    "Description": "Increase [buff_c]10%[/color] Critical Damage.",
+    "Name": "Heart's Verdict"
+  },
+  "PU067_2_2": {
+    "Type": "",
+    "Description": "Gain [buff_c]1%[/color] Critical Chance per level.",
+    "Name": "Queen's Gaze"
+  },
+  "PU067_3_1": {
+    "Type": "[l_card:\"186\"]",
+    "Description": "[l_card:\"186\"]: Each stack of [l_status:\"Card_HC00186_1\"] gain additional [buff_c]0.3%[/color] Critical Chance.",
+    "Name": "Strong Tea"
+  },
+  "PU068_1_1": {
+    "Type": "",
+    "Description": "When having a shield, Increase [buff_c]8%[/color] ATK.",
+    "Name": "Starlight Charge"
+  },
+  "PU068_1_2": {
+    "Type": "",
+    "Description": "When having a shield, Increase [buff_c]5[/color] Armor.",
+    "Name": "Astral Armor"
+  },
+  "PU068_2_1": {
+    "Type": "[l_card:\"189\"]",
+    "Description": "[l_card:\"189\"]: Gain additional [buff_c]25%[/color] dealing DMG shield.",
+    "Name": "Dark Star Siphon"
+  },
+  "PU068_2_2": {
+    "Type": "[l_card:\"190\"]",
+    "Description": "[l_card:\"190\"]: Gain additional [buff_c]15[/color] per level shield.",
+    "Name": "Stellar Shelter"
+  },
+  "PU068_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK per level.",
+    "Name": "Astral Secrets"
+  },
+  "PU069_1_1": {
+    "Type": "",
+    "Description": "When triggering Combat Rhythm, gain [buff_c]60[/color] Max HP.",
+    "Name": "Hunter's Pulse"
+  },
+  "PU069_1_2": {
+    "Type": "",
+    "Description": "After each Combat Rhythm enhanced attack hits, increase the [l_status:\"Hero_Utility_4\"] stacks applied by subsequent enhanced attacks in fights by [buff_c]5[/color] until the end of the current game.",
+    "Name": "Rending Rhythm"
+  },
+  "PU069_2_1": {
+    "Type": "",
+    "Description": "[l_status:\"Hero_069_2\"]: Effect is increased by [buff_c]3.5%[/color].",
+    "Name": "Hunter's Song"
+  },
+  "PU069_3_1": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]2.25[/color] ATK per level.\nGain additional [buff_c]30[/color] Max HP per level.",
+    "Name": "Tundra Resolve"
+  },
+  "PU069_3_2": {
+    "Type": "",
+    "Description": "Gain additional [buff_c]3[/color] ATK per level.\nGain additional [buff_c]22.5[/color] Max HP per level.",
+    "Name": "Polar Edge"
+  },
+  "PU070_1_1": {
+    "Type": "",
+    "Description": "During the first action phase, spawn [buff_c]1[/color] [l_card:\"196\"] into your hand.",
+    "Name": "First Bloom"
+  },
+  "PU070_1_2": {
+    "Type": "",
+    "Description": "During the first action phase, search for [l_card:\"195\"] and add it to your hand.",
+    "Name": "Floral Insight"
+  },
+  "PU070_2_1": {
+    "Type": "[l_status:\"Hero_070_3\"]",
+    "Description": "[l_status:\"Hero_070_3\"] additionally provides [buff_c]12[/color] ATK.",
+    "Name": "Rose Thorns"
+  },
+  "PU070_3_1": {
+    "Type": "[l_status:\"Hero_070_3\"]",
+    "Description": "[l_status:\"Hero_070_3\"] additionally provides [buff_c]12[/color] ATK.",
+    "Name": "Blooming Thorns"
+  },
+  "PU070_3_2": {
+    "Type": "[l_card:\"195\"]",
+    "Description": "[l_card:\"195\"] cost is reduced by [buff_c]1[/color].",
+    "Name": "Floral Whisper"
+  },
+  "PU071_1_1": {
+    "Type": "[l_card:\"199\"]",
+    "Description": "[l_card:\"199\"]: When hitting an enemy Hero, additionally applies [buff_c]2[/color] layers of [l_status:\"Hero_071_1\"].",
+    "Name": "Phantom Brand"
+  },
+  "PU071_2_1": {
+    "Type": "[l_status:\"Hero_071_1\"]",
+    "Description": "[l_status:\"Hero_071_1\"] increases the kill bonus by [buff_c]15[/color] gold per stack.",
+    "Name": "Death Bounty"
+  },
+  "PU071_3_1": {
+    "Type": "[l_card:\"202\"]",
+    "Description": "[l_card:\"202\"]: Increase duration by [buff_c]1[/color] round.",
+    "Name": "Endless Nightmare"
+  },
+  "PU071_3_2": {
+    "Description": "Gain additional [buff_c]3[/color] ATK per level.",
+    "Name": "Slender Menace"
+  },
+  "PU072_1_1": {
+    "Type": "[l_card:\"204\"]",
+    "Description": "Gain an additional [buff_c]4[/color] Ship Coins per turn. [l_card:\"204\"]: Gain an additional [buff_c]50%[/color] gold.",
+    "Name": "Pirate's Share"
+  },
+  "PU072_1_2": {
+    "Type": "[l_card:\"204\"]",
+    "Description": "Gain an additional [buff_c]4[/color] Ship Coins per turn. [l_card:\"204\"]: Gain an additional [buff_c]50%[/color] Ship Coins.",
+    "Name": "Ship's Fortune"
+  },
+  "PU072_2_1": {
+    "Description": "Gain an additional [buff_c]3[/color] Ship Coins per turn. Gain [buff_c]200[/color] Ship Coins at the start of the game.",
+    "Name": "Set Sail"
+  },
+  "PU072_3_1": {
+    "Description": "Gain an additional [buff_c]3[/color] Ship Coins per turn. Special attack deals additional [buff_c]35[/color]×level DMG.",
+    "Name": "Broadside"
+  },
+  "PU072_3_2": {
+    "Description": "Gain an additional [buff_c]3[/color] Ship Coins per turn. Gain [buff_c]50[/color] Ship Coins when participating in a kill。",
+    "Name": "Bloodsea Bounty"
+  },
+  "PU073_1_1": {
+    "Type": "[l_card:\"207\"]",
+    "Description": "[l_card:\"207\"]: Cost is reduced by [buff_c]1[/color].",
+    "Name": "Homeward Flutter"
+  },
+  "PU073_2_1": {
+    "Description": "Gain an additional [buff_c]10[/color] Armor.",
+    "Name": "Butterfly Guard"
+  },
+  "PU073_2_2": {
+    "Description": "Gain additional [buff_c]1[/color] Armor per level.",
+    "Name": "Shimmering Scales"
+  },
+  "PU073_3_1": {
+    "Type": "[l_card:\"209\"]",
+    "Description": "[l_card:\"209\"]: Cost is reduced by [buff_c]1[/color].",
+    "Name": "Drifting Dust"
+  },
+  "PU073_3_2": {
+    "Description": "[l_status:\"Hero_073_1\"] increases [buff_c]5%[/color] ATK DMG.",
+    "Name": "Brimming Joy"
+  },
+  "PU074_1_1": {
+    "Description": "In the first action phase, search for [l_card:\"212\"] and add it to your hand.",
+    "Name": "First Collection"
+  },
+  "PU074_1_2": {
+    "Type": "[l_card:\"212\"]",
+    "Description": "[l_card:\"212\"]: Cost reduced by [buff_c]2[/color].",
+    "Name": "Nimble Fingers"
+  },
+  "PU074_2_1": {
+    "Type": "[l_card:\"213\"]",
+    "Description": "[l_card:\"213\"]: Cost reduced by [buff_c]1[/color].",
+    "Name": "Mirror Flash"
+  },
+  "PU074_2_2": {
+    "Description": "Gain additional [buff_c]3[/color] ATK per level.",
+    "Name": "Thief's Edge"
+  },
+  "PU074_3_1": {
+    "Type": "[l_card:\"212\"]",
+    "Description": "[l_card:\"212\"]: Copied card's usage count increased by [buff_c]1[/color].",
+    "Name": "Memory Keepsake"
+  },
+  "PU075_1_1": {
+    "Type": "[l_status:\"Hero_075_1\"]",
+    "Description": "[l_status:\"Hero_075_1\"] cannot fall below [key_c]2[/color] stacks.",
+    "Name": "Fearless Soul"
+  },
+  "PU075_1_2": {
+    "Type": "[l_status:\"Hero_075_1\"]",
+    "Description": "Each stack of [l_status:\"Hero_075_1\"] increases additional DMG against enemy heroes by [debuff_c]0.3%[/color] of Max HP.",
+    "Name": "Blood God's Might"
+  },
+  "PU075_2_1": {
+    "Description": "When entering a fight, gain [buff_c]1[/color] stack of [l_status:\"Hero_075_1\"].\nWhen entering an Objective Fight or the Showdown, gain an additional [buff_c]2[/color] stacks of [l_status:\"Hero_075_1\"].",
+    "Name": "War God's Arrival"
+  },
+  "PU075_3_1": {
+    "Type": "[l_card:\"217\"]",
+    "Description": "The maximum cost of [l_card:\"217\"] becomes [key_c]2[/color].",
+    "Name": "Unbound Bloodlust"
+  },
+  "PU075_3_2": {
+    "Type": "[l_card:\"218\"]",
+    "Description": "When playing [l_card:\"218\"], gain an additional [buff_c]3[/color] stacks of [l_status:\"Hero_075_1\"].",
+    "Name": "Sovereign Fury"
+  },
+  "PU076_1_1": {
+    "Type": "[l_card:\"219\"]",
+    "Description": "When [l_status:\"Hero_076_2\"] reaches level [key_c]3[/color], reduce the cost of [l_card:\"219\"] by [buff_c]1[/color].",
+    "Name": "Swift Enforcement"
+  },
+  "PU076_1_2": {
+    "Description": "Set the initial level of [l_status:\"Hero_076_2\"], [l_status:\"Hero_076_3\"], [l_status:\"Hero_076_4\"], and [l_status:\"Hero_076_1\"] to [key_c]2[/color].",
+    "Name": "City Lockdown"
+  },
+  "PU076_2_1": {
+    "Description": "Gain additional [buff_c]3[/color] ATK per level.",
+    "Name": "Iron Enforcement"
+  },
+  "PU076_3_1": {
+    "Type": "[l_status:\"Hero_076_1\"]",
+    "Description": "Increase the maximum level of [l_status:\"Hero_076_1\"] on the battlefield by [buff_c]1[/color].",
+    "Name": "Law's Long Reach"
+  },
+  "PU077_1_1": {
+    "Type": "[l_card:\"223\"]",
+    "Description": "[l_card:\"223\"] can be played without [l_status:\"Hero_077_1\"], but costs [debuff_c]3[/color] more.",
+    "Name": "Lone Pursuit"
+  },
+  "PU077_2_1": {
+    "Description": "After playing [l_card:\"222\"] or [l_card:\"224\"] and completing the movement, all allied units within [key_c]1[/color] tile gain [buff_c]15%[/color] Critical Damage until their next fight ends.",
+    "Name": "Deep Blue Command"
+  },
+  "PU077_2_2": {
+    "Description": "Increase Critical Damage by [buff_c]10%[/color].",
+    "Name": "Cold Edge"
+  },
+  "PU077_3_1": {
+    "Description": "Gain additional [buff_c]3[/color] ATK per level.",
+    "Name": "Stalker's Blade"
+  },
+  "PU078_1_1": {
+    "Description": "During the first action phase, generate [buff_c]1[/color] [l_card:\"226\"] in your hand.",
+    "Name": "Ace Opening"
+  },
+  "PU078_1_2": {
+    "Description": "After each Dragon teamfight, generate an additional [buff_c]1[/color] [l_card:\"226\"] in the Draw Pile.",
+    "Name": "Dragon Stakes"
+  },
+  "PU078_2_1": {
+    "Description": "During the first action phase, search for [l_card:\"228\"] and add it to your hand.",
+    "Name": "Death's Notice"
+  },
+  "PU078_3_1": {
+    "Description": "After each Dragon teamfight, generate [buff_c]1[/color] [l_card:\"226\"] in the Draw Pile.",
+    "Name": "Winning Streak"
+  },
+  "PU078_3_2": {
+    "Description": "On a kill, generate [buff_c]1[/color] [l_card:\"226\"] in the Draw Pile. Limited to [key_c]1[/color] time per turn.",
+    "Name": "Head Hunter's Ace"
+  },
+  "PU079_1_1": {
+    "Description": "Reduce the initial counter on [l_card:\"232\"] by [debuff_c]10[/color].",
+    "Name": "Chaos Foretold"
+  },
+  "PU079_2_1": {
+    "Type": "[l_status:\"Hero_079_1\"]",
+    "Description": "Each stack of [l_status:\"Hero_079_1\"] grants an additional [buff_c]1%[/color] Attack.",
+    "Name": "Frenzied Incitement"
+  },
+  "PU079_2_2": {
+    "Type": "[l_status:\"Hero_079_1\"]",
+    "Description": "Each stack of [l_status:\"Hero_079_1\"] grants an additional [buff_c]2%[/color] Vulnerability.",
+    "Name": "Frenzied Rift"
+  },
+  "PU079_3_1": {
+    "Type": "[l_card:\"230\"]",
+    "Description": "After [l_card:\"230\"] is discarded, reduce the counter on [l_card:\"232\"] by [debuff_c]3[/color].",
+    "Name": "Hallucinatory Spark"
+  },
+  "PU079_3_2": {
+    "Description": "At the start of a fight, apply [buff_c]1[/color] additional stack of [l_status:\"Hero_079_1\"].",
+    "Name": "Chaos Unleashed"
+  },
+  "PU080_1_1": {
+    "Type": "[l_card:\"234\"]",
+    "Description": "The initial cost of [l_card:\"234\"] becomes [key_c]0[/color].",
+    "Name": "Kindled Spirit"
+  },
+  "PU080_2_1": {
+    "Description": "Increase <hero/>'s first attack DMG by [buff_c]7%[/color].",
+    "Name": "Opening Punch"
+  },
+  "PU080_2_2": {
+    "Type": "[l_card:\"235\"]",
+    "Description": "[l_card:\"235\"] gains [buff_c]2[/color] initial counters.\nIncrease Attack by [buff_c]12[/color].",
+    "Name": "Ring Spotlight"
+  },
+  "PU080_3_1": {
+    "Type": "[l_card:\"233\"]",
+    "Description": "The first time [l_card:\"233\"] is played, the fight lasts [key_c]1[/color] additional round.",
+    "Name": "Glory Overtime"
+  },
+  "PU080_3_2": {
+    "Type": "[l_card:\"233\"]",
+    "Description": "Fights started by [l_card:\"233\"] last [key_c]1[/color] additional round. Increase its cost by [debuff_c]1[/color].",
+    "Name": "Grand Finale"
+  }
+}

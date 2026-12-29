@@ -1,0 +1,41 @@
+{
+  "CP002_1": {
+    "Desc": "Total attributes reaches 625"
+  },
+  "CP002_2": {
+    "Desc": "Advance into League 2"
+  },
+  "CP003_1": {
+    "Desc": "Win 13 matches"
+  },
+  "CP003_2": {
+    "Desc": "Complete 1 athlete breakthrough"
+  },
+  "CP003_3": {
+    "Desc": "Complete 9 club upgrade objects"
+  },
+  "CP004_1": {
+    "Desc": "Total attributes reaches 1600"
+  },
+  "CP004_2": {
+    "Desc": "Complete 14 club upgrade objects"
+  },
+  "CP004_3": {
+    "Desc": "Win 18 matches"
+  },
+  "CP005_1": {
+    "Desc": "Total Attributes reaches 2000"
+  },
+  "CP005_2": {
+    "Desc": "Complete 18 club upgrade objects"
+  },
+  "CP005_3": {
+    "Desc": "Win 6 matches in Premiere League"
+  },
+  "CP006": {
+    "Desc": "Claim championship of Premiere League"
+  },
+  "CP007": {
+    "Desc": ""
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "cha_1": {
+    "Name": "Cold-Blooded",
+    "Desc": "When the Team Spirit reaches level 2, there is a 30% chance each month that it will decrease by 1."
+  },
+  "cha_2": {
+    "Name": "Diligent",
+    "Desc": "When taking Intensive Training, there is a 50% chance that the Emotion will increase by 1 level."
+  },
+  "cha_3": {
+    "Name": "Bad Temper",
+    "Desc": "This athlete has difficulty getting along with teammates."
+  },
+  "cha_4": {
+    "Name": "Oddball",
+    "Desc": "When this athlete joins the club, their relationship with all other team members decreases by 1 level."
+  },
+  "cha_5": {
+    "Name": "Sociable",
+    "Desc": "The relationship with any teammate will never be lower than \"Neutral\"."
+  },
+  "cha_6": {
+    "Name": "Ambitious",
+    "Desc": "Winning a match will increase the Emotion by 1 level, while losing a match will decrease the Emotion by 5 levels. Additionally, each time a league championship is won, the limits of all attributes increase by 1 point (up to 3 times)."
+  },
+  "cha_7": {
+    "Name": "Impulsive",
+    "Desc": "Only one chance for contract signing discussions."
+  },
+  "cha_8": {
+    "Name": "Humble",
+    "Desc": "This athlete gets along well with teammates."
+  },
+  "cha_9": {
+    "Name": "Arrogant",
+    "Desc": "When there is a substitute for the same position, this athlete will become very angry."
+  },
+  "cha_10": {
+    "Name": "Penny-Pincher",
+    "Desc": "They place great importance on the signing fee. When salary is paid, there is a 40% chance their Emotion will increase by 1 level."
+  },
+  "cha_11": {
+    "Name": "Apathetic",
+    "Desc": "They do not care much about the signing fee. Additionally, if this athlete’s Emotion is \"Euphoric\" during the Weekly Emotion Change, it will definitely decrease by 1 level."
+  },
+  "cha_12": {
+    "Name": "Loyal",
+    "Desc": "They are more likely to be satisfied during contract renewals. When listed during the transfer window, this personality will change to \"Realistic\"."
+  },
+  "cha_13": {
+    "Name": "Realistic",
+    "Desc": "They are less likely to be satisfied during contract renewals. If this athlete’s Emotion is \"Crushed\" during Weekly Emotion Changes, it will definitely increase by 1 level."
+  },
+  "cha_14": {
+    "Name": "Positive Energy",
+    "Desc": "When the athlete's Emotion is lower than \"Energized\", there is an additional 30% chance of their Emotion increasing by 1 level during Weekly Emotion Changes."
+  },
+  "cha_15": {
+    "Name": "EMO",
+    "Desc": "When the athlete's Emotion is higher than \"Disappointed\", there is an additional 30% chance of their Emotion decreasing by 1 level during Weekly Emotion Changes. Additionally, they are more likely to be satisfied during signing."
+  },
+  "cha_16": {
+    "Name": "Unpredictable",
+    "Desc": "During Weekly Emotion Changes, the athlete has an additional 6% chance of their Emotion increasing by 1 level, and an additional 6% chance of their Emotion decreasing by 1 level."
+  },
+  "cha_17": {
+    "Name": "Conservative",
+    "Desc": "They are more likely to be satisfied during contract renewals, but more difficult to satisfy during signings."
+  },
+  "cha_18": {
+    "Name": "Fame-Seeking",
+    "Desc": "When the fan count reaches 300K / 500K / 1 million, the limits of all attributes increase by 1 point."
+  },
+  "cha_19": {
+    "Name": "Social Anxiety",
+    "Desc": "The income from live streaming decreases by 20%, and the number of followers gained decreases by 20%."
+  },
+  "cha_20": {
+    "Name": "Shrewd",
+    "Desc": "They are more difficult to satisfy during contract renewals."
+  },
+  "cha_21": {
+    "Name": "Cheerful",
+    "Desc": "The number of followers gained increases by 20%."
+  },
+  "cha_22": {
+    "Name": "Flighty",
+    "Desc": "During Weekly Emotion Changes, the probability of the athlete’s Emotion increasing and decreasing decreases by 5%."
+  },
+  "cha_23": {
+    "Name": "Proud",
+    "Desc": "When the Emotion is lower than \"Neutral\" and has not changed for a long time, it will increase by 2 levels during Weekly Emotion Changes."
+  },
+  "cha_24": {
+    "Name": "Generous",
+    "Desc": "When improving relationships with other teammates, the relationship increases by 1 additional level."
+  },
+  "cha_25": {
+    "Name": "Aggressive",
+    "Desc": "When lowering relationships with other teammates, the relationship decreases by 1 additional level."
+  },
+  "cha_26": {
+    "Name": "Mysterious",
+    "Desc": "Hates ■■. When weekly emotions ■■■■, will ■■■."
+  },
+  "cha_27": {
+    "Name": "Insecure",
+    "Desc": "When relegating or staying in the league, the Emotion will decrease by 2 levels."
+  },
+  "cha_28": {
+    "Name": "Confident",
+    "Desc": "At the start of the playoffs, before the finals, and when confirming playoff advancement, the Emotion will increase by 2 levels."
+  },
+  "cha_29": {
+    "Name": "Compassionate",
+    "Desc": "Teammates with a relationship higher than \"Neutral\" will get an additional 1 level when increasing Team Spirit."
+  },
+  "cha_30": {
+    "Name": "Complainer",
+    "Desc": "If this athlete has no teammates with a relationship higher than \"Neutral\", the Emotion will have an additional 20% chance of decreasing by 1 level during Weekly Emotion Changes."
+  }
+}

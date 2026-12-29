@@ -1,0 +1,23 @@
+{
+  "Athlete_Top": {
+    "Desc": "Strong Top laner"
+  },
+  "Athlete_Jug": {
+    "Desc": "Strong Jungler"
+  },
+  "Athlete_Mid": {
+    "Desc": "Strong Mid laner"
+  },
+  "Athlete_Adc": {
+    "Desc": "Strong Bottom laner"
+  },
+  "Athlete_Sup": {
+    "Desc": "Strong Support"
+  },
+  "Team_Glory": {
+    "Desc": "Many honors of the club"
+  },
+  "Team_HighQuality": {
+    "Desc": "Club with good statistics"
+  }
+}

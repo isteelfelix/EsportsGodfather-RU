@@ -1,0 +1,30 @@
+{
+  "YT0001": {
+    "Name": "Decision Optimization",
+    "Desc": "Obtain Enlightenment for 2 times."
+  },
+  "YT0002": {
+    "Name": "Farming Training",
+    "Desc": "Gain Farming attribute EXP and less other attributes EXP."
+  },
+  "YT0003": {
+    "Name": "Offense Training",
+    "Desc": "Gain Offense attribute EXP and less other attributes EXP."
+  },
+  "YT0004": {
+    "Name": "Defense Training",
+    "Desc": "Gain Defense attribute EXP and less other attributes EXP."
+  },
+  "YT0005": {
+    "Name": "Improve Hero Pool",
+    "Desc": "Learn 1 random new hero."
+  },
+  "YT0006": {
+    "Name": "Hero Training",
+    "Desc": "Gain Mastery EXP of each hero in hero pool."
+  },
+  "YT0007": {
+    "Name": "Learn New Skill",
+    "Desc": "Obtain Study Skill for 1 time."
+  }
+}

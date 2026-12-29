@@ -1,0 +1,92 @@
+{
+  "Multi_Action": {
+    "Text": "Multi-Action"
+  },
+  "Assist": {
+    "Text": "Assist"
+  },
+  "Push": {
+    "Text": "Push"
+  },
+  "CounterJungle": {
+    "Text": "Counter Jungle"
+  },
+  "Shield": {
+    "Text": "Shield"
+  },
+  "LongFightExpert": {
+    "Text": "Long Fight Expert"
+  },
+  "Stun": {
+    "Text": "Stun"
+  },
+  "Debuff": {
+    "Text": "Debuff"
+  },
+  "Enhancement": {
+    "Text": "Enhancement"
+  },
+  "LateCarry": {
+    "Text": "Late Carry"
+  },
+  "FieldAttacker": {
+    "Text": "Field Attacker"
+  },
+  "Initiator": {
+    "Text": "Initiator"
+  },
+  "Summoner": {
+    "Text": "Summoner"
+  },
+  "ExtraGold": {
+    "Text": "Extra Gold"
+  },
+  "Bounty": {
+    "Text": "Bounty"
+  },
+  "Strategy": {
+    "Text": "Strategy"
+  },
+  "Protect": {
+    "Text": "Protector"
+  },
+  "Nuke": {
+    "Text": "Nuke"
+  },
+  "BuffSteal": {
+    "Text": "Buff Steal"
+  },
+  "Buff": {
+    "Text": "Buff"
+  },
+  "AOEDamage": {
+    "Text": "AOE Damage"
+  },
+  "Heal": {
+    "Text": "Heal"
+  },
+  "AttributeSteal": {
+    "Text": "Attribute Steal"
+  },
+  "BuffExpert": {
+    "Text": "Buff Expert"
+  },
+  "Ganker": {
+    "Text": "Ganker"
+  },
+  "Durable": {
+    "Text": "Durable"
+  },
+  "ResourceFightExpert": {
+    "Text": "Objective Fight Expert"
+  },
+  "DebuffResistance": {
+    "Text": "Debuff Resistance"
+  },
+  "DispelDebuff": {
+    "Text": "Dispel Debuff"
+  },
+  "AttributeGrowth": {
+    "Text": "Attribute Growth"
+  }
+}

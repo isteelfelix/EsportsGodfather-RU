@@ -1,0 +1,30 @@
+{
+  "0": {
+    "Name": "Cybercafe Owner",
+    "Desc": ""
+  },
+  "1": {
+    "Name": "Academy Trainer",
+    "Desc": "Initial Training Point and award of promoting to next Tier are reduced by 10."
+  },
+  "2": {
+    "Name": "Tactical Assistant",
+    "Desc": "Free purchase -1 of Hero Skill Training, Hero Pool Expansion, and Athlete Card Replacement."
+  },
+  "3": {
+    "Name": "Second-tier Coach",
+    "Desc": "[color=#F9D903]Draft CD[/color] mechanism is applied.\nIncrease the cost of unlocking slots and Reroll in Extra Training by 20%."
+  },
+  "4": {
+    "Name": "Strategy Master",
+    "Desc": "The slots of Hero Pool Expansion and Athlete Card Replacement are reduced by 1."
+  },
+  "5": {
+    "Name": "Champion Mentor",
+    "Desc": "Reduce match rewards, the upper and lower limits of 'Gain Training Points' course rewards by 20%."
+  },
+  "6": {
+    "Name": "E-Sports Godfather",
+    "Desc": "Unlock [color=#F9D903]World Championship[/color]. Adding Hero skills costs 15% more."
+  }
+}

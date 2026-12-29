@@ -1,0 +1,299 @@
+{
+  "RC001_0_1": {
+    "Description": "Wow, the average damage in this match is terrifying!"
+  },
+  "RC001_0_2": {
+    "Description": "{Athlete}: Give me a bit more economy, and I can burst the opponents faster."
+  },
+  "RC001_0_3": {
+    "Description": "How did {Athlete} manage to deal such damage?"
+  },
+  "RC001_0_4": {
+    "Description": "The average damage in this match really doesn't hold up without focusing on {Athlete}."
+  },
+  "RC001_0_5": {
+    "Description": "{Athlete}: My mind is filled with one thing, dealing damage."
+  },
+  "RC001_1_1": {
+    "Description": "Despite leaving a strong impression in matches, {Athlete} seems to fall a bit short when it comes to average damage output."
+  },
+  "RC001_1_2": {
+    "Description": "{Athlete}'s gaming skills are truly commendable, but it's a bit regrettable that the damage performance doesn't seem to shine as brightly."
+  },
+  "RC001_1_3": {
+    "Description": "In matches, {Athlete} consistently demonstrates excellent teamwork, but, honestly, the individual damage output might need a bit of a boost."
+  },
+  "RC001_1_4": {
+    "Description": "{Athlete} always steps up in crucial moments, but having a higher average damage would make the performance even more perfect."
+  },
+  "RC001_1_5": {
+    "Description": "Perhaps {Athlete} could put in a bit more effort in training, especially in terms of individual output, to compete more easily with other top players."
+  },
+  "RC002_0_1": {
+    "Description": "This farming efficiency could teach me for years."
+  },
+  "RC002_0_2": {
+    "Description": "No wonder friends who've watched the matches told me {Athlete}'s last-hitting is a work of art."
+  },
+  "RC002_0_3": {
+    "Description": "How about releasing a tutorial sometime? Everyone wants to learn how you farm so efficiently."
+  },
+  "RC002_0_4": {
+    "Description": "I can never figure out where {Athlete} gets all that extra economy in every game."
+  },
+  "RC002_0_5": {
+    "Description": "Is {Athlete} off mining gold somewhere? The farming is just that exceptional."
+  },
+  "RC002_1_1": {
+    "Description": "{Athlete} performs quite impressively in the game, but seems to lack a bit in terms of farm capabilities."
+  },
+  "RC002_1_2": {
+    "Description": "Although {Athlete}'s maneuvers appear flashy, there always seems to be a tight budget, limiting the full potential of farm."
+  },
+  "RC002_1_3": {
+    "Description": "In terms of teamwork, {Athlete} shows good coordination with teammates, but there's a sense that farm is not keeping up with the pace."
+  },
+  "RC002_1_4": {
+    "Description": "{Athlete}'s technical skills are indeed top-notch; however, it appears that there is room for improvement in farm development."
+  },
+  "RC002_1_5": {
+    "Description": "Perhaps {Athlete} could consider adjusting the training focus, especially in terms of farm; this might enhance competitiveness."
+  },
+  "RC003_0_1": {
+    "Description": "In these recent matches, the opponents must feel like {Athlete} is everywhere, initiating team fights like a ghost."
+  },
+  "RC003_0_2": {
+    "Description": "A quintessential team-fighting engine."
+  },
+  "RC003_0_3": {
+    "Description": "That's what you call maximum teamfight participation."
+  },
+  "RC003_0_4": {
+    "Description": "It's so hectic; whenever there's a team fight, you can bet {Athlete} is right there."
+  },
+  "RC003_0_5": {
+    "Description": "With such a high participation rate in team fights, even the production minions on the opposing team would feel outclassed."
+  },
+  "RC003_1_1": {
+    "Description": "{Athlete} seems to prefer going solo and isn't as frequently seen in team fights."
+  },
+  "RC003_1_2": {
+    "Description": "In matches, I occasionally notice that {Athlete} leans more towards independent engagements rather than actively participating in team collaborations."
+  },
+  "RC003_1_3": {
+    "Description": "{Athlete} appears to have a preference for finding opportunities for solo plays on the map, resulting in a relatively lower involvement in team fights."
+  },
+  "RC003_1_4": {
+    "Description": "There are moments when it feels like {Athlete} is more inclined towards individual performances, with fewer opportunities for team cooperation."
+  },
+  "RC003_1_5": {
+    "Description": "In our observations during matches, {Athlete} may prioritize personal contributions, showing less inclination to frequently join in large-scale team battles."
+  },
+  "RC004_0_1": {
+    "Description": "Having {Athlete} in team fights ensures stability."
+  },
+  "RC004_0_2": {
+    "Description": "During matches, I just know that as long as {Athlete} is present in the team fight, victory is almost guaranteed."
+  },
+  "RC004_0_3": {
+    "Description": "A reliable expert in team fighting."
+  },
+  "RC004_0_4": {
+    "Description": "it's as if winning team fights comes naturally."
+  },
+  "RC004_0_5": {
+    "Description": "Bringing {Athlete} into the fray is like winning half the battle in team fights."
+  },
+  "RC004_1_1": {
+    "Description": "Sometimes, it seems like {Athlete} might be more inclined towards individual performances, and there might be a need for some adjustments in terms of team fights."
+  },
+  "RC004_1_2": {
+    "Description": "The win rate for {Athlete} in team fights doesn't appear as impressive as their individual records."
+  },
+  "RC004_1_3": {
+    "Description": "Perhaps due to fewer opportunities for team cooperation, {Athlete}'s win rate in team fights is relatively lower."
+  },
+  "RC004_1_4": {
+    "Description": "They excel in one-on-one fights, but seem less effective in teamfights."
+  },
+  "RC004_1_5": {
+    "Description": "{Athlete} seems to enjoy showcasing individual heroics, and there might be a slight lack of control in terms of team fights."
+  },
+  "RC005_0_1": {
+    "Description": "Opponents might feel like killing you in team fights is harder than winning the game itself."
+  },
+  "RC005_0_2": {
+    "Description": "{Athlete}: \"We can lose team fights, but I must survive.\""
+  },
+  "RC005_0_3": {
+    "Description": "So resilient that taking down {Athlete} is tougher than winning a team fight."
+  },
+  "RC005_0_4": {
+    "Description": "{Athlete} stands as the cornerstone of stability in team fights."
+  },
+  "RC005_0_5": {
+    "Description": "One of the rare players whose survival rate in team fights is off the charts."
+  },
+  "RC005_1_1": {
+    "Description": "{Athlete} can be a bit adventurous in team fights, but the damage output is still impressive."
+  },
+  "RC005_1_2": {
+    "Description": "In team fights, {Athlete}'s survival rate may not be high, but the other abilities are decent."
+  },
+  "RC005_1_3": {
+    "Description": "While {Athlete}'s team fight survival rate is average, the individual skills are commendable."
+  },
+  "RC005_1_4": {
+    "Description": "Although {Athlete} is prone to being focused in team fights, he still manages to make an impact."
+  },
+  "RC005_1_5": {
+    "Description": "{Athlete} can be a bit aggressive in team fights, but it's this style that adds excitement to the game."
+  },
+  "RC006_0_1": {
+    "Description": "{Athlete} has an incredible execution capability, always actively engaged in actions."
+  },
+  "RC006_0_2": {
+    "Description": "The presence is so strong; even the broadcast frequently focuses on {Athlete}'s screen during matches."
+  },
+  "RC006_0_3": {
+    "Description": "It feels like in these recent games, the tempo is consistently set by {Athlete}, showcasing a true team leader's aura."
+  },
+  "RC006_0_4": {
+    "Description": "Watching {Athlete} effortlessly navigate through matches, it's evident that tactical decisions are well-organized and solid."
+  },
+  "RC006_0_5": {
+    "Description": "When it comes to executing strategic decisions, many players pale in comparison to {Athlete}."
+  },
+  "RC006_1_1": {
+    "Description": "{Athlete} may be somewhat low-key in the game, but the contributions are substantial."
+  },
+  "RC006_1_2": {
+    "Description": "{Athlete} may not have a high profile, but he still steps up in crucial moments."
+  },
+  "RC006_1_3": {
+    "Description": "In the game, {Athlete} might not be flashy, but he silently contributes to the team."
+  },
+  "RC006_1_4": {
+    "Description": "{Athlete} is relatively low-key in the game, but he quietly puts in the effort behind the scenes."
+  },
+  "RC006_1_5": {
+    "Description": "Perhaps {Athlete} doesn't stand out in the game, but the role remains crucial."
+  },
+  "RC007_0_1": {
+    "Description": "Facing {Athlete} feels like there are ants crawling on you, occasionally delivering a sting."
+  },
+  "RC007_0_2": {
+    "Description": "With such high damage output, if I were against {Athlete}, I doubt I'd have many turns in the lane where I'd stay at full health."
+  },
+  "RC007_0_3": {
+    "Description": "{Athlete}'s lane opponent: \"How am I supposed to play when I'm always low on health?\""
+  },
+  "RC007_1_1": {
+    "Description": "{Athlete}'s individual damage in the game seems somewhat not enough."
+  },
+  "RC007_1_2": {
+    "Description": "{Athlete} prioritizes other aspects, but the individual matchup damage is a bit lacking."
+  },
+  "RC007_1_3": {
+    "Description": "{Athlete} might place more emphasis on teamwork; individual matchup damage doesn't stand out."
+  },
+  "RC008_0_1": {
+    "Description": "Against {Athlete}, I just don't feel like playing anymore; the pressure is so intense that I can't even leave my turret."
+  },
+  "RC008_0_2": {
+    "Description": "Bold assumption: in ranked matches, encountering {Athlete} in the lane probably means spending half the time on the phone."
+  },
+  "RC008_0_3": {
+    "Description": "If it's a one-on-one situation with {Athlete}, I'd likely consider it totally unfair."
+  },
+  "RC008_1_1": {
+    "Description": "In terms of individual matchups, {Athlete} seems to be a bit behind in the kill count."
+  },
+  "RC008_1_2": {
+    "Description": "{Athlete} might need a few more kills in direct confrontations with opponents during the game."
+  },
+  "RC008_1_3": {
+    "Description": "The kill count for {Athlete} appears to be somewhat insufficient in the one-on-one engagements with opponents."
+  },
+  "RC009_0_1": {
+    "Description": "It seems like {Athlete} is dominating with Dragon and Herald."
+  },
+  "RC009_1_1": {
+    "Description": "However, there might be room for improvement in {Athlete}'s preparation before resource fights."
+  },
+  "RC010_0_1": {
+    "Description": "Every gank initiated by {Athlete} seems to be a sure win."
+  },
+  "RC010_1_1": {
+    "Description": "{Athlete} still needs to improve at seizing opportunities."
+  },
+  "RC011_0_1": {
+    "Description": "Being a support, {Athlete} exhibits a powerful protective ability, making it difficult for the bot lane to be countered."
+  },
+  "RC011_1_1": {
+    "Description": "{Athlete}'s ability to protect teammates as Support could still improve."
+  },
+  "RC012_0_1": {
+    "Description": "{Athlete} perfectly fits the saying, \"Support determines the ceiling of the bot lane.\""
+  },
+  "RC012_1_1": {
+    "Description": "The {Athlete}'s bot lane combination seems a bit conservative."
+  },
+  "RC013": {
+    "Description": "Looking forward to {Athlete}'s performance in future!"
+  },
+  "RC014": {
+    "Description": "Wanna watch more you guys' games!"
+  },
+  "RC015": {
+    "Description": "I want to join your club and can I have a try?"
+  },
+  "RC016": {
+    "Description": "Comment here and become an original fan of {Athlete}."
+  },
+  "RC017": {
+    "Description": "Congratulations on advancing!"
+  },
+  "RC018": {
+    "Description": "Among so many clubs in the Challenger Series, I find this one appealing. Keep up the good work!"
+  },
+  "RC019": {
+    "Description": "I went to the venue to watch the game; the club has the potential to be a dark horse."
+  },
+  "RC020": {
+    "Description": "Oh wow, is this person my classmate?"
+  },
+  "RC021": {
+    "Description": "Although there are some minor flaws, the overall strength is decent."
+  },
+  "RC022": {
+    "Description": "If they play consistently, this team is likely to achieve high rankings in the future."
+  },
+  "RC023": {
+    "Description": "I bet a dollar that this team will win the next match."
+  },
+  "RC024": {
+    "Description": "How's the club's food?"
+  },
+  "RC025": {
+    "Description": "Better than my younger cousin."
+  },
+  "RC026": {
+    "Description": "Compared to other teams, this team is indeed different."
+  },
+  "RC027": {
+    "Description": "Thought they would get crushed by other teams, but they made it to qualification."
+  },
+  "RC028": {
+    "Description": "See you in the next league!"
+  },
+  "RC029": {
+    "Description": "That's the athlete I believed in! Pure class!"
+  },
+  "RC030": {
+    "Description": "No matter what others say, in my opinion, {Athlete} is the most promising in the entire competition region!"
+  },
+  "RC031": {
+    "Description": "{Athlete} is absolutely top-notch."
+  }
+}

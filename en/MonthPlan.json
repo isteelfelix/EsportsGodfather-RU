@@ -1,0 +1,508 @@
+{
+  "MP00001": {
+    "Name": "Circus (1)",
+    "Desc": "Use more heroes! Audience recalled that summer...",
+    "Title_Copper": "10<img-Ts_Src>",
+    "Desc_Copper": "Use 8 different heroes.",
+    "Title_Silver": "20<img-Ts_Src>",
+    "Desc_Silver": "Use 9 different heroes.",
+    "Title_Gold": "30<img-Ts_Src>",
+    "Desc_Gold": "Use 10 different heroes."
+  },
+  "MP00002": {
+    "Name": "Everything Is for Winning (1)",
+    "Desc": "Win more rather than win well！",
+    "Title_Copper": "10<img-Cs_Src>",
+    "Desc_Copper": "Achieve 1 victory.",
+    "Title_Silver": "20<img-Cs_Src>",
+    "Desc_Silver": "Achieve 2 victories.",
+    "Title_Gold": "30<img-Cs_Src>",
+    "Desc_Gold": "Achieve 3 victories."
+  },
+  "MP00003": {
+    "Name": "Dragon Hunting (1)",
+    "Desc": "Competition formula: The first dragon + The second dragon + The third dragon = Win.",
+    "Title_Copper": "10<img-Ts_Src>",
+    "Desc_Copper": "Achieve 4 victories of Dragon teamfight.",
+    "Title_Silver": "20<img-Ts_Src>",
+    "Desc_Silver": "Achieve 6 victories of Dragon teamfight.",
+    "Title_Gold": "30<img-Ts_Src>",
+    "Desc_Gold": "Achieve 8 victories of Dragon teamfight."
+  },
+  "MP00004": {
+    "Name": "Currency War (1)",
+    "Desc": "You and I are different: I have enough gold to activate each equipment but you don't have, so you cannot be as strong as me...",
+    "Title_Copper": "200 Farming exp",
+    "Desc_Copper": "Gain 20000 Gold in total.",
+    "Title_Silver": "400 Farming exp",
+    "Desc_Silver": "Gain 32000 Gold in total.",
+    "Title_Gold": "600 Farming exp",
+    "Desc_Gold": "Gain 40000 Gold in total."
+  },
+  "MP00005": {
+    "Name": "Unstoppable (1)",
+    "Desc": "More kill more audience. go and become their favorite!",
+    "Title_Copper": "150 followers for each athlete",
+    "Desc_Copper": "Achieve 15 kills in total.",
+    "Title_Silver": "200 followers for each athlete",
+    "Desc_Silver": "Achieve 25 kills in total.",
+    "Title_Gold": "300 followers for each athlete",
+    "Desc_Gold": "Achieve 30 kills in total."
+  },
+  "MP00006": {
+    "Name": "\"Numerical Games\"",
+    "Desc": "Any tactics are based on the execution of the athletes, well train their attributes!",
+    "Title_Copper": "20<img-Ts_Src>",
+    "Desc_Copper": "Improve athletes attributes by 20 levels in total.",
+    "Title_Silver": "40<img-Ts_Src>",
+    "Desc_Silver": "Improve athletes attributes by 30 levels in total.",
+    "Title_Gold": "60<img-Ts_Src>",
+    "Desc_Gold": "Improve athletes attributes by 40 levels in total."
+  },
+  "MP00007": {
+    "Name": "Superstar (1)",
+    "Desc": "\"Our athlete is in the line up of week everytime, what a superstar!\"",
+    "Title_Copper": "200 Mechanics exp",
+    "Desc_Copper": "Selected in the lineup of week for 1 athlete-time.",
+    "Title_Silver": "400 Mechanics exp",
+    "Desc_Silver": "Selected in the lineup of week for 3 athlete-times.",
+    "Title_Gold": "600 Mechanics exp",
+    "Desc_Gold": "Selected in the lineup of week for 5 athlete-times."
+  },
+  "MP00008": {
+    "Name": "Circus (2)",
+    "Desc": "Use more heroes! Audience recalled that summer...",
+    "Title_Copper": "Random C-rank Routine Training Course",
+    "Desc_Copper": "Use 8 different heroes.",
+    "Title_Silver": "Random C-rank Routine Training Course",
+    "Desc_Silver": "Use 10 different heroes.",
+    "Title_Gold": "Random B-rank Routine Training Course",
+    "Desc_Gold": "Use 13 different heroes."
+  },
+  "MP00009": {
+    "Name": "Unstoppable (2)",
+    "Desc": "More kill more audience. go and become their favorite!",
+    "Title_Copper": "200 Offense exp",
+    "Desc_Copper": "Achieve 10 kills in total.",
+    "Title_Silver": "400 Offense exp",
+    "Desc_Silver": "Achieve 15 kills in total.",
+    "Title_Gold": "600 Offense exp",
+    "Desc_Gold": "Achieve 20 kills in total."
+  },
+  "MP00010": {
+    "Name": "Everything Is for Winning (2)",
+    "Desc": "Win more rather than win well！",
+    "Title_Copper": "20<img-Cs_Src>",
+    "Desc_Copper": "Achieve 1 victory.",
+    "Title_Silver": "40<img-Cs_Src>",
+    "Desc_Silver": "Achieve 2 victories.",
+    "Title_Gold": "60<img-Cs_Src>",
+    "Desc_Gold": "Achieve 3 victories."
+  },
+  "MP00011": {
+    "Name": "Untouchable (1)",
+    "Desc": "\"I jump, I jump, I jump!\"",
+    "Title_Copper": "300 Defense exp",
+    "Desc_Copper": "Total death count does not exceed 20.",
+    "Title_Silver": "600 Defense exp",
+    "Desc_Silver": "Total death count does not exceed 16.",
+    "Title_Gold": "900 Defense exp",
+    "Desc_Gold": "Total death count does not exceed 14."
+  },
+  "MP00012": {
+    "Name": "Sweep the Board",
+    "Desc": "\"Win the objective teamfight, then take the opportunity to play an advertisement during the replay...\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00008}",
+    "Desc_Gold": "Win 8 objective teamfights."
+  },
+  "MP00013": {
+    "Name": "Dominator",
+    "Desc": "\"The athlete who scores many kills will definitely be interviewed after the match, with a close-up of the brand logo on their shirt...\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00079}",
+    "Desc_Gold": "There is 1 athlete getting 6 kills in a single game."
+  },
+  "MP00014": {
+    "Name": "Steal a March",
+    "Desc": "\"When the first blood is drawn, we will give a close-up of the athlete who made the kill, and the brand logo on their shirt will also be in the shot.\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00047}",
+    "Desc_Gold": "Gain First Blood for 2 times."
+  },
+  "MP00015": {
+    "Name": "First Dragon Blood",
+    "Desc": "\"The first victory of the Dragon teamfight is sure to trigger an outpouring of passion in the commentary. We can embed an advertisement within this commentary segment.\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00032}",
+    "Desc_Gold": "Achieve that \"Win first Dragon teamfight in a single game\" for 2 times."
+  },
+  "MP00016": {
+    "Name": "Turn around for You (1)",
+    "Desc": "Go win over the majority of the audience!",
+    "Title_Copper": "Random B-rank Routine Training Course",
+    "Desc_Copper": "Achieve that \"athletes receive a rating of at least 9\" for 2 times.",
+    "Title_Silver": "Random B-rank Routine Training Course",
+    "Desc_Silver": "Achieve that \"athletes receive a rating of at least 9\" for 4 times.",
+    "Title_Gold": "2 Random B-rank Routine Training Courses",
+    "Desc_Gold": "Achieve that \"athletes receive a rating of at least 9\" for 6 times."
+  },
+  "MP00017": {
+    "Name": "Swift Blow",
+    "Desc": "Maintain a tight offensive rhythm from the start of the game and seize control of the entire match!",
+    "Title_Copper": "300 Offense exp",
+    "Desc_Copper": "Achieved 2 kills before turn 45.",
+    "Title_Silver": "600 Offense exp",
+    "Desc_Silver": "Achieved 4 kills before turn 45.",
+    "Title_Gold": "900 Offense exp",
+    "Desc_Gold": "Achieved 6 kills before turn 45."
+  },
+  "MP00018": {
+    "Name": "Everything Is for Winning (3)",
+    "Desc": "Win more rather than win well！",
+    "Title_Copper": "40<img-Cs_Src>",
+    "Desc_Copper": "Achieve 1 victory.",
+    "Title_Silver": "50<img-Cs_Src>",
+    "Desc_Silver": "Achieve 2 victories.",
+    "Title_Gold": "60<img-Cs_Src>",
+    "Desc_Gold": "Achieve 3 victories."
+  },
+  "MP00019": {
+    "Name": "Circus (3)",
+    "Desc": "Use more heroes! Audience recalled that summer...",
+    "Title_Copper": "50<img-Ts_Src>",
+    "Desc_Copper": "Use 9 different heroes.",
+    "Title_Silver": "60<img-Ts_Src>",
+    "Desc_Silver": "Use 10 different heroes.",
+    "Title_Gold": "70<img-Ts_Src>",
+    "Desc_Gold": "Use 11 different heroes."
+  },
+  "MP00020": {
+    "Name": "Rapid Victory",
+    "Desc": "\"Savage crash, perfect for watching while eating instant noodles.\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00051}",
+    "Desc_Gold": "Achieve 1 victory before turn 50."
+  },
+  "MP00021": {
+    "Name": "The Speed Legend: First Blood",
+    "Desc": "\"I just went to the bathroom and missed the first blood?\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00070}",
+    "Desc_Gold": "Achieve 1 First Blood  before turn 20."
+  },
+  "MP00022": {
+    "Name": "Silence Haters",
+    "Desc": "Conquer everyone with a spectacular performance, including both your admirers and detractors.",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00076}",
+    "Desc_Gold": "Athlete receives the MVP with a rating of at least 9.5."
+  },
+  "MP00023": {
+    "Name": "Pet Dragon",
+    "Desc": "\"Sorry, no dragon for you.\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00053}",
+    "Desc_Gold": "Achieve 100% win rate of Dragon teamfight during this month."
+  },
+  "MP00024": {
+    "Name": "Overall Gap",
+    "Desc": "\"With such a huge lead in money during the match, it's time for a close-up, and let's slip in an advertisement while we're at it...\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00019_1}",
+    "Desc_Gold": "At turn 45 of a single game, at least 3 athletes have a Gold lead of at least 1000 over their lane opponents."
+  },
+  "MP00025": {
+    "Name": "Heavy Firepower",
+    "Desc": "\"That‘s tons of damage! Don't forget to drop a few words about the advertisement during the post-match interview.\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00009}",
+    "Desc_Gold": "An athlete averages at least 100 damage per turn in a single game."
+  },
+  "MP00026": {
+    "Name": "Demolition Team",
+    "Desc": "\"After destroying numerous turrets, the director will definitely cut to the analysis room, so we can display a sponsor's poster there...\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00071}",
+    "Desc_Gold": "Destroy all enemy outer turrets within 50 turns."
+  },
+  "MP00027": {
+    "Name": "Instant Explosion",
+    "Desc": "\"When a solo kill occurs, we'll give the athlete who made the kill a close-up, and that's when the brand logo on their clothing will be highlighted.\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00024}",
+    "Desc_Gold": "Achieve 2 solo kills."
+  },
+  "MP00028": {
+    "Name": "Everything Is for Winning (4)",
+    "Desc": "Win more rather than win well！",
+    "Title_Copper": "80<img-Cs_Src>",
+    "Desc_Copper": "Achieve 1 victory.",
+    "Title_Silver": "90<img-Cs_Src>",
+    "Desc_Silver": "Achieve 2 victories.",
+    "Title_Gold": "100<img-Cs_Src>",
+    "Desc_Gold": "Achieve 3 victories."
+  },
+  "MP00029": {
+    "Name": "Quick Match",
+    "Desc": "As long as it's possible, you should finish the match as quickly as possible, giving the opponents no chance!",
+    "Title_Copper": "1000 Offense exp",
+    "Desc_Copper": "Achieve 1 victory within 60 turns.",
+    "Title_Silver": "1500 Offense exp",
+    "Desc_Silver": "Achieve 2 victories within 60 turns.",
+    "Title_Gold": "2000 Offense exp",
+    "Desc_Gold": "Achieve 3 victories within 60 turns."
+  },
+  "MP00030": {
+    "Name": "Surplus (1)",
+    "Desc": "Get more kills, die less, and avoid one-for-one trades.",
+    "Title_Copper": "1000 Reflex exp",
+    "Desc_Copper": "Total kills this month are at least 4 more than total deaths.",
+    "Title_Silver": "1500 Reflex exp",
+    "Desc_Silver": "Total kills this month are at least 6 more than total deaths.",
+    "Title_Gold": "2000 Reflex exp",
+    "Desc_Gold": "Total kills this month are at least 8 more than total deaths."
+  },
+  "MP00031": {
+    "Name": "Unstoppable (3)",
+    "Desc": "More kill more audience. go and become their favorite!",
+    "Title_Copper": "1200 followers for each athlete",
+    "Desc_Copper": "Achieve 15 kills in total.",
+    "Title_Silver": "1500 followers for each athlete",
+    "Desc_Silver": "Achieve 25 kills in total.",
+    "Title_Gold": "2000 followers for each athlete",
+    "Desc_Gold": "Achieve 30 kills in total."
+  },
+  "MP00032": {
+    "Name": "Superstar (2)",
+    "Desc": "Our athlete is in the line up of week everytime, what a superstar!",
+    "Title_Copper": "1000 Mechanics exp",
+    "Desc_Copper": "Selected in the lineup of week for 1 athlete-time.",
+    "Title_Silver": "1500 Mechanics exp",
+    "Desc_Silver": "Selected in the lineup of week for 3 athlete-times.",
+    "Title_Gold": "2000 Mechanics exp",
+    "Desc_Gold": "Selected in the lineup of week for 5 athlete-times."
+  },
+  "MP00033": {
+    "Name": "Turn around for You (2)",
+    "Desc": "Go win over the majority of the audience!",
+    "Title_Copper": "Random A-rank Routine Training Course",
+    "Desc_Copper": "Achieve that \"athletes receive a rating of at least 9\" for 3 times.",
+    "Title_Silver": "Random A-rank Routine Training Course",
+    "Desc_Silver": "Achieve that \"athletes receive a rating of at least 9\" for 5 times.",
+    "Title_Gold": "Random S-rank Routine Training Course",
+    "Desc_Gold": "Achieve that \"athletes receive a rating of at least 9\" for 7 times."
+  },
+  "MP00034": {
+    "Name": "One Way North",
+    "Desc": "Leading the entire time, the least suspenseful episode.",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00078}",
+    "Desc_Gold": "Lead the team gold ahead throughout a single game."
+  },
+  "MP00035": {
+    "Name": "The Speed Legend: FB Turret",
+    "Desc": "\"Pushing this fast? The lane difference is just too big.\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00069}",
+    "Desc_Gold": "Achieve 1 Turret First Blood before turn 25."
+  },
+  "MP00036": {
+    "Name": "Safety First",
+    "Desc": "If you can, try to preserve your KDA...",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00010}",
+    "Desc_Gold": "Win a single game with at least 4 allied athletes recording no deaths."
+  },
+  "MP00037": {
+    "Name": "Root out",
+    "Desc": "\"The hunt begins...\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00082}",
+    "Desc_Gold": "Achieve 20 kills in total."
+  },
+  "MP00038": {
+    "Name": "Perfect Performance",
+    "Desc": "\"A player performing so remarkably will surely be interviewed, providing an opportunity for some additional promotion...\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00084}",
+    "Desc_Gold": "In a single game, an athlete achieves both a KDA of at least 7 and a rating of at least 9."
+  },
+  "MP00039": {
+    "Name": "Never Miss",
+    "Desc": "Secure a flawless victory, and you'll definitely win the title of Team of the Month, giving us a chance to showcase the sponsor's logo.",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00083}",
+    "Desc_Gold": "Win all games during this month."
+  },
+  "MP00040": {
+    "Name": "Far ahead",
+    "Desc": "\"The extent of our economic lead mirrors the gap between us and our competitors, which is the perfect advertisement.\"",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00087}",
+    "Desc_Gold": "Achieve 15000 Gold Diff. in total."
+  },
+  "MP00041": {
+    "Name": "Tycoon",
+    "Desc": "Crushing the economy aligns perfectly with the sponsor's image, providing subtle yet effective advertising.",
+    "Title_Copper": "",
+    "Desc_Copper": "",
+    "Title_Silver": "",
+    "Desc_Silver": "",
+    "Title_Gold": "Unlock Medal: {m:MD00050}",
+    "Desc_Gold": "Gain 160000 Gold in total."
+  },
+  "MP00042": {
+    "Name": "Circus (4)",
+    "Desc": "Use more heroes! Audience recalled that summer...",
+    "Title_Copper": "80<img-Ts_Src>",
+    "Desc_Copper": "Use 10 different heroes.",
+    "Title_Silver": "100<img-Ts_Src>",
+    "Desc_Silver": "Use 12 different heroes.",
+    "Title_Gold": "150<img-Ts_Src>",
+    "Desc_Gold": "Use 15 different heroes."
+  },
+  "MP00043": {
+    "Name": "Everything Is for Winning (5)",
+    "Desc": "Win more rather than win well！",
+    "Title_Copper": "80<img-Cs_Src>",
+    "Desc_Copper": "Achieve 2 victories.",
+    "Title_Silver": "100<img-Cs_Src>",
+    "Desc_Silver": "Achieve 3 victories.",
+    "Title_Gold": "150<img-Cs_Src>",
+    "Desc_Gold": "Achieve 4 victories."
+  },
+  "MP00044": {
+    "Name": "Dragon Hunting (2)",
+    "Desc": "Competition formula: The first dragon + The second dragon + The third dragon = Win.",
+    "Title_Copper": "80<img-Ts_Src>",
+    "Desc_Copper": "Achieve 5 victories of Dragon teamfight.",
+    "Title_Silver": "100<img-Ts_Src>",
+    "Desc_Silver": "Achieve 6 victories of Dragon teamfight.",
+    "Title_Gold": "150<img-Ts_Src>",
+    "Desc_Gold": "Achieve 8 victories of Dragon teamfight."
+  },
+  "MP00045": {
+    "Name": "Currency War (2)",
+    "Desc": "You and I are different: I have enough gold to activate each equipment but you don't have, so you cannot be as strong as me...",
+    "Title_Copper": "1200 Farming exp",
+    "Desc_Copper": "Gain 100000 Gold in total.",
+    "Title_Silver": "1500 Farming exp",
+    "Desc_Silver": "Gain 120000 Gold in total.",
+    "Title_Gold": "2500 Farming exp",
+    "Desc_Gold": "Gain 150000 Gold in total."
+  },
+  "MP00046": {
+    "Name": "Unstoppable (4)",
+    "Desc": "More kill more audience. go and become their favorite!",
+    "Title_Copper": "1500 followers for each athlete",
+    "Desc_Copper": "Achieve 15 kills in total.",
+    "Title_Silver": "2000 followers for each athlete",
+    "Desc_Silver": "Achieve 25 kills in total.",
+    "Title_Gold": "2500 followers for each athlete",
+    "Desc_Gold": "Achieve 30 kills in total."
+  },
+  "MP00047": {
+    "Name": "Superstar (3)",
+    "Desc": "Our athlete is in the line up of week everytime, what a superstar!",
+    "Title_Copper": "1200 Mechanics exp",
+    "Desc_Copper": "Selected in the lineup of week for 1 athlete-time.",
+    "Title_Silver": "1500 Mechanics exp",
+    "Desc_Silver": "Selected in the lineup of week for 3 athlete-times.",
+    "Title_Gold": "2500 Mechanics exp",
+    "Desc_Gold": "Selected in the lineup of week for 5 athlete-times."
+  },
+  "MP00048": {
+    "Name": "Surplus (2)",
+    "Desc": "Get more kills, die less, and avoid one-for-one trades.",
+    "Title_Copper": "1200 Reflex exp",
+    "Desc_Copper": "Total kills this month are at least 4 more than total deaths.",
+    "Title_Silver": "1500 Reflex exp",
+    "Desc_Silver": "Total kills this month are at least 6 more than total deaths.",
+    "Title_Gold": "2500 Reflex exp",
+    "Desc_Gold": "Total kills this month are at least 8 more than total deaths."
+  },
+  "MP00049": {
+    "Name": "Unstoppable (5)",
+    "Desc": "More kill more audience. go and become their favorite!",
+    "Title_Copper": "1200 Offense exp",
+    "Desc_Copper": "Achieve 16 kills in total.",
+    "Title_Silver": "1500 Offense exp",
+    "Desc_Silver": "Achieve 20 kills in total.",
+    "Title_Gold": "2500 Offense exp",
+    "Desc_Gold": "Achieve 24 kills in total."
+  },
+  "MP00050": {
+    "Name": "Untouchable (2)",
+    "Desc": "I jump, I jump, I jump!",
+    "Title_Copper": "1200 Defense exp",
+    "Desc_Copper": "Total death count does not exceed 18.",
+    "Title_Silver": "1500 Defense exp",
+    "Desc_Silver": "Total death count does not exceed 14.",
+    "Title_Gold": "2500 Defense exp",
+    "Desc_Gold": "Total death count does not exceed 12."
+  },
+  "MP00051": {
+    "Name": "Never Miss",
+    "Desc": "Secure a flawless victory, and you'll definitely win the title of Team of the Month, giving us a chance to showcase the sponsor's logo.",
+    "Title_Gold": "400<img-Cs_Src>",
+    "Desc_Gold": "Win all games during this month."
+  }
+}

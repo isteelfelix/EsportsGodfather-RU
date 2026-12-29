@@ -1,0 +1,359 @@
+{
+  "AT0000": {
+    "Name": "Novice"
+  },
+  "Title1_1": {
+    "Name": "Dragon Apprentice"
+  },
+  "Title1_2": {
+    "Name": "Dragon Apprentice"
+  },
+  "Title1_3": {
+    "Name": "Dragon Hunter"
+  },
+  "Title1_4": {
+    "Name": "Dragon Hunter"
+  },
+  "Title1_5": {
+    "Name": "Dragon Slayer"
+  },
+  "Title2_1": {
+    "Name": "DPS Basics"
+  },
+  "Title2_2": {
+    "Name": "DPS Basics"
+  },
+  "Title2_3": {
+    "Name": "DMG Expert"
+  },
+  "Title2_4": {
+    "Name": "DMG Expert"
+  },
+  "Title2_5": {
+    "Name": "DPS Machine"
+  },
+  "Title3_1": {
+    "Name": "DPS Basic"
+  },
+  "Title3_2": {
+    "Name": "DPS Basic"
+  },
+  "Title3_3": {
+    "Name": "DMG Expert"
+  },
+  "Title3_4": {
+    "Name": "DMG Expert"
+  },
+  "Title3_5": {
+    "Name": "DPS Machine"
+  },
+  "Title4_1": {
+    "Name": "Steely Gaze"
+  },
+  "Title4_2": {
+    "Name": "Steely Gaze"
+  },
+  "Title4_3": {
+    "Name": "Team Barrier"
+  },
+  "Title4_4": {
+    "Name": "Team Barrier"
+  },
+  "Title4_5": {
+    "Name": "Durability Expert"
+  },
+  "Title5_1": {
+    "Name": "Rookie"
+  },
+  "Title5_2": {
+    "Name": "Star"
+  },
+  "Title5_3": {
+    "Name": "Supernova"
+  },
+  "Title6_1": {
+    "Name": "Team Core"
+  },
+  "Title6_2": {
+    "Name": "Core Player"
+  },
+  "Title6_3": {
+    "Name": "Core Player"
+  },
+  "Title7_1": {
+    "Name": "Backbone"
+  },
+  "Title7_2": {
+    "Name": "Climbing Up"
+  },
+  "Title7_3": {
+    "Name": "League Peak"
+  },
+  "Title8_1": {
+    "Name": "Intern Reaper"
+  },
+  "Title8_2": {
+    "Name": "Proxy Reaper"
+  },
+  "Title8_3": {
+    "Name": "True Reaper"
+  },
+  "Title8_4": {
+    "Name": "Intern Reaper"
+  },
+  "Title8_5": {
+    "Name": "Proxy Reaper"
+  },
+  "Title8_6": {
+    "Name": "Death Entity"
+  },
+  "Title8_7": {
+    "Name": "Death Intern"
+  },
+  "Title8_8": {
+    "Name": "Proxy Death"
+  },
+  "Title8_9": {
+    "Name": "Death Entity"
+  },
+  "Title9_1": {
+    "Name": "Killing Sense"
+  },
+  "Title9_2": {
+    "Name": "Survivalist"
+  },
+  "Title9_3": {
+    "Name": "Unbreakable"
+  },
+  "Title9_4": {
+    "Name": "Killer Instinct"
+  },
+  "Title9_5": {
+    "Name": "Survivalist"
+  },
+  "Title9_6": {
+    "Name": "Unbreakable"
+  },
+  "Title9_7": {
+    "Name": "Killing Intent"
+  },
+  "Title9_8": {
+    "Name": "Survivalist"
+  },
+  "Title9_9": {
+    "Name": "Unbreakable"
+  },
+  "Title10_1": {
+    "Name": "Battle Enthusiast"
+  },
+  "Title10_2": {
+    "Name": "Battle Maniac"
+  },
+  "Title10_3": {
+    "Name": "Blood of Fight"
+  },
+  "Title10_4": {
+    "Name": "Battle Zeal"
+  },
+  "Title10_5": {
+    "Name": "Fight Maniac"
+  },
+  "Title10_6": {
+    "Name": "Blood of Fight"
+  },
+  "Title10_7": {
+    "Name": "Battle Zeal"
+  },
+  "Title10_8": {
+    "Name": "Battle Maniac"
+  },
+  "Title10_9": {
+    "Name": "Battle Blood"
+  },
+  "Title11_1": {
+    "Name": "First Blood Fanatic"
+  },
+  "Title11_2": {
+    "Name": "First Blood Maniac"
+  },
+  "Title11_3": {
+    "Name": "Blood Count"
+  },
+  "Title11_4": {
+    "Name": "First Blood Fanatic"
+  },
+  "Title11_5": {
+    "Name": "First Blood Maniac"
+  },
+  "Title11_6": {
+    "Name": "Blood Count"
+  },
+  "Title11_7": {
+    "Name": "First Blood Fanatic"
+  },
+  "Title11_8": {
+    "Name": "First Blood Maniac"
+  },
+  "Title11_9": {
+    "Name": "Blood Count"
+  },
+  "Title12_1": {
+    "Name": "Senior Member"
+  },
+  "Title12_2": {
+    "Name": "Team Core"
+  },
+  "Title12_3": {
+    "Name": "Team Veteran"
+  },
+  "Title13_1": {
+    "Name": "Rookie"
+  },
+  "Title13_2": {
+    "Name": "Pro Athlete"
+  },
+  "Title13_3": {
+    "Name": "Pro Athlete"
+  },
+  "Title13_4": {
+    "Name": "Pro Athlete"
+  },
+  "Title14_1": {
+    "Name": "Playoffs MVP"
+  },
+  "Title14_2": {
+    "Name": "Playoffs MVP"
+  },
+  "Title14_3": {
+    "Name": "Playoffs MVP"
+  },
+  "Title15_1": {
+    "Name": "Regular MVP"
+  },
+  "Title15_2": {
+    "Name": "Regular MVP"
+  },
+  "Title15_3": {
+    "Name": "Regular MVP"
+  },
+  "Title16_1": {
+    "Name": "Expert User"
+  },
+  "Title16_2": {
+    "Name": "Specialist"
+  },
+  "Title16_3": {
+    "Name": "Master User"
+  },
+  "Title17_1": {
+    "Name": "Award Winner"
+  },
+  "Title17_2": {
+    "Name": "Award Winner"
+  },
+  "Title17_3": {
+    "Name": "Superstar"
+  },
+  "Title17_4": {
+    "Name": "Superstar"
+  },
+  "Title17_5": {
+    "Name": "Lifetime Honor Athlete"
+  },
+  "Title18_1": {
+    "Name": "Pinnacle"
+  },
+  "Title18_2": {
+    "Name": "Perfect Realm"
+  },
+  "Title18_3": {
+    "Name": "Beyond Limits"
+  },
+  "Title19_1": {
+    "Name": "Hero Spoon"
+  },
+  "Title19_2": {
+    "Name": "Hero Pool"
+  },
+  "Title19_3": {
+    "Name": "Hero Pool"
+  },
+  "Title19_4": {
+    "Name": "Hero Pool"
+  },
+  "Title19_5": {
+    "Name": "All Heroes Challenge"
+  },
+  "Title20_1": {
+    "Name": "Conqueror"
+  },
+  "Title21_1": {
+    "Name": "Chosen One"
+  },
+  "Title22_1": {
+    "Name": "Immortal"
+  },
+  "Title23_1": {
+    "Name": "War King"
+  },
+  "Title24_1": {
+    "Name": "Supreme Nine"
+  },
+  "Title25_1": {
+    "Name": "Capital Control"
+  },
+  "Title26_1": {
+    "Name": "Doomsday"
+  },
+  "Title27_1": {
+    "Name": "Distinguished"
+  },
+  "Title28_1": {
+    "Name": "Full Fire"
+  },
+  "Title29_1": {
+    "Name": "Captain"
+  },
+  "Title29_2": {
+    "Name": "Captain"
+  },
+  "Title29_3": {
+    "Name": "Captain"
+  },
+  "Title30_2": {
+    "Name": "Streak Breaker"
+  },
+  "Title30_3": {
+    "Name": "Streak Breaker"
+  },
+  "Title30_4": {
+    "Name": "Streak Breaker"
+  },
+  "Title31_1": {
+    "Name": "MVP of The Worlds"
+  },
+  "Title31_2": {
+    "Name": "Hall of Fame No. {value}"
+  },
+  "Title32_0": {
+    "Name": "Star of the World Championship"
+  },
+  "Title32_1": {
+    "Name": "World-Class Athlete"
+  },
+  "Title32_2": {
+    "Name": "Champion of The Worlds"
+  },
+  "Title8_10": {
+    "Name": "Lord of Death"
+  },
+  "Title9_10": {
+    "Name": "Immortal Warrior"
+  },
+  "Title10_10": {
+    "Name": "God of Battle"
+  },
+  "Title11_10": {
+    "Name": "Master of Blood"
+  }
+}

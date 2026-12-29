@@ -1,0 +1,17 @@
+{
+  "Top": {
+    "Name": "Top"
+  },
+  "Mid": {
+    "Name": "Mid"
+  },
+  "Adc": {
+    "Name": "Bot"
+  },
+  "Jug": {
+    "Name": "Jug"
+  },
+  "Sup": {
+    "Name": "Sup"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "TT00001": {
+    "Name": "Old Captain",
+    "Effect": "EXP gained from routine training increased by 6% for the team."
+  },
+  "TT00002": {
+    "Name": "Extremely Serious",
+    "Effect": "Gain 60% more Attribute EXP from intensive training."
+  },
+  "TT00003": {
+    "Name": "Sense of Honor",
+    "Effect": "Gain 150% more Attribute EXP from medals during post-match settlement."
+  },
+  "TT00004": {
+    "Name": "Youthful Face",
+    "Effect": "Retirement age is 99."
+  },
+  "TT00005": {
+    "Name": "Preaching",
+    "Effect": "Gain 200% more fans when winning a match."
+  },
+  "TT00006": {
+    "Name": "Enjoying Cheers",
+    "Effect": "At the end of a game, if the athlete gets MVP, the EXP gained is increased by 100%."
+  },
+  "TT00007": {
+    "Name": "Desire to Perform",
+    "Effect": "During post-match settlement, gain 12% more Attribute EXP for each medal."
+  },
+  "TT00008": {
+    "Name": "Stunning Beauty",
+    "Effect": "The athlete's fan count naturally grows every week (weekly current fan count * 4%, minimum gain of 20), and live broadcasting (intensive training) results in an additional 200% fan growth."
+  },
+  "TT00009": {
+    "Name": "Lazy Syndrome",
+    "Effect": "EXP gained from instensive training is reduced by 30%. EXP gained from game settlement is increased by 30%, and Hero Mastery EXP is increased by 1."
+  },
+  "TT00010": {
+    "Name": "Cheerful Youth",
+    "Effect": "During intensive training, add 15% to the calculated critical success chance, up to 100%."
+  },
+  "TT00011": {
+    "Name": "Morning Grumpiness",
+    "Effect": "During routine training, this athlete's Attribute EXP training in the first slot is 100% more effective. This does not increase extra bonuses provided by courses such as All-round Training Partner."
+  },
+  "TT00012": {
+    "Name": "Let's Eat First",
+    "Effect": "During routine training, this athlete's leftmost 2 slots cannot be used. Gain 100% more Attribute EXP from routine training."
+  },
+  "TT00013": {
+    "Name": "Tactical Mastermind",
+    "Effect": "4 cards appear during enlightenment."
+  },
+  "TT00014": {
+    "Name": "Practical Approach",
+    "Effect": "When winning a game, EXP gained is increased by 30%."
+  },
+  "TT00015": {
+    "Name": "Eager Learner",
+    "Effect": "EXP and Enlightenment progress gained are increased by 8%."
+  },
+  "TT00016": {
+    "Name": "Strong Luck",
+    "Effect": "Luck becomes especially good."
+  },
+  "TT00017": {
+    "Name": "Handsome",
+    "Effect": "Gain 30% more fans."
+  },
+  "TT00018": {
+    "Name": "Muscle Enthusiast",
+    "Effect": "EXP gained for offense and mechanic attributes is increased by 40%, but EXP for other attributes is reduced by 15%."
+  },
+  "TT00019": {
+    "Name": "Idol Aura",
+    "Effect": "This athlete gains 1% more Attribute EXP per 1000 fans, up to 100%."
+  },
+  "TT00020": {
+    "Name": "Devoted Training",
+    "Effect": "Fan count gain is reduced by 20%, and the effect of routine training is increased by 25%."
+  },
+  "TT00021": {
+    "Name": "Waiter",
+    "Effect": "When serving as a routine training partner, training partner effects increase by 50%."
+  },
+  "TT00022": {
+    "Name": "Otaku",
+    "Effect": "EXP gained from routine training increased by 20%."
+  },
+  "TT00023": {
+    "Name": "Hero \"Sea\"",
+    "Effect": "Each time hero mastery EXP is gained, an additional point is earned."
+  },
+  "TT00024": {
+    "Name": "Exceptional Insight",
+    "Effect": "After selecting a breakthrough task, immediately gain 75% of its required progress, rounded down to an integer."
+  },
+  "TT00025": {
+    "Name": "Excitement for the Arena",
+    "Effect": "Gain 175% more Attribute EXP during playoff post-match settlement."
+  },
+  "TT00026": {
+    "Name": "Social Butterfly",
+    "Effect": "Club Training Point gained increased by 10%."
+  },
+  "TT00027": {
+    "Name": "Dreamer"
+  },
+  "TT00028": {
+    "Name": "Progress Together"
+  },
+  "TT00030": {
+    "Name": "High-Profile Promotion",
+    "Effect": "Each successful breakthrough grants Coach Points to the club: D: 15, C: 30, B: 60, A: 120."
+  },
+  "TT00031": {
+    "Name": "We Are Family",
+    "Effect": "Each successful breakthrough grants Training Points to the club: D: 30, C: 60, B: 120, A: 225."
+  },
+  "TT00032": {
+    "Name": "Champion Dream",
+    "Effect": "When the club wins the playoffs or finishes the regular season in first place, a substantial amount of Coach Point is awarded (increasing with the league's level)."
+  },
+  "TT00033": {
+    "Name": "Deduction",
+    "Effect": "Whenever Hero Mastery EXP is gained, there is a 30% chance for every other hero to gain 1 Hero Mastery EXP. EXP gained from this effect cannot trigger Deduction again."
+  },
+  "TT00034": {
+    "Name": "Sympathetic Resonance",
+    "Effect": "Each successful breakthrough raises the Attribute cap by an additional 20%. This extra cap does not raise the Attribute threshold required for the next breakthrough."
+  },
+  "TT00035": {
+    "Name": "Well-Rounded Development",
+    "Effect": "The athlete gains 40% more EXP for the lowest attribute."
+  },
+  "TT00037": {
+    "Name": "King of the Scene",
+    "Effect": "The athlete's attribute EXP gained from scrimmage is increased by 50%, and Hero Mastery EXP is increased by 2."
+  },
+  "TT00038": {
+    "Name": "Part-Time Job",
+    "Effect": "During daily training, the farthest right slot for the athlete is fixed to \"Provide Training Point\"."
+  },
+  "TT00039": {
+    "Name": "Festival Celebrations",
+    "Effect": "During the week of a holiday, the athlete's gained attribute EXP is increased by 60%."
+  },
+  "TT00040": {
+    "Name": "Superb Thinking",
+    "Effect": "Gain EXP for all attributes when enlightenment."
+  },
+  "TT00041": {
+    "Name": "Role-Playing",
+    "Effect": "This athlete's intensive training costs -50% Training Points and grants +3 Hero Mastery."
+  },
+  "TT00042": {
+    "Name": "Wonderful Start",
+    "Effect": "If the first regular game of the month is won, the athlete's attribute EXP gained in that month is increased by 15%."
+  },
+  "TT00043": {
+    "Effect": "When participating in intensive training, the athlete consumes an additional 25% of Training Point and gains an extra 50% boost."
+  }
+}

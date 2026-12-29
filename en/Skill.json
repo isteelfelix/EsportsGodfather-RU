@@ -1,0 +1,392 @@
+{
+  "ST10001": {
+    "Desc": "Gain [buff_c]0.5[/color] Attack Power per level."
+  },
+  "ST10002": {
+    "Desc": "At the start of the game, gain [buff_c]5[/color] Attack Power."
+  },
+  "ST10003": {
+    "Desc": "Gain [buff_c]2[/color] Attack Power per kill, max [key_c]10[/color]."
+  },
+  "ST10004": {
+    "Desc": "Gain [buff_c]8[/color] Attack Power when participating in First Blood."
+  },
+  "ST10005": {
+    "Desc": "Gain [buff_c]1.5[/color] Attack Power each time a card deals damage, max [key_c]9[/color]."
+  },
+  "ST10006": {
+    "Desc": "Gain [buff_c]1[/color] Attack Power each time a card deals damage, max [key_c]12[/color]."
+  },
+  "ST10007": {
+    "Desc": "Gain [buff_c]1[/color] Attack Power for each kill or assist, max [key_c]8[/color]."
+  },
+  "ST10008": {
+    "Desc": "Gain [buff_c]12[/color] Attack Power at Turn [buff_c]70[/color]."
+  },
+  "ST10009": {
+    "Desc": "Gain [buff_c]6[/color] Max HP per level."
+  },
+  "ST10010": {
+    "Desc": "Gain [buff_c]12[/color] Max HP for every [key_c]10[/color] consecutive turns survived."
+  },
+  "ST10011": {
+    "Desc": "At the start of the game, gain [buff_c]50[/color] Max HP."
+  },
+  "ST10012": {
+    "Desc": "Gain [buff_c]0.25[/color] Attack Power and [buff_c]2.5[/color] Max HP per level."
+  },
+  "ST10013": {
+    "Desc": "Gain [buff_c]10[/color] Max HP for each kill or assist, max [key_c]80[/color]."
+  },
+  "ST10014": {
+    "Desc": "Gain [buff_c]1[/color] ATK and [buff_c]10[/color] Max HP per [key_c]1[/color] kill, up to [key_c]4[/color] ATK and [buff_c]40[/color] Max HP."
+  },
+  "ST10015": {
+    "Desc": "At the start of the game, gain [buff_c]1[/color] Armor."
+  },
+  "ST10016": {
+    "Desc": "At the start of the game, gain [buff_c]2%[/color] Critical Chance."
+  },
+  "ST10017": {
+    "Desc": "Gain [buff_c]1.5%[/color] Critical Chance per kill, max [key_c]6%[/color]."
+  },
+  "ST10018": {
+    "Desc": "At the start of the game, gain [buff_c]2.5%[/color] Farming Efficiency."
+  },
+  "ST10019": {
+    "Desc": "Gain [buff_c]5%[/color] Farming Efficiency at Turn [buff_c]50[/color]."
+  },
+  "ST10020": {
+    "Desc": "Gain [buff_c]4%[/color] Farming Efficiency when you have more Gold than your lane opponent."
+  },
+  "ST10021": {
+    "Desc": "Gain [buff_c]4%[/color] Farming Efficiency until first death."
+  },
+  "ST10022": {
+    "Desc": "Gain [buff_c]6%[/color] Farming Efficiency before Turn [buff_c]30[/color]."
+  },
+  "ST10023": {
+    "Desc": "At the start of the game, other ally athletes gain [buff_c]0.75%[/color] Farming Efficiency."
+  },
+  "ST10024": {
+    "Desc": "Gain [buff_c]5%[/color] Farming Efficiency while this athlete has the most Gold among all athletes."
+  },
+  "ST10025": {
+    "Desc": "Automatic harass chance +[debuff_c]1%[/color]."
+  },
+  "ST20001": {
+    "Desc": "Gain [buff_c]0.75[/color] Attack Power per level."
+  },
+  "ST20002": {
+    "Desc": "At the start of the game, gain [buff_c]6[/color] Attack Power."
+  },
+  "ST20003": {
+    "Desc": "Gain [buff_c]3[/color] Attack Power per kill, max [key_c]15[/color]."
+  },
+  "ST20004": {
+    "Desc": "Gain [buff_c]12[/color] Attack Power when participating in First Blood."
+  },
+  "ST20005": {
+    "Desc": "Gain [buff_c]6[/color] Attack Power and [buff_c]60[/color] Max HP when participating in First Blood."
+  },
+  "ST20006": {
+    "Desc": "Gain [buff_c]120[/color] Max HP when participating in First Blood."
+  },
+  "ST20007": {
+    "Desc": "Gain [buff_c]2[/color] Attack Power each time a card deals damage, max [key_c]10[/color]."
+  },
+  "ST20008": {
+    "Desc": "Gain [buff_c]1.5[/color] Attack Power each time a card deals damage, max [key_c]12[/color]."
+  },
+  "ST20009": {
+    "Desc": "Gain [buff_c]1.5[/color] Attack Power for each kill or assist, max [key_c]12[/color]."
+  },
+  "ST20010": {
+    "Desc": "Gain [buff_c]16[/color] Attack Power at Turn [buff_c]70[/color]."
+  },
+  "ST20011": {
+    "Desc": "Gain [buff_c]9[/color] Max HP per level."
+  },
+  "ST20012": {
+    "Desc": "Gain [buff_c]18[/color] Max HP for every [key_c]10[/color] consecutive turns survived."
+  },
+  "ST20013": {
+    "Desc": "At the start of the game, gain [buff_c]75[/color] Max HP."
+  },
+  "ST20014": {
+    "Desc": "Gain [buff_c]0.25[/color] Attack Power and [buff_c]5[/color] Max HP per level."
+  },
+  "ST20015": {
+    "Desc": "Gain [buff_c]0.5[/color] Attack Power and [buff_c]2.5[/color] Max HP per level."
+  },
+  "ST20016": {
+    "Desc": "Gain [buff_c]20[/color] Max HP for each kill or assist, max [key_c]140[/color]."
+  },
+  "ST20017": {
+    "Desc": "Gain [buff_c]2[/color] ATK and [buff_c]20[/color] Max HP per [key_c]1[/color] kill, up to [key_c]6[/color] ATK and [buff_c]60[/color] Max HP."
+  },
+  "ST20018": {
+    "Desc": "At the start of the game, gain [buff_c]1[/color] Armor and [buff_c]30[/color] Max HP."
+  },
+  "ST20019": {
+    "Desc": "At the start of the game, gain [buff_c]3%[/color] Critical Chance."
+  },
+  "ST20020": {
+    "Desc": "Gain [buff_c]2%[/color] Critical Chance per kill, max [key_c]8%[/color]."
+  },
+  "ST20021": {
+    "Desc": "At the start of the game, gain [buff_c]4%[/color] Farming Efficiency."
+  },
+  "ST20022": {
+    "Desc": "Gain [buff_c]7%[/color] Farming Efficiency at Turn [buff_c]50[/color]."
+  },
+  "ST20023": {
+    "Desc": "Gain [buff_c]7%[/color] Farming Efficiency when you have more Gold than your lane opponent."
+  },
+  "ST20024": {
+    "Desc": "Gain [buff_c]8%[/color] Farming Efficiency until first death."
+  },
+  "ST20025": {
+    "Desc": "Gain [buff_c]9%[/color] Farming Efficiency before Turn [buff_c]30[/color]."
+  },
+  "ST20026": {
+    "Desc": "At the start of the game, other ally athletes gain [buff_c]1%[/color] Farming Efficiency."
+  },
+  "ST20027": {
+    "Desc": "Gain [buff_c]8%[/color] Farming Efficiency while this athlete has the most Gold among all athletes."
+  },
+  "ST20028": {
+    "Desc": "Gain [buff_c]4%[/color] Critical Damage when Critical Chance is at least [key_c]25%[/color]."
+  },
+  "ST20029": {
+    "Desc": "At the start of the game, gain [buff_c]2%[/color] Critical Chance and [buff_c]2%[/color] Critical Damage."
+  },
+  "ST20030": {
+    "Desc": "Gain [buff_c]1[/color] Armor and [buff_c]10[/color] Max HP at level [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]."
+  },
+  "ST20031": {
+    "Desc": "Gain [buff_c]1[/color] Presence and [buff_c]10[/color] Max HP at level [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]."
+  },
+  "ST20032": {
+    "Desc": "Gain [buff_c]1[/color] Presence when HP is at least [key_c]50%[/color] of Max HP. Gain [buff_c]30[/color] Max HP at level [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]."
+  },
+  "ST20033": {
+    "Desc": "Before turn [key_c]40[/color], automatic harass chance -[debuff_c]3%[/color]. Starting on turn [key_c]40[/color], gain [buff_c]1[/color] Attack each turn for [key_c]20[/color] turns."
+  },
+  "ST20034": {
+    "Desc": "Before turn [key_c]40[/color], automatic harass chance -[debuff_c]3%[/color]. Starting on turn [key_c]40[/color], gain [buff_c]10[/color] Max HP each turn for [key_c]20[/color] turns."
+  },
+  "ST20035": {
+    "Desc": "Automatic harass chance +[debuff_c]1.5%[/color]."
+  },
+  "ST30001": {
+    "Desc": "Gain [buff_c]1.5[/color] Attack Power per level."
+  },
+  "ST30002": {
+    "Desc": "At the start of the game, gain [buff_c]10[/color] Attack Power."
+  },
+  "ST30003": {
+    "Desc": "Gain [buff_c]5[/color] Attack Power per kill, max [key_c]20[/color]."
+  },
+  "ST30004": {
+    "Desc": "Gain [buff_c]15[/color] Attack Power when participating in First Blood."
+  },
+  "ST30005": {
+    "Desc": "Gain [buff_c]9[/color] Attack Power and [buff_c]90[/color] Max HP when participating in First Blood."
+  },
+  "ST30006": {
+    "Desc": "Gain [buff_c]160[/color] Max HP when participating in First Blood."
+  },
+  "ST30007": {
+    "Desc": "Gain [buff_c]3[/color] Attack Power each time a card deals damage, max [key_c]15[/color]."
+  },
+  "ST30008": {
+    "Desc": "Gain [buff_c]2[/color] Attack Power each time a card deals damage, max [key_c]20[/color]."
+  },
+  "ST30009": {
+    "Desc": "Gain [buff_c]3[/color] Attack Power for each kill or assist, max [key_c]18[/color]."
+  },
+  "ST30010": {
+    "Desc": "Gain [buff_c]25[/color] Attack Power at Turn [buff_c]70[/color]."
+  },
+  "ST30011": {
+    "Desc": "Gain [buff_c]12[/color] Max HP per level."
+  },
+  "ST30012": {
+    "Desc": "Gain [buff_c]24[/color] Max HP for every [key_c]10[/color] consecutive turns survived."
+  },
+  "ST30013": {
+    "Desc": "At the start of the game, gain [buff_c]100[/color] Max HP."
+  },
+  "ST30014": {
+    "Desc": "Gain [buff_c]0.5[/color] Attack Power and [buff_c]10[/color] Max HP per level."
+  },
+  "ST30015": {
+    "Desc": "Gain [buff_c]1[/color] Attack Power and [buff_c]5[/color] Max HP per level."
+  },
+  "ST30016": {
+    "Desc": "Gain [buff_c]35[/color] Max HP for each kill or assist, max [key_c]210[/color]."
+  },
+  "ST30017": {
+    "Desc": "Gain [buff_c]3[/color] ATK and [buff_c]30[/color] Max HP per [key_c]1[/color] kill, up to [key_c]12[/color] ATK and [buff_c]120[/color] Max HP."
+  },
+  "ST30018": {
+    "Desc": "At the start of the game, gain [buff_c]2[/color] Armor and [buff_c]30[/color] Max HP."
+  },
+  "ST30019": {
+    "Desc": "At the start of the game, gain [buff_c]5%[/color] Critical Chance."
+  },
+  "ST30020": {
+    "Desc": "Gain [buff_c]3%[/color] Critical Chance per kill, max [key_c]9%[/color]."
+  },
+  "ST30021": {
+    "Desc": "At the start of the game, gain [buff_c]6%[/color] Farming Efficiency."
+  },
+  "ST30022": {
+    "Desc": "Gain [buff_c]9%[/color] Farming Efficiency at Turn [buff_c]50[/color]."
+  },
+  "ST30023": {
+    "Desc": "Gain [buff_c]8.5%[/color] Farming Efficiency when you have more Gold than your lane opponent."
+  },
+  "ST30024": {
+    "Desc": "Gain [buff_c]9.5%[/color] Farming Efficiency until first death."
+  },
+  "ST30025": {
+    "Desc": "Gain [buff_c]11%[/color] Farming Efficiency before Turn [buff_c]30[/color]."
+  },
+  "ST30026": {
+    "Desc": "At the start of the game, other ally athletes gain [buff_c]1.5%[/color] Farming Efficiency."
+  },
+  "ST30027": {
+    "Desc": "Gain [buff_c]9%[/color] Farming Efficiency while this athlete has the most Gold among all athletes."
+  },
+  "ST30028": {
+    "Desc": "Gain [buff_c]6%[/color] Critical Damage when Critical Chance is at least [key_c]25%[/color]."
+  },
+  "ST30029": {
+    "Desc": "At the start of the game, gain [buff_c]3%[/color] Critical Chance and [buff_c]3%[/color] Critical Damage."
+  },
+  "ST30030": {
+    "Desc": "Gain [buff_c]1[/color] Armor and [buff_c]45[/color] Max HP at level [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]."
+  },
+  "ST30031": {
+    "Desc": "Gain [buff_c]1[/color] Presence and [buff_c]45[/color] Max HP at level [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]."
+  },
+  "ST30032": {
+    "Desc": "While HP is ≥[key_c]50%[/color] of Max HP, gain [buff_c]2[/color] Presence. Gain [buff_c]45[/color] Max HP at levels [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]."
+  },
+  "ST30033": {
+    "Desc": "Before turn [key_c]40[/color], automatic harass chance -[debuff_c]3%[/color]. Starting on turn [key_c]40[/color], gain [buff_c]1.5[/color] Attack each turn for [key_c]20[/color] turns."
+  },
+  "ST30034": {
+    "Desc": "Before turn [key_c]40[/color], automatic harass chance -[debuff_c]3%[/color]. Starting on turn [key_c]40[/color], gain [buff_c]15[/color] Max HP each turn for [key_c]20[/color] turns."
+  },
+  "ST30035": {
+    "Desc": "Automatic harass chance +[debuff_c]2%[/color]."
+  },
+  "ST40001": {
+    "Desc": "Gain [buff_c]2[/color] Attack Power per level."
+  },
+  "ST40002": {
+    "Desc": "At the start of the game, gain [buff_c]15[/color] Attack Power."
+  },
+  "ST40003": {
+    "Desc": "Gain [buff_c]7.5[/color] Attack Power per kill, max [key_c]30[/color]."
+  },
+  "ST40004": {
+    "Desc": "Gain [buff_c]25[/color] Attack Power when participating in First Blood."
+  },
+  "ST40005": {
+    "Desc": "Gain [buff_c]12[/color] Attack Power and [buff_c]120[/color] Max HP when participating in First Blood."
+  },
+  "ST40006": {
+    "Desc": "Gain [buff_c]200[/color] Max HP when participating in First Blood."
+  },
+  "ST40007": {
+    "Desc": "Gain [buff_c]4[/color] Attack Power each time a card deals damage, max [key_c]20[/color]."
+  },
+  "ST40008": {
+    "Desc": "Gain [buff_c]2.5[/color] Attack Power each time a card deals damage, max [key_c]25[/color]."
+  },
+  "ST40009": {
+    "Desc": "Gain [buff_c]4[/color] Attack Power for each kill or assist, max [key_c]24[/color]."
+  },
+  "ST40010": {
+    "Desc": "Gain [buff_c]35[/color] Attack Power at Turn [buff_c]70[/color]."
+  },
+  "ST40011": {
+    "Desc": "Gain [buff_c]16[/color] Max HP per level."
+  },
+  "ST40012": {
+    "Desc": "Gain [buff_c]30[/color] Max HP for every [key_c]10[/color] consecutive turns survived."
+  },
+  "ST40013": {
+    "Desc": "At the start of the game, gain [buff_c]125[/color] Max HP."
+  },
+  "ST40014": {
+    "Desc": "Gain [buff_c]0.75[/color] Attack Power and [buff_c]12.5[/color] Max HP per level."
+  },
+  "ST40015": {
+    "Desc": "Gain [buff_c]1.25[/color] Attack Power and [buff_c]7.5[/color] Max HP per level."
+  },
+  "ST40016": {
+    "Desc": "Gain [buff_c]42[/color] Max HP for each kill or assist, max [key_c]252[/color]."
+  },
+  "ST40017": {
+    "Desc": "Gain [buff_c]4[/color] ATK and [buff_c]40[/color] Max HP per [key_c]1[/color] kill, up to [key_c]16[/color] ATK and [buff_c]160[/color] Max HP."
+  },
+  "ST40018": {
+    "Desc": "At the start of the game, gain [buff_c]3[/color] Armor and [buff_c]50[/color] Max HP."
+  },
+  "ST40019": {
+    "Desc": "At the start of the game, gain [buff_c]7.5%[/color] Critical Chance."
+  },
+  "ST40020": {
+    "Desc": "Gain [buff_c]4%[/color] Critical Chance per kill, max [key_c]12%[/color]."
+  },
+  "ST40021": {
+    "Desc": "At the start of the game, gain [buff_c]9%[/color] Farming Efficiency."
+  },
+  "ST40022": {
+    "Desc": "Gain [buff_c]15%[/color] Farming Efficiency at Turn [buff_c]50[/color]."
+  },
+  "ST40023": {
+    "Desc": "Gain [buff_c]12%[/color] Farming Efficiency when you have more Gold than your lane opponent."
+  },
+  "ST40024": {
+    "Desc": "Gain [buff_c]12.5%[/color] Farming Efficiency until first death."
+  },
+  "ST40025": {
+    "Desc": "Gain [buff_c]16%[/color] Farming Efficiency before Turn [buff_c]30[/color]."
+  },
+  "ST40026": {
+    "Desc": "At the start of the game, other ally athletes gain [buff_c]3%[/color] Farming Efficiency."
+  },
+  "ST40027": {
+    "Desc": "Gain [buff_c]15%[/color] Farming Efficiency while this athlete has the most Gold among all athletes."
+  },
+  "ST40028": {
+    "Desc": "Gain [buff_c]9%[/color] Critical Damage when Critical Chance is at least [key_c]25%[/color]."
+  },
+  "ST40029": {
+    "Desc": "At the start of the game, gain [buff_c]4%[/color] Critical Chance and [buff_c]4%[/color] Critical Damage."
+  },
+  "ST40030": {
+    "Desc": "Gain [buff_c]1[/color] Armor and [buff_c]60[/color] Max HP at level [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]."
+  },
+  "ST40031": {
+    "Desc": "Gain [buff_c]1[/color] Presence and [buff_c]60[/color] Max HP at level [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]."
+  },
+  "ST40032": {
+    "Desc": "While HP is ≥[key_c]50%[/color] of Max HP, gain [buff_c]3[/color] Presence. Gain [buff_c]60[/color] Max HP at levels [key_c]6[/color]/[key_c]11[/color]/[key_c]16[/color]."
+  },
+  "ST40033": {
+    "Desc": "Before turn [key_c]40[/color], automatic harass chance -[debuff_c]3%[/color]. Starting on turn [key_c]40[/color], gain [buff_c]2[/color] Attack each turn for [key_c]20[/color] turns."
+  },
+  "ST40034": {
+    "Desc": "Before turn [key_c]40[/color], automatic harass chance -[debuff_c]3%[/color]. Starting on turn [key_c]40[/color], gain [buff_c]20[/color] Max HP each turn for [key_c]20[/color] turns."
+  },
+  "ST40035": {
+    "Desc": "Automatic harass chance +[debuff_c]3%[/color]."
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "CP001_1": {
+    "Name": "Unlock\nAffair",
+    "Description": "Month Objective",
+    "Detail": "During week 1 every month, you can choose month objective you'd like to complete. And gain reward at the end of this month!\n\n{mp:MP00001}\n{mp:MP00002}\n{mp:MP00003}"
+  },
+  "CP001_2": {
+    "Name": "Unlock\nAffair",
+    "Description": "Club Upgrade",
+    "Detail": "Spend Coach Points on building your team."
+  },
+  "CP002_1": {
+    "Name": "New Item",
+    "Description": "Month Objective",
+    "Detail": "You have more choices now!\n\n{mp:MP00004}\n{mp:MP00005}\n{mp:MP00006}\n{mp:MP00007}\n{mp:MP00008}\n{mp:MP00009}"
+  },
+  "CP002_2": {
+    "Name": "Routine Training",
+    "Description": "Unlock Basic Training Lv.2",
+    "Detail": "New routine training course is more helpful to development of your atheltes!"
+  },
+  "CP002_3": {
+    "Name": "New Item",
+    "Description": "Club Upgrade",
+    "Detail": "Better club upgrade objects are accessible for you now!"
+  },
+  "CP002_4": {
+    "Name": "Unlock\nAffair",
+    "Description": "Medal",
+    "Detail": "You can set game goals before each game starts. And your athletes will gain extra EXP and followers when completing them.\n\n{m:MD00000}\n{m:MD00002}\n{m:MD00005}\n{m:MD00013}\n{m:MD00015}\n{m:MD00034}\n{m:MD00035}\n{m:MD00036}"
+  },
+  "CP002_5": {
+    "Name": "Month Objective",
+    "Description": "Amount +1",
+    "Detail": "You can choose addtional 1 objective."
+  },
+  "CP002_6": {
+    "Name": "Routine Training",
+    "Description": "Size +1",
+    "Detail": "Routine Training gains an additional column, allowing more courses to be placed."
+  },
+  "CP003_1": {
+    "Name": "New Item",
+    "Description": "Month Objective",
+    "Detail": "You have more choices now!\n\n{mp:MP00010}\n{mp:MP00011}\n{mp:MP00016}\n{mp:MP00017}\n{mp:MP00018}\n{mp:MP00019}\n{mp:MP00020}\n{mp:MP00022}\n{mp:MP00023}"
+  },
+  "CP003_2": {
+    "Name": "Routine Training",
+    "Description": "Unlock Basic Training Lv.3",
+    "Detail": "New routine training course is more helpful to development of your atheltes!"
+  },
+  "CP003_3": {
+    "Name": "New Item",
+    "Description": "Club Upgrade",
+    "Detail": "Better club upgrade objects are accessible for you now!"
+  },
+  "CP003_4": {
+    "Name": "New Item",
+    "Description": "Medal",
+    "Detail": "You have more choices now!\n\n{m:MD00001}\n{m:MD00003}\n{m:MD00014_1}\n{m:MD00016}\n{m:MD00017}\n{m:MD00074}"
+  },
+  "CP003_5": {
+    "Name": "Unlock",
+    "Description": "Substitute",
+    "Detail": "Your club can accommodate 7 athletes now, and you can replace the players before each match."
+  },
+  "CP003_6": {
+    "Name": "Medal",
+    "Description": "Configuration Amount +2",
+    "Detail": "You can set more medals before each game."
+  },
+  "CP003_7": {
+    "Name": "Routine Training",
+    "Description": "Size +1",
+    "Detail": "Routine Training gains an additional column, allowing more courses to be placed."
+  },
+  "CP004_1": {
+    "Name": "New Item",
+    "Description": "Month Objective"
+  },
+  "CP004_2": {
+    "Name": "Routine Training",
+    "Description": "Unlock Basic Training Lv.4",
+    "Detail": "New routine training course is more helpful to development of your atheltes!"
+  },
+  "CP004_3": {
+    "Name": "New Item",
+    "Description": "Club Upgrade",
+    "Detail": "Better club upgrade objects are accessible for you now!"
+  },
+  "CP004_4": {
+    "Name": "New Item",
+    "Description": "Medal",
+    "Detail": "\n{m:MD00004}\n{m:MD00060}\n{m:MD00075}"
+  },
+  "CP004_5": {
+    "Name": "Routine Training",
+    "Description": "Size +1",
+    "Detail": "Each athlete's size increases by 1 during Routine Training."
+  },
+  "CP004_6": {
+    "Name": "Medal",
+    "Description": "Configuration Amount +1",
+    "Detail": "You can set more medals before each game."
+  },
+  "CP005_1": {
+    "Name": "New Item",
+    "Description": "Month Objective",
+    "Detail": "\n{mp:MP00042}\n{mp:MP00043}\n{mp:MP00044}\n{mp:MP00045}\n{mp:MP00046}\n{mp:MP00047}\n{mp:MP00048}\n{mp:MP00049}\n{mp:MP00050}"
+  },
+  "CP005_2": {
+    "Name": "Routine Training",
+    "Description": "Unlock Basic Training Lv.5",
+    "Detail": "New routine training course is more helpful to development of your atheltes!"
+  },
+  "CP005_3": {
+    "Name": "New Item",
+    "Description": "Club Upgrade",
+    "Detail": "Better club upgrade objects are accessible for you now!"
+  },
+  "CP005_4": {
+    "Name": "Medal",
+    "Description": "Configuration Amount +1",
+    "Detail": "You can set more medals before each game."
+  },
+  "CP006_1": {
+    "Name": "Medal",
+    "Description": "Configuration Amount +1",
+    "Detail": "You can set more medals before each game."
+  },
+  "TT0005": {
+    "Name": "Coach Points",
+    "Description": "Coach Points ×100"
+  },
+  "TT0006": {
+    "Name": "Coach Points and Training Points",
+    "Description": "Coach Points ×100, Training Points ×100"
+  },
+  "TT0007": {
+    "Name": "Coach Points and Training Points",
+    "Description": "Coach Points ×100, Training Points ×100"
+  },
+  "M_CoachPoint_5": {
+    "Name": "Coach Points",
+    "Description": "5 Coach Points",
+    "DescMP": "5 Coach Points"
+  },
+  "M_CoachPoint_8": {
+    "Name": "Coach Points",
+    "Description": "8 Coach Points",
+    "DescMP": "8 Coach Points"
+  },
+  "M_CoachPoint_10": {
+    "Name": "Coach Points",
+    "Description": "10 Coach Points",
+    "DescMP": "10 Coach Points"
+  },
+  "M_CoachPoint_15": {
+    "Name": "Coach Points",
+    "Description": "15 Coach Points",
+    "DescMP": "15 Coach Points"
+  },
+  "M_CoachPoint_20": {
+    "Name": "Coach Points",
+    "Description": "20 Coach Points",
+    "DescMP": "20 Coach Points"
+  },
+  "M_CoachPoint_25": {
+    "Name": "Coach Points",
+    "Description": "25 Coach Points",
+    "DescMP": "25 Coach Points"
+  },
+  "M_CoachPoint_30": {
+    "Name": "Coach Points",
+    "Description": "30 Coach Points",
+    "DescMP": "30 Coach Points"
+  },
+  "M_CoachPoint_35": {
+    "Name": "Coach Points",
+    "Description": "35 Coach Points",
+    "DescMP": "35 Coach Points"
+  },
+  "M_CoachPoint_40": {
+    "Name": "Coach Points",
+    "Description": "40 Coach Points",
+    "DescMP": "40 Coach Points"
+  },
+  "M_CoachPoint_45": {
+    "Name": "Coach Points",
+    "Description": "45 Coach Points",
+    "DescMP": "45 Coach Points"
+  },
+  "M_CoachPoint_50": {
+    "Name": "Coach Points",
+    "Description": "50 Coach Points",
+    "DescMP": "50 Coach Points"
+  }
+}

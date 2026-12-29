@@ -1,0 +1,68 @@
+{
+  "0_1": {
+    "Desc": "Win 1 match"
+  },
+  "1_1": {
+    "Desc": "Win 1 match while having an economic lead in the top lane"
+  },
+  "1_2": {
+    "Desc": "Win 1 match while having an economic lead in the jungler"
+  },
+  "1_3": {
+    "Desc": "Win 1 match while having an economic lead in the mid lane"
+  },
+  "1_4": {
+    "Desc": "Win 1 match while having an economic lead in the bot lane"
+  },
+  "1_5": {
+    "Desc": "Win 2 Dragon fights"
+  },
+  "1_6": {
+    "Desc": "Win a match using \"Close out The Game\""
+  },
+  "1_7": {
+    "Desc": "Win 1 Herald fight"
+  },
+  "2_1": {
+    "Desc": "Achieve a double kill"
+  },
+  "2_2": {
+    "Desc": "Win 1 match while having an economic lead of 4000 gold"
+  },
+  "2_3": {
+    "Desc": "Win 1 match before turn 75"
+  },
+  "2_4": {
+    "Desc": "Get first blood"
+  },
+  "2_5": {
+    "Desc": "Take the first tower"
+  },
+  "2_6": {
+    "Desc": "Win all Dragons and Heralds in 1 match (only those that have occurred count)"
+  },
+  "2_7": {
+    "Desc": "Kill a hero with a card"
+  },
+  "3_1": {
+    "Desc": "Win a match with all five allied heroes recording zero deaths."
+  },
+  "3_2": {
+    "Desc": "Achieve a Legendary"
+  },
+  "3_3": {
+    "Desc": "Achieve a triple kill"
+  },
+  "3_4": {
+    "Desc": "Win 1 match while having an economic lead of 7500 gold"
+  },
+  "3_5": {
+    "Desc": "Win 1 match before turn 55"
+  },
+  "3_6": {
+    "Desc": "Get first blood before turn 30"
+  },
+  "3_7": {
+    "Desc": "Take the first blood turret before turn 35"
+  }
+}

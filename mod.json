@@ -1,11 +1,11 @@
 {
-  "name": "Test L",
+  "name": "RU Localization",
   "name_localization": {
-    "English": "RU",
+    "English": "RU Русификатор",
     "Chinese": "RU"
   },
   "author": "Chieftain",
-  "version": "0.9.1",
+  "version": "4.0.19",
   "dllPaths": [
     "RU\\RU.dll"
   ],

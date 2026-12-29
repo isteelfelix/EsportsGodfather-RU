@@ -1,0 +1,1000 @@
+{
+  "HLD001": {
+    "Name": "Killing Spree",
+    "Detail": "Kill {value} enemy heroes in a single Turn. Double/Triple/Quadra/Penta Kills grant 4/9/16/25 points; only the highest tier counts per Turn.",
+    "Desc": "{athlete} is on a killing spree, achieving the following against {opponentClub}:",
+    "Count": "{value} kills in a single turn"
+  },
+  "HLD002": {
+    "Name": "Fully Equipped",
+    "Detail": "Unlock all equipment on Turn {value}. Grants 5 points for normal completion, or 10 points for completion within 65 Turns. Once per match.",
+    "Desc": "{athlete} developed very quickly in the match against {opponentClub}:",
+    "Count": "Unlocked all equipment by Turn {value}"
+  },
+  "HLD005": {
+    "Name": "First Blood",
+    "Detail": "Secure the first enemy hero kill of the match. Grants 2 points.",
+    "Desc": "{athlete} is a first blood maniac, total takedowns:",
+    "Count": "{value} first bloods"
+  },
+  "HLD006": {
+    "Name": "First Blood Turret",
+    "Detail": "Destroy the first enemy Turret of the match. Grants 2 points.",
+    "Desc": "{athlete} is solely focused on pushing turrets, total takedowns:",
+    "Count": "First Blood Turret {value} times"
+  },
+  "HLD007": {
+    "Name": "The Wall",
+    "Detail": "Survive an engagement after taking effective damage totaling at least your Max HP on entry. Grants 5 points, up to 10 per match.",
+    "Desc": "{athlete} is an unbreakable wall in:",
+    "Count": "Survive after taking massive damage {value} times"
+  },
+  "HLD008": {
+    "Name": "Immortal",
+    "Detail": "Remain deathless and participate in {value} kills. Each kill participation contributes 0.8 points; round the accumulated score down. Up to 10 points per match.",
+    "Desc": "In the match against {opponentClub}, {athlete} directly transformed into the Immortal Demon King:",
+    "Count": "No deaths and participated in {value} kills of enemy Heroes"
+  },
+  "HLD009": {
+    "Name": "Economic Domination",
+    "Detail": "Accumulate a {value}% Gold lead over the opposing athlete in your role. Rewards begin at a lead of at least 20%; each 10% lead grants 1 point, up to 10 per match.",
+    "Desc": "In the match against {opponentClub}, {athlete} fought the richest battle:",
+    "Count": "At the end of the match, gold surpassed the opposing athlete by {value}%"
+  },
+  "HLD010": {
+    "Name": "Omnipresent",
+    "Detail": "Achieve 100% kill participation with at least 5 team kills. Grants 5 points.",
+    "Desc": "{athlete} is like an invisible hand, omnipresent on the battlefield:",
+    "Count": "Achieved 100% kill participation in {value} matches"
+  },
+  "HLD011": {
+    "Name": "Godlike",
+    "Detail": "Reach 8 consecutive kills for 10 points, or maintain a Godlike streak until the match ends for 12 points. Only the highest result counts per match.",
+    "Desc": "{athlete} is unstoppable, facing {opponentClub}:",
+    "Count": "Killed {value} enemies in one life"
+  },
+  "HLD012": {
+    "Name": "Solo Kill",
+    "Detail": "Solo-kill enemy heroes without assists {value} times. Grants 2 points per kill starting with the first, up to 10 per match.",
+    "Desc": "{athlete} is the king of solo kills in this World Championship, with a total of:",
+    "Count": "Solo killed enemy Hero {value} times"
+  },
+  "HLD013": {
+    "Name": "Counter Kill",
+    "Detail": "Kill the opponent after they initiate a fight against you. Grants 3 points each time, up to 9 per match.",
+    "Desc": "Engaging {athlete} is the most unwise choice in this world championship. {athlete} total:",
+    "Count": "Counter kill enemy Hero {value} times when being engaged"
+  },
+  "HLD014": {
+    "Name": "Protection",
+    "Detail": "Protect allied heroes engaged by the enemy so that all survive until the fight ends. Grants 5 points each time, up to 10 per match.",
+    "Desc": "The {athlete} is the cornerstone of team stability, achieving the following in the World Championship:",
+    "Count": "Participate in {value} battles where the entire team survives."
+  },
+  "HLD015": {
+    "Name": "Bulldozer",
+    "Detail": "Destroy enemy Turrets {value} times. Grants 2 points per Turret starting with the first, up to 10 per match.",
+    "Desc": "{athlete} has a special passion for pushing turrets, totaling in the World Championship:",
+    "Count": "Destroyed {value} turrets"
+  },
+  "HLD016": {
+    "Name": "Siege Engine",
+    "Detail": "Deal {value} total damage to Turrets. Grants 1 point per 10 damage, up to 10 per match.",
+    "Desc": "{athlete} transforms into a Siege Engine in the World Championship:",
+    "Count": "Dealt a total of {value} DMG to turrets"
+  },
+  "HLD017": {
+    "Name": "Know How to Play",
+    "Detail": "Secure a kill in a fight where allied heroes are outnumbered. Grants 5 points each time, up to 10 per match.",
+    "Desc": "{athlete} excels at finding opportunities in battles with a numerical disadvantage. In the World Championship, total:",
+    "Count": "Killed {value} enemy Heroes in battles with a numerical disadvantage"
+  },
+  "HLD018": {
+    "Name": "Perfect Teamfight",
+    "Detail": "Both sides enter with at least 3 heroes, all allies survive, and all enemies die. Each participant gains 5 points, up to 10 per match."
+  },
+  "HLD019": {
+    "Name": "Fountain Camping",
+    "Detail": "Kill an enemy hero in the enemy base. Grants 2 points each time, up to 4 per match."
+  },
+  "HLD020": {
+    "Name": "Last Stand Defense",
+    "Detail": "Kill a hero on your own base tile. Grants 5 points each time, up to 10 per match."
+  },
+  "HLD021": {
+    "Name": "Poke Execute",
+    "Detail": "Secure a kill on the battlefield. Grants 5 points each time, up to 10 per match.",
+    "Desc": "{athlete} calculates damage with precision, in the World Championship, total:",
+    "Count": "Executed {value} enemy Heroes on the Field using cards"
+  },
+  "HLD022": {
+    "Name": "Turret Dive",
+    "Detail": "Kill an enemy hero under a Turret. Grants 5 points each time, up to 10 per match.",
+    "Desc": "{athlete} excels at walking on the edge, in the World Series, total:",
+    "Count": "Killed {value} enemy Heroes under the Turret"
+  },
+  "HLD023": {
+    "Name": "Opening Victory",
+    "Detail": "Participate in an enemy hero kill during the first Deployment Phase. Grants 5 points to the killer or 2 to an assister; only the individual's highest result counts per match.",
+    "Desc": "{athlete} understands the importance of speed in warfare. In the world championship, total:",
+    "Count": "{value} times participated in kills during the first action phase"
+  },
+  "HLD024": {
+    "Name": "Fast Push",
+    "Detail": "Participate in destroying an enemy Turret during the first Deployment Phase. Grants 5 points to the destroyer or 2 to an assister; only the individual's highest result counts per match.",
+    "Desc": "{athlete} understands the importance of speed in the World Championship, total:",
+    "Count": "{value} times participated in pushing down the enemy turret in the first action phase"
+  },
+  "HLD025": {
+    "Name": "Take Down the Dragon",
+    "Detail": "Participate in and win {value} Dragon teamfights. Grants 1 point per win starting with the first, up to 5 per match.",
+    "Desc": "{athlete} seems born for Dragon teamfights, with a total of:",
+    "Count": "Participated in {value} Dragon team fight victories"
+  },
+  "HLD026": {
+    "Name": "Secure the Herald",
+    "Detail": "Participate in and win {value} Herald teamfights. Grants 1 point per win starting with the first, up to 5 per match.",
+    "Desc": "{athlete} is born for Herald team fights, total:",
+    "Count": "Participate in {value} Herald team fight victories"
+  },
+  "HLD027": {
+    "Name": "Colossus Takedown",
+    "Detail": "Participate in and win {value} Colossus teamfights. Grants 2 points per win starting with the first, up to 6 per match.",
+    "Desc": "{athlete} seems born for Dragon teamfights, with a total of:",
+    "Count": "Participate in {value} Colossus Objective Fight victories"
+  },
+  "HLR001": {
+    "Name": "Shutout",
+    "Detail": "Win a series without losing a game: BO3 grants 5 points, BO5 grants 8, prorated by actual appearance share. BO1 grants no points."
+  },
+  "HLH001_1": {
+    "Name": "Focused Training",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"159\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"159\"]:",
+    "Count": "{value} enemy Heroes executed"
+  },
+  "HLH001_2": {
+    "Name": "Outburst",
+    "Detail": "Using {hero}, kill an enemy Hero with [l_card:\"2\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"2\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH001_3": {
+    "Name": "Namusan",
+    "Detail": "Use {hero} to complete the transformation in {value} turns. Grants 5 points for normal completion or 10 for early completion; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} has a unique transformation technique, using only: in the match against {opponentClub}",
+    "Count": "Transformed in {value} turns"
+  },
+  "HLH002_1": {
+    "Name": "Head-On Strike",
+    "Detail": "Use {hero} to kill an enemy hero with [l_card:\"5\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"5\"]:",
+    "Count": "{value} times killing an enemy Hero"
+  },
+  "HLH002_2": {
+    "Name": "Divine Descent",
+    "Detail": "Use {hero}, engage in battle with [l_card:\"4\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"4\"]:",
+    "Count": "Started {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH002_3": {
+    "Name": "Indestructible",
+    "Detail": "Use {hero}, stack {value} HP through [l_card:\"3\"]. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"3\"]:",
+    "Count": "Stacked {value} HP"
+  },
+  "HLH003_1": {
+    "Name": "Shielded Advance",
+    "Detail": "Using {hero}, killed Turret through [l_card:\"6\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"6\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH003_2": {
+    "Name": "Metal Fatigue",
+    "Detail": "Using {hero}, assist in destroying turrets through [l_card:\"149\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"149\"]:",
+    "Count": "{value} assists in destroying turrets"
+  },
+  "HLH004_1": {
+    "Name": "Blazing March",
+    "Detail": "Using {hero}, kill an enemy hero through [l_card:\"131\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"131\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH004_2": {
+    "Name": "Flame Offensive",
+    "Detail": "Use {hero}, initiate a Fight with [l_card:\"8\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"8\"]:",
+    "Count": "Initiated {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH005_1": {
+    "Name": "Still Has Strength",
+    "Detail": "Use {hero} and still have a shield at the end of a fight. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match."
+  },
+  "HLH005_2": {
+    "Name": "Heavy Cannon Strike",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"122\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"122\"]:",
+    "Count": "Kill an enemy Hero {value} times"
+  },
+  "HLH005_3": {
+    "Name": "Cannon Assault",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"10\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"10\"]:",
+    "Count": "{value} times initiated fights and participated in killing enemy Heroes"
+  },
+  "HLH006_1": {
+    "Name": "Arc Link",
+    "Detail": "Using {hero}, killed enemy Heroes through [l_card:\"12\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"12\"]:",
+    "Count": "{value} times killed enemy Heroes"
+  },
+  "HLH006_2": {
+    "Name": "Dark Clouds",
+    "Detail": "Use {hero}, the charge of [l_card:\"179\"] is 0 before the first Showdown. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match."
+  },
+  "HLH007_1": {
+    "Name": "Double Happiness",
+    "Detail": "Use {hero}, apply {value} buffs via [l_card:\"146\"]. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"146\"]:",
+    "Count": "Applied {value} buffs to allies"
+  },
+  "HLH007_2": {
+    "Name": "Gang Up",
+    "Detail": "Using {hero}, create isolation through [l_card:\"14\"], and participate in killing isolated enemy heroes. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"14\"]:",
+    "Count": "Created isolation {value} times and participated in killing isolated enemy heroes"
+  },
+  "HLH008_1": {
+    "Name": "One-Time Deal",
+    "Detail": "Using {hero}, accumulated {value} money through [l_card:\"17\"]. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"17\"]:",
+    "Count": "Obtained {value} money"
+  },
+  "HLH009_1": {
+    "Name": "Shared Crit",
+    "Detail": "Use {hero} to kill enemy Heroes with [l_card:\"18\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"18\"]:",
+    "Count": "{value} enemy Hero executions"
+  },
+  "HLH009_2": {
+    "Name": "Thunder and Lightning",
+    "Detail": "Use {hero} to kill enemy Heroes with [l_card:\"123\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"123\"]:",
+    "Count": "{value} times execute enemy Hero"
+  },
+  "HLH009_3": {
+    "Name": "Thunderstorm",
+    "Detail": "Using {hero}, kill enemy Hero through [l_card:\"19\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"19\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH011_1": {
+    "Name": "Rapid Fire",
+    "Detail": "Using {hero}, kill enemy Heroes through [l_card:\"20\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"20\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH011_2": {
+    "Name": "Crossfire",
+    "Detail": "Use {hero} to kill enemy Heroes with [l_card:\"21\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"21\"]:",
+    "Count": "Kill {value} enemy Heroes"
+  },
+  "HLH011_3": {
+    "Name": "Rapid Fire",
+    "Detail": "Use {hero} to destroy enemy turrets through [l_card:\"20\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"20\"]:",
+    "Count": "{value} times of destroying enemy turrets"
+  },
+  "HLH011_4": {
+    "Name": "Crossfire",
+    "Detail": "Use {hero} to destroy enemy turrets through [l_card:\"21\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"21\"]:",
+    "Count": "Destroyed enemy turrets {value} times"
+  },
+  "HLH012_1": {
+    "Name": "Maintenance Work",
+    "Detail": "Using {hero}, eliminated enemy Heroes through [l_card:\"25\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"25\"]:",
+    "Count": "Kill {value} enemy Heroes"
+  },
+  "HLH012_2": {
+    "Name": "Transformation Proficiency",
+    "Detail": "Use {hero} to reach {value} stacks of [l_status:\"Hero_012_1\"]. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} raised a monster using {hero}, in the match against {opponentClub}:",
+    "Count": "[l_status:\"Hero_012_1\"] reached {value} stacks"
+  },
+  "HLH013_1": {
+    "Name": "Rocket Punch",
+    "Detail": "Use {hero} to kill enemy Heroes with [l_card:\"26\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"26\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH013_2": {
+    "Name": "Rocket Punch",
+    "Detail": "Use {hero} to destroy enemy Turret with [l_card:\"26\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"26\"]:",
+    "Count": "Destroy enemy Turret {value} times"
+  },
+  "HLH013_3": {
+    "Name": "Marshal Canopy",
+    "Detail": "Use {hero} to achieve {value}% Crit DMG. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the match against {opponentClub}, {athlete} using {hero} dealt an incredible amount of damage:",
+    "Count": "Crit DMG reached {value}%"
+  },
+  "HLH014_1": {
+    "Name": "Undercurrent",
+    "Detail": "Use {hero} to kill enemy Heroes with [l_card:\"125\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"125\"]:",
+    "Count": "Execute an enemy Hero {value} times"
+  },
+  "HLH014_2": {
+    "Name": "Glory of the Trident",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"29\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"29\"]:",
+    "Count": "Execute an enemy Hero {value} times"
+  },
+  "HLH014_3": {
+    "Name": "Surge Assault",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"29\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"29\"]:",
+    "Count": "{value} times initiating a fight and participating in killing an enemy Hero"
+  },
+  "HLH016_1": {
+    "Name": "Swift",
+    "Detail": "Use {hero} to kill an enemy hero with [l_card:\"32\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"32\"]:",
+    "Count": "{value} kills of enemy heroes"
+  },
+  "HLH016_2": {
+    "Name": "Swift",
+    "Detail": "Use {hero} to kill an enemy hero with [l_card:\"31\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"31\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH017_1": {
+    "Name": "Glorious Spear",
+    "Detail": "Using {hero}, kill enemy Heroes with [l_card:\"133\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"133\"]:",
+    "Count": "{value} times killing enemy heroes"
+  },
+  "HLH017_2": {
+    "Name": "Knight's Charge",
+    "Detail": "Use {hero}, engage in combat through [l_card:\"120\"] and participate in killing enemy heroes. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"120\"]:",
+    "Count": "Initiated {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH018_1": {
+    "Name": "Missile Launch",
+    "Detail": "Using {hero}, eliminate enemy heroes through [l_card:\"34\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"34\"]:",
+    "Count": "{value} enemy heroes eliminated"
+  },
+  "HLH018_2": {
+    "Name": "Precision Strike",
+    "Detail": "Use {hero} to kill enemy Hero with [l_card:\"126\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"126\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH019_1": {
+    "Name": "Precision Kill",
+    "Detail": "Use {hero} to kill enemy Hero with [key_c]special attack[/color]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times in total, and by using [key_c]special attack[/color], achieved:",
+    "Count": "Killed enemy heroes {value} times"
+  },
+  "HLH019_2": {
+    "Name": "Self-Defense",
+    "Detail": "Use {hero} to participate in killing enemy heroes in battle by playing [l_card:\"37\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"37\"]:",
+    "Count": "Participated in killing an enemy Hero {value} times in a fight"
+  },
+  "HLH019_3": {
+    "Name": "Duel",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"36\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"36\"]:",
+    "Count": "Initiated a fight and participated in killing an enemy Hero {value} times"
+  },
+  "HLH020_1": {
+    "Name": "Scent of Blood",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"38\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"38\"]:",
+    "Count": "Kill an enemy Hero {value} times"
+  },
+  "HLH020_2": {
+    "Name": "Hunt in the Woods",
+    "Detail": "Use {hero} to initiate a fight through [l_card:\"39\"] and participate in killing an enemy hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"39\"]:",
+    "Count": "{value} times initiating a fight and participating in killing an enemy hero"
+  },
+  "HLH020_3": {
+    "Name": "Great Stone Hound",
+    "Detail": "Use {hero} to reach {value} layers of [l_status:\"Hero_020_2\"]. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} used {hero} to raise a monster, in the match against {opponentClub}:",
+    "Count": "Reach {value} stacks of [l_status:\"Hero_020_2\"]"
+  },
+  "HLH021_1": {
+    "Name": "Charming Assault",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"42\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"42\"]:",
+    "Count": "{value} times initiating and participating in killing enemy Heroes"
+  },
+  "HLH022_1": {
+    "Name": "Heavenly Strike",
+    "Detail": "Using {hero}, kill enemy Heroes with [l_card:\"127\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"127\"]:",
+    "Count": "{value} times killing enemy Heroes"
+  },
+  "HLH022_2": {
+    "Name": "Stay Silent",
+    "Detail": "Use {hero}, engage in fights through [l_card:\"44\"] and participate in killing enemy Heroes. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"44\"]:",
+    "Count": "Initiated {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH022_3": {
+    "Name": "Killer Instinct",
+    "Detail": "Using {hero}, participated in a fight through [l_card:\"43\"] and contributed to kills. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"43\"]:",
+    "Count": "{value} times participated in a fight and contributed to kills"
+  },
+  "HLH022_4": {
+    "Name": "Soul Harvest",
+    "Detail": "Using Mo, reached {value} layers of [l_status:\"Hero_022_1\"]. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "The {hero} used by {athlete} is the shadow looming over {opponentClub}. In this match:",
+    "Count": "[l_status:\"Hero_022_1\"] reached {value} layers"
+  },
+  "HLH025_1": {
+    "Name": "Shield Guardian",
+    "Detail": "Using {hero}, generated a total of {value} shield. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times in total:",
+    "Count": "Generated {value} Shield"
+  },
+  "HLH025_2": {
+    "Name": "Rune Shield",
+    "Detail": "Use {hero}, make ally Hero kill enemy Hero via [l_card:\"47\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"47\"]:",
+    "Count": "{value} times to make ally Hero kill enemy Hero"
+  },
+  "HLH027_1": {
+    "Name": "Differentiation A",
+    "Detail": "Use {hero} to kill enemy Heroes with [l_card:\"49\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"49\"]:",
+    "Count": "Executed enemy Heroes {value} times"
+  },
+  "HLH027_2": {
+    "Name": "Differentiation A",
+    "Detail": "Use {hero} to destroy enemy turrets via [l_card:\"49\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"49\"]:",
+    "Count": "{value} times of destroying enemy turrets"
+  },
+  "HLH027_3": {
+    "Name": "Ultimate Evolution",
+    "Detail": "Use {hero} to reach {value} layers of [l_status:\"Hero_027_3\"]. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} used {hero} to raise a monster, in the match against {opponentClub}:",
+    "Count": "Reach {value} stacks of [l_status:\"Hero_027_3\"]"
+  },
+  "HLH028_1": {
+    "Name": "Fierce Charge",
+    "Detail": "Use {hero}, kill an enemy hero with [l_card:\"52\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"52\"]:",
+    "Count": "{value} times of killing enemy heroes"
+  },
+  "HLH028_2": {
+    "Name": "Fierce Charge",
+    "Detail": "Using {hero}, destroy enemy turrets through [l_card:\"52\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"52\"]:",
+    "Count": "{value} times of destroying enemy turrets"
+  },
+  "HLH028_3": {
+    "Name": "Plunder",
+    "Detail": "Use {hero} to destroy enemy turret via [l_card:\"160\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"160\"]:",
+    "Count": "Destroy enemy turret {value} times"
+  },
+  "HLH028_4": {
+    "Name": "Aggressive Engagement",
+    "Detail": "Use {hero} to initiate a fight and participate in killing an enemy hero with [l_card:\"53\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"53\"]:",
+    "Count": "{value} times initiating a fight and participating in killing an enemy hero"
+  },
+  "HLH029_1": {
+    "Name": "Intense Collision",
+    "Detail": "Use {hero} to kill an enemy hero with [l_card:\"55\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"55\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH029_2": {
+    "Name": "Masochism",
+    "Detail": "Using {hero}, [key_c]passive ability[/color] stacked {value} HP. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} raised a monster using {hero}, in the match against {opponentClub}:",
+    "Count": "[key_c]Passive Ability[/color] stacks {value} HP"
+  },
+  "HLH030_1": {
+    "Name": "Malicious Strike",
+    "Detail": "Using {hero}, kill enemy Heroes via [l_card:\"56\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"56\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH030_2": {
+    "Name": "Hunt",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"58\"] and participate in killing an enemy hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"58\"]:",
+    "Count": "Initiate a fight and participate in killing an enemy hero {value} times"
+  },
+  "HLH031_1": {
+    "Name": "Chicken Charge",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"60\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"60\"]:",
+    "Count": "{value} times initiating fights and participating in killing enemy Heroes"
+  },
+  "HLH034_1": {
+    "Name": "Ultra High Power Protection",
+    "Detail": "Use {hero}, kill an enemy Hero with [l_card:\"128\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"128\"]:",
+    "Count": "{value} kills on enemy Heroes"
+  },
+  "HLH034_2": {
+    "Name": "Aggressive Shield Strike",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"63\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"63\"]:",
+    "Count": "{value} times initiated Fight and participated in killing enemy Hero"
+  },
+  "HLH035_1": {
+    "Name": "Justice Strike",
+    "Detail": "Using {hero}, kill enemy Hero through [l_card:\"129\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"129\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH035_2": {
+    "Name": "Execute",
+    "Detail": "Using {hero}, execute {value} enemy Heroes. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times in total, achieving:",
+    "Count": "Execute {value} enemy Heroes"
+  },
+  "HLH036_1": {
+    "Name": "Explosive Presence",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"67\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"67\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH036_2": {
+    "Name": "Return Show",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"130\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"130\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH036_3": {
+    "Name": "Charismatic Aura",
+    "Detail": "Using {hero}, reached a maximum of {value} stacks of [l_status:\"Hero_036_1\"]. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} uses {hero} like a nuclear deterrent in the match against {opponentClub}:",
+    "Count": "Reach a maximum of {value} layers [l_status:\"Hero_036_1\"]"
+  },
+  "HLH037_1": {
+    "Name": "Reign Supreme",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"70\"] and participate in killing an enemy hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"70\"]:",
+    "Count": "{value} times initiating a fight and participating in killing an enemy hero"
+  },
+  "HLH038_1": {
+    "Name": "Soul Extraction",
+    "Detail": "Use {hero} to eliminate enemy heroes with [l_card:\"73\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"73\"]:",
+    "Count": "Eliminated enemy heroes {value} times"
+  },
+  "HLH044_1": {
+    "Name": "Ignite",
+    "Detail": "Use {hero}, kill an enemy Hero with [l_card:\"168\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"168\"]:",
+    "Count": "Killed enemy heroes {value} times."
+  },
+  "HLH045_2": {
+    "Name": "Deep Slumber",
+    "Detail": "Use {hero}, create isolated targets with [l_card:\"89\"], and participate in killing isolated enemy heroes. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"89\"]:",
+    "Count": "Isolate and participate in executing an isolated enemy hero {value} times"
+  },
+  "HLH046_1": {
+    "Name": "Punish",
+    "Detail": "Use {hero} to kill an enemy hero with [l_card:\"90\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"90\"]:",
+    "Count": "Execute an enemy hero {value} times"
+  },
+  "HLH046_2": {
+    "Name": "Soul Link",
+    "Detail": "Use {hero} to participate in killing enemy heroes in battle through [l_card:\"91\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"91\"]:",
+    "Count": "Participated in killing enemy heroes {value} times in battle"
+  },
+  "HLH047_1": {
+    "Name": "Death Finger",
+    "Detail": "Using {hero}, indirectly caused enemy Hero deaths via [l_card:\"94\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"94\"]:",
+    "Count": "Indirectly caused enemy Hero deaths {value} times"
+  },
+  "HLH047_2": {
+    "Name": "Death Value",
+    "Detail": "Accumulate 100/500/1000 Gold actually granted through [l_card:\"93\"], awarding 2/5/10 points respectively. Only the highest tier counts; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"93\"]:",
+    "Count": "Gained {value} money"
+  },
+  "HLH049_1": {
+    "Name": "Intimidation",
+    "Detail": "Use {hero} to kill enemy Heroes via [l_card:\"96\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"96\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH049_2": {
+    "Name": "Territory",
+    "Detail": "Use {hero} to kill enemy Hero with [l_card:\"97\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"97\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH049_3": {
+    "Name": "Battle of the Iron Cage",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"95\"] and participate in killing an enemy hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"95\"]:",
+    "Count": "{value} times initiating a fight and participating in killing an enemy hero"
+  },
+  "HLH050_1": {
+    "Name": "Wind of Recovery",
+    "Detail": "Use {hero}, restored {value} HP. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times in total, achieving:",
+    "Count": "Restored {value} HP"
+  },
+  "HLH051_1": {
+    "Name": "Party Time",
+    "Detail": "Use {hero}, start a [l_card:\"99\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"99\"]:",
+    "Count": "Initiated {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH051_2": {
+    "Name": "Joyful Atmosphere",
+    "Detail": "Using {hero}, reached 25 stacks of [l_status:\"Hero_051_1\"] in {value} turns. Grants 5 points for normal completion or 10 for early completion; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} highly values the early-game advantage of {Hero}. In the match against {opponentClub}, only:",
+    "Count": "Reached 25 stacks of [l_status:\"Hero_051_1\"] in {value} Turns"
+  },
+  "HLH052_1": {
+    "Name": "Hunting Time",
+    "Detail": "Use {hero}, initiate fights with [l_card:\"103\"] and participate in killing enemy Heroes. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"103\"]:",
+    "Count": "Initiated {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH053_1": {
+    "Name": "Soul Devour",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"158\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"158\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH053_2": {
+    "Name": "Soul Lock Showdown",
+    "Detail": "Use {hero} to engage in fights through [l_card:\"105\"] and participate in killing enemy Heroes. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"105\"]:",
+    "Count": "Initiated {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH053_3": {
+    "Name": "Steal",
+    "Detail": "Successfully steal 1/3/6 times, awarding 2/5/10 points respectively. Only the highest tier counts. Expired effects and status cleanup do not count; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times in total, with the following stats:",
+    "Count": "Accumulated [key_c]steal[/color] {value} times"
+  },
+  "HLH054_1": {
+    "Name": "Shadowless",
+    "Detail": "Actually isolate a target through [l_card:\"106\"] and participate in killing that target. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match."
+  },
+  "HLH055_1": {
+    "Name": "Savage Rune",
+    "Detail": "Use {hero}, make an ally Hero kill an enemy Hero through [l_card:\"109\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"109\"]:",
+    "Count": "{value} times an ally Hero kills an enemy Hero"
+  },
+  "HLH056_1": {
+    "Name": "Step B",
+    "Detail": "Use {hero}, initiate a Fight with [l_card:\"112\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"112\"]:",
+    "Count": "Initiated {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH056_2": {
+    "Name": "Mechanical Ascension",
+    "Detail": "Use {hero} to complete all [key_c] upgrades[/color] in {value} turns. Grants 5 points for normal completion or 10 for early completion; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{hero} upgrades quite quickly under the use of {athlete}, in the match against {opponentClub}:",
+    "Count": "Completed all upgrades in {value} turns"
+  },
+  "HLH057_1": {
+    "Name": "Snowball Throw",
+    "Detail": "Used {hero} to kill enemy Heroes through [l_card:\"116\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"116\"]:",
+    "Count": "Killed {value} enemy Heroes"
+  },
+  "HLH057_2": {
+    "Name": "Hailstorm",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"115\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"115\"]:",
+    "Count": "Kill enemy Heroes {value} times"
+  },
+  "HLH057_3": {
+    "Name": "Hailstorm",
+    "Detail": "Use {hero} to destroy enemy turrets with [l_card:\"115\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"115\"]:",
+    "Count": "Destroy enemy turrets {value} times"
+  },
+  "HLH058_1": {
+    "Name": "Soaring Eagle",
+    "Detail": "Use {hero} to initiate a fight with [l_card:\"117\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"117\"]:",
+    "Count": "Start {value} fights and participate in killing enemy heroes"
+  },
+  "HLH058_2": {
+    "Name": "Watcher",
+    "Detail": "Use {hero} to participate in kills in battle via [l_card:\"118\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match."
+  },
+  "HLH059_1": {
+    "Name": "Level the Ground",
+    "Detail": "Using {hero}, kill enemy heroes with [l_card:\"134\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"134\"]:",
+    "Count": "{value} enemy hero kills"
+  },
+  "HLH059_2": {
+    "Name": "Silence",
+    "Detail": "Using {hero}, kill enemy heroes with [l_card:\"135\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"135\"]:",
+    "Count": "Execute {value} enemy heroes"
+  },
+  "HLH059_3": {
+    "Name": "Boom",
+    "Detail": "Use {hero} to kill an enemy hero with [l_card:\"136\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"136\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH059_4": {
+    "Name": "Happy Birthday",
+    "Detail": "Using {hero}, killed enemy Heroes with [l_card:\"147\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"147\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH060_1": {
+    "Name": "Full set of accessories",
+    "Detail": "Use {hero}, complete all [key_c]upgrades[/color] in {value} turns. Grants 5 points for normal completion or 10 for early completion; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{hero} upgraded quite quickly under the use of {athlete}, in the match against {opponentClub}:",
+    "Count": "Completed all upgrades in {value} turns"
+  },
+  "HLH062_1": {
+    "Name": "Ask for testimony",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"161\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"161\"]:",
+    "Count": "{value} enemy Hero executions"
+  },
+  "HLH062_2": {
+    "Name": "Quick Negotiation",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"162\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"162\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH062_3": {
+    "Name": "Confrontation Moment",
+    "Detail": "Use {hero}, initiate a Fight with [l_card:\"164\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"164\"]:",
+    "Count": "Initiated {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH063_1": {
+    "Name": "Excited State",
+    "Detail": "Use {hero} to kill enemy Heroes with [l_card:\"175\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"175\"]:",
+    "Count": "Killed enemy Heroes {value} times"
+  },
+  "HLH063_2": {
+    "Name": "Assault Mode",
+    "Detail": "Use {hero} to destroy enemy Turrets with [l_card:\"173\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"173\"]:",
+    "Count": "Kill {value} enemy Heroes"
+  },
+  "HLH063_3": {
+    "Name": "Super Charge",
+    "Detail": "Use {hero} to destroy enemy turret with [l_card:\"174\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"174\"]:",
+    "Count": "Kill {value} enemy Heroes"
+  },
+  "HLH063_4": {
+    "Name": "Fully Charged",
+    "Detail": "Use {hero} to reach {value} [key_c]Energy Level[/color]. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} used {hero} like a nuclear deterrent in the match against {opponentClub}:",
+    "Count": "Reached {value}[key_c] level[/color]"
+  },
+  "HLH064_1": {
+    "Name": "Offensive Command",
+    "Detail": "Using {hero}, through [l_card:\"180\"], allied Heroes eliminate enemy Heroes. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"180\"]:",
+    "Count": "{value} times assisting ally Heroes in killing enemy Heroes"
+  },
+  "HLH064_2": {
+    "Name": "Shield Guard",
+    "Detail": "Use {hero} to deploy Warden {value} times in battle. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times in total and deployed Shield Guard, totaling:",
+    "Count": "Deployed {value} times"
+  },
+  "HLH065_1": {
+    "Name": "One Slash",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"176\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"176\"]:",
+    "Count": "Execute an enemy Hero {value} times"
+  },
+  "HLH065_2": {
+    "Name": "Shrinking Earth",
+    "Detail": "Use {hero}, kill an enemy hero with [l_card:\"177\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"177\"]:",
+    "Count": "{value} kills of enemy heroes"
+  },
+  "HLH065_3": {
+    "Name": "Deathmatch",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"178\"] and participate in killing an enemy hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"178\"]:",
+    "Count": "{value} times of initiating a fight and participating in killing an enemy hero"
+  },
+  "HLH066_1": {
+    "Name": "Death Claw",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"185\"] and participate in killing an enemy hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"185\"]:",
+    "Count": "Initiated {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH066_2": {
+    "Name": "Feather",
+    "Detail": "Directly kill an enemy hero with a feather attack. The athlete who dealt the damage gains 2 points per kill; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and, through Feather attacks, achieved:",
+    "Count": "Kill {value} enemy Heroes"
+  },
+  "HLH067_1": {
+    "Name": "Morning Greeting",
+    "Detail": "Using {hero}, killed enemy Heroes with [l_card:\"187\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"187\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH068_1": {
+    "Name": "Black Star",
+    "Detail": "Use {hero}, kill an enemy Hero with [l_card:\"189\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"189\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH068_2": {
+    "Name": "Libra",
+    "Detail": "Use {hero}, initiate a Fight with [l_card:\"191\"] and kill an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"191\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH068_3": {
+    "Name": "Avatar of the Stars",
+    "Detail": "Enter with a Shield, actually take an enemy attack, keep your Shield above zero throughout the engagement, and survive. Grants 5 points; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times in total, total:",
+    "Count": "End {value} fights after maintaining a Shield throughout each fight"
+  },
+  "HLH069_1": {
+    "Name": "Full Swing",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"192\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"192\"]:",
+    "Count": "Kill an enemy Hero {value} times"
+  },
+  "HLH069_2": {
+    "Name": "Roar Loudly",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"194\"] and participate in killing an enemy hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"194\"]:",
+    "Count": "{value} times initiating a fight and participating in killing an enemy hero"
+  },
+  "HLH070_1": {
+    "Name": "Mandala Flower",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"198\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"198\"]:",
+    "Count": "{value} times initiating a fight and participating in killing an enemy Hero"
+  },
+  "HLH071_1": {
+    "Name": "Terrifying Swing",
+    "Detail": "Use {hero}, kill an enemy Hero with [l_card:\"200\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"200\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH071_2": {
+    "Name": "Nightmare Slayer",
+    "Detail": "Use {hero} to initiate a fight with [l_card:\"202\"] and participate in killing enemy Heroes. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"202\"]:",
+    "Count": "{value} times initiating a fight and participating in killing an enemy hero"
+  },
+  "HLH072_1": {
+    "Name": "Burn, Kill, and Loot",
+    "Detail": "Use {hero}, initiate a fight with [l_card:\"205\"] and participate in killing an enemy hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"205\"]:",
+    "Count": "{value} times initiating a fight and participating in killing an enemy hero"
+  },
+  "HLH073_1": {
+    "Name": "Illusionary Scales",
+    "Detail": "Use {hero}, start a Fight with [l_card:\"209\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"209\"]:",
+    "Count": "Start and participate in killing {value} enemy Heroes"
+  },
+  "HLH074_1": {
+    "Name": "Endless Recurrence",
+    "Detail": "Use {hero} to play {value} Clone cards. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times in total, with:",
+    "Count": "Played {value} Clone cards"
+  },
+  "HLH038_2": {
+    "Name": "Soul Departure",
+    "Detail": "Use {hero} to participate in a kill with [l_card:\"74\"] during a Fight. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"74\"]:",
+    "Count": "Participate in killing an enemy hero {value} times during a Fight"
+  },
+  "HLH039_1": {
+    "Name": "Instant Kill",
+    "Detail": "Use {hero} to kill an enemy hero with [l_card:\"75\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"75\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH039_3": {
+    "Name": "Assault",
+    "Detail": "Use {hero}, engage in battle through [l_card:\"76\"] and participate in killing enemy Heroes. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"76\"]:",
+    "Count": "Initiated and participated in killing enemy heroes {value} times"
+  },
+  "HLH041_1": {
+    "Name": "Increased Dosage",
+    "Detail": "Using {hero}, accumulated buffing allied heroes with cards {value} times. Growth rewards: 2/5/10 points, counting only the highest tier; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times in total, with the following stats:",
+    "Count": "Used cards to buff allied heroes {value} times"
+  },
+  "HLH043_1": {
+    "Name": "Order: Assimilation",
+    "Detail": "Use {hero} to kill an enemy Hero with [l_card:\"86\"]. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"86\"]:",
+    "Count": "{value} enemy Hero kills"
+  },
+  "HLH043_2": {
+    "Name": "Order: Raid",
+    "Detail": "Use {hero}, engage in a fight with [l_card:\"84\"] and participate in killing an enemy Hero. Grants 2 points per occurrence; hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "In the World Championship, {hero} appeared {count} times and achieved the following with [l_card:\"84\"]:",
+    "Count": "Initiated {value} fights and participated in killing enemy Heroes"
+  },
+  "HLH015_2": {
+    "Name": "Blizzard Assault",
+    "Detail": "A single Blizzard must actually affect at least 3 different enemy heroes. Grants 2 points per occurrence. Hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} delivered a standout performance with {hero} against {opponentClub}:",
+    "Count": "{value}"
+  },
+  "HLH030_3": {
+    "Name": "Best of All Worlds",
+    "Detail": "Steal at least 3 different buffs and participate in a kill during the same engagement. Grants 2 points per occurrence. Hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} delivered a standout performance with {hero} against {opponentClub}:",
+    "Count": "{value}"
+  },
+  "HLH044_2": {
+    "Name": "Hellfire Engulfed",
+    "Detail": "Participate in killing an enemy hero who had at least 4 Hellfire stacks before the hit. Grants 2 points per occurrence. Hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} delivered a standout performance with {hero} against {opponentClub}:",
+    "Count": "{value}"
+  },
+  "HLH004_3": {
+    "Name": "Spreading Flames",
+    "Detail": "Reach at least 3 Flame stacks and participate in a kill during the same engagement. Grants 2 points per occurrence. Hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} delivered a standout performance with {hero} against {opponentClub}:",
+    "Count": "{value}"
+  },
+  "HLH023_1": {
+    "Name": "Guardian in Adversity",
+    "Detail": "The protected target enters at no more than 30% HP, takes an enemy attack during the engagement, and survives, with the protection remaining active throughout. Grants 2 points per occurrence. Hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} delivered a standout performance with {hero} against {opponentClub}:",
+    "Count": "{value}"
+  },
+  "HLH015_3": {
+    "Name": "Frost Finisher",
+    "Detail": "Frost Power's additional DMG directly kills an enemy hero. The hero who applied it receives 2 points per occurrence. Hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} delivered a standout performance with {hero} against {opponentClub}:",
+    "Count": "{value}"
+  },
+  "HLH045_1": {
+    "Name": "Wake-Up Wealth",
+    "Detail": "When Wake-Up Call has actually granted a cumulative 100／500／1000 Gold, award 2／5／10 points respectively, counting only the highest tier. Hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} delivered a standout performance with {hero} against {opponentClub}:",
+    "Count": "{value}"
+  },
+  "HLH015_1": {
+    "Name": "Bone-Chilling Cold",
+    "Detail": "Participate in killing an enemy hero whose Frozen stacks have reached the current ability cap. Grants 2 points per occurrence. Hero-specific highlights grant at most 10 points in total per match.",
+    "Desc": "{athlete} delivered a standout performance with {hero} against {opponentClub}:",
+    "Count": "{value}"
+  }
+}

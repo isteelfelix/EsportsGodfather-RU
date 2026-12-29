@@ -1,0 +1,220 @@
+{
+  "DailyTraining_Replacement": {
+    "Title": "Quick Replace",
+    "Text": "With this option enabled, you can drag courses to the position of existing courses, completing the replacement directly."
+  },
+  "CoachPoint_Tip": {
+    "Title": "Coach Point",
+    "Text": "A resource used for club development.\nCurrent amount: {0}"
+  },
+  "TrainPoint_Tip": {
+    "Title": "Training Point",
+    "Text": "A resource used for training athletes.\nCurrent amount: {0}"
+  },
+  "ClubUpgradeItem": {
+    "Title": "Upgrade Cost",
+    "Text": "Cost {0} Coach Points and {1} Week."
+  },
+  "AthleteSkill_Tip": {
+    "Title": "Skill",
+    "Text": "Coming soon!"
+  },
+  "Battle_MonsterGold": {
+    "Title": "Monster Gold",
+    "Text": "{0} Gold"
+  },
+  "MedalTitle": {
+    "Title": "Medal"
+  },
+  "Budget_Tip": {
+    "Title": "Budget",
+    "Text": "A resource used to hire athletes or other staff.\nCurrent amount: {0}"
+  },
+  "IOException": {
+    "Text": "The issue may be caused by antivirus software or insufficient disk space."
+  },
+  "SearchProcessTip": {
+    "Title": "Roadmap",
+    "Text": "After the scout begins the search, a batch of athletes will be found each week. You can provide feedback after each batch of athletes to adjust the scout's search tendencies.\nThe feedback you can provide depends on the theme tendency of the current week. For example, during an \"Aggressive\" week, you can provide feedback on the athletes' Aggressive tendencies."
+  },
+  "ScoutAdm": {
+    "Title": "Administration",
+    "Text": "The inventory size of influence coins."
+  },
+  "ScoutIns": {
+    "Title": "Inspiration",
+    "Text": "The number of feedback options refreshed at each feedback stage."
+  },
+  "ScoutEff": {
+    "Title": "Effect",
+    "Text": "The number of selection chance at each feedback stage."
+  },
+  "FansGroup": {
+    "Title": "Fan Group",
+    "Text": "The club's fans come from different groups."
+  },
+  "FansGroupNum": {
+    "Title": "Group Population",
+    "Text": "The number of fans in each of the club's fan groups."
+  },
+  "ViewerNum": {
+    "Title": "Viewer Number",
+    "Text": "The number of people entering the venue to watch the match from each fan group."
+  },
+  "GiveMoney": {
+    "Title": "Income",
+    "Text": "The amount of money contributed by each fan group for this match."
+  },
+  "BuyWill": {
+    "Title": "Venue Satisfaction",
+    "Text": "The expected satisfaction of each fan group with the venue environment. Affected by the venue's Environment Quality and Ticket Price."
+  },
+  "SupportValue": {
+    "Title": "Average Budget",
+    "Text": "The average amount of money this fan group is willing to spend on this match."
+  },
+  "Satisfaction": {
+    "Title": "Satisfaction",
+    "Text": "The expected satisfaction of each fan group with the viewing experience. Affected by the venue's Seating Arrangement and Ticket Price."
+  },
+  "EnvironmentRequest": {
+    "Title": "Environment Requirement",
+    "Text": "The fan group's requirements for the venue's Environment. Improving Environment can increase the willingness of fan groups to buy tickets and their satisfaction."
+  },
+  "ViewRequest": {
+    "Title": "Viewing Requirement",
+    "Text": "The fan group's requirements for the venue's Viewing Experience. Improving Viewing Experience can increase the fan group's support value."
+  },
+  "Versatility": {
+    "Title": "Versatility",
+    "Text": "The number of tactical styles that an athlete can ultimately carry. A tactical style is a set that includes match trait, Athlete Cards, and skills. When the athlete's attributes break through the 275/375 limit, the 2nd/3rd set of tactical styles will be unlocked."
+  },
+  "HeroPoolLimit": {
+    "Title": "Hero Pool Limit",
+    "Text": "The total number of heroes the athlete can ultimately master."
+  },
+  "CareerLife": {
+    "Title": "Career Life",
+    "Text": "The athlete's career life will decay each month. When the career life reaches 0, the athlete will be forced to retire."
+  },
+  "Charisma": {
+    "Title": "Charisma",
+    "Text": "Affects the rate of gaining fans."
+  },
+  "Potential": {
+    "Title": "Potential",
+    "Text": "Affects the final upper limit of each attribute and growth rate."
+  },
+  "HeroAdaptation": {
+    "Title": "Hero Adaptation",
+    "Text": "Affects the experience required for mastering heroes of the corresponding profession. The higher the hero's suitability, the less experience is needed, meaning the leveling speed increases."
+  },
+  "ProfessionalType": {
+    "Title": "Professional (Youth Academy)",
+    "Text": "A professional athlete is one who can participate in official matches, while a youth academy athlete cannot. After the training cycle ends, youth academy athletes become professional athletes."
+  },
+  "TeamSpirit": {
+    "Title": "Team Spirit",
+    "Text": "Affects the athlete's contract renewal requirements. Athletes with high belonging will propose relatively easy-to-fulfill requirements during contract renewals."
+  },
+  "TicketExpected": {
+    "Title": "Ticket Price Expectation",
+    "Text": "Expected ticket price derived from a survey of some fans' preferences. It is influenced by factors such as the venue's \"Viewing Experience\", the team's match performance from the previous match, and the \"number of fans\" in the fan group."
+  },
+  "Desolate": {
+    "Title": "Desolate",
+    "Text": "The ticket prices were too high, and the turnout was low, leaving the venue inside and out quite desolate."
+  },
+  "Lively": {
+    "Title": "Lively",
+    "Text": "Though the venue wasn't full, small groups of people gathered here and there, creating quite a lively atmosphere."
+  },
+  "Hot": {
+    "Title": "Hot",
+    "Text": "The venue was buzzing with noise, and the scene was bustling."
+  },
+  "Packed": {
+    "Title": "Packed",
+    "Text": "The venue was incredibly packed, with almost no empty seats in sight."
+  },
+  "NoEmpty": {
+    "Title": "No Empty",
+    "Text": "Fans poured in, and there wasn't a single empty seat left in the venue!"
+  },
+  "Demand": {
+    "Title": "Demand",
+    "Text": "Tickets were in such high demand! Some fans couldn't even get tickets outside."
+  },
+  "Costly": {
+    "Title": "Costly",
+    "Text": "The tickets sold out in an instant, now they're extremely hard to come by!"
+  },
+  "Crow": {
+    "Title": "Overcrowded",
+    "Text": "The tickets were so affordable that they sold out instantly, resulting in a rampant scalper problem outside!"
+  },
+  "ContractSatisfaction": {
+    "Title": "Contract Satisfaction",
+    "Text": "The athlete's satisfaction with the current contract. When it is \"Dissatisfied\" or lower, violating the athlete's contract requirements counts as a contract breach. Otherwise, violating those requirements reduces satisfaction."
+  },
+  "LearnHeroSkill": {
+    "Title": "Hero Skill Training",
+    "Text": "Gain Hero Skills and assign them to athletes' heroes. The following 2 Hero Skills are guaranteed to be included."
+  },
+  "HeroPoolExpand": {
+    "Title": "Hero Pool Expansion",
+    "Text": "Select and assign Heroes to the following positions."
+  },
+  "CardReplace": {
+    "Title": "Athlete Card Replacement",
+    "Text": "You can select and assign cards to Athletes for replacement. The categories of cards are as follows."
+  },
+  "TrainingPointReward": {
+    "Title": "Gain Training Points",
+    "Text": "Gain Training Points equal to [{0}% of the player's current Training Points] (up to {1} points, at least {2} points)."
+  },
+  "CopyHeroSkill": {
+    "Title": "Copy Hero Skill",
+    "Text": "Select a skill of a Hero, obtain a copy of the skill, and assign it to the specified Hero (non-unique skills can be copied to themselves)."
+  },
+  "HeroRetrain": {
+    "Title": "Hero Training",
+    "Text": "Select a Hero, then choose skills from the list below to replace or add (skills that cannot be learned will be reset)."
+  },
+  "TraitReplace": {
+    "Title": "Replace Athlete Trait",
+    "Text": "Replace the trait of the target Athlete."
+  },
+  "SingleAthleteLearnHeroSkill": {
+    "Title": "Athlete Training",
+    "Text": "Gain Hero Skills and assign them to the specified athlete's heroes. The following 2 Hero Skills are guaranteed to be included."
+  },
+  "FailureProtection": {
+    "Title": "Insurance",
+    "Text": "Allows you to continue playing after losing the next game. Resets each stage."
+  },
+  "RogueModeGlobalBanPick": {
+    "Title": "Draft CD",
+    "Text": "Heroes selected by your team cannot be selected in later games. Resets every half stage."
+  },
+  "RogueModeHiddenLevel": {
+    "Title": "World Championship",
+    "Text": "Unlock Stage 4: the World Championship, with 6 matches, for a greater challenge."
+  },
+  "CantCopyHeroSkill": {
+    "Title": "Unavailable Clone",
+    "Text": "Unique skill cannot be clone to the hero self, besides, there is no other available target hero."
+  },
+  "HighlightMedal1": {
+    "Title": "Level 1 Medal",
+    "Text": "Represents a small highlight of the athlete in the match."
+  },
+  "HighlightMedal2": {
+    "Title": "Level 2 Medal",
+    "Text": "The athlete has a performance that cannot be ignored in the match."
+  },
+  "HighlightMedal3": {
+    "Title": "Level 3 Medal",
+    "Text": "This is the absolute highlight moment of the athlete in the match, undoubtedly the focus of the entire game!"
+  }
+}

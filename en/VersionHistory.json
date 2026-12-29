@@ -1,0 +1,586 @@
+{
+  "1": {
+    "Version": "1.4.1",
+    "Content": "Enabled unlimited rerolls when creating a player.\nFixed several bugs that caused game crashes.\nResolved an issue where some players exhibited schizophrenic behaviors.\nFixed issues with the tooltip display for medals.\nResolved errors related to daily training.\nFixed an issue where the hero Qin Hu would not apply buffs if the target died.\nFixed an issue where the card \"Revelation\" would only trigger once when continuously draining the same unit.\nFixed an issue where the card \"Code: Assimilation\" dealt abnormal damage to the base."
+  },
+  "2": {
+    "Version": "1.4.4",
+    "Content": "Fixed some errors related to loading saved games.  \nFixed an issue where the game might freeze during loading screens.  \nFixed a problem where players couldn't sign contracts in the regular season player market.  \nFixed errors caused by certain scout skills.  \nFixed incorrect pricing for some venues."
+  },
+  "3": {
+    "Version": "1.4.7",
+    "Content": "Fixed the movement range of the card Instant Slash.  \nFixed the effect range of the card Rocket Punch 26.  \nFixed an issue where the card Undercurrent could not be played.  \nFixed an issue where the card Return Performance could not be played.  \nFixed an issue where the card Midas Touch could not be played.  \nFixed an incorrect Tactical Point recovery effect for the trait Snowballing.  \nFixed errors related to venue satisfaction display.  \nFixed display errors when swapping substitutes.  \nFixed money UI display errors after the transfer window closes.  "
+  },
+  "4": {
+    "Version": "1.4.8",
+    "Content": "Fixed an issue where contracts could not be signed in the scout market.  \nFixed UI display issues related to money conversion at the end of the transfer window.  \nFixed an issue preventing progression after the transfer window closed.  "
+  },
+  "5": {
+    "Version": "1.4.9",
+    "Content": "Fixed an issue where errors occurred during daily training and intensive training when the club had more than 7 members.  \nFixed an issue with the hero \"Deep Space\" and its skill \"Full Firepower\".  \nRemoved all Routine Training Upgrade options from the club upgrade features.  \nFixed an error that occurred when switching spectator zones during venue settlement."
+  },
+  "6": {
+    "Version": "1.4.10",
+    "Content": "Fixed the issue with Zealot where the health of its clones was not syncing correctly.\nUpdated the localization text for achievements. \nFixed an issue where the proficiency effect of the card Chick Running was not working.  \nFixed an incorrect effect with the variant ability of the hero Mihawk.  \nFixed a crash issue that occurred when discovering players due to the scout skill \"League Rank Always Big Chip\".\nFixed issues related to the display of player contract requirements in the trading interface."
+  },
+  "7": {
+    "Version": "1.4.14",
+    "Content": "Fixed an issue with the stacking effects of Enidi's abilities.\nFixed an error that prevented progression during contract renewals.\nFixed an issue where no cards were granted during enlightenment.\nFixed an issue where the \"No Deaths\" highlight moment was not triggering correctly.\nFixed incorrect reward calculations for certain events.\nFixed the effect range of the card Swap.\n"
+  },
+  "8": {
+    "Version": "1.4.15",
+    "Content": "Fixed an issue where the additional attack of the card \"Jin\" did not work when triggering its passive ability.\nFixed an issue where the state of the equipment \"Devil Plate Armor\" was not reset after participating in a kill.\nFixed an issue where the trait \"Bodyguard\" did not adjust Farming Efficiency after the hero's death.\nFixed abnormal attack power fluctuations for the hero \"Niels\" during battles.\nImproved the functionality for replacing players in training matches."
+  },
+  "9": {
+    "Version": "1.4.16",
+    "Content": "Fixed an issue where players could not be switched when selling players.\nFixed issues related to hero pool capacity.\nFixed an issue where selling players could potentially cause an error."
+  },
+  "10": {
+    "Version": "1.4.18",
+    "Content": "Fixed an issue where contracts could still be modified after a player renewal.\nOptimized the athlete relationship UI."
+  },
+  "11": {
+    "Version": "1.4.19",
+    "Content": "Fixed an incorrect effect range for the card \"Lurk\".\nFixed an issue where the card \"Reorganization\" did not restore charges.\nFixed an issue where the bottom lane would not retreat after a tower dive.\n\nAdjustments:\n\nUpdated the interface for the BP process.\nState Adjustment: \"The Reaper\" now increases damage dealt instead of attack power.\nCard Adjustment: \"Double Trouble\" now has a fixed effect and is no longer affected by Tiger Boy's abilities.\nCard Adjustment: \"Close Out the Game\" can now only be played once per turn."
+  },
+  "12": {
+    "Version": "1.4.20",
+    "Content": "Fixed an issue where Bebe's equipment prices were displayed incorrectly when selecting equipment.\nFixed an issue where switching player playstyles in the scout system was ineffective.\nFixed incorrect stacking effects when multiple copies of the card \"Forceful\" were used.\nFixed issues related to switching playstyles on the player listing page.\nFixed an issue where the status \"Invitation\" was not working as intended."
+  },
+  "13": {
+    "Version": "1.4.22",
+    "Content": "New Content:\nDaily training can now include more than 7 players.\n\nFixes:\n\nFixed an issue where the Triple Kill Highlight Moment could not be completed properly.\nFixed an issue where players were not displayed in the training match results after substitutes were swapped.\nFixed an issue where Hass's Hunt in Shadow did not increase damage as intended.\nFixed an issue where the card \"Aggressive Push\" would trigger damage effects on the hero using it.\n\nAdjustments:\n\nOuter Tower Base Attack Power: Increased from 150 to 300.\nInner Tower Base Attack Power: Increased from 300 to 600.\nDefense Tower League Attack Power Bonus: \n League 2: Increased from 50 to 100.\n League 1: Increased from 100 to 200.\n League P: Increased from 150 to 300.\nUpdated process prompts on the BP interface."
+  },
+  "14": {
+    "Version": "1.4.23",
+    "Content": "Improved the functionality for customizing players.\n\nAdjustments:\n\nBase Attack Power: Increased from 500 to 1000.\nCard Adjustment: \"Maintenance\" now deals 66% of turret attack power as damage, down from 100%.\nBariel has been given a new position: Mid Lane.\nPaisai's variant ability has been updated: For every 5 units that take action, Paisai grants all allied units 0.75% × Paisai's level critical rate. If an allied unit's critical rate is already 100%, it instead increases their 0.3% × Paisai's level critical damage.\nHeavy Dumbbell damage reduced from 2% to 1.5%.\n\nNew Ada Ability:\n If Ada does not participate fight, she will support the fight in a special way: she will perform one attack at the start of this fight, which deals 65% damage. This attack can trigger effects as if she joins the fight.\n\nInFight:\n When first hitting with an attack, inflicts [Weakness Mark] to the target(s).\n If you have 2 effects among [Concussion Grenade], [Shield Generator], and [Multiple Shot], then increase effect of [Weakness Mark] by 10% (or 20% with all three).\n\n"
+  },
+  "15": {
+    "Version": "1.4.25",
+    "Content": "Fixed an issue where the card \"Return Performance\" could not be played after exhausting all enemies.\nFixed a problem where opposing clubs behaved unfairly during Internet Cafe."
+  },
+  "16": {
+    "Version": "1.4.26",
+    "Content": "New Content:\n\nAdded localized distinctions for hero variant states.\nCustom player creation now includes: \nHover information for spent and refunded points.\nHover information on how traits and personalities adjust attribute caps.\n\nFixes:\n\nFixed misaligned speaker issues in some events.\n\n\n"
+  },
+  "17": {
+    "Version": "1.4.27",
+    "Content": "Fixed missing localization for some events.\nFixed an issue where rewards for certain events were not correctly distributed.\nFixed a bug where selecting a new trait and clicking skip would cause a freeze.\nFixed an issue where the equipment \"Handheld Telescope\" incorrectly increased damage under unmet conditions.\nFixed an issue where the equipment \"Locust Swarm\" triggered effects with its bonus damage.\nFixed abnormal playability checks for the card \"Return Performance\".\nFixed UI issues related to Justice.\nFixed an AI problem in 1v5 Clutch Battles.\nAdjusted the Kill Credit for tower-generated kills from Dominion of Digo’s Dominance to now count as Digo’s kills.\n"
+  },
+  "18": {
+    "Version": "1.4.29",
+    "Content": "Adjustments:\nCard Traveler's Blessing effect can no longer stack.\n\nFixes:\nFixed an issue where card Revelation sometimes failed to trigger.\nFixed a bug where hero Lan did not perform additional attacks after landing a critical hit that killed an enemy unit."
+  },
+  "19": {
+    "Version": "1.4.30",
+    "Content": "Fixed an issue where clubs could not proceed during the transfer period if the player count had not reached the limit.\nFixed a bug where hero Wolfgang incorrectly stacked effects when stealing through cards.\n"
+  },
+  "20": {
+    "Version": "1.4.31",
+    "Content": "Fixed the incorrect effect of card Aggressive Push (e.g., losing health would not trigger effects tied to heroes taking damage, or losing health causing self-elimination).\n\nAdjustments:\n\nAdjusted the damage-boosting logic for certain equipment (percentage-based damage boosts are no longer multiplicative).\nResolved an issue where the special participation of heroes Dylan and Ada would no longer remove their persistent states until the end of a match.\n"
+  },
+  "21": {
+    "Version": "1.4.32",
+    "Content": "Fixed an issue where hero Ada would sometimes exit the battlefield after participating in an attack.\nFixed an error that occurred when closing a simulated match in training mode.\nFixed incorrect resolutions and errors in some events."
+  },
+  "22": {
+    "Version": "1.4.3",
+    "Content": "Fixed an issue where the equipment Angel Sister's Redemption was not working on the battlefield.\nFixed an issue with hero Crank where ability damage was behaving abnormally.\nFixed a bug where hero Cubey’s effect was being influenced by vulnerability when losing health through hero cards.\nFixed an issue with BP rules that caused combat card costs to incorrectly increase by one.\nFixed an issue where hero Charon was unable to protect allies from AOE damage.\n"
+  },
+  "23": {
+    "Version": "1.4.35",
+    "Content": "Fixed an issue where the achievement Hawk and Hound could not be completed.\nFixed a bug where hero Justice sometimes failed to stack Sword of Justice after executing an enemy.\nFixed an issue where certain events could not proceed."
+  },
+  "24": {
+    "Version": "1.4.38",
+    "Content": "Fixed：\n\n-Fixed an issue where the MVP screen prevented the game from continuing."
+  },
+  "25": {
+    "Version": "1.4.39",
+    "Content": "Fixed：\n\n-Fixed an error occurring after earning influence coins in the player market.\n-Fixed an error when switching players during disposal.\n-Fixed an issue where venue environmental quality and viewing quality were displayed as numbers."
+  },
+  "26": {
+    "Version": "2.0.0",
+    "Content": "Fixed：\n\n-Fixed an issue where candidates could not be signed before the deadline.\n-Fixed an error that occurred after the schedule display (Monthly Awards).\n-Fixed localization errors in certain events."
+  },
+  "27": {
+    "Version": "2.0.1",
+    "Content": "Fixed:\n\n-Fixed some localization issues.\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "28": {
+    "Version": "2.0.2",
+    "Content": "Fixed:\n\n-Fixed abnormal data for opponent club players."
+  },
+  "29": {
+    "Version": "2.0.3",
+    "Content": "Fixed:\n\n-Fixed several customization options.\n-Fixed some cards in the Qube."
+  },
+  "30": {
+    "Version": "2.0.4",
+    "Content": "Fixed:\n\n-Fixed errors caused by scout guidance option effects.\n-Fixed attribute issues with custom players."
+  },
+  "31": {
+    "Version": "2.0.9",
+    "Content": "Fixed:\n\n-Fixed the issue where Resource Group AI would not participate in battles.\n-Enhanced training now supports configurations for more than 7 players.\n-Fixed the error caused by the \"Ability potential guaranteed to be Level S. \" scout guidance option.\n-Fixed the issue where the proficiency effect of the hero \"Raven \" was abnormal.\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "32": {
+    "Version": "2.0.10",
+    "Content": "Fixed:\n-Fixed the issue where the card \"Climax\" had incorrect starting rounds and participating units.\n\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "33": {
+    "Version": "2.0.12",
+    "Content": "Fixed:\n\n-Fixed the issue where returning heroes' health would not recover under certain circumstances.\n-Fixed the error that occurred in the regular season market.\n\nNew Content:\n\n-Added a new customization option for initial funding tiers.\n\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "34": {
+    "Version": "2.0.13",
+    "Content": "Fixes:\n\n-Fixed an issue where Double Influence Currency would grant influence to AI clubs.\n-Optimized stadium data.(Note: Due to the introduction of new data, this week's data may be zero.)\n- Fixed the display of player contract requirements.\n\nNew Content:\n\n-Added hover descriptions for the following attributes on the customization, creation, and player info pages: Diversity, Hero Pool Capacity, Career Longevity, Charisma, Potential, Hero Proficiency, Player Type, and Sense of Belonging.\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "35": {
+    "Version": "2.0.16",
+    "Content": "Fixes:\n\n-Fixed an error caused by rapid clicking in the player market.\n-Fixed an issue where the card Rapid Shooting dealt abnormal damage to defensive towers when Overclocking was in hand.\n-Fixed incorrect execution of certain team management tasks.\n\nAdjustments:\n-Adjusted the pricing of team management tasks.\n-Reduced player signing fees and salaries.\n-Increased venue size.\n-Added club customization options for \"Player Signing Fee Level\" and \"Player Salary Level,\" allowing difficulty customization based on preferences.\n\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "36": {
+    "Version": "2.0.18",
+    "Content": "Fixes:\n\nAdjustments:\n-Adjusted the venue interface UI.\n-Tweaked the AI logic for playing Close out the Game.\n\nNew Features:\n-Added attendance status prompts for venues and historical best performance hints in match data.\n-Introduced sponsor events for intensive training.\n-Added warning prompts for certain customization options.\n-The player market now includes previews for signing fees and salaries. Additionally, the playstyle -switching page now displays the diversity cap.\n\nFixes:\n-Fixed errors triggered by certain interviews.\n-Corrected inaccurate progress displays for player contract requirements.\n-Fixed the \"Alluring Beauty\" player trait.\n-Resolved an error caused by Kid using Conviction on Bart .\n-Fixed a bug when Strong Push was used in the jungle, causing an error.\n-Resolved an error when canceling the use of Transfer .\n-Fixed abnormal satisfaction provided by player contract preferences.\n-Resolved an issue where personality traits that increased all abilities were not effective.\n-Fixed errors in league ranking promotion predictions.\n-Corrected abnormal player sale prices during transfer windows.\n\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "37": {
+    "Version": "2.0.19",
+    "Content": "Fixes:\n\n-Fixed an error caused by Conviction when used on Wukong.\n-Resolved related errors occurring during monthly evaluations.\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "38": {
+    "Version": "2.0.20",
+    "Content": "Fixes:\n-Fixed an issue where the new scout's localization in the English version could appear in Chinese.\n-Fixed an issue where the hero Tivie's post-battle health recovery effect did not work.\n-Fixed incorrect display of certain data in player requests.\n\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "39": {
+    "Version": "2.0.21",
+    "Content": "New Content：\n\n·Added the \"Golden Eagle UNlimited Loans\" feature——\"Caw! Caw? Caw!\"\n(Can be accessed via Info. > Loans)\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "40": {
+    "Version": "2.0.24",
+    "Content": "Fixes：\n-Fixed an issue where selling players and using loans to alleviate debt still didn't allow progression.\n\nNew Content：\n-Added the ability to view sponsors on the league information page.\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "41": {
+    "Version": "2.0.28",
+    "Content": "Fixes:\n-Fixed an issue where modifying venue pricing scales would affect the prices of other seating sections.\n-Fixed certain functionality issues related to influence currency.\n\nNew Features:\n-Added potential attribute grades to the player hover info.\n-Added hero unlock batch to CustomRule.\n\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "42": {
+    "Version": "2.0.32",
+    "Content": "Fixes:\n-Fixed an issue where the venue occupancy rate would not display as 100%.\n-Fixed incorrect display of seating area and quality upgrades.\n-Fixed errors triggered by certain events.\n-Fixed an issue where the hero Bunu Shan caused extremely low damage under certain conditions.\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "43": {
+    "Version": "2.0.33",
+    "Content": "New Features:\n-Added a one-click fill option for daily training combinations.\n-Added a toggle for potential level and combat attributes in player hover info.\n\nFixes:\n-Fixed a UI error when switching players in the regular season player market.\n-Fixed an error when confirming enhanced training without selecting a hero for proficiency.\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "44": {
+    "Version": "2.0.35",
+    "Content": "New Features:\n-Added additional player IDs.\n-Added hover information for player satisfaction.\n\nFixes:\n-Fixed an issue where Hero Gillis displayed abnormal ability stacks when attacked by certain heroes.\n-Fixed incorrect targeting for Hero Fatty White's hero ability.\n-Fixed the display of current mood and sense of belonging in player contract requirements.\n\nAdjustments:\n-Deathmatch: When this card is in hand, add 1 token for each Nihil's card played.→Add 1 token for each Nihil's card played.\n-Step A: On the next Deployment Phase, spawn Step B to the hand.→spawn Step B to the draw pile.\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "45": {
+    "Version": "2.0.37",
+    "Content": "Fixes:\n-Fixed an issue where viewing season data for retired players who did not participate in matches caused an error.\n\nAdjustments:\n-The number of rounds required to surrender has been adjusted to 20 rounds.\n-Thundercloud Cost: 3 → 2 Stack of Thundercloud：3 → 2\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "46": {
+    "Version": "2.0.41",
+    "Content": "New Content:\n-Simulation battles now display opponents' total abilities and traits (only applicable to future uploads).\n-Added a Hero and Equipment Statistics page (accessible via Info — League Info — Hero and Equipment Statistics).\n\nFixes:\n-Fixed the display of honors and win rates on the player retirement page.\n\nNote: Some mods may experience compatibility issues. We recommend that all coaches temporarily uninstall mods. Please wait until mod authors update their mods before reinstalling them."
+  },
+  "47": {
+    "Version": "2.1.0",
+    "Content": "New Content:\nAdded player breakthrough training (Unlocked in the B-League).\n\nFixes:\nFixed an issue where selecting other tactical styles caused errors when replacing player cards in the training menu.\nFixed the display of activation counts in the equipment statistics."
+  },
+  "48": {
+    "Version": "2.1.6",
+    "Content": "New Content:\n-Added import and export options for custom rules (Path: %appdata%\\..\\LocalLow\\Asteroid Studio\\Esport Godfather\\User\\CustomOption).\n-Added the ability to save and load custom player configurations.\n\nFixes:\n-Fixed the issue where the model of Omaha's bird would disappear."
+  },
+  "49": {
+    "Version": "3.0.4",
+    "Content": "Vital Issues Fixed\n-Fixed an issue in the V3.0.2 beta version where enabling mods would prevent the game from saving.\n-Fixed a performance issue caused by background log files consuming excessive system resources.\nFix\n-Fixed a UI issue when creating a team in Rogue mode.\n-Fixed incorrect health bar display during battles.\n-Fixed a bug where the new hero Chen Fengcheng's skill [Reward and Punish] did not guarantee a 100% hit rate.\n-Fixed an issue where Miki's avatar icon was missing on the preparation screen of the \"Demonic Dragon Resource Group.\"\n-Fixed an error triggered under specific conditions by the hero skill [More Bombs].\n-Fixed abnormal behavior of the hero skill [Tempo Boost].ganx\n-Fixed an inconsistency between the actual effect and description of Aoi’s hero card [Tea time].\n-Fixed a crash issue caused by certain cards.\n-Fixed multiple text display errors.\n-Fixed a bug where [Burn, Kill, and Loot] did not correctly search [Divide the Spoils] into the hand after a kill.\n-Attempted to fix a crash issue that occurred when entering the World Championship stage in Rogue mode.\nGameplay Adjustments And Optimizations\n-In Rogue mode, missed attacks now deal 30% damage instead of zero.\n-Adjusted the overall difficulty curve.\n-[Expedition Preparation] now has a new effect: Special Attacks are guaranteed to hit while the effect is active.\n-The learning requirements for [Single-use Vitality] and [Single-use Power] have been changed to Universal.\n-Interest mechanic adjusted: gain 2 Training Points for every 10 unspent Training Points.\n-The game now automatically records the last selected difficulty level.\n-Players now start with 5 heroes in their initial hero pool.\n\nIssues to Be Fixed And Pending Optimizations\n-Ban slots do not increase progressively as the game progresses.\n-When Training Points are negative, free options cannot be selected.\n-The effect of the hero skill [Repair on the Fly] that increases Modification Proficiency is not functioning.\n-Basic cards may still appear during the card replacement phase.\n-In the hero pool expansion phase, some heroes come with skills that do not match.\n-Pending adjustment: Players currently cannot customize their character names in Rogue mode.\n-Pending adjustment: Hit rate balancing in Rogue mode."
+  },
+  "50": {
+    "Version": "3.0.5",
+    "Content": "Vital Issues Fixed\n-Fixed the issue where the combination of the card [Meticulous Plan] and hero skill [Raid Mastery] caused a crash.\n-Fixed the issue where the ban slots didn't gradually increase with the progress of the game. In Rogue mode, the Tier Master has 3 ban slots, and the Tier Legend has 5 ban slots (it's recommended to start a new game, as old save files may have the ban slots not increase as expected).\nFix\n-Fixed the issue where the hero [Deep Space] sometimes stacked [Full Firepower] even after taking damage.\n-Fixed the issue where the equipment [Rabbit Dagger] lifesteal effect carried over to the next battle.\n-Fixed the issue where the hero skill [Precision Strike] did not work.\n-Fixed the issue where the hero skill [Ambush] did not trigger correctly.\n-Fixed the error caused by certain version rules.\n-Fixed the UI display error during battle.\n-Fixed the issue where free options couldn't be selected when the training points were negative.\n-Fixed the issue where basic cards appeared in the card replacement room.\n-Fixed the issue where the hero skill [Outnumbered] didn't work.\n-Fixed the issue where self-equipped skills didn't match the hero during the expansion of the hero pool.\n-Fixed localization text issues.\n\nGameplay Adjustments And Optimizations\n-BP phase now shows full current version info (game rules, pacing rules, equipment).\n-Fixed difficulty level 4 in Rogue mode: the count is now reduced by 1.\n-Added one more free purchase for getting hero skill training, changing cards, and expanding the hero pool in Rogue mode.\n-Adjusted the difficulty curve.\n-Adjusted the probability distribution of hero skill levels offered in the trainings.\n-Adjusted the training point cost for unlocking slots in the Extra Trainings.\n-Slightly reduced the cost to upgrade to Champion/Legend level.\n\n Issues to Be Fixed And Pending Optimizations\n-Fixed the issue where the hero skill [Repair on the Fly] did not increase the modification proficiency.\n-In the training session, the player card is currently not available for purchase, but it will be added later."
+  },
+  "51": {
+    "Version": "3.0.6",
+    "Content": "Fix\n\n-Fixed a potential error when hero [Raven] uses [Strong Push].\n-Fixed an issue where hero [Ada]'s special support prevented certain card abilities from functioning.\n-Fixed an issue in Rogue mode where high-difficulty BP could select the same hero multiple times.\n-Fixed the incorrect effect of [Support Vitality].\n-Fixed an issue where the hero skill [Repair on the Fly] did not activate properly.\n-Fixed an issue where the hero skill [Living Repair] was not functioning as intended.\n-Fixed a missing status icon for [Expedition Preparation].\n-Fixed an issue where battles triggered by the hero card [Burn, Kill, and Loot] would consume special attack charges.\n\nGameplay Adjustments And Optimizations\n\n-The [Warcry] card's Battle Rhythm effect now extends by two turns instead of one.\n-Hero [Matata]'s proficiency adjustment: Battle Rhythm now grants an additional five points instead of two (also applies in Rogue mode).\n-The stack limit for the hero skill [Guilty Until Proven Innocent] has been reduced from 8 to 6.\n-The bonus money efficiency from the hero skill [Dominator's Spoils] has been increased from 20% to 30%.\n-Damage received from the hero skill [Double-Edged Sword] has been reduced from 10% to 5%.\n-The equipment “Sledgehammer” now grants 1.5% Attack based on Max HP instead of 1%.\n\n Issues to Be Fixed And Pending Optimizations\n\n-Fixed an issue where multiple level-boosting hero skills did not upgrade as expected when triggered simultaneously.\n-Fixed an issue in combat where [Kid] could incorrectly revive due to passive healing when dying at the same time as other units.\n-The rename feature for players in Rogue mode is pending implementation.\n-The custom adjustment feature for Rogue mode (allowing players to apply personalized modifiers alongside difficulty selection) is pending implementation."
+  },
+  "52": {
+    "Version": "3.0.7",
+    "Content": "Vital Issue Fixed\n-Fixed the UI display issue with the hero special training schedule during pre-match training."
+  },
+  "53": {
+    "Version": "3.0.8",
+    "Content": "Fix\n\n-Fixed an issue where the UI failed to initialize correctly when re-entering the difficulty selection screen.\n-Fixed an issue where the hero skill [Pain into Power] did not take effect.\n-Fixed an issue where the hero skill [Resolute] did not take effect.\n\nGameplay Adjustments And Optimizations\n\n-Adjusted the purchase cost in the Extra Training Shop.\n-Player cards may now appear in the Extra Training Shop.\n-Adjusted the probability of player traits appearing in the Extra Training Shop.\n-Hero skill [Elite Education] now increases level at the start of the first action phase instead of at the beginning of the game.\n-Hero skill [Assassin's Contract] now increases level at the start of the first action phase instead of at the beginning of the game.\n-Hero skill [Bernoulli Effect] is now set to level 3 and has a new effect: Knight Charge duration is extended by 1 round.\n-Adjusted the player UI in the hero configuration screen for Rogue Mode.\n\nIssues to Be Fixed And Pending Optimizations\n\n-Multiple hero skills that increase levels did not level up correctly when activated simultaneously.\n-In battle, [kid] could revive abnormally due to passive healing if dying at the same time as other units.\n-Rename feature for players in Rogue Mode is yet to be added.\n-Custom Modifiers feature for Rogue Mode (allowing players to apply personalized options alongside difficulty selection) is yet to be added."
+  },
+  "54": {
+    "Version": "3.0.9",
+    "Content": "Fix\n\n-Fixed some UI localization issues.\n\nGameplay Adjustments And Optimizations\n\n-Added a custom modifier feature to Rogue mode (allows players to add personalized options alongside difficulty selection to adjust the gameplay experience).\n-Adjusted hero [Quinn] to always hit while in [Hearts] state.\n-Tuned AI's BP logic in Rogue mode.\n-New option added in settings to enable quick battles in the sandbox.\n\nIssues to Be Fixed And Pending Optimizations\n\n-Multiple hero skills that increase levels did not level up correctly when activated simultaneously.\n-In battle, [kid] could revive abnormally due to passive healing if dying at the same time as other units.\n-Rename feature for players in Rogue Mode is yet to be added.\n-Some English localization content is pending implementation."
+  },
+  "55": {
+    "Version": "3.0.10",
+    "Content": "Vital Issues Fixed\n\nThe schedule for the Master Tier has been adjusted to 4 matches, and the World Championship now consists of 6 matches. (Note: The Roguelike mode in V3.0.10 is not compatible with previous versions and requires starting a new save.)\n\n-Based on player feedback, we found that Master Tier players struggled to manage 3-round cooldowns effectively, so the number of matches has been reduced to 4.\n\n-Some players felt that in the later stages of the World Championship, they couldn’t enjoy their well-built lineups long enough. To address this, we’ve extended the number of matches in the World Championship to provide a more satisfying and challenging experience. (Note: This extension slightly increases late-game difficulty.)\n\nFix\n\n-Fixed an issue where some damage UI was not displaying correctly during battles.\n-Fixed the issue where [Bernoulli Effect] was not functioning properly.\n-Fixed a bug where the hero skill [Elite Card] could receive the gold reward multiple times.\n\nGameplay Adjustments And Optimizations\n\n-The experience gained from the hero card [Card Training] has been adjusted from 25% to 20%.\n-Difficulty curve in Rogue mode has been adjusted.\n-Rename function for contestants in Rogue mode has been added.\n\nIssues to Be Fixed And Pending Optimizations\n\n-Multiple hero skills that increase levels did not level up correctly when activated simultaneously.\n-In battle, [kid] could revive abnormally due to passive healing if dying at the same time as other units.\n-In certain specific cases, Hero Pool Expansion Training only offers fixed items."
+  },
+  "56": {
+    "Version": "3.0.11",
+    "Content": "Vital Issues Fixed\n\n-Fixed an issue where Hero Pool Expansion Training would only offer fixed items in certain specific situations.\n\nFix\n\n-Fixed an issue with the special effect of hero card [Mandala Flower].\n-Fixed an abnormal number of heroes in some AI team hero pools.\n-Fixed an issue in Rogue mode where adjusting the version transition speed did not increase the number of ban slots as expected.\n-Fixed an issue where AI would ban heroes from the hero pool of players who had already selected those heroes.\n-Fixed some localization text issues.\n\nGameplay Adjustments And Optimizations\n\n-In Rogue mode, before the final match of each stage, if the player has not used their loss protection, they can choose to skip the match.\n\nIssues to Be Fixed And Pending Optimizations\n\n-Multiple hero skills that increase levels did not level up correctly when activated simultaneously.\n-In battle, [kid] could revive abnormally due to passive healing if dying at the same time as other units."
+  },
+  "57": {
+    "Version": "3.0.12",
+    "Content": "Fix\n\n-Fixed an issue where hero skills [Deep into Enemy Lines] and [Firepower Surge] could cause abnormal enemy presence.\n-Fixed an issue in Rogue Mode where adjusting the version evolution rate did not increase the number of ban slots as expected.\n\nGameplay Adjustments And Optimizations\n\n-The effect of the hero skill [Cheating] has been changed: when Aoi enters combat, [Roulette] is set to Red.\n\nIssues to Be Fixed And Pending Optimizations\n\n-Multiple hero skills that increase levels did not level up correctly when activated simultaneously.\n-In battle, [kid] could revive abnormally due to passive healing if dying at the same time as other units.\n\n"
+  },
+  "58": {
+    "Version": "3.0.13",
+    "Content": "Vital Issues Fixed\n\n-Fixed an issue where skipping the final match after failing a protection attempt would cause an error.\n-Fixed a bug where heroes with the \"Sentinel\" buff would trigger an error at the start of the battle."
+  },
+  "59": {
+    "Version": "3.0.14",
+    "Content": "Fix\n\n-Resolved an issue where [Miki] was incorrectly granted rewards during resource contest events.\n-Addressed a bug where multiple hero skill upgrades occurring simultaneously did not correctly apply expected level increases."
+  },
+  "60": {
+    "Version": "3.0.15",
+    "Content": "Fix\n\n-Fixed an issue where proficiency related to 【Xiangxi Ke】 was reported incorrectly."
+  },
+  "61": {
+    "Version": "3.0.16",
+    "Content": "Vital Issues Fixed\n\nThe content of this rotation test is:\n\n-League of Tactical Elite open test.\n-New hero: [Leon].\n\n-The Conqueror Series (Rogue Mode) temporarily closed.\n-Heroes [Chen Fengcheng] and [Anna] temporarily unavailable.\n-The backup tactical feature, originally unlocked in League 1, is now available from League 2 in the test version.\n-Added 12 brand-new version rules."
+  },
+  "62": {
+    "Version": "3.0.17",
+    "Content": "Vital Issues Fixed\n\n-Fixed an issue where match rules could not be changed properly during the regular season BO3."
+  },
+  "63": {
+    "Version": "3.0.18",
+    "Content": "Fix\n\n-Fixed an issue where some rule display text was missing.\n-Fixed a process issue that caused an error when entering the rule ban screen.\n-Fixed an issue where the Replace Rules interface could not be clicked properly.-Fixed an issue where [Leon] would continue fighting after executing an enemy unit."
+  },
+  "64": {
+    "Version": "3.0.19",
+    "Content": "Vital Issues Fixed\n\n-Fixed an issue where certain version rules caused errors."
+  },
+  "65": {
+    "Version": "3.0.20",
+    "Content": "Fix\n\n-Fixed an issue where saved games could not be loaded properly.\n-Fixed an issue where certain version rules caused errors."
+  },
+  "66": {
+    "Version": "3.0.21",
+    "Content": "Vital Issues Fixed\n\n-Fixed an issue where the global BP caused errors.\n-Fixed an issue where loading a save when entering the Super League caused errors.\n-Fixed an issue where version rules caused errors.\n\nFix\n-Fixed an issue where incorrect determinations occurred in certain events.\n-Fixed an issue where the attack bonus granted by hero [Charon] stacked abnormally."
+  },
+  "67": {
+    "Version": "3.0.23",
+    "Content": "Fix\n\n-Fixed an issue where hero [Gang] caused an error when killing a teammate.\n-Fixed an issue where some status effects provided by game rules displayed incorrectly.\n-Fixed an issue where an error occurred after the Super League playoffs ended.\n-Fixed an issue where some hero card effects of the new hero [leon] were incorrect.\n-Fixed some abnormal effects caused by version rules.\n-Fixed an issue where the equipment unlock progress in the Tab interface displayed incorrectly."
+  },
+  "68": {
+    "Version": "3.0.24",
+    "Content": "Fix\n\n-Fixed an issue where re-entering the Super League repeatedly would cause an error.\n-Fixed an issue where rapidly clicking the Continue button during the transfer window could cause an error.\n-Fixed an issue where Hero [Matata], after being reflected by Hero [Wukong], would still receive the healing effect instead of the correct target.\n-Fixed an issue where Presence values were displayed incorrectly during matches.\n-Fixed an issue where obtaining states through certain version rules would cause an error."
+  },
+  "69": {
+    "Version": "3.0.25",
+    "Content": "Fix\n\n-Fixed an issue where some data in the World Rankings was displayed incorrectly.\n-Adjusted the initial points for clubs entering the Super League."
+  },
+  "70": {
+    "Version": "3.0.26",
+    "Content": "Fix\n-Fixed an issue where viewing a substitute player's career caused an error.\n-Fixed an issue where an incorrect number of matches when entering the Super League caused an error."
+  },
+  "71": {
+    "Version": "3.0.27",
+    "Content": "Fix\n\n-Fixed an issue where viewing a substitute player’s career caused an error.\n-Fixed an issue where an incorrect number of schedules in the Super League caused an error.\n-Fixed an issue where version rules were displayed incorrectly.\n-Fixed an issue where the action order in the rulebook was displayed incorrectly.\n-Added a prompt for Global BP in the customization options."
+  },
+  "72": {
+    "Version": "3.0.28",
+    "Content": "Vital Issues Fixed\n\n-Opened the World Championship process for this testing round.\n-Added a new hero for rotation testing: [Felicity].\n-Temporarily disabled hero [Leon].\n-Fixed an issue where hero [Enidi]’s passive ability stacks behaved abnormally.\nFix\n\n-Fixed an issue that caused an error at the end of the Super League playoffs.\n-Fixed an issue where breakthrough tasks remained after completing a Quick Breakthrough in Intensive Training.\n-Fixed an issue with abnormal action speed and damage for hero [Ada].\n-Adjusted the generation rules for players’ initial points in the World Ranking."
+  },
+  "73": {
+    "Version": "3.0.29",
+    "Content": "Fix\n\n-Fixed an error that occurred when entering the first match of the World Championship.\n-Fixed an issue where equipment changes were displayed incorrectly.\n-Fixed an issue where hero [Manta]’s critical rate stacking from kills behaved abnormally."
+  },
+  "74": {
+    "Version": "3.0.30",
+    "Content": "Fix\n\n-Fixed an issue where hero [Wukong]’s rebound state caused errors.\n-Fixed several UI issues."
+  },
+  "75": {
+    "Version": "3.0.31",
+    "Content": "Fix\n\n-Fixed an issue where the card shop UI display refreshed incorrectly during pre-match adjustments.\n-Fixed an issue where players’ settlement display in World Ranking points was incorrect.\n-Fixed an issue where rule changes after a match ended caused errors."
+  },
+  "76": {
+    "Version": "3.0.32",
+    "Content": "Fix\n\n-Fixed an issue with player cards displaying incorrectly on the hero setup screen before matches.\n-Adjusted the position of the AI team’s counter icons during matches.\n-Fixed an issue where rewards from interviews during the World Championship were not distributed properly.\n-Fixed an issue where the number of hero retrainings displayed incorrectly during matches."
+  },
+  "77": {
+    "Version": "3.0.33",
+    "Content": "Fix\n\n-Fixed an issue where opponent comments were displayed incorrectly in the Hot Forum.\n-Fixed a bug that caused an error when entering the Super League after the World Championship ended.\n-Fixed an issue where cards not matching a player's position could be purchased during pre-match and in-match adjustments.\n-Fixed an issue where the hero [Merisi] would sometimes attempt to attack defense towers.\n-Fixed incorrect formulas for Money Efficiency, Offensive Transition, and Defensive Transition in the Rulebook."
+  },
+  "78": {
+    "Version": "3.0.34",
+    "Content": "Fix\n\n-Fixed an issue where KDA was counted repeatedly when Kamaitachi’s passive killed a hero before the match and then left the battle.\n-Fixed an issue where players could obtain Shield Guard highlight moments without having [Qin Hu].\n-Fixed an issue where AI players’ World Points were displayed abnormally when returning from the World Championship to the Super League.\n-Fixed an issue where some interview rewards were distributed to the wrong recipients."
+  },
+  "79": {
+    "Version": "3.0.35",
+    "Content": "Fix\n\n-Fixed an issue where the World Championship review text was displayed incorrectly.\n-Fixed an issue where skipping time would skip too much at once.\n-Fixed an issue where certain traits had incorrect effects during the World Championship.\n-Fixed an issue in the version rule [Deadpool] where special circumstances prevented the acquisition of the [Deadpool] status.\n-Fixed an issue where the hero card [Happiness] could continue acting after being defeated at the start of a hero's turn.\n-Fixed an issue where the AI would not purchase players during the transfer window after the World Championship."
+  },
+  "80": {
+    "Version": "3.0.36",
+    "Content": "Vital Issues Fixed\n\n-Added a new hero for rotation testing: [Fernan].\n\nFix\n\n-Fixed an issue where the rules for minigames between knockout matches would disappear.\n-Fixed an issue where the season honor reward budget was 0 during the transfer window after Worlds.\n-Fixed an issue where AI players from other regions would not retire after the World Championship.\n"
+  },
+  "81": {
+    "Version": "3.0.37",
+    "Content": "Fix\n\n-Fixed an issue where using the hero card [Ephemeral Collection] would cause an error when there were no surviving enemy heroes.\n-Fixed an issue where the hero card [Ephemeral Collection] incorrectly copied the Charge count of cards.\n-Fixed an issue where the interaction between [Revelation] and [Overpower] would eliminate the hero upon hit.\n-Fixed an issue where, while the hero card [Revelation] was active, [Extract Memory] would obtain multiple copies of [Reappearance].\n-Fixed an issue where the copied [Renovation] failed to be used and caused an error.\n-Fixed an issue where cards that did not match the player's position were incorrectly purchasable during pre-match adjustments.\n-Fixed an issue where players from AI-controlled clubs could not be acquired during the transfer window after the World Championship."
+  },
+  "82": {
+    "Version": "3.0.38",
+    "Content": "Fix\n\n-Fixed an issue where some player contracts could not be completed after entering the World Championship.\n-Adjusted the conversion formula for player attributes.\n-Fixed an issue with abnormal time-skipping after the season ended.\n-Modified the group stage draw mechanism in the World Championship.\n-Fixed an issue with scrolling in the Hall of Fame events list.\n-Fixed an issue where hero [Fernan] using defensive turrets built by Diego’s skill card caused battle errors.\n-Fixed an error when returning to the main menu from the Add New Hero page."
+  },
+  "83": {
+    "Version": "3.0.39",
+    "Content": "Fix\n\n-Fixed an issue where the World Championship review text was displayed incorrectly.\n-Fixed an issue where Hall of Fame retired players were displayed incorrectly.\n-Global BP now supports single-side BP. (For saved games with Global BP enabled, the BP mode must be reselected in the gear icon at the bottom right of the save file for Global BP to take effect.)\n-Fixed an issue where the copied [Step B] of [Ephemeral Collection] could target allies.\n-Fixed errors in certain version rules.\n-Fixed an issue where the coach level was directly promoted to S after the Tier A League concluded."
+  },
+  "84": {
+    "Version": "3.0.40",
+    "Content": "Fix\n\n-Fixed an issue where the cost display of the Hero Card [Mirror Flash] was incorrect.\n-League statistics now include the World Championship scope.\n-Fixed an issue with incorrect version rule descriptions."
+  },
+  "85": {
+    "Version": "3.0.41",
+    "Content": "Fix\n\n-Optimized the display of status for the ban/pick rules.\n-Increased the maximum hero pool for players to 16. (Requires starting a new save file or acquiring new players to take effect.)"
+  },
+  "86": {
+    "Version": "3.0.42",
+    "Content": "Fix\n\n-Modified the UI related to the hero pool cap."
+  },
+  "87": {
+    "Version": "3.0.43",
+    "Content": "Fix\n\n-Fixed an issue where hot forum comments were not displaying.\n-Fixed an issue where Hall of Fame and World Championship MVP titles were missing.\n-Fixed an issue where the match results were displayed incorrectly in the second round of the World Championship knockout stage."
+  },
+  "88": {
+    "Version": "3.0.44",
+    "Content": "Enabled the infinite re-roll feature when creating Athletes.\nFixed several bugs that caused the game to crash.\nFixed the issue where some Athletes had schizophrenia.\nFixed the hover information box for medals.\nFixed errors related to daily training.\nFixed the issue where Hero Qin Hu did not gain buffs after the target's death.\nFixed the issue where the card Revelation only triggered once for consecutive consumption on the same unit.\nFixed the issue where the card command: Assimilation caused abnormal damage to the base."
+  },
+  "89": {
+    "Version": "3.0.45",
+    "Content": "Fix\n\n-Fixed an issue where world rankings could be viewed at incorrect times.\n-Fixed an issue where the equipment [Sakurakiri] did not increase critical damage.\n-Fixed the issue of the game getting stuck during overtime in the World Championship group stage."
+  },
+  "90": {
+    "Version": "3.1.1",
+    "Content": "Fix\n\n-Fixed an issue that caused an error when viewing achievements-.\n-Fixed some text errors."
+  },
+  "91": {
+    "Version": "3.1.6",
+    "Content": "Fix\n\n-Fixed an issue where the attack power provided by hero [Charon] was incorrectly counted as an assist.\n-Fixed an issue where the HP ratio between hero [Kaka] and their summoned units was not averaged after battle."
+  },
+  "92": {
+    "Version": "3.1.8",
+    "Content": "Fix\n-Fixed an issue with old save compatibility for the [Super League] playoffs champion."
+  },
+  "93": {
+    "Version": "3.1.9",
+    "Content": "Fix\n-Fixed an issue where using [Thinking Tank] caused an error when both the discard pile and the draw pile were empty."
+  },
+  "94": {
+    "Version": "3.1.10",
+    "Content": "Fix\n-Fixed an issue where an error occurred when the Super League schedule started.\n-Fixed an issue where using [Ephemeral Collection] to copy Blocker cards caused errors.\n-Fixed issues with certain dialogues causing errors.\n-Fixed an issue where teams eliminated in the Super League playoffs could still enter the World Championship."
+  },
+  "95": {
+    "Version": "3.1.11",
+    "Content": "Fix\n-Fixed an issue where AI movement coordinates were displayed incorrectly in the Sandbox.\n-Adjusted Anna’s action priority."
+  },
+  "96": {
+    "Version": "3.1.12",
+    "Content": "Fix\n-Adjusted team strength during the World Championship (mainly reduced team strength in the group stage).\n-Fixed an issue where certain rules in the ban-pick system caused errors.\n-Fixed an issue where, in the derived voice variation of 【Gong】, a 【Gong】 card would appear in the hand after 【Fernan】 copied and used 【Boom】.\n-Added position display to player cards in the Archive.\n-Fixed an issue where the \"Highlight Moment\" was adding 0 points.\n-Fixed display issues for the World Championship honorary Quarter-Finalists and Round of 16."
+  },
+  "97": {
+    "Version": "3.1.13",
+    "Content": "Fix\n-Fixed the issue where the gallery could not scroll when viewing more than 3 hero variants.\n-Fixed the display issue with numeric UI."
+  },
+  "98": {
+    "Version": "3.1.14",
+    "Content": "Fix\n-Fixed the issue where viewing world events caused errors."
+  },
+  "99": {
+    "Version": "3.1.15",
+    "Content": "Fix\n-Fixed the issue where viewing world events caused errors.\n-Fixed an issue where [Kaka]'s summoned units had incorrect initial HP when entering combat."
+  },
+  "100": {
+    "Version": "3.1.16",
+    "Content": "Fix\n-Fixed an issue where the [Energy Saving] trait would not trigger and the Objective Fight rewards could not be obtained when only [Miki] was participating in the Objective Fight.\n-Fixed an issue where [Miki] would not participate in the Objective Fight after being hit by the [Deep Sleep] card."
+  },
+  "101": {
+    "Version": "3.1.17",
+    "Content": "Fix\n-Fixed an issue where selecting [Ada] could sometimes cause an error."
+  },
+  "102": {
+    "Version": "3.1.18",
+    "Content": "Fix\n-Fixed the issue with the honor display of world-ranked players.\n-Fixed the incorrect damage taken per death display in World Championship results.\n-Fixed the issue where players could still win the championship after being eliminated in the World Finals.\n-Fixed the issue where using [Mischief Attack] by [Tiger Cub] on [Wukong] caused incorrect effects for [Matata]'s [Loud Roar].\n-Fixed an issue where some highlight moment points were incorrectly recorded.\n-Fixed an issue where Lan and Kid might continuously attack each other during laning.\n-Fixed the issue where Fernan could infinitely use \"Extract Memory\" to copy Raven's \"Night Flight.\""
+  },
+  "103": {
+    "Version": "3.1.19",
+    "Content": "Fix\n-Fixed the issue where [Merisi]'s [Iron Prison Battle] was unusable.\n-Fixed the issue where using the card of the hero [Lady Deadfire] would target [Wukong].\n-Fixed the issue where the knockback effect of the card [Hail] did not trigger the passive ability of the hero [Lady Deadfire]."
+  },
+  "104": {
+    "Version": "3.1.20",
+    "Content": "Fix\n-Deleted non-existent milestone.\n-Added description display for unlocked milestones.\n-Fixed an issue where the effect of [Lan]'s card [Step C] did not increase Crit Chance on the first attack.\n-Fixed the UI initialization issue for athletes listed during the transfer period.-"
+  },
+  "105": {
+    "Version": "3.1.21",
+    "Content": "Fix\n-Fixed an issue where an error occurred after confirming Hero selection in the simulation battle.\n-Fixed an issue where the card [Death Compass] would apply negative effects to enemies outside of combat.\n-Fixed the text error in the cultivation trait [Dedicated Training].\n-Fixed an issue where the summoned unit from [Fernan]'s [Eagle Soar] would not appear in certain situations.\n-Fixed an error where the AI would use support cards to assist [Leon] before using [Nightmare Slayer]."
+  },
+  "106": {
+    "Version": "3.1.22",
+    "Content": "Fix\n-Fixed a bug where AI would use support cards to assist [Merisi] before using [Iron Cage Battle].\n-Adjusted the unlock conditions for the player milestone [Dragon's Calamity].\n-Improved the settlement mechanism for world ranking points."
+  },
+  "107": {
+    "Version": "3.1.23",
+    "Content": "Fix\nAdjusted the AI's strategy of using [all-in] when the [forward base] rule is present.\nFixed the issue where the proficiency increase range of [Death Compass] was not taking effect.\nFixed the attack power display issue for Fernan's borrowed buff."
+  },
+  "108": {
+    "Version": "3.1.24",
+    "Content": "Fix\n1.Fixed an issue where some personal milestones could not be unlocked properly.\n2.Fixed an issue where AI world rankings might be incorrect.\n3.Added the ability to view league information in the World Championship.\n4.Fixed an issue where the attack power of [Fernan]'s borrowed buff did not accumulate.\n5.Fixed an issue where the effect of [Fernan]'s copied [Step C] increasing crit chance in the first round did not take effect.\n6.Fixed an issue where [Fair and Square] could not benefit from the damage caused by [Arc Connection].\n7.Fixed an issue where the equipment [Brain in a Vat] repeatedly stacked attack power after a unit's attack.\n8.Card [One Slash] cost adjusted from 2 to 1.\n9.Fixed an issue where AI-controlled [Fernan] copied card [Step A] and immediately played card [Step B].\n10.Fixed an issue where [Ada] did not apply the status \"Weakness Mark\" when attacking while actively participating in combat.\nFixed the judgment logic for some highlight moments."
+  },
+  "109": {
+    "Version": "3.1.25",
+    "Content": "Fix\n1.Fixed the issue where [Fernan] could not trigger [Wolfgang]'s stealing effect.\n2.Fixed the issue where AI clubs from the same region might disappear after the World Championship.\n3.Fixed the issue where some rules would not appear during the regular season.\n4.Fixed the damage storage error for the equipment [Pain Plate]."
+  },
+  "110": {
+    "Version": "3.1.26",
+    "Content": "Fix\n1.Fixed the issue with the UI text display in Enhanced Training.\n2.Modified the ban rules to prevent duplicate rules from appearing."
+  },
+  "111": {
+    "Version": "3.1.27",
+    "Content": "Fix\n1.Fixed the issue where multiple first seeds from the same region were displayed in the World Championship draw.\n2.Fixed the issue where coach events showed errors after returning to the main menu and re-entering.\n3.Fixed the issue where the 'Undefeated' achievement could not be completed.\n4.Fixed numerous milestone issues."
+  },
+  "112": {
+    "Version": "3.1.28",
+    "Content": "Fix\n1.Fixed an issue where the status [Berserk] provided by [Killing Frenzy] would sometimes persist into the next battle.\n2.Fixed an issue where [Fernando] discarding the card [Past] would also trigger the discard effect for the enemy hero [Ke Xiangxi].\n3.Fixed an issue where the evolution level provided by [Kubai]'s proficiency did not increase armor.\n4.Fixed an issue where [Sky Thunder Strike] would sometimes attack before applying the [Damage Amplification] status.\n5.Fixed an issue where the status [Frozen III] would be removed at the end of battle (instead of lasting until death)."
+  },
+  "113": {
+    "Version": "3.1.29",
+    "Content": "Fix\n1.Fixed the issue where skipping League 2 would unlock league information early, causing errors when clicked."
+  },
+  "114": {
+    "Version": "3.1.30",
+    "Content": "Fix\n1.Fixed the issue where Nours' automatic consumption on the battlefield would hit everyone in the same cell.\n2.Fixed the display issue with highlight moment statistics.\n3.Fixed the issue where Happiness would trigger Lightning Mark damage.\n4.Fixed the issue where Isabel consumed multiple stacks during multi-target attacks.\n5.Fixed the issue where Shadow Blade's earned money was not benefiting from Linked Arc.\n6.Fixed the missing hero names in the World Championship review text."
+  },
+  "115": {
+    "Version": "3.1.31",
+    "Content": "Fix\n1.Fixed the anomaly with [Sharp Spear] during multi-target attacks.\n2.Fixed the issue where the money gained from [Fair Rewards] was not benefiting from [Arc Connection].\n3.Fixed the problem where [Frost Power] did not actually deal DMG when triggered in battle."
+  },
+  "116": {
+    "Version": "3.1.32",
+    "Content": "Fix\n1.Fixed the issue where daily training would report an error after signing an athlete."
+  },
+  "117": {
+    "Version": "3.1.33",
+    "Content": "Fix\n1.Fixed an issue where some medals could not be achieved.\n2.Fixed an issue with the text display of highlight moments."
+  },
+  "118": {
+    "Version": "3.1.34",
+    "Content": "Fix\n1.Fixed the issue of daily training errors after signing a player.\n2.Added custom rule: Extra HP for defense towers."
+  },
+  "119": {
+    "Version": "3.1.35",
+    "Content": "Fix\n1.Fixed an issue where certain chips could cause errors."
+  },
+  "120": {
+    "Version": "3.1.36",
+    "Content": "Fix\n1.Fixed an issue where the medal [Lightning Turret] might not be achievable."
+  },
+  "121": {
+    "Version": "3.1.37",
+    "Content": "Fix\n1.Fixed the issue where the sound effect of 【Starlight Guardian】 entering the hand would play when a Hero dies.\n2.Fixed display issues with some highlight moment statistics."
+  },
+  "122": {
+    "Version": "3.1.38",
+    "Content": "Fix\n1.Added animation and sound effects for Kamaitachi's attacks."
+  },
+  "123": {
+    "Version": "3.1.39",
+    "Content": "Fix\n1.Fixed an issue where the version rule \"Blessing of Resurrection\" did not refresh wild monsters.\n2.Other regions in the World Championship will now enter the transfer period after the World Championship ends."
+  },
+  "124": {
+    "Version": "3.1.42",
+    "Content": "Fix\n1.Fixed an issue where being counter-killed at the start of a battle would still trigger a highlight moment.\n2.djusted the MVP CG for Chen FengCheng."
+  },
+  "0": {
+    "Version": "1.4.1",
+    "Content": "Enabled unlimited rerolls during player creation.\nFixed several bugs that could crash the game.\nFixed an issue where some players had conflicting personalities.\nFixed issues with medal hover tooltips.\nFixed errors related to Daily Training.\nFixed Qin Hu not gaining a buff after his target died.\nFixed Revelation triggering only once when repeatedly poking the same unit.\nFixed Command: Assimilate dealing abnormal DMG to the base."
+  },
+  "125": {
+    "Version": "3.1.36",
+    "Content": "Fixes\n1. Fixed the Lightning-Fast First Turret medal sometimes being unobtainable."
+  },
+  "126": {
+    "Version": "3.1.37",
+    "Content": "Fixes\n1. Fixed Star Guardian playing a sound when added to hand upon a hero's death.\n2. Fixed display issues with some highlight statistics."
+  },
+  "127": {
+    "Version": "3.1.38",
+    "Content": "Fixes\n1. Added attack animations and sound effects for Kamaitachi."
+  },
+  "128": {
+    "Version": "3.1.39",
+    "Content": "Fixes\n1. Fixed the Resurrection Blessing version rule failing to respawn Monsters.\n2. Other regions now enter the Transfer Window after Worlds ends."
+  },
+  "129": {
+    "Version": "3.1.42",
+    "Content": "Fixes\n1. Fixed receiving a highlight even when killed after initiating a fight.\n2. Adjusted Chen Fengcheng's MVP illustration."
+  },
+  "130": {
+    "Version": "4.0.0",
+    "Content": "Update Highlights\n1. Added exclusive skills for many heroes in Conqueror mode, expanding development and tactical options.\n2. Refreshed character portraits, event illustrations and icons; improved battle presentation and UI animations.\n3. Improved Encyclopedia layouts, search and filters; added a Version Rules Encyclopedia and custom BGM playlists.\n4. Adjusted hero and development balance; improved AI, match ratings and performance; fixed various issues and improved localization.\n\n3.0 → 4.0 Balance and Gameplay Changes\n\nHero Changes\n- Charon: Death Finger: damage taken +25% → +33%. Death Grasp: attacks against enemy heroes now always hit; still pulls the target without dealing damage, and allied movement is unchanged.\n- Nihil: Base attack: 62 → 77.\n- Merisi: Fight in the Prison: cost 15 → 12; attack per counter 8 → 15; counter cap 12 → 10. Each counter still reduces cost by 1; mastery still adds 8 attack per counter.\n- Dylan: Red Powder: self attack gain 10 → 20; target still gains 20, for 40 total when self-targeted. Green Bottle: max HP +200 → +250; healing 400 → 500.\n- Anna: Rosemary: base version grants 30 → 45 attack in battle, removed after the first attack damage; other variants unchanged. Trial before Awarding: marked enemies lose 15 armor during the first battle round.\n- Manta: Base attack 65 → 77. Wave Assault now adds 4 counters to the same hero's Undercurrent when played.\n- Quinn: Morning Greeting: if the target dies before this turn ends, search for 1 Tea Time and add it to hand; the existing 2 Tactic Points refund remains.\n- Elemi: Overclocking: while in hand, the first attack of each attack card played is guaranteed to hit; later attacks on that card use normal hit rules.\n- Fernan: Extract Memory now always hits; still creates Reappearance in hand on hit.\n- Fatty White: Throw Snowballs now always hits; applies 20 armor-break stacks for 10 turns.\n- Bond: Monkey Do: kill gold 300 → 400.\n- Shougong Lei: Heaven Strike: increased-damage-taken stacks per hit 1 → 2; can now add to existing stacks. Guaranteed hit, armor bypass and extra mastery stacks remain.\n- Tivie: Melody of Revive: extra gold from spawned monsters killed by allies +75% → +150%; total gold multiplier 1.75× → 2.5×.\n- Felyn: Gains 3 Energy on first entering each battle.\n- Bunu Shan: Base transformation: attack gained each battlefield turn 5 → 8. Serenity Training now always hits and removes 2 extra Calm stacks when played; with the mastery's extra 2 on hit, removes 4 in total.\n- Cubey: Differentiation-a: current HP consumed 35% → 40%; HP lost per 1 attack gained 25 → 20.\n- Gang: Attack gained per battlefield hit 4 → 6. Demolish: tower damage 2 → 3.\n- Foso: Base attack: 76 → 75.\n\nTrait Card Changes\n- Resource Stealing: Reworked: replaces transferring 20% of the target's farming gold with -20% Farming Efficiency for the allied target for 10 turns and +40% for the owner until their next death.\n- Teleporting for Support: Cost: 0 → 1.\n- Aggressive Push: Tower damage on arrival 1 → 2; deals 1 extra tower damage if the opposing laner is dead when the push resolves.\n- Gold Rush: Farming Efficiency per counter: 8% → 12%.\n- One-Carry: Self Farming Efficiency: +30% → +35%.\n- Resource Sacrifice: Reworked: replaces transferring 20% of own farming gold with -20% own Farming Efficiency and +30% for another allied hero, both until the game ends.\n- Hot Hands: Cost: 3 → 2.\n- Pause: Cost: 3 → 2.\n- Farm: Cost: 3 → 2.\n- Clear Jungle: Bonus monster gold and XP: +100% → +150%.\n- Transfer: Target's bonus monster gold and XP: +100% → +200%.\n- Offer: Cost 3 → 1; farming gold transferred to the target 30% → 80%.\n- Leeching: Removed the 10% Farming Efficiency and XP penalty for other allies in the target lane; gold and XP gained no longer subtract from their income.\n- Farming Jungle: Each use now reduces this card's cost by 1, to a minimum of 0.\n- Aggressive Laning: Field Hit bonus 12% → 20%; each automatic harass hit now restores 1 Energy while active.\n- Stealing Jungle: Copies 1 → 2. Each successful steal grants all of this player's copies +15% gold on their next use; stacks and is consumed separately by each copy.\n- Advanced Transfer: Offensive and Defensive Scaling gained: each 3% → 5%.\n- Find Another Chance: Automatic discard protection: 1 selected hand card → all hand cards for the next 10 turns.\n- Stick to Plan: Cost: 1 → 0.\n- Strong Push: Attacks after the first push 1 → 2; each hit still pushes once more. If no enemy hero occupies the position, moves directly to the outermost enemy tower and deals 4 tower damage.\n- Aggressive Tower Push: Tower damage: 2 → 3.\n- Passive Farming: Farming Efficiency: +35% → +50%.\n- Farm Command: Farming Efficiency bonus duration: 8 turns → until the target dies.\n- Bush Ambush: Cost 4 → 3; generated Roam now costs 0.\n- Cooperative Assault: Cost 2 → 3; removed the 1-round reduction to battle duration.\n- Careful Budgeting: Farming Efficiency: +16% → +25%.\n- Aggressive: Permanent Field Hit gained on trigger: 5% → 10%.\n- Invade Jungle: After capture, grants the owner +3% Farming Efficiency per currently allied jungle tile, until the game ends.\n- Stacking Camps: Allied monsters now also grant +10% gold until the game ends, alongside the existing +40% for 10 turns.\n- Racing Forward: On play, draws 1 random battle card of the owner's hero if available.\n- Turtle: Farming Efficiency after waiting +40% → +100%; duration 8 → 10 turns.\n- PVE Jungle: Farming Efficiency bonus duration: 10 turns → until the game ends.\n- Patient Waiting: Cost: 1 → 0.\n- Tactical Roaming: Cost: 3 → 2.\n- Poacher: Cost: 2 → 1.\n- Suppression: Farming Efficiency per counter 3% → 10%; cap 10 → 5 counters; full-stack bonus 30% → 50%.\n- Flank Protection: Reworked: replaces +30% Farming Efficiency for allies within 2 tiles while staying with joining battles that allies within 3 tiles are pulled into while staying.\n- Farming Training: Also gains 1 counter when discarded by a card effect.\n- Push Command: Refunds 1 Energy if this push damages a tower.\n- Ratting: Cost: 2 → 0.\n\nPlayer Trait Changes\n- Deadly Focus: Each enemy tower destroyed in the same lane now grants +10% Farming Efficiency; removed +2% from towers in other lanes. Existing +6% Offensive/Defensive Scaling per same-lane tower and automatic harass hit growth remain.\n- Capitalist: Farming Efficiency per 500 gold gained: 2% → 2.5%.\n- Violent Lucky Cat: Farming Efficiency after a kill participation +25% → +30%; ends on turn 50 → 60.\n- Technical Excellence: Farming Efficiency, Offensive Scaling and Defensive Scaling: each 6% → 8%; Field Hit remains +2%.\n- Sharer: Monster kills needed to create 1 Advanced Transfer: 9 → 6.\n- Fierce Aura: Replaces +8% Battle Hit with +20% Offensive Scaling; card generation on kill participation remains limited to once per turn.\n- Performer Personality: Farming Efficiency and Offensive Scaling per stack: each 1% → 2%; +0.5% automatic harass hit per stack and cap of 15 remain.\n- Illegal Intrusion: Bonus monster gold from card kills: +30% → +100%.\n- Emerging Talent: Survival interval to create Warm-up: 15 → 10 turns; created cards are free. Playing this player's Warm-up still grants +2% Offensive and Defensive Scaling.\n- Warrior Spirit: Offensive Scaling per 200 max HP: 0.75% → 1%; cap remains 18%, with +18% Defensive Scaling at the cap.\n- Neural Connection: Stored uses: 2 → 3; still gains a use every 8 turns after the first operation phase.\n- Silver Crown: Farming Efficiency while not the richest hero: +12% → +14%.\n- Poacher: Farming Efficiency, Offensive Scaling and Defensive Scaling per enemy monster killed: each 2.5% → 4%.\n- Champion of Initiating: Active before turn 50 → 40. After opening a battle with this player's battle card and scoring a kill, returns it to the top of the draw pile instead of into the pile; next-use discount 1 → 2.\n- Bloodlust: Offensive Scaling now triggers on card attacks against enemy heroes instead of automatic harass hits, even on a miss; gain 1% → 3%, cap 25% → 30%.\n- Instructor: Team Farming Efficiency: +7% → +10%; still ends on this player's hero's first death.\n- Superpower: Use accumulation interval and cooldown: both 30 → 25 turns; still searches for 2 of this player's cards.\n- VIP: Farming Efficiency +35% → +50%; base duration remains 5 turns and further card plays extend it.\n- Fast Puncher: This turn's battle-card discount: 3 → 4; battle duration penalty of 1 round and cooldown of 25 turns remain.\n- Rapid Growth: Farming Efficiency: +15% → +25%.\n- Pushing the Boundaries: Extra enemy-monster gold gained per enemy monster killed: +30% → +100%; new cumulative cap of +500%.\n- Road Hog: When ahead in HP percentage or the lane opponent is dead, Farming Efficiency bonus changes from (16 + 5 × opponent deaths)% to (16 + 10 × opponent deaths)%.\n- Overloaded: Farming Efficiency gained per turn survived: 0.5% → 0.75%; accumulated bonus still resets on death.\n- Investor: Farming Efficiency per qualifying card 2.5% → 3%; this player's gold-granting cards, including hero cards, now also qualify. A card meeting both conditions triggers once.\n- Machine Learning: After turn 50: Farming Efficiency +20% → +25%; Offensive and Defensive Scaling gained each subsequent turn: each 0.75% → 1%.\n- Vanguard: Farming Efficiency after a kill participation before turn 35: +22% → +30%; still creates 4 Warm-up in the discard pile.\n- This is my turf: Playing this player's Forceful now also advances their hero by 1 tile.\n- Evolving AI: Offensive Scaling per card hit on an enemy hero 1% → 1.5%; cap of 28 triggers removed. Replaces +1% card hit per trigger with a guaranteed next battlefield attack (automatic harass or card attack). A hit using this guarantee does not grant another guarantee, but qualifying card hits still grant scaling.\n- Gold Crown: Farming Efficiency per kill 8% → 15%, per assist 4% → 7.5%. Death now halves this trait's accumulated bonus instead of subtracting 8%; bonus stays at or above 0.\n- Sprinter: Farming Efficiency before turn 25: +35% → +50%; -12.5% after turn 50 remains.\n- Overspeeding: Kill participation now moves directly under the outermost living enemy tower in the hero's assigned lane and deals 1 tower damage, replacing one push while on a lane. Also works from the jungle; battle triggers resolve on returning to the battlefield.\n- Competitive: Bonuses for leading the lane opponent in gold, kills, or fewer deaths: Farming Efficiency, Offensive Scaling and Defensive Scaling each 10% → 15%, with their respective conditions unchanged.\n- Serial Killer: Initial Offensive Scaling 6% → 5%; gain per kill participation 2.5% → 5%, still up to 6 times. Participation against every enemy hero now grants an extra 10% Offensive Scaling instead of increasing the trait's effect by 50%.\n- Minimalism: Offensive Scaling per allied card entering the discard pile: 0.3% → 0.5%; cap 21% → 25%.\n- Low Risk: Defensive Scaling per 10 consecutive turns survived: 4% → 5%; extra +20% in the final battle if never killed remains.\n- Bodyguard: The +4% Defensive Scaling bonus now affects all allied heroes instead of only this player's hero.\n\nDevelopment Trait Changes and Clarifications\n- Extremely Serious: Intensive training ability XP bonus: +30% → +60%.\n- Sense of Honor: Post-match ability XP bonus from medals: +100% → +150%.\n- Preaching: Fans gained on victory: bonus +30% → +200%.\n- Desire to Perform: Post-match ability XP bonus per medal: +8% → +12%.\n- Cheerful Youth: Intensive training great-success chance now adds 15 percentage points to the calculated chance, capped at 100% (e.g. 5% → 20%).\n- Let's Eat First: Daily training ability XP bonus: +50% → +100%; the leftmost 2 slots remain unavailable.\n- Strong Luck: Clarification: flavor text only; grants no actual stat bonus or change to event probabilities.\n- Idol Aura: Ability XP bonus per 1,000 fans: +0.75% → +1%; total cap remains +100%.\n- Otaku: Daily training ability XP bonus: +15% → +20%.\n- Exceptional Insight: Initial breakthrough task progress: 50% → 75% of the requirement, rounded down. Fixed existing task progress receiving the initial grant again when another player selects a task.\n- Excitement for the Arena: Post-playoff ability XP bonus: +150% → +175%; fixed the bonus applying correctly to playoff post-match settlement.\n- High-Profile Promotion: Coach Points per successful breakthrough by league D/C/B/A: 10/20/40/80 → 15/30/60/120.\n- We Are Family: Training Points per successful breakthrough by league D/C/B/A: 20/40/80/150 → 30/60/120/225.\n- Sympathetic Resonance: Keeps the extra +20% ability cap on breakthrough; eligibility for the next breakthrough now excludes that extra cap, so it need not be filled first.\n- Role-Playing: Intensive training Training Point discount: 40% → 50%; extra +3 hero mastery remains."
+  },
+  "131": {
+    "Version": "4.0.3",
+    "Content": "Improvements\n1. Improved automatic equipment selection for DLC3 heroes, adjusting equipment priorities and recommended builds to suit each hero's abilities.\nFixes\n1. Fixed random hero selection during BP sometimes choosing a hero banned by either team.\n2. Fixed winning the fight triggered by Mara's card \"Time to Defect\" failing to immediately win the match.\n3. Fixed color tags displaying incorrectly in custom player skills, hero skill descriptions and attribute rules."
+  },
+  "132": {
+    "Version": "4.0.4",
+    "Content": "Update Highlights\n1. Added a portrait switching page for the coach and assistant."
+  },
+  "133": {
+    "Version": "4.0.5",
+    "Content": "Improvements\n1. Restored the original hero list and navigation controls in the Encyclopedia. Added combined lane filters and searches by hero name, card name or card effect. Reduced stuttering on the first category switch.\n2. Increased Ares's base Presence from 2 to 4.\nFixes\n1. Fixed lost targets or effect resolution errors with Area Punishment and Endless Vengeance in some situations.\n2. Fixed the normal Cease Fire effect remaining after non-attack actions. It now expires after an action ends in a fight.\n3. Fixed match rule descriptions being cut off.\n4. Fixed hero tooltips and card previews remaining after switching or closing screens, or switching away from the game.\n5. Fixed status and trait values, percentages, stacks and remaining durations losing significant decimal digits. Also corrected the displayed percentages of some lifesteal effects."
+  },
+  "134": {
+    "Version": "4.0.6",
+    "Content": "Improvements\n1. Status and trait values, percentages, stacks and remaining durations now display up to two decimal places, with trailing zeros omitted.\nFixes\n1. Fixed Smite skipping target tile selection and dealing no damage after learning Area Punishment.\n2. Fixed Violent Lucky Cat's Farming Efficiency bonus ending at turn 50. It now correctly lasts until turn 60.\n3. Fixed Ares's Mastery effects still triggering after a status was removed, which could cause errors.\n4. Fixed the missing Armor value in the Fragrance II tooltip.\n5. Fixed errors in custom athlete preset hero-pool previews when heroes were not loaded or presets were switched.\n6. Fixed display issues with Felyn's battle UI."
+  },
+  "135": {
+    "Version": "4.0.8",
+    "Content": "Improvements\n1. Added more coach portraits.\n2. Added a list of 3.0→4.0 balance and gameplay changes to the 4.0.0 patch notes, covering heroes, trait cards, player traits and development traits.\nFixes\n1. Fixed some extra Clones from Group Ambush spawning with only 1 HP.\n2. Fixed War of Attrition failing to extend normal hero fights. It now correctly adds 2 rounds at the start of a fight.\n3. Fixed missing or incorrect values, stack caps, durations and hero names in dynamic status and trait tooltips. Fernan's attack bonuses now display as whole numbers to match his attack panel.\n4. Fixed text display on English and German hero skill title graphics.\n5. Fixed color tags displaying incorrectly in team-building events, options and venue facility descriptions.\n6. Corrected missing or inconsistent values, percentages, durations, trigger conditions and effect descriptions in English, German and Korean."
+  },
+  "136": {
+    "Version": "4.0.9",
+    "Content": "Improvements\n1. Improved save/load performance.\n2. Improved the loading progress display.\n3. Added an ability radar chart to player tooltips in Daily Training.\n4. Added an Assassin filter to the hero archive and improved the filter layout.\n5. Improved AI thinking and card play efficiency.\nFixes\n1. Fixed how Libra handles targets becoming invalid while the card is being played. The play is now canceled and the card returns to your hand without spending Strategy Points, charges or one-time uses, and without triggering Lasting Libra's permanent cost increase.\n2. Fixed War of Attrition's fight duration calculation so AI predictions, UI displays and actual fight rounds agree.\n3. Fixed scout candidates' skill rankings and progress bars incorrectly using hero pool scores.\n4. Fixed ability progress bars failing to turn gray after the training growth animation when an ability has reached its cap.\n5. Corrected Season Preview filters for match records, winning streaks, ability specializations and positional strength, reducing comments that do not match actual performance and duplicate comments of the same type.\n6. Added the Anti-Cheat restriction to Mara's Time to Defect to prevent the AI from using it through hand swaps or playing it early from the deck.\n7. Corrected the cropping of some player portraits.\n8. Fixed save failures caused by validation errors in some cases, missing bounty statistics in saves, and issues saving special numeric values."
+  },
+  "137": {
+    "Version": "4.0.10",
+    "Content": "Fixes\n1. Fixed effect selection when Mihawk's Soul Flame has multiple effects.\n2. Fixed map summons, such as Stone Hound, being incorrectly removed after taking part in a fight.\n3. Fixed Champion of Initiating still appearing available after round 40.\n4. Fixed errors in AI calculations involving Illusion-Piercing Stars in some cases.\n5. Fixed some version rules entering the rule pool when the corresponding DLC was not loaded.\n6. Fixed errors when displaying card indicators in some cases.\n7. Added the missing tooltip description for Combustion."
+  },
+  "138": {
+    "Version": "4.0.11",
+    "Content": "Fixes\n1. Fixed Anna's Floral Language not receiving its first-play discount. Its cost is now correctly reduced by 3 until it is successfully played for the first time.\n2. Fixed the bonus damage from Ares's base Fearless incorrectly ignoring Armor and Damage Reduction during card attacks on the battlefield. This penetration now applies only during fights.\n3. Fixed Violent Lucky Cat's bonus ending early. It now correctly lasts until turn 60.\n4. Fixed errors when opening the highlight recap for older World Championships without scoring snapshots, while preserving saved cumulative points.\n5. Fixed errors during automatic or manual match settlement when the battle report lacked a bot-lane player record.\n6. Clarified that Ephemeral Collection can only target an enemy hero.\n7. Clarified that Happiness gains stacks when the affected unit deals damage.\n8. Corrected Mastery text shown on Dylan's potion cards so the effect bonus is described consistently across the relevant potions."
+  },
+  "139": {
+    "Version": "4.0.13",
+    "Content": "Fixes\n1. Fixed incorrect Lightning Mark damage when Fernan copied Thundercloud. The damage now correctly uses Fernan's current level.\n2. Fixed Fernan being unable to summon a Warden correctly after copying Homefront. Shield values and Warden stats now correctly use Fernan's own stats.\n3. Fixed crashes during post-match Version Rule rerolls in regions with changing rules when rule slots were empty or no replacement rules were available. If no replacement is available, the current rules are kept and the competition continues."
+  },
+  "140": {
+    "Version": "4.0.14",
+    "Content": "Fixes\n1. Fixed errors that could occur when loading saves, updating the player market, or entering the transfer window after scout candidates became invalid. Invalid candidate records are now removed, and invalid entries in clubs' follow lists are ignored when loading saves.\n2. Fixed a UI error that could occur for some entries in the scout follow list.\nImprovements\n1. On Windows, restarting the game through an in-game feature now automatically backs up the previous session's log to help preserve information for troubleshooting."
+  },
+  "141": {
+    "Version": "4.0.15",
+    "Content": "Fixes\n1. Fixed club events incorrectly overwriting player relationship values instead of applying the intended increase or decrease.\n2. Fixed cards still being automatically discarded at the end of a turn for exceeding the hand limit while Find Another Chance was active.\n3. Fixed script-loading errors in some Mods that could interrupt game startup. These errors are now isolated, affected Mods and Mods that depend on them are skipped, and more detailed error information is provided."
+  },
+  "142": {
+    "Version": "4.0.16",
+    "Content": "Fixes\n1. Fixed the Highlight Moment achievement failing to unlock in the World Championship. Loading a save now awards it if the saved per-game World Championship scores meet the requirements."
+  },
+  "143": {
+    "Version": "4.0.17",
+    "Content": "Competition and Save Fixes\n1. Fixed repeated competition initialization, rescheduling, or errors when loading saves on Regular Season, Playoffs, or World Championship screens. Playoffs win predictions are now saved and restored correctly, and AI athlete development is no longer applied again in the World Championship.\n2. Fixed an error on the World Championship review screen when some highlight records lacked corresponding hero appearance data.\n3. Improved cleanup when the World Championship ends, a new season begins, or athlete data is reset, preventing leftover highlights and temporary points from that tournament.\n4. Improved World Championship highlight settlement and save-loading checks to keep invalid records or records attributed to the wrong athlete or hero out of the statistics. Settled points and historical honors are preserved.\nHero Skill Fixes\n1. Fixed Debuff Expert's Attack bonus not matching its description. Applying a debuff now correctly grants 4 Attack, up to a total bonus of 40.\n2. Fixed Killing Power granting the wrong stat on the fifth kill participation. It now correctly grants 10% Critical Damage.\n3. Fixed Explosive Charge's stack limit. It now stacks up to 5 times per fight.\n4. Fixed Soul Drain's bonus Attack Lifesteal not matching its description. It now correctly grants 30% bonus Attack Lifesteal.\n5. Fixed Jungle Training's jungle area checks. It now grants 15% bonus experience from all monsters and an additional 45% in the enemy's top and bottom jungle areas.\n6. Fixed Jungle Bounty's trigger area. Bonus gold equal to level × 2 is now granted only for killing monsters in the enemy's top and bottom jungle areas.\n7. Fixed Ambush's damage bonus. Battlefield attacks in the jungle now correctly deal 5% more damage, and the bonus is no longer counted twice during card play.\n8. Fixed Delightful Tea's effect. Each stack now correctly grants an additional 0.25% Critical Chance.\n9. Fixed Power Strike's effect. When Combat Rhythm's empowered attack hits, it now applies 5 additional Armor Reduction stacks to that target.\n10. Fixed learning Delightful Tea or Power Strike incorrectly granting standard Mastery effects as well. Mastery effects learned separately continue to work normally."
+  },
+  "144": {
+    "Version": "4.0.18",
+    "Content": "Fixes\n1. Fixed an issue where loading a delayed pre-match autosave could skip the game and take you straight to the results. If the game cannot capture your pre-match progress, it now keeps your previous save and the match does not start.\n2. An error saying the match was unfinished could prevent you from resuming the World Championship Grand Final in some older saves. The game now checks the schedule, score, and match records. If those checks pass, you can pick up at the saved score with your lineup and between-game adjustments intact."
+  },
+  "145": {
+    "Version": "4.0.19",
+    "Content": "Fixes\n1. Progress is now saved automatically before each game and again once its match report is ready. Saving is deferred while you or the AI are playing and while rewards are being handed out.\n2. Returning to the main menu mid-game without saving now cancels pending save requests for that game. Saves already being written are unaffected.\n3. Fixed an issue that could prevent the next game in a World Championship BO3 or BO5 series from starting in some older saves. Once the score, match reports, and player ranking history are verified, you can resume at the saved score without replaying completed games.\n4. Fixed an issue where the final round in Conqueror mode could stall with a custom multi-game format. The series now continues until one team wins. Final-round rewards are unchanged."
+  }
+}

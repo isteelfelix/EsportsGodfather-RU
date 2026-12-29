@@ -1,0 +1,710 @@
+{
+  "BudgetSelection_0": {
+    "Dialog": "Our budget is sufficient, and we can increase the signing fee.",
+    "Desc": "Cost addtional {cost} budget to increase success rate by {rate:p0}."
+  },
+  "Athlete_Top_0_0": {
+    "Dialog": "Our Top laner has won MVP several times.",
+    "Desc": "Top laner has been selected as MVP {value} times."
+  },
+  "Athlete_Top_0_1": {
+    "Dialog": "Our Top laner frequently wins MVP.",
+    "Desc": "Top laner has been selected as MVP {value} times."
+  },
+  "Athlete_Top_0_2": {
+    "Dialog": "For our Top laner, winning MVP is a common occurrence.",
+    "Desc": "Top laner has been selected as MVP {value} times."
+  },
+  "Athlete_Top_0_3": {
+    "Dialog": "Our Top laner wins MVPs so often that it's almost effortless.",
+    "Desc": "Top laner has been selected as MVP {value} times."
+  },
+  "Athlete_Top_1_0": {
+    "Dialog": "Our Top laner can play several heroes.",
+    "Desc": "The Top laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Top_1_1": {
+    "Dialog": "Our Top laner has his own insights on many heroes.",
+    "Desc": "The Top laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Top_1_2": {
+    "Dialog": "Our Top laner's hero pool is quite deep.",
+    "Desc": "The Top laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Top_1_3": {
+    "Dialog": "Our Top laner has a hero ocean rather than a pool, understand?",
+    "Desc": "The Top laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Top_2_0": {
+    "Dialog": "Our Top laner is the rising star of our team.",
+    "Desc": "The Top laner has never been selected as Player of the Week."
+  },
+  "Athlete_Top_2_1": {
+    "Dialog": "Our Top laner has won Player of the Week several times.",
+    "Desc": "The Top laner has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Top_2_2": {
+    "Dialog": "Our Top laner has been named Player of the Week multiple times.",
+    "Desc": "The Top laner has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Top_2_3": {
+    "Dialog": "Our Top laner has won Player of the Week countless times.",
+    "Desc": "The Top laner has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Top_3_0": {
+    "Dialog": "Our Top laner hasn’t won Player of the Month yet, but he’s a rising star.",
+    "Desc": "The Top laner has never been selected as Player of the Month."
+  },
+  "Athlete_Top_3_1": {
+    "Dialog": "Our Top laner is experienced and has won Player of the Month several times.",
+    "Desc": "The Top laner has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Top_3_2": {
+    "Dialog": "Our Top laner has been named Player of the Month multiple times.",
+    "Desc": "The Top laner has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Top_3_3": {
+    "Dialog": "If our Top laner isn't chosen as Player of the Month, I would question the rankings.",
+    "Desc": "The Top laner has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Top_4_0": {
+    "Dialog": "Our Top laner is always learning and improving.",
+    "Desc": "The Top laner's average match rating is {value}."
+  },
+  "Athlete_Top_4_1": {
+    "Dialog": "Our Top laner is a reliable support for the team.",
+    "Desc": "The Top laner's average match rating is {value}."
+  },
+  "Athlete_Top_4_2": {
+    "Dialog": "Our Top laner often gains an advantage for the team.",
+    "Desc": "The Top laner's average match rating is {value}."
+  },
+  "Athlete_Top_4_3": {
+    "Dialog": "Our Top laner is one of our best athletes. Their average rating per match is above 9.",
+    "Desc": "The Top laner's average match rating is {value}."
+  },
+  "Athlete_Top_5_0": {
+    "Dialog": "Our Top laner is the solid foundation of our team.",
+    "Desc": "The Top laner's average KDA is {value}."
+  },
+  "Athlete_Top_5_1": {
+    "Dialog": "Our Top laner can bring an advantage to the team in critical moments.",
+    "Desc": "The Top laner's average KDA is {value}."
+  },
+  "Athlete_Top_5_2": {
+    "Dialog": "Our Top laner’s mechanical skills and tactical execution are key to our team’s victories.",
+    "Desc": "The Top laner's average KDA is {value}."
+  },
+  "Athlete_Top_5_3": {
+    "Dialog": "Our Top laner not only has outstanding individual skills but also leads us to victory.",
+    "Desc": "The Top laner's average KDA is {value}."
+  },
+  "Athlete_Top_6_0": {
+    "Dialog": "Our Top laner is a promising new star, and he’s improving very quickly.",
+    "Desc": "The Top laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Top_6_1": {
+    "Dialog": "Our Top laner has a solid grasp of their heroes.",
+    "Desc": "The Top laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Top_6_2": {
+    "Dialog": "Our Top laner has some unique skills!",
+    "Desc": "The Top laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Top_6_3": {
+    "Dialog": "Our Top laner is one of the top players in our team. Their hero mastery is at Legend level.",
+    "Desc": "The Top laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Jug_0_0": {
+    "Dialog": "Our Jungler has won MVP several times.",
+    "Desc": "Jungler has been selected as MVP {value} times."
+  },
+  "Athlete_Jug_0_1": {
+    "Dialog": "Our Jungler frequently wins MVP.",
+    "Desc": "Jungler has been selected as MVP {value} times."
+  },
+  "Athlete_Jug_0_2": {
+    "Dialog": "For our Jungler, winning MVP is a common occurrence.",
+    "Desc": "Jungler has been selected as MVP {value} times."
+  },
+  "Athlete_Jug_0_3": {
+    "Dialog": "Our Jungler wins MVPs so often that it's almost effortless.",
+    "Desc": "Jungler has been selected as MVP {value} times."
+  },
+  "Athlete_Jug_1_0": {
+    "Dialog": "Our Jungler can play several champions.",
+    "Desc": "The Jungler's hero pool consists of {value} heroes."
+  },
+  "Athlete_Jug_1_1": {
+    "Dialog": "Our Jungler's hero pool is quite deep.",
+    "Desc": "The Jungler's hero pool consists of {value} heroes."
+  },
+  "Athlete_Jug_1_2": {
+    "Dialog": "Our Jungler has his own insights on many heroes.",
+    "Desc": "The Jungler's hero pool consists of {value} heroes."
+  },
+  "Athlete_Jug_1_3": {
+    "Dialog": "Our Jungler has a hero ocean rather than a pool, understand?",
+    "Desc": "The Jungler's hero pool consists of {value} heroes."
+  },
+  "Athlete_Jug_2_0": {
+    "Dialog": "Our Jungler is the rising star of our team.",
+    "Desc": "The Jungler has never been selected as Player of the Week."
+  },
+  "Athlete_Jug_2_1": {
+    "Dialog": "Our Jungler has won Player of the Week several times.",
+    "Desc": "The Jungler has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Jug_2_2": {
+    "Dialog": "Our Jungler has been named Player of the Week multiple times.",
+    "Desc": "The Jungler has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Jug_2_3": {
+    "Dialog": "Our Jungler has won Player of the Week countless times.",
+    "Desc": "The Jungler has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Jug_3_0": {
+    "Dialog": "Our Jungler hasn’t won Player of the Month yet, but he’s a rising star.",
+    "Desc": "The Jungler has never been selected as Player of the Month."
+  },
+  "Athlete_Jug_3_1": {
+    "Dialog": "Our Jungler is experienced and has won Player of the Month several times.",
+    "Desc": "The Jungler has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Jug_3_2": {
+    "Dialog": "Our Jungler has been named Player of the Month multiple times.",
+    "Desc": "The Jungler has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Jug_3_3": {
+    "Dialog": "If our Jungler isn't chosen as Player of the Month, I would question the rankings.",
+    "Desc": "The Jungler has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Jug_4_0": {
+    "Dialog": "Our Jungler is always learning and improving.",
+    "Desc": "The Jungler's average match rating is {value}."
+  },
+  "Athlete_Jug_4_1": {
+    "Dialog": "Our Jungler is a reliable support for the team.",
+    "Desc": "The Jungler's average match rating is {value}."
+  },
+  "Athlete_Jug_4_2": {
+    "Dialog": "Our Jungler often gains an advantage for the team.",
+    "Desc": "The Jungler's average match rating is {value}."
+  },
+  "Athlete_Jug_4_3": {
+    "Dialog": "Our Jungler is one of our best athletes. Their average rating per match is above 9.",
+    "Desc": "The Jungler's average match rating is {value}."
+  },
+  "Athlete_Jug_5_0": {
+    "Dialog": "Our Jungler is the solid foundation of our team.",
+    "Desc": "The Jungler's average KDA is {value}."
+  },
+  "Athlete_Jug_5_1": {
+    "Dialog": "Our Jungler can bring an advantage to the team in critical moments.",
+    "Desc": "The Jungler's average KDA is {value}."
+  },
+  "Athlete_Jug_5_2": {
+    "Dialog": "Our Jungler’s mechanical skills and tactical execution are key to our team’s victories.",
+    "Desc": "The Jungler's average KDA is {value}."
+  },
+  "Athlete_Jug_5_3": {
+    "Dialog": "Our Jungler not only has outstanding individual skills but also leads us to victory.",
+    "Desc": "The Jungler's average KDA is {value}."
+  },
+  "Athlete_Jug_6_0": {
+    "Dialog": "Our Jungler is a promising new star, and he’s improving very quickly.",
+    "Desc": "The Jungler's highest hero mastery is {mastery}."
+  },
+  "Athlete_Jug_6_1": {
+    "Dialog": "Our Jungler has a solid grasp of their heroes.",
+    "Desc": "The Jungler's highest hero mastery is {mastery}."
+  },
+  "Athlete_Jug_6_2": {
+    "Dialog": "Our Jungler has some unique skills!",
+    "Desc": "The Jungler's highest hero mastery is {mastery}."
+  },
+  "Athlete_Jug_6_3": {
+    "Dialog": "Our Jungler is one of the top players in our team. Their hero mastery is at Legend level.",
+    "Desc": "The Jungler's highest hero mastery is {mastery}."
+  },
+  "Athlete_Mid_0_0": {
+    "Dialog": "Our Mid laner has won MVP several times.",
+    "Desc": "Mid laner has been selected as MVP {value} times."
+  },
+  "Athlete_Mid_0_1": {
+    "Dialog": "Our Mid laner frequently wins MVP.",
+    "Desc": "Mid laner has been selected as MVP {value} times."
+  },
+  "Athlete_Mid_0_2": {
+    "Dialog": "For our Mid laner, winning MVP is a common occurrence.",
+    "Desc": "Mid laner has been selected as MVP {value} times."
+  },
+  "Athlete_Mid_0_3": {
+    "Dialog": "Our Mid laner wins MVPs so often that it's almost effortless.",
+    "Desc": "Mid laner has been selected as MVP {value} times."
+  },
+  "Athlete_Mid_1_0": {
+    "Dialog": "Our Mid laner can play several champions.",
+    "Desc": "The Mid laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Mid_1_1": {
+    "Dialog": "Our Mid laner's hero pool is quite deep.",
+    "Desc": "The Mid laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Mid_1_2": {
+    "Dialog": "Our Mid laner has his own insights on many heroes.",
+    "Desc": "The Mid laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Mid_1_3": {
+    "Dialog": "Our Mid laner has a hero ocean rather than a pool, understand?",
+    "Desc": "The Mid laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Mid_2_0": {
+    "Dialog": "Our Mid laner is the rising star of our team.",
+    "Desc": "The Mid laner has never been selected as Player of the Week."
+  },
+  "Athlete_Mid_2_1": {
+    "Dialog": "Our Mid laner has won Player of the Week several times.",
+    "Desc": "The Mid laner has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Mid_2_2": {
+    "Dialog": "Our Mid laner has been named Player of the Week multiple times.",
+    "Desc": "The Mid laner has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Mid_2_3": {
+    "Dialog": "Our Mid laner has won Player of the Week countless times.",
+    "Desc": "The Mid laner has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Mid_3_0": {
+    "Dialog": "Our Mid laner hasn’t won Player of the Month yet, but he’s a rising star.",
+    "Desc": "The Mid laner has never been selected as Player of the Month."
+  },
+  "Athlete_Mid_3_1": {
+    "Dialog": "Our Mid laner is experienced and has won Player of the Month several times.",
+    "Desc": "The Mid laner has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Mid_3_2": {
+    "Dialog": "Our Mid laner has been named Player of the Month multiple times.",
+    "Desc": "The Mid laner has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Mid_3_3": {
+    "Dialog": "If our Mid laner isn't chosen as Player of the Month, I would question the rankings.",
+    "Desc": "The Mid laner has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Mid_4_0": {
+    "Dialog": "Our Mid laner is always learning and improving.",
+    "Desc": "The Mid laner's average match rating is {value}."
+  },
+  "Athlete_Mid_4_1": {
+    "Dialog": "Our Mid laner is a reliable support for the team.",
+    "Desc": "The Mid laner's average match rating is {value}."
+  },
+  "Athlete_Mid_4_2": {
+    "Dialog": "Our Mid laner often gains an advantage for the team.",
+    "Desc": "The Mid laner's average match rating is {value}."
+  },
+  "Athlete_Mid_4_3": {
+    "Dialog": "Our Mid laner is one of our best athletes. Their average rating per match is above 9.",
+    "Desc": "The Mid laner's average match rating is {value}."
+  },
+  "Athlete_Mid_5_0": {
+    "Dialog": "Our Mid laner is the solid foundation of our team.",
+    "Desc": "The Mid laner's average KDA is {value}."
+  },
+  "Athlete_Mid_5_1": {
+    "Dialog": "Our Mid laner can bring an advantage to the team in critical moments.",
+    "Desc": "The Mid laner's average KDA is {value}."
+  },
+  "Athlete_Mid_5_2": {
+    "Dialog": "Our Mid laner’s mechanical skills and tactical execution are key to our team’s victories.",
+    "Desc": "The Mid laner's average KDA is {value}."
+  },
+  "Athlete_Mid_5_3": {
+    "Dialog": "Our Mid laner not only has outstanding individual skills but also leads us to victory.",
+    "Desc": "The Mid laner's average KDA is {value}."
+  },
+  "Athlete_Mid_6_0": {
+    "Dialog": "Our Mid laner is a promising new star, and he’s improving very quickly.",
+    "Desc": "The Mid laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Mid_6_1": {
+    "Dialog": "Our Mid laner has a solid grasp of their heroes.",
+    "Desc": "The Mid laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Mid_6_2": {
+    "Dialog": "Our Mid laner has some unique skills!",
+    "Desc": "The Mid laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Mid_6_3": {
+    "Dialog": "Our Mid laner is one of the top players in our team. Their hero mastery is at Legend level.",
+    "Desc": "The Mid laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Adc_0_0": {
+    "Dialog": "Our Bottom laner has won MVP several times.",
+    "Desc": "Bottom laner has been selected as MVP {value} times."
+  },
+  "Athlete_Adc_0_1": {
+    "Dialog": "Our Bottom laner frequently wins MVP.",
+    "Desc": "Bottom laner has been selected as MVP {value} times."
+  },
+  "Athlete_Adc_0_2": {
+    "Dialog": "For our Bottom laner, winning MVP is a common occurrence.",
+    "Desc": "Bottom laner has been selected as MVP {value} times."
+  },
+  "Athlete_Adc_0_3": {
+    "Dialog": "Our Bottom laner wins MVPs so often that it's almost effortless.",
+    "Desc": "Bottom laner has been selected as MVP {value} times."
+  },
+  "Athlete_Adc_1_0": {
+    "Dialog": "Our Bottom laner can play several champions.",
+    "Desc": "The Bottom laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Adc_1_1": {
+    "Dialog": "Our Bottom laner's hero pool is quite deep.",
+    "Desc": "The Bottom laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Adc_1_2": {
+    "Dialog": "Our Bottom laner has his own insights on many heroes.",
+    "Desc": "The Bottom laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Adc_1_3": {
+    "Dialog": "Our Bottom laner has a hero ocean rather than a pool, understand?",
+    "Desc": "The Bottom laner's hero pool consists of {value} heroes."
+  },
+  "Athlete_Adc_2_0": {
+    "Dialog": "Our Bottom laner is the rising star of our team.",
+    "Desc": "The Bottom laner has never been selected as Player of the Week."
+  },
+  "Athlete_Adc_2_1": {
+    "Dialog": "Our Bottom laner has won Player of the Week several times.",
+    "Desc": "The Bottom laner has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Adc_2_2": {
+    "Dialog": "Our Bottom laner has been named Player of the Week multiple times.",
+    "Desc": "The Bottom laner has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Adc_2_3": {
+    "Dialog": "Our Bottom laner has won Player of the Week countless times.",
+    "Desc": "The Bottom laner has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Adc_3_0": {
+    "Dialog": "Our Bottom laner hasn’t won Player of the Month yet, but he’s a rising star.",
+    "Desc": "The Bottom laner has never been selected as Player of the Month."
+  },
+  "Athlete_Adc_3_1": {
+    "Dialog": "Our Bottom laner is experienced and has won Player of the Month several times.",
+    "Desc": "The Bottom laner has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Adc_3_2": {
+    "Dialog": "Our Bottom laner has been named Player of the Month multiple times.",
+    "Desc": "The Bottom laner has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Adc_3_3": {
+    "Dialog": "If our Bottom laner isn't chosen as Player of the Month, I would question the rankings.",
+    "Desc": "The Bottom laner has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Adc_4_0": {
+    "Dialog": "Our Bottom laner is always learning and improving.",
+    "Desc": "The Bottom laner's average match rating is {value}."
+  },
+  "Athlete_Adc_4_1": {
+    "Dialog": "Our Bottom laner is a reliable support for the team.",
+    "Desc": "The Bottom laner's average match rating is {value}."
+  },
+  "Athlete_Adc_4_2": {
+    "Dialog": "Our Bottom laner often gains an advantage for the team.",
+    "Desc": "The Bottom laner's average match rating is {value}."
+  },
+  "Athlete_Adc_4_3": {
+    "Dialog": "Our Bottom laner is one of our best athletes. Their average rating per match is above 9.",
+    "Desc": "The Bottom laner's average match rating is {value}."
+  },
+  "Athlete_Adc_5_0": {
+    "Dialog": "Our Bottom laner is the solid foundation of our team.",
+    "Desc": "The Bottom laner's average KDA is {value}."
+  },
+  "Athlete_Adc_5_1": {
+    "Dialog": "Our Bottom laner can bring an advantage to the team in critical moments.",
+    "Desc": "The Bottom laner's average KDA is {value}."
+  },
+  "Athlete_Adc_5_2": {
+    "Dialog": "Our Bottom laner’s mechanical skills and tactical execution are key to our team’s victories.",
+    "Desc": "The Bottom laner's average KDA is {value}."
+  },
+  "Athlete_Adc_5_3": {
+    "Dialog": "Our Bottom laner not only has outstanding individual skills but also leads us to victory.",
+    "Desc": "The Bottom laner's average KDA is {value}."
+  },
+  "Athlete_Adc_6_0": {
+    "Dialog": "Our Bottom laner is a promising new star, and he’s improving very quickly.",
+    "Desc": "The Bottom laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Adc_6_1": {
+    "Dialog": "Our Bottom laner has a solid grasp of their heroes.",
+    "Desc": "The Bottom laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Adc_6_2": {
+    "Dialog": "Our Bottom laner has some unique skills!",
+    "Desc": "The Bottom laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Adc_6_3": {
+    "Dialog": "Our Bottom laner is one of the top players in our team. Their hero mastery is at Legend level.",
+    "Desc": "The Bottom laner's highest hero mastery is {mastery}."
+  },
+  "Athlete_Sup_0_0": {
+    "Dialog": "Our Support has won MVP several times.",
+    "Desc": "Support has been selected as MVP {value} times."
+  },
+  "Athlete_Sup_0_1": {
+    "Dialog": "Our Support frequently wins MVP.",
+    "Desc": "Support has been selected as MVP {value} times."
+  },
+  "Athlete_Sup_0_2": {
+    "Dialog": "For our Support, winning MVP is a common occurrence.",
+    "Desc": "Support has been selected as MVP {value} times."
+  },
+  "Athlete_Sup_0_3": {
+    "Dialog": "Our Support wins MVPs so often that it's almost effortless.",
+    "Desc": "Support has been selected as MVP {value} times."
+  },
+  "Athlete_Sup_1_0": {
+    "Dialog": "Our Support can play several champions.",
+    "Desc": "The Support's hero pool consists of {value} heroes."
+  },
+  "Athlete_Sup_1_1": {
+    "Dialog": "Our Support's hero pool is quite deep.",
+    "Desc": "The Support's hero pool consists of {value} heroes."
+  },
+  "Athlete_Sup_1_2": {
+    "Dialog": "Our Support has his own insights on many heroes.",
+    "Desc": "The Support's hero pool consists of {value} heroes."
+  },
+  "Athlete_Sup_1_3": {
+    "Dialog": "Our Support has a hero ocean rather than a pool, understand?",
+    "Desc": "The Support's hero pool consists of {value} heroes."
+  },
+  "Athlete_Sup_2_0": {
+    "Dialog": "Our Support is the rising star of our team.",
+    "Desc": "The Support has never been selected as Player of the Week."
+  },
+  "Athlete_Sup_2_1": {
+    "Dialog": "Our Support has won Player of the Week several times.",
+    "Desc": "The Support has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Sup_2_2": {
+    "Dialog": "Our Support has been named Player of the Week multiple times.",
+    "Desc": "The Support has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Sup_2_3": {
+    "Dialog": "Our Support has won Player of the Week countless times.",
+    "Desc": "The Support has been selected as Player of the Week {value} times."
+  },
+  "Athlete_Sup_3_0": {
+    "Dialog": "Our Support hasn’t won Player of the Month yet, but he’s a rising star.",
+    "Desc": "The Support has never been selected as Player of the Month."
+  },
+  "Athlete_Sup_3_1": {
+    "Dialog": "Our Support is experienced and has won Player of the Month several times.",
+    "Desc": "The Support has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Sup_3_2": {
+    "Dialog": "Our Support has been named Player of the Month multiple times.",
+    "Desc": "The Support has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Sup_3_3": {
+    "Dialog": "If our Support isn't chosen as Player of the Month, I would question the rankings.",
+    "Desc": "The Support has been selected as Player of the Month {value} times."
+  },
+  "Athlete_Sup_4_0": {
+    "Dialog": "Our Support is always learning and improving.",
+    "Desc": "The Support's average match rating is {value}."
+  },
+  "Athlete_Sup_4_1": {
+    "Dialog": "Our Support is a reliable support for the team.",
+    "Desc": "The Support's average match rating is {value}."
+  },
+  "Athlete_Sup_4_2": {
+    "Dialog": "Our Support often gains an advantage for the team.",
+    "Desc": "The Support's average match rating is {value}."
+  },
+  "Athlete_Sup_4_3": {
+    "Dialog": "Our Support is one of our best athletes. Their average rating per match is above 9.",
+    "Desc": "The Support's average match rating is {value}."
+  },
+  "Athlete_Sup_5_0": {
+    "Dialog": "Our Support is the solid foundation of our team.",
+    "Desc": "The Support's average KDA is {value}."
+  },
+  "Athlete_Sup_5_1": {
+    "Dialog": "Our Support can bring an advantage to the team in critical moments.",
+    "Desc": "The Support's average KDA is {value}."
+  },
+  "Athlete_Sup_5_2": {
+    "Dialog": "Our Support’s mechanical skills and tactical execution are key to our team’s victories.",
+    "Desc": "The Support's average KDA is {value}."
+  },
+  "Athlete_Sup_5_3": {
+    "Dialog": "Our Support not only has outstanding individual skills but also leads us to victory.",
+    "Desc": "The Support's average KDA is {value}."
+  },
+  "Athlete_Sup_6_0": {
+    "Dialog": "Our Support is a promising new star, and he’s improving very quickly.",
+    "Desc": "The Support's highest hero mastery is {mastery}."
+  },
+  "Athlete_Sup_6_1": {
+    "Dialog": "Our Support has a solid grasp of their heroes.",
+    "Desc": "The Support's highest hero mastery is {mastery}."
+  },
+  "Athlete_Sup_6_2": {
+    "Dialog": "Our Support has some unique skills!",
+    "Desc": "The Support's highest hero mastery is {mastery}."
+  },
+  "Athlete_Sup_6_3": {
+    "Dialog": "Our Support is one of the top players in our team. Their hero mastery is at Legend level.",
+    "Desc": "The Support's highest hero mastery is {mastery}."
+  },
+  "Team_HighQuality_0_0": {
+    "Dialog": "Although our Herald control rate isn't ideal yet, it demonstrates our immense room for growth.",
+    "Desc": "Win rate of Herald teamfight is {value:p0}."
+  },
+  "Team_HighQuality_0_1": {
+    "Dialog": "We are striving to improve our Herald control rate and aim to stand out in fierce competition.",
+    "Desc": "Win rate of Herald teamfight is {value:p0}."
+  },
+  "Team_HighQuality_0_2": {
+    "Dialog": "We have a highly skilled team, and our Herald team's win rate is satisfying.",
+    "Desc": "Win rate of Herald teamfight is {value:p0}."
+  },
+  "Team_HighQuality_0_3": {
+    "Dialog": "As a top esports club, we take pride in our exceptionally high Herald team win rate.",
+    "Desc": "Win rate of Herald teamfight is {value:p0}."
+  },
+  "Team_HighQuality_1_0": {
+    "Dialog": "We give our all in every match, and every defeat is a stepping stone for our growth.",
+    "Desc": "Win rate is {value:p0}."
+  },
+  "Team_HighQuality_1_1": {
+    "Dialog": "We are committed to improving our win rate and pursuing higher honors.",
+    "Desc": "Win rate is {value:p0}."
+  },
+  "Team_HighQuality_1_2": {
+    "Dialog": "Our goal is to maintain this high win rate and remain at the forefront of the esports scene.",
+    "Desc": "Win rate is {value:p0}."
+  },
+  "Team_HighQuality_1_3": {
+    "Dialog": "As an undefeated club, we are undoubtedly a legend in the esports world.",
+    "Desc": "Win all matches of this season."
+  },
+  "Team_HighQuality_2_0": {
+    "Dialog": "They are improving every day, and we believe they will reach higher levels soon.",
+    "Desc": "The average match rating of club athletes is {value}."
+  },
+  "Team_HighQuality_2_1": {
+    "Dialog": "Our club's players have a commendable average match rating.",
+    "Desc": "The average match rating of club athletes is {value}."
+  },
+  "Team_HighQuality_2_2": {
+    "Dialog": "Our players perform exceptionally well, consistently ranking at the top in average match ratings.",
+    "Desc": "The average match rating of club athletes is {value}."
+  },
+  "Team_HighQuality_2_3": {
+    "Dialog": "Our club is a top contender, with our players leading in average match ratings.",
+    "Desc": "The average match rating of club athletes is {value}."
+  },
+  "Team_HighQuality_3_0": {
+    "Dialog": "We are working hard to improve our Dragon control rate, although it's not ideal yet.",
+    "Desc": "Win rate of Dragon teamfight is {value:p0}."
+  },
+  "Team_HighQuality_3_1": {
+    "Dialog": "Our club's Dragon control rate is competitive.",
+    "Desc": "Win rate of Dragon teamfight is {value:p0}."
+  },
+  "Team_HighQuality_3_2": {
+    "Dialog": "A high Dragon control rate puts our club at the forefront of the esports world.",
+    "Desc": "Win rate of Dragon teamfight is {value:p0}."
+  },
+  "Team_HighQuality_3_3": {
+    "Dialog": "Our extremely high Dragon fight win rate represents our dominance in the game.",
+    "Desc": "Win rate of Dragon teamfight is {value:p0}."
+  },
+  "Team_HighQuality_4_0": {
+    "Dialog": "Every team member is constantly improving, showcasing tremendous potential.",
+    "Desc": "The club's athletes are selected for the monthly lineup for {value} times."
+  },
+  "Team_HighQuality_4_1": {
+    "Dialog": "We are dedicated to building a team that excels both technically and tactically, continuously striving for excellence.",
+    "Desc": "The club's athletes are selected for the monthly lineup for {value} times."
+  },
+  "Team_HighQuality_4_2": {
+    "Dialog": "Our goal is to surpass ourselves continually and achieve more glorious achievements.",
+    "Desc": "The club's athletes are selected for the monthly lineup for {value} times."
+  },
+  "Team_HighQuality_4_3": {
+    "Dialog": "We're not just here to compete; we're here to win every match.",
+    "Desc": "The club's athletes are selected for the monthly lineup for {value} times."
+  },
+  "Team_HighQuality_5_0": {
+    "Dialog": "We believe that as long as we don't give up, there will be a glorious moment waiting for us.",
+    "Desc": "Never achieve a pentakill during."
+  },
+  "Team_HighQuality_5_1": {
+    "Dialog": "Our players not only have outstanding skills but also possess the ability to win in crucial moments.",
+    "Desc": "Achieved {value} pentakills."
+  },
+  "Team_HighQuality_5_2": {
+    "Dialog": "Welcome to follow our esports club, a strong team that has achieved pentakills multiple times in matches.",
+    "Desc": "Achieved {value} pentakills."
+  },
+  "Team_HighQuality_5_3": {
+    "Dialog": "Every pentakill greatly intimidates our opponents and confirms our team's strength.",
+    "Desc": "Achieved {value} pentakills."
+  },
+  "Team_HighQuality_6_0": {
+    "Dialog": "We believe that breakthroughs on the battlefield are imminent.",
+    "Desc": "Never achieve a legendary."
+  },
+  "Team_HighQuality_6_1": {
+    "Dialog": "Our club has experienced players, each of them achieving Legendary at least once.",
+    "Desc": "Achieved {value} legendaries."
+  },
+  "Team_HighQuality_6_2": {
+    "Dialog": "As an award-winning team, our players have achieved Legendary several times.",
+    "Desc": "Achieved {value} legendaries."
+  },
+  "Team_HighQuality_6_3": {
+    "Dialog": "Our club is a sacred place for young players to aspire to and a feared opponent for others.",
+    "Desc": "Achieved {value} legendaries."
+  },
+  "Team_Glory_0_0": {
+    "Dialog": "Although we haven't won a championship yet, we will continue to pursue it relentlessly.",
+    "Desc": "Never claimed any Champion of playoffs."
+  },
+  "Team_Glory_0_1": {
+    "Dialog": "We were once champions of the League 2.",
+    "Desc": "Claimed [key_c]Champion of League 2 playoffs[/color]."
+  },
+  "Team_Glory_0_2": {
+    "Dialog": "Winning the League 1 championship was a past honor for us.",
+    "Desc": "Claimed [key_c]Champion of League 1 playoffs[/color]."
+  },
+  "Team_Glory_0_3": {
+    "Dialog": "We have lifted the trophy of the highest league.",
+    "Desc": "Claimed [key_c]Champion of Premiere League playoffs[/color]."
+  },
+  "Team_Glory_3_0": {
+    "Dialog": "Our goal is to surpass ourselves and set new records.",
+    "Desc": "The club's winning streak record is {value} wins in a row."
+  },
+  "Team_Glory_3_1": {
+    "Dialog": "We will continue this momentum and move towards higher goals.",
+    "Desc": "The club's winning streak record is {value} wins in a row."
+  },
+  "Team_Glory_3_2": {
+    "Dialog": "We have achieved the remarkable feat of a 10-game winning streak.",
+    "Desc": "The club's winning streak record is {value} wins in a row."
+  },
+  "Team_Glory_3_3": {
+    "Dialog": "Our club is a legendary undefeated team of the season, one of the highest honors in the esports world.",
+    "Desc": "The club achieved [key_c]100% seasonal win rate[/color]."
+  }
+}

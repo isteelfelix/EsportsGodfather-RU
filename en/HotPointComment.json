@@ -1,0 +1,602 @@
+{
+  "HP000_1": {
+    "Name": "{playerClub} World Championship Go!",
+    "Desc": "{playerClub} World Championship Go! Waiting for you to win the championship! Please support the spicy and delicious Grinning Fried Chicken!",
+    "Speaker": "SI0004"
+  },
+  "HP000_2": {
+    "Name": "Delicious Smiling Fried Chicken!",
+    "Desc": "Delicious Grinning Fried Chicken, your best viewing partner!",
+    "Speaker": "SI0004"
+  },
+  "HP000_3": {
+    "Name": "Champion's Vision, Starts with [Mirror/Lens]",
+    "Desc": "78° wide-angle curved coverage, no blind spots in the jungle, complete map control!",
+    "Speaker": "SI0005"
+  },
+  "HP000_4": {
+    "Name": "Bloodline Awakening! Crush Them!",
+    "Desc": "The world is watching this moment! {playerClub} warriors, show the world who truly defines the meta! Dominate from laning to teamfights!",
+    "Speaker": "SI0005"
+  },
+  "HP000_5": {
+    "Name": "Eagle Eye Tactics? I Have the Real Deal!",
+    "Desc": "Titanium alloy temple arms light as a feather, 12 hours of intense battle without ear pressure, focus with zero burden!",
+    "Speaker": "SI0005"
+  },
+  "HP000_6": {
+    "Name": "King of Night Battles, Decides in Dim Light",
+    "Desc": "Pro-player grade blue light blocking lenses, no eye strain during late-night training, vision as clear as day!",
+    "Speaker": "SI0005"
+  },
+  "HP000_7": {
+    "Name": "Gallop on the Field, Wear Big Foot Leather Shoes!",
+    "Desc": "Big Foot Leather Shoes, the choice of successful people!",
+    "Speaker": "SI0006"
+  },
+  "HP000_8": {
+    "Name": "Choose Big Foot, Choose Success!",
+    "Desc": "You're just one pair of Big Foot Leather Shoes away from success!",
+    "Speaker": "SI0006"
+  },
+  "HP000_9": {
+    "Name": "I'm Waiting for You at Big Guy Gym!",
+    "Desc": "Want muscles bigger than Frank's? Come to Big Guy Gym!",
+    "Speaker": "SI0008"
+  },
+  "HP000_10": {
+    "Name": "{randomPlayerAthlete} Charge!",
+    "Desc": "Win or lose, you are our light! Play freely, the entire region has your back!",
+    "Speaker": ""
+  },
+  "HP000_11": {
+    "Name": "You ARE the Meta Answer! Always Believe!",
+    "Desc": "From secondary league to the Worlds stage, {randomPlayerAthlete}, every step you've taken counts! Charge!",
+    "Speaker": ""
+  },
+  "HP000_12": {
+    "Name": "The Knight Never Dies, The Gun Spirit Lives On!",
+    "Desc": "Win or lose doesn't matter, {randomPlayerAthlete}, play with ferocity! Your ID is legendary enough for me to boast about for ten years!",
+    "Speaker": ""
+  },
+  "HP000_13": {
+    "Name": "Global Spotlight! Shine Please!",
+    "Desc": "The lights on the global World Championship stage are for you! Make everyone remember {randomPlayerAthlete}! Spotlight! Shine please!",
+    "Speaker": ""
+  },
+  "HP000_14": {
+    "Name": "{randomPlayerAthlete} Waiting for You to Lift the Cup",
+    "Desc": "The lights on the World Championship stage are for you! Make everyone remember {randomPlayerAthlete}!",
+    "Speaker": ""
+  },
+  "HP000_15": {
+    "Name": "No Regrets in Youth, Tears for You!",
+    "Desc": "A decade-long fan here! From leagues to Worlds, {playerClub} writes legends with perseverance! Win together, lose together!",
+    "Speaker": ""
+  },
+  "HP000_16": {
+    "Name": "Galactic Warship, Set Sail for the Championship!",
+    "Desc": "From leagues to Worlds, {playerClub}'s evolution is undeniable! All-star mechanics + top-tier macro—this year, lift the trophy!",
+    "Speaker": ""
+  },
+  "HP000_17": {
+    "Name": "Write Your Story!",
+    "Desc": "Today is the day! {playerClub} Go! Climb this mountain and let the world hear your story!",
+    "Speaker": ""
+  },
+  "HP000_18": {
+    "Name": "Aim for the Championship! Charge!",
+    "Desc": "{playerClub}, charge! Aim for the championship! Crush the opponents today!",
+    "Speaker": ""
+  },
+  "HP000_19": {
+    "Name": "{playerClub}, Win the Championship!",
+    "Desc": "{playerClub} Go! Been following since the internet café tournaments! Waiting for you to win it all!",
+    "Speaker": ""
+  },
+  "HP001_1": {
+    "Name": "{athlete}'s Damage is Ridiculous!",
+    "Desc": "Max damage per game, killing on sight—{club} relies on {athlete}'s firepower. The offensive ceiling is real!",
+    "Speaker": ""
+  },
+  "HP001_2": {
+    "Name": "Damage Machine, Terrifying",
+    "Desc": "Lane solo kills, jungle invades, teamfight cleanups—{athlete} writes offense into their DNA. Opponents can't defend!",
+    "Speaker": ""
+  },
+  "HP001_3": {
+    "Name": "Others Farm, {athlete} Kills",
+    "Desc": "While opponents last-hit, {athlete} is already planning dives. Who can handle this aggression?",
+    "Speaker": ""
+  },
+  "HP001_4": {
+    "Name": "No Offense, No Life!",
+    "Desc": "Others play safe—{athlete} only thinks about crushing lanes. This playstyle is peak entertainment!",
+    "Speaker": ""
+  },
+  "HP001_5": {
+    "Name": "Opponent's Nightmare Mode",
+    "Desc": "Once {athlete} gets ahead, the game turns into a slaughterfest. No breathing room!",
+    "Speaker": ""
+  },
+  "HP001_6": {
+    "Name": "Meta Answer: Ban {athlete}'s Entire Pool",
+    "Desc": "Dare not ban their signature picks? First blood at 3 mins, high ground at 10 mins—their aggression is unmatched!",
+    "Speaker": ""
+  },
+  "HP002_1": {
+    "Name": "Steady as a Turret!",
+    "Desc": "{athlete}'s awareness—opponents want to dive? No chance! {club}'s defense relies on {athlete}!",
+    "Speaker": ""
+  },
+  "HP002_2": {
+    "Name": "Teamfight Anchor",
+    "Desc": "Others die randomly—{athlete} always survives. What's the point of high DPS if you can't stay alive?",
+    "Speaker": ""
+  },
+  "HP002_3": {
+    "Name": "Max Impact",
+    "Desc": "Low resource, high protection—{athlete}'s defense lets {club}'s backline output safely!",
+    "Speaker": ""
+  },
+  "HP002_4": {
+    "Name": "Opponent's Despair Wall",
+    "Desc": "Want to engage? {athlete} says no. This defensive skill is unreal!",
+    "Speaker": ""
+  },
+  "HP002_5": {
+    "Name": "Teammate's Favorite",
+    "Desc": "DPS players go wild because they know {athlete} has their back. Who understands this sense of security?",
+    "Speaker": ""
+  },
+  "HP002_6": {
+    "Name": "Stats Don't Lie",
+    "Desc": "Top damage taken, lowest deaths—{athlete} proves defense wins games with math!",
+    "Speaker": ""
+  },
+  "HP003_1": {
+    "Name": "Farming Machine, Terrifying",
+    "Desc": "30% gold lead by mid-game is standard. {athlete}'s farming is like hacking!",
+    "Speaker": ""
+  },
+  "HP003_2": {
+    "Name": "Economy Black Hole",
+    "Desc": "Jungle camps? Taken. Gold? Absorbed. {athlete}'s farming leaves even teammates in awe!",
+    "Speaker": ""
+  },
+  "HP003_3": {
+    "Name": "Comeback? Non-Existent!",
+    "Desc": "Even if {club} loses all lanes, {athlete} secretly farms into a late-game 1v9 monster!",
+    "Speaker": ""
+  },
+  "HP003_4": {
+    "Name": "3-Item Powerspike On Time",
+    "Desc": "Full build at mid-game? {athlete}'s farming rhythm is clockwork—absurd!",
+    "Speaker": ""
+  },
+  "HP003_5": {
+    "Name": "Never Leave {athlete} Unchecked",
+    "Desc": "Ignore {athlete}? Wait for objective fights to meet an unstoppable raid boss!",
+    "Speaker": ""
+  },
+  "HP003_6": {
+    "Name": "4-Protect-1? No, 1-Carries-4!",
+    "Desc": "{club} losing everywhere? Just wait for {athlete}'s 3-item spike—seen this script before!",
+    "Speaker": ""
+  },
+  "HP004_1": {
+    "Name": "Mechanical Monster Confirmed!",
+    "Desc": "1HP outplays? Clutch escapes? Standard play! {athlete}'s reflexes are inhuman!",
+    "Speaker": ""
+  },
+  "HP004_2": {
+    "Name": "ID Opponents Dread Seeing",
+    "Desc": "Seeing {athlete} in loading screen gives opponents shaky hands: \"Another highlight reel loss...\"",
+    "Speaker": ""
+  },
+  "HP004_3": {
+    "Name": "{athlete}'s Reflexes Need 0.25x Slow-Mo",
+    "Desc": "Others need 0.5x replays—{athlete}'s plays require 0.25x! Are their brains hardwired to esports servers?",
+    "Speaker": ""
+  },
+  "HP004_4": {
+    "Name": "Opponent Post-Match: \"We Banned {athlete}'s Reflexes\"",
+    "Desc": "Teams ban heroes—{club}'s rivals ban {athlete}'s handspeed. Unhittable players > any meta pick.",
+    "Speaker": ""
+  },
+  "HP004_5": {
+    "Name": "{athlete}: \"My Reflexes Aren't Trained—They're Natural\"",
+    "Desc": "When asked about training, {athlete} smiles: \"Opponents' skills just feel... slow.\"",
+    "Speaker": ""
+  },
+  "HP005_1": {
+    "Name": "Smartest Brain + Fastest Hands",
+    "Desc": "Others panic in fights—{athlete} calculates damage like an AI!",
+    "Speaker": ""
+  },
+  "HP005_2": {
+    "Name": "Opponent's Psychological Shadow",
+    "Desc": "Seeing {athlete} lock their signature pick triggers instant bans. This intimidation is unreal!",
+    "Speaker": ""
+  },
+  "HP005_3": {
+    "Name": "Highlight Reel? Every Game is a Reel!",
+    "Desc": "Others need season montages—{athlete} delivers 5-minute mechanical showcases per game!",
+    "Speaker": ""
+  },
+  "HP005_4": {
+    "Name": "Riot Should Rate {athlete}'s Difficulty",
+    "Desc": "Casual players: \"This champ is too hard!\" {athlete}: \"Isn't this beginner-friendly?\"",
+    "Speaker": ""
+  },
+  "HP005_5": {
+    "Name": "Smurfing Coach, Live Tutorial",
+    "Desc": "Want to learn this champ? Watch {athlete}'s POV—though 99% can't replicate it.",
+    "Speaker": ""
+  },
+  "HP006_1": {
+    "Name": "Draft Phase Nightmare!",
+    "Desc": "{athlete}'s ocean of picks gives {opponentClub} coaches migraines—ban phase is impossible!",
+    "Speaker": ""
+  },
+  "HP006_2": {
+    "Name": "Walking Champion Encyclopedia!",
+    "Desc": "Others are one-tricks—{athlete} is a League wiki. Any pick = instant carry. Absurd!",
+    "Speaker": ""
+  },
+  "HP006_3": {
+    "Name": "Limited Pool? Not Here!",
+    "Desc": "Others have shallow pools—{athlete} has an ocean, all mastered. Unreal proficiency!",
+    "Speaker": ""
+  },
+  "HP006_4": {
+    "Name": "Draft Phase Destroyer!",
+    "Desc": "{opponentClub} 5-bans mid? {athlete} still dominates with their 6th pick. Coach in tears!",
+    "Speaker": ""
+  },
+  "HP006_5": {
+    "Name": "Counter-Pick Demon!",
+    "Desc": "{club} on red side? No worries—{athlete} always pulls out new counters!",
+    "Speaker": ""
+  },
+  "HP006_6": {
+    "Name": "Meta? I AM the Meta!",
+    "Desc": "No matter the patch, {athlete}'s pool stays 3 seasons ahead!",
+    "Speaker": ""
+  },
+  "HP006_7": {
+    "Name": "Pool-Checker!",
+    "Desc": "Facing {club}? Opposing coaches need heart pills—drafting is torture!",
+    "Speaker": ""
+  },
+  "HLD002_1": {
+    "Name": "3-Item Powerspike at Lightspeed?",
+    "Desc": "{athlete}'s farming is unreal! {opponentClub} applied zero pressure—gold gap is crushing!",
+    "Speaker": ""
+  },
+  "HLD002_2": {
+    "Name": "Gold-Generating Machine Activated!",
+    "Desc": "Others are laning—{athlete} already has 3 items. {opponentClub} wears collective pain masks!",
+    "Speaker": ""
+  },
+  "HLD002_3": {
+    "Name": "3 Items = Game Over",
+    "Desc": "Once {athlete} hits powerspike, {opponentClub} should FF. Who tanks this damage?",
+    "Speaker": ""
+  },
+  "HLD002_4": {
+    "Name": "Investigate {athlete}!",
+    "Desc": "A full item ahead after just {value} Turns! With an economy like that, how has {athlete} not triggered the cheat detector?",
+    "Speaker": ""
+  },
+  "HLD002_5": {
+    "Name": "Item Disparity Warning!",
+    "Desc": "{athlete} at 3 items while opponents have 1.5. {value} turns in—{opponentClub} should've surrendered!",
+    "Speaker": ""
+  },
+  "HLD002_6": {
+    "Name": "3 Items = Victory",
+    "Desc": "{club}'s strat: Protect {athlete}'s farm → 3-item powerspike → GG. Simple.",
+    "Speaker": ""
+  },
+  "HLD002_7": {
+    "Name": "Gold Graph is Painful",
+    "Desc": "At {value} turns, {opponentClub} coach saw {athlete}'s 3 items and threw their clipboard! (Despair)",
+    "Speaker": ""
+  },
+  "HLD007_1": {
+    "Name": "{club}'s Great Wall",
+    "Desc": "Last game, {athlete}'s {hero} was an impenetrable wall. {opponentClub} needs new drafts—no way through!",
+    "Speaker": "SI0029"
+  },
+  "HLD007_2": {
+    "Name": "{athlete} is Unbreakable!",
+    "Desc": "Wait—is \"Great Wall\" a champ? {athlete}'s {hero} is impossibly tanky!",
+    "Speaker": ""
+  },
+  "HLD009_1": {
+    "Name": "{value}% Gold Gap? Bot Game!",
+    "Desc": "{athlete} treated {opponentAthlete} as an ATM. Lane gap wider than bots—{opponentClub} coach called the cops!",
+    "Speaker": ""
+  },
+  "HLD009_2": {
+    "Name": "Investigate This \"Actor\"",
+    "Desc": "This gold gap? If {opponentAthlete} isn't trolling, I'll eat my keyboard! {athlete} is unleashed!",
+    "Speaker": ""
+  },
+  "HLD010_1": {
+    "Name": "100% KP? Scripting!",
+    "Desc": "{athlete}'s participation rate is unreal! {opponentClub} sees them in every fight—Riot, check hacks!",
+    "Speaker": ""
+  },
+  "HLD010_2": {
+    "Name": "Human Radar, Omnipresent",
+    "Desc": "From start to finish, {athlete} joined every fight. {opponentClub} mass-reports!",
+    "Speaker": ""
+  },
+  "HLD010_3": {
+    "Name": "Teamfight Perpetual Motion!",
+    "Desc": "Others are rotating—{athlete} is already dealing damage. 100% KP broke {opponentClub}!",
+    "Speaker": ""
+  },
+  "HLD010_4": {
+    "Name": "Teamfight Boogeyman",
+    "Desc": "{opponentClub} trembles at {athlete}'s presence. How are they everywhere? (Despair)",
+    "Speaker": ""
+  },
+  "HLD010_5": {
+    "Name": "Living Teamfight Compass",
+    "Desc": "{club} just follows {athlete}. 100% KP turns {opponentClub} into bots!",
+    "Speaker": ""
+  },
+  "HLD011_1": {
+    "Name": "{athlete}: \"Coach! I'm Not Human!\"",
+    "Desc": "{athlete} went berserk! Made {opponentClub} look like feeders—even their coach facepalmed!",
+    "Speaker": ""
+  },
+  "HLD011_2": {
+    "Name": "Stompfest Confirmed",
+    "Desc": "{athlete} treated {opponentClub} as jungle camps!",
+    "Speaker": ""
+  },
+  "HLD011_3": {
+    "Name": "{athlete}'s Exclusive Smurf Game",
+    "Desc": "{athlete} vs. {opponentClub} = smurfing in bot games!",
+    "Speaker": ""
+  },
+  "HLD011_4": {
+    "Name": "Inhuman Series",
+    "Desc": "If {athlete} types \"?\" in all-chat, {opponentClub} might mental boom.",
+    "Speaker": ""
+  },
+  "HLD011_5": {
+    "Name": "Get {opponentAthlete} Therapy",
+    "Desc": "After {athlete}'s rampage, {opponentAthlete} stared blankly. Post-match counseling needed!",
+    "Speaker": ""
+  },
+  "HLD011_6": {
+    "Name": "{opponentClub} Disappoints Me",
+    "Desc": "Watching {opponentClub} avoid {athlete} all game—as a fan, I'm speechless.",
+    "Speaker": ""
+  },
+  "HLD012_1": {
+    "Name": "{value} Solo Kills?",
+    "Desc": "{athlete} turned {opponentAthlete} into an ATM. {opponentAthlete}, retire now!",
+    "Speaker": ""
+  },
+  "HLD012_2": {
+    "Name": "\"Father-Son\" Match",
+    "Desc": "This isn't pro play—it's {athlete} teaching {opponentAthlete} the game!",
+    "Speaker": ""
+  },
+  "HLD012_3": {
+    "Name": "Lane Dominance Tutorial",
+    "Desc": "With {value} solo kills, {athlete} teaches {opponentAthlete}: This game is called \"Don't Eat!\"",
+    "Speaker": ""
+  },
+  "HLD012_4": {
+    "Name": "Lane Obliterated",
+    "Desc": "{opponentAthlete} got solo-killed into irrelevance. {athlete} tortured them all game!",
+    "Speaker": ""
+  },
+  "HLD012_5": {
+    "Name": "Demand Remake",
+    "Desc": "{athlete}'s solo kill frequency is unnatural. Must be a bug! Remake!",
+    "Speaker": ""
+  },
+  "HLD012_6": {
+    "Name": "Investigate \"Actor\"",
+    "Desc": "{opponentAthlete} died {value} times solo. Is this Worlds? Check for match-fixing!",
+    "Speaker": ""
+  },
+  "HLD012_7": {
+    "Name": "Dominant Solo Kill!",
+    "Desc": "Wow! {athlete}'s solo kill on {opponentAthlete} was pure mechanical outplay!",
+    "Speaker": ""
+  },
+  "HLD013_1": {
+    "Name": "Can {opponentClub} Even Play?",
+    "Desc": "{opponentClub} engaged... only to get outplayed by {athlete}. Unbearable!",
+    "Speaker": ""
+  },
+  "HLD013_2": {
+    "Name": "{athlete} Isn't Free Real Estate",
+    "Desc": "{opponentClub} dove the wrong carry—{athlete} turned the fight solo!",
+    "Speaker": ""
+  },
+  "HLD016_1": {
+    "Name": "Demolition Crew!",
+    "Desc": "{athlete} only sees towers! Their structure damage is unreal!",
+    "Speaker": ""
+  },
+  "HLD016_2": {
+    "Name": "Tower-Crushing Machine",
+    "Desc": "Lose the fight? Win the tower! {athlete} is a backdoor specialist!",
+    "Speaker": ""
+  },
+  "HLD016_3": {
+    "Name": "Towers Tremble",
+    "Desc": "{athlete}'s tower damage > {opponentClub}'s combined DPS. Towers run from them!",
+    "Speaker": ""
+  },
+  "HLD016_4": {
+    "Name": "Siege Engine Reincarnated",
+    "Desc": "{athlete}'s tower damage probably exceeds {opponentAthlete}'s total output!",
+    "Speaker": ""
+  },
+  "HLD016_5": {
+    "Name": "Wanted by Demolition Dept.",
+    "Desc": "Does {athlete} hate towers? See one, kill one!",
+    "Speaker": ""
+  },
+  "HLD016_6": {
+    "Name": "30 Years of Tower Focus",
+    "Desc": "{athlete}: \"This is a tower-pushing game!\"",
+    "Speaker": ""
+  },
+  "HLH001_1": {
+    "Name": "Game Over",
+    "Desc": "{hero} came online at just {value} turns—{opponentClub} can't play anymore.",
+    "Speaker": ""
+  },
+  "HLH001_2": {
+    "Name": "Demon King Descends!",
+    "Desc": "Like a demon god descending, a deity walking among mortals. This {hero} is invincible!",
+    "Speaker": ""
+  },
+  "HLH001_3": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH012_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH012_2": {
+    "Name": "The True Second-in-Command",
+    "Desc": "Behind every mature raid boss is a hardworking {hero}",
+    "Speaker": ""
+  },
+  "HLH013_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH013_2": {
+    "Name": "Did {opponentClub} Not Think This Through?",
+    "Desc": "Seriously? {athlete}'s {hero} was left open?",
+    "Speaker": ""
+  },
+  "HLH020_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH020_2": {
+    "Name": "The Stone Hound is the True Form",
+    "Desc": "Turns out the Stone Hound can get this big,",
+    "Speaker": ""
+  },
+  "HLH022_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH022_2": {
+    "Name": "{athlete} Strikes",
+    "Desc": "{opponentClub}'s biggest mistake this game was not banning {athlete}'s {hero}.",
+    "Speaker": ""
+  },
+  "HLH025_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH025_2": {
+    "Name": "Security Maxed",
+    "Desc": "With {athlete}'s {hero} in the fight, no one dies easily. Teammates can play freely and operate without worry!",
+    "Speaker": ""
+  },
+  "HLH027_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH029_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH029_2": {
+    "Name": "{opponentClub} is Trapped",
+    "Desc": "This {hero} with bonus HP—fight it or not? {opponentClub} is in a tough spot.",
+    "Speaker": ""
+  },
+  "HLH029_3": {
+    "Name": "Powerful {hero}",
+    "Desc": "A {hero} with a mighty {value} bonus HP, strong and powerful, strong and powerful indeed!",
+    "Speaker": "SI0008"
+  },
+  "HLH035_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH036_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH041_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH041_2": {
+    "Name": "{hero} Carries This Family!",
+    "Desc": "It's {athlete}'s {hero} holding up the {club} household! Teammates should practically kowtow to {athlete}!",
+    "Speaker": ""
+  },
+  "HLH050_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH051_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH056_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH060_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH063_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH064_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH068_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  },
+  "HLH074_1": {
+    "Name": "So Damn Right!",
+    "Desc": "Yes! {athlete} picking {hero} is absolutely correct!",
+    "Speaker": "SI0032"
+  }
+}

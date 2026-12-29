@@ -1,0 +1,134 @@
+{
+  "A_Seat_0": {
+    "Name": "Regular Seats",
+    "Desc": "Seats, occupying an area of 0.75m²/1m²/2m²."
+  },
+  "A_Seat_1": {
+    "Name": "Massage Chairs",
+    "Desc": "Seats, occupying an area of 0.75m²/1.5m²/2m². Gain 5 followers per viewer."
+  },
+  "A_Seat_2": {
+    "Name": "Sofa Chairs",
+    "Desc": "Seats, occupying an area of 0.75m²/1m²/2m²."
+  },
+  "A_Seat_3": {
+    "Name": "Sponsor Seats",
+    "Desc": "Seats, occupying an area of 0.75m²/1m²/2m². After a home game, sponsors provide an additional amount of money equal to the number of spectators × 10."
+  },
+  "A_Seat_4": {
+    "Name": "Micro Survey Mod",
+    "Desc": "Seats, occupying an area of 0.5m²/1m²/2m²."
+  },
+  "Building_0": {
+    "Name": "Potted Plants",
+    "Desc": "Fresh air."
+  },
+  "Building_1": {
+    "Name": "Player Standee",
+    "Desc": "After a home game, the number of fans gained by each athlete increases by an additional 50."
+  },
+  "Building_2": {
+    "Name": "Live Commentary Stand",
+    "Desc": "Creates a more vibrant atmosphere."
+  },
+  "Building_3": {
+    "Name": "Huge Electronic Screen",
+    "Desc": "Provides a better viewing experience!"
+  },
+  "Building_4": {
+    "Name": "Air Purifier",
+    "Desc": "The buzzing noise during air exchange slightly affects the viewing experience."
+  },
+  "Building_5": {
+    "Name": "Ice Cream Shop",
+    "Desc": "Ice cream shop, generates additional revenue. Sales are higher during the summer season!"
+  },
+  "Building_6": {
+    "Name": "Backstage Broadcast Room",
+    "Desc": "Provides a smoother viewing experience."
+  },
+  "Building_7": {
+    "Name": "Cheerleaders",
+    "Desc": "After a home game, each athlete's attributes gain 20 experience points."
+  },
+  "Building_8": {
+    "Name": "Esports Promotion Stand",
+    "Desc": "Provides basic knowledge about esports."
+  },
+  "Building_9": {
+    "Name": "Support Item Distribution",
+    "Desc": "After a home game, each athlete's attributes gain 50 experience points."
+  },
+  "Building_10": {
+    "Name": "Lighting System",
+    "Desc": "Ensures sufficient lighting for both filming and viewing."
+  },
+  "Building_11": {
+    "Name": "Money Tree",
+    "Desc": "Fresh air makes spectators feel refreshed."
+  },
+  "Building_12": {
+    "Name": "Sponsor Shop",
+    "Desc": "Sponsorship booths, sponsors provide additional money to the club based on daily sales."
+  },
+  "Building_13": {
+    "Name": "Player History Wall",
+    "Desc": "After a home game, the number of fans gained by each athlete increases by an additional 100."
+  },
+  "Building_14": {
+    "Name": "LED Background Screen",
+    "Desc": "Enhances the visual appeal of matches."
+  },
+  "Building_15": {
+    "Name": "Esports Consultation Station",
+    "Desc": "Provides more knowledge about esports and games!"
+  },
+  "Building_16": {
+    "Name": "Home Team Flag",
+    "Desc": "After a home game, each athlete's attributes gain 80 experience points."
+  },
+  "Building_17": {
+    "Name": "Indoor Fountain",
+    "Desc": "Why is there a fountain?"
+  },
+  "Building_18": {
+    "Name": "Stage Lighting",
+    "Desc": "Gorgeous lighting enhances audience emotions."
+  },
+  "Building_19": {
+    "Name": "Audience Interaction Screen",
+    "Desc": "Provides interactive activities for spectators."
+  },
+  "Building_20": {
+    "Name": "Giant Hero Model",
+    "Desc": "Maximizes visual impact!"
+  },
+  "Building_21": {
+    "Name": "Giant Player Model",
+    "Desc": "After a home game, the number of fans gained by each athlete increases by an additional 200."
+  },
+  "Building_22": {
+    "Name": "Team Merchandise Store",
+    "Desc": "Sells team uniforms, player standees, game-related merchandise, and more, generating additional revenue."
+  },
+  "Building_23": {
+    "Name": "Media Area",
+    "Desc": "Provides a closer interaction with players."
+  },
+  "Building_24": {
+    "Name": "High-Resolution Display Screen",
+    "Desc": "Used for broadcasting match footage and real-time data analysis."
+  },
+  "Building_25": {
+    "Name": "Data Analysis Station",
+    "Desc": "After a home game, each athlete's attributes gain 120 experience points."
+  },
+  "Building_26": {
+    "Name": "Player Hologram Projection",
+    "Desc": "After a home game, the number of fans gained by each athlete increases by an additional 500."
+  },
+  "Building_27": {
+    "Name": "Smart Control System",
+    "Desc": "Manages and controls venue equipment."
+  }
+}

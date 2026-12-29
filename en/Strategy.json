@@ -1,0 +1,701 @@
+{
+  "AS90001": {
+    "Name": "Storage Battery",
+    "Condition": "Can only be selected once.",
+    "Description": "At the next action phase, draw [buff_c]2[/color] of this player's cards. Each time you play this player's card, recover [buff_c]1[/color] Decision Point.",
+    "Goal": "Play this player's cards [key_c]5[/color] times",
+    "Progress": "Play [key_c]{remain}[/color] of {hero}'s cards"
+  },
+  "AS90002": {
+    "Name": "Search Engine",
+    "Condition": "Can only be selected once.",
+    "Description": "Each time you play this player's card, search for [buff_c]1[/color] of their cards and add it to your hand.",
+    "Goal": "Trigger this effect [key_c]5[/color] times",
+    "Progress": "Trigger the effect [key_c]{remain}[/color] times"
+  },
+  "AS90003": {
+    "Name": "Skate Shoes",
+    "Condition": "",
+    "Description": "At each action phase, generate [buff_c]1[/color] single-use, Ethereal [l_card:\"TC10003\"] card.",
+    "Goal": "The player participates in killing [key_c]1[/color] enemy hero",
+    "Progress": "{hero} participates in [key_c]{remain}[/color] kills"
+  },
+  "AS90004": {
+    "Name": "Troublemaker",
+    "Condition": "",
+    "Description": "This player's Farming Efficiency decreases by [debuff_c]30%[/color]. At each action phase, generate [buff_c]1[/color] [l_card:\"TC10003\"] in your hand. Fights this player participates in last [key_c]1[/color] additional round.",
+    "Goal": "The player participates in killing [key_c]2[/color] enemy heroes",
+    "Progress": "{hero} participates in [key_c]{remain}[/color] kills"
+  },
+  "AS90005": {
+    "Name": "Financial Guide",
+    "Condition": "",
+    "Description": "Each time you play this player's card, they gain [buff_c]25%[/color] Farming Efficiency until this tactic ends.",
+    "Goal": "This player earns [key_c]2000[/color] Gold",
+    "Progress": "{hero} earns [key_c]{remain}[/color] Gold"
+  },
+  "AS90006": {
+    "Name": "Let Me Scale First",
+    "Condition": "",
+    "Description": "Generate [buff_c]1[/color] Resource Stealing in your hand and [buff_c]2[/color] Resource Stealing in the Discard Pile.",
+    "Goal": "Play Resource Stealing [key_c]3[/color] times",
+    "Progress": "Play Resource Stealing [key_c]{remain}[/color] times"
+  },
+  "AS90007": {
+    "Name": "Killer's Mark",
+    "Condition": "Can only be selected once.",
+    "Description": "After completing this strategy, this player gains [buff_c]20%[/color] Farming Efficiency until the match ends.",
+    "Goal": "The player kills [key_c]1[/color] enemy hero",
+    "Progress": "{hero} scores [key_c]{remain}[/color] kills"
+  },
+  "AS90008": {
+    "Name": "Relentless Harasser",
+    "Condition": "",
+    "Description": "Generate [buff_c]1[/color] [l_card:\"SC10008\"] in your hand and [buff_c]2[/color] [l_card:\"SC10008\"] cards in the Draw Pile.",
+    "Goal": "Play [l_card:\"SC10008\"] [key_c]3[/color] times",
+    "Progress": "Play [l_card:\"SC10008\"] [key_c]{remain}[/color] times"
+  },
+  "AS90009": {
+    "Name": "Head Down and Farm",
+    "Condition": "",
+    "Description": "Move all of this player's cards from the Draw Pile and your hand to the Discard Pile. While this tactic is active, gain [buff_c]5%[/color] Farming Efficiency each turn, stacking up to [key_c]10[/color] times.",
+    "Goal": "Play this player's card",
+    "Progress": "Play a card belonging to {hero}"
+  },
+  "AS90010": {
+    "Name": "Attack Plan",
+    "Condition": "",
+    "Description": "The next Battle card costs [buff_c]4[/color] less.",
+    "Goal": "The team kills a total of [key_c]2[/color] enemy heroes",
+    "Progress": "The team scores [key_c]{remain}[/color] kills"
+  },
+  "AS90011": {
+    "Name": "",
+    "Condition": "",
+    "Description": "This player receives [debuff_c]30%[/color] less Gold and will join the next Dragon teamfight.",
+    "Goal": "After the next Dragon teamfight"
+  },
+  "AS90012": {
+    "Name": "Lane-Swap Push",
+    "Condition": "Can only be selected while the enemy's second Top Lane Turret is still standing.",
+    "Description": "While this tactic is active, swap the Top Lane and Bottom Lane heroes.",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90013": {
+    "Name": "Focused Push",
+    "Condition": "",
+    "Description": "At each action phase, generate [buff_c]1[/color] single-use, Ethereal Push card. All Battle cards cost +[key_c]2[/color]. All Push cards cost -[key_c]1[/color].",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90014": {
+    "Name": "Teleporting for Support",
+    "Condition": "Can only be selected after the enemy's first Top Lane Turret is destroyed.",
+    "Description": "Generate [buff_c]2[/color] [l_card:\"SC10009\"] cards in the Draw Pile.",
+    "Goal": "Play [key_c]1[/color] [l_card:\"SC10009\"]",
+    "Progress": "Play [l_card:\"SC10009\"] [key_c]{remain}[/color] times"
+  },
+  "AS90015": {
+    "Name": "Victory Rush",
+    "Condition": "",
+    "Description": "Can only be selected after winning a Dragon teamfight. Immediately restore Energy to its threshold and generate [buff_c]1[/color] Concentrated Push in your hand.",
+    "Goal": "After [key_c]10[/color] turns"
+  },
+  "AS90016": {
+    "Name": "Expand the Pressure",
+    "Condition": "Can only be selected after the enemy's first Mid Lane Turret is destroyed.",
+    "Description": "This hero's Battle cards last [key_c]1[/color] additional round. At each action phase, generate [buff_c]1[/color] single-use, Ethereal [l_card:\"TC10003\"] card.",
+    "Goal": "The player participates in killing [key_c]2[/color] enemy heroes",
+    "Progress": "{hero} participates in [key_c]{remain}[/color] kills"
+  },
+  "AS90017": {
+    "Name": "Demolition Order",
+    "Condition": "Can only be used as the first tactic.",
+    "Description": "At each action phase, generate [buff_c]1[/color] single-use, Ethereal Demolition card. Destroying a Bottom Lane Turret grants this player +[key_c]10%[/color] Gold Conversion until the match ends.",
+    "Goal": "Destroy an enemy Bottom Lane Turret or wait [key_c]40[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining or destroy a Bottom Lane Turret"
+  },
+  "AS90018": {
+    "Name": "A Better Farming Lane",
+    "Condition": "Can only be selected after the enemy's first Bottom Lane Turret is destroyed.",
+    "Description": "While this tactic is active, swap the Mid Lane and Bottom Lane heroes. This hero gains [buff_c]5%[/color] Farming Efficiency each turn.",
+    "Goal": "After [key_c]20[/color] turns or when this hero dies",
+    "Progress": "[key_c]{remain}[/color] turns remaining or {hero} is killed"
+  },
+  "AS90019": {
+    "Name": "Test Their Strength",
+    "Condition": "",
+    "Description": "Generate [buff_c]1[/color] [l_card:\"SC10010\"] in your hand and [buff_c]2[/color] [l_card:\"SC10010\"] cards in the Draw Pile.",
+    "Goal": "Play [l_card:\"SC10010\"] [key_c]3[/color] times",
+    "Progress": "Play [l_card:\"SC10010\"] [key_c]{remain}[/color] times"
+  },
+  "AS90020": {
+    "Name": "Gank Top",
+    "Condition": "",
+    "Description": "Immediately generate [buff_c]1[/color] single-use, Ethereal [l_card:\"TC10003\"]. This player's next Battle card against the enemy Top Lane hero lasts [key_c]1[/color] additional round.",
+    "Goal": "Start one fight against the enemy Top Lane hero",
+    "Progress": "Start [key_c]{remain}[/color] fights against the enemy Top Lane hero"
+  },
+  "AS90021": {
+    "Name": "End It Now",
+    "Condition": "",
+    "Description": "Can only be selected after one of the enemy's second Turrets is destroyed. Generate [buff_c]1[/color] Showdown in the Draw Pile.",
+    "Goal": "Play Showdown once"
+  },
+  "AS90022": {
+    "Name": "Faster, Faster!",
+    "Condition": "",
+    "Description": "While active, each time this player deals Poke DMG, gain a stack of [buff_c]5%[/color] Pushing Power.",
+    "Goal": "After [key_c]20[/color] turns"
+  },
+  "AS90023": {
+    "Name": "Duo Roam",
+    "Condition": "",
+    "Description": "While this tactic is active, the Support moves with the Jungler. (The Support does not take a share of Monster Gold or EXP.)",
+    "Goal": "This player participates in killing [key_c]1[/color] enemy hero",
+    "Progress": "{hero} participates in [key_c]{remain}[/color] kills"
+  },
+  "AS90024": {
+    "Name": "Mobile Warfare",
+    "Condition": "",
+    "Description": "All Battle cards cost [buff_c]3[/color] less and last [key_c]1[/color] fewer round.",
+    "Goal": "The team kills a total of [key_c]2[/color] enemy heroes",
+    "Progress": "The team scores [key_c]{remain}[/color] kills"
+  },
+  "AS90025": {
+    "Name": "Decisive Battle Doctrine",
+    "Condition": "",
+    "Description": "All Battle cards cost [debuff_c]1[/color] more and last [key_c]1[/color] additional round.",
+    "Goal": "The team kills a total of [key_c]2[/color] enemy heroes",
+    "Progress": "The team scores [key_c]{remain}[/color] kills"
+  },
+  "AS90026": {
+    "Name": "Reckless Assault",
+    "Condition": "",
+    "Description": "Each time this player deals DMG, reduce the cost of Engage cards by [buff_c]1[/color] for this turn, to a minimum of [key_c]1[/color].",
+    "Goal": "This player participates in killing [key_c]2[/color] enemy heroes",
+    "Progress": "{hero} participates in [key_c]{remain}[/color] kills"
+  },
+  "AS90027": {
+    "Name": "Intense Laning",
+    "Condition": "",
+    "Description": "Generate [buff_c]1[/color] [l_card:\"SC10012\"] in your hand and [buff_c]1[/color] [l_card:\"SC10012\"] in the Discard Pile.",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90028": {
+    "Name": "Secluded Training",
+    "Condition": "",
+    "Description": "While this tactic is active, this player's cards in your hand cannot be played. Generate [buff_c]3[/color] [l_card:\"SC10013\"] cards in the Discard Pile.",
+    "Goal": "Play all [l_card:\"SC10013\"] cards",
+    "Progress": "Play [l_card:\"SC10013\"] [key_c]{remain}[/color] times"
+  },
+  "AS90029": {
+    "Name": "",
+    "Condition": "",
+    "Description": "This player loses [debuff_c]30%[/color] Pushing Power and joins the next Dragon teamfight.",
+    "Goal": "The next Dragon teamfight ends"
+  },
+  "AS90030": {
+    "Name": "The Long-Awaited Promise",
+    "Condition": "",
+    "Description": "Can only be selected after turn [key_c]80[/color]. On completing this tactic, generate [buff_c]1[/color] Hunt the Great Dragon in your hand.",
+    "Goal": "The team kills a total of [key_c]2[/color] enemy heroes"
+  },
+  "AS90031": {
+    "Name": "Bigger Prey?",
+    "Condition": "",
+    "Description": "Can only be selected after winning a total of [key_c]2[/color] Dragon teamfights. Generate [buff_c]1[/color] Hunt the Great Dragon in the Draw Pile.",
+    "Goal": "Play Hunt the Great Dragon once"
+  },
+  "AS90032": {
+    "Name": "Open for Business",
+    "Condition": "Can only be used as the first tactic.",
+    "Description": "After completing this tactic, this player gains [buff_c]25%[/color] Farming Efficiency until the match ends.",
+    "Goal": "After [key_c]30[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90033": {
+    "Name": "Lane Reinforcements",
+    "Condition": "",
+    "Description": "Can only be selected after [key_c]2[/color] Dragon teamfights. Generate [buff_c]1[/color] Reinforce card.",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90034": {
+    "Name": "Brain Overload",
+    "Condition": "",
+    "Description": "All cards cost -[key_c]2[/color] during the next action phase. You then gain no Energy for [key_c]5[/color] turns.",
+    "Goal": "After [key_c]15[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90035": {
+    "Name": "Those Who Can't Kill Me...",
+    "Condition": "",
+    "Description": "While this tactic is active, each fight this player survives grants +[buff_c]7%[/color] Gold income rate until the end of the current game.",
+    "Goal": "After [key_c]25[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90036": {
+    "Name": "",
+    "Condition": "",
+    "Description": "Can only be used once. This player gains +[buff_c]20%[/color] Gold income rate and receives [buff_c]20%[/color] more Gold income rate from all sources. (Total Gold income rate ×[buff_c]1.20[/color].)",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90037": {
+    "Name": "Buy Me Some Time",
+    "Condition": "",
+    "Description": "While this tactic is active, every fight this player does not participate in grants them +[buff_c]10%[/color] Farming Efficiency until the match ends.",
+    "Goal": "This player joins a fight"
+  },
+  "AS90038": {
+    "Name": "Equal Shares",
+    "Condition": "",
+    "Description": "Transfer [buff_c]30%[/color] of Gold the Bottom Lane hero earns from minions and Monsters to the Support.",
+    "Goal": "This player earns [key_c]1500[/color] Gold"
+  },
+  "AS90039": {
+    "Name": "",
+    "Condition": "",
+    "Description": "After completing this tactic, this player gains +[buff_c]30%[/color] Push Efficiency until the match ends.",
+    "Goal": "The team kills the enemy Mid Lane hero once or destroys an enemy Mid Lane Turret"
+  },
+  "AS90040": {
+    "Name": "Prolonged Fight",
+    "Description": "The next Engage card lasts [key_c]1[/color] additional round.",
+    "Goal": "The team kills a total of [key_c]2[/color] enemy heroes",
+    "Progress": "The team scores [key_c]{remain}[/color] kills"
+  },
+  "AS90041": {
+    "Name": "Dragon Bounty",
+    "Condition": "Can only be used as the first tactic.",
+    "Description": "If you win the next Dragon teamfight, immediately recover all Decision Points.",
+    "Goal": "After the next Dragon teamfight",
+    "Progress": "After the next Dragon teamfight"
+  },
+  "AS90042": {
+    "Name": "Full Throttle",
+    "Condition": "",
+    "Description": "At each action phase, generate [buff_c]1[/color] single-use, Ethereal Forced Push.",
+    "Goal": "Play Forced Push [key_c]3[/color] times"
+  },
+  "AS90043": {
+    "Name": "True Rift Champion",
+    "Description": "At each action phase, generate [buff_c]1[/color] single-use, Ethereal Push. Gain [buff_c]50%[/color] more Gold from minions killed with cards.",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90044": {
+    "Name": "VIP Spending",
+    "Description": "After completing this tactic, all of this player's cards cost [buff_c]1[/color] less.",
+    "Goal": "This player earns [key_c]3000[/color] Gold",
+    "Progress": "{hero} earns [key_c]{remain}[/color] Gold"
+  },
+  "AS90045": {
+    "Name": "Edge Runner",
+    "Condition": "",
+    "Description": "While this tactic is active, every [key_c]10[/color] turns this player survives generates [buff_c]1[/color] Adrenaline in the Draw Pile.",
+    "Goal": "Lasts [key_c]30[/color] turns or until this hero is killed"
+  },
+  "AS90046": {
+    "Name": "Objective: Herald",
+    "Condition": "",
+    "Description": "While this tactic is active, gain [buff_c]1[/color] X counter every [key_c]3[/color] turns. On completion, immediately gain X Energy and draw X cards.",
+    "Goal": "Until [key_c]1[/color] turn before the next Herald teamfight"
+  },
+  "AS90047": {
+    "Name": "Grand Plan",
+    "Condition": "Can only be selected once.",
+    "Description": "Generate [buff_c]2[/color] Thinking Tank cards in the Discard Pile.",
+    "Goal": "Play [key_c]1[/color] Thinking Tank",
+    "Progress": "Play Thinking Tank [key_c]{remain}[/color] times"
+  },
+  "AS90048": {
+    "Name": "Surplus Value",
+    "Description": "At each action phase, search for [key_c]1[/color] of this player's cards and add it to your hand. All of this player's cards cost your current remaining Decision Points. You can play at most [key_c]1[/color] of their cards per action phase.",
+    "Goal": "After [key_c]3[/color] action phases",
+    "Progress": "[key_c]{remain}[/color] action phases remaining"
+  },
+  "AS90049": {
+    "Name": "Quick Thinking",
+    "Description": "At each action phase, additionally reveal up to [key_c]5[/color] cards from the top of the Draw Pile and choose [key_c]1[/color] to add to your hand.",
+    "Goal": "After [key_c]3[/color] action phases",
+    "Progress": "[key_c]{remain}[/color] action phases remaining"
+  },
+  "AS90050": {
+    "Name": "Skillful Roaming",
+    "Description": "Generate [buff_c]1[/color] Skillful Roaming in your hand.",
+    "Goal": "Skillful Roaming is removed or this player participates in [key_c]1[/color] kill",
+    "Progress": "Skillful Roaming is removed or {hero} participates in [key_c]{remain}[/color] kills"
+  },
+  "AS90051": {
+    "Name": "Flash of Inspiration",
+    "Description": "On completing this tactic, immediately recover all Decision Points and generate [buff_c]1[/color] Ethereal Regroup Your Thoughts in your hand.",
+    "Goal": "After [key_c]15[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90052": {
+    "Name": "Gold Rush",
+    "Description": "At the next action phase, generate [buff_c]1[/color] Gold Rush in your hand.",
+    "Goal": "Gold Rush is removed or this hero is killed",
+    "Progress": "Gold Rush is removed or {hero} is killed"
+  },
+  "AS90053": {
+    "Name": "Lane Reinforcements",
+    "Description": "Generate [buff_c]1[/color] Assisted Push in your hand and [buff_c]2[/color] Assisted Push cards in the Discard Pile.",
+    "Goal": "Play Assisted Push [key_c]3[/color] times",
+    "Progress": "Play Assisted Push [key_c]{remain}[/color] times"
+  },
+  "AS90054": {
+    "Name": "Energy Drink",
+    "Condition": "",
+    "Description": "Can only be used once. Immediately restore Energy to its threshold.",
+    "Goal": "After [key_c]15[/color] turns"
+  },
+  "AS90055": {
+    "Name": "Reboot",
+    "Condition": "",
+    "Description": "At the end of each action phase, if Energy is below [key_c]3[/color], immediately restore it to [buff_c]3[/color].",
+    "Goal": "After [key_c]3[/color] action phases"
+  },
+  "AS90056": {
+    "Name": "Take the Initiative",
+    "Condition": "Can only be used as the first tactic.",
+    "Description": "Immediately recover all Decision Points and draw up to your maximum hand size.",
+    "Goal": "After the next Dragon teamfight",
+    "Progress": "After the next Dragon teamfight"
+  },
+  "AS90057": {
+    "Name": "Farm Them Dry",
+    "Description": "Generate [buff_c]1[/color] Stealing Jungle in your hand and [buff_c]2[/color] Stealing Jungle cards in the Discard Pile. While this tactic is active, this player cannot play Battle cards. Each time they play Stealing Jungle, the next Stealing Jungle's effect is multiplied by [key_c]1.5[/color].",
+    "Goal": "This player earns [key_c]1500[/color] Gold",
+    "Progress": "{hero} earns [key_c]{remain}[/color] Gold"
+  },
+  "AS90058": {
+    "Name": "",
+    "Condition": "",
+    "Description": "Whenever a card deals Poke DMG, immediately draw [buff_c]1[/color] card. (Version rule)",
+    "Goal": "After [key_c]15[/color] turns"
+  },
+  "AS90059": {
+    "Name": "Quick Thinking",
+    "Condition": "",
+    "Description": "At each action phase, the [key_c]1[/color]st card played costs half as much (rounded down).",
+    "Goal": "After [key_c]3[/color] action phases"
+  },
+  "AS90060": {
+    "Name": "",
+    "Condition": "",
+    "Description": "This player takes [buff_c]15%[/color] more Poke DMG. All of their cards cost [buff_c]1[/color] less.",
+    "Goal": "Play this player's cards [key_c]5[/color] times"
+  },
+  "AS90061": {
+    "Name": "First Blood, Secured!",
+    "Condition": "Can only be used as the first tactic.",
+    "Description": "If this player participates in First Blood, Gold provides [buff_c]10%[/color] additional Attack until the match ends.",
+    "Goal": "First Blood occurs",
+    "Progress": "First Blood occurs"
+  },
+  "AS90062": {
+    "Name": "Barbarian Blood",
+    "Description": "If this player's HP percentage is higher than the enemy Bottom Lane player's, or that enemy is dead, gain [buff_c]30%[/color] Farming Efficiency.",
+    "Goal": "This player earns [key_c]2000[/color] Gold",
+    "Progress": "{hero} earns [key_c]{remain}[/color] Gold"
+  },
+  "AS90063": {
+    "Name": "Letter of Challenge",
+    "Condition": "Can only be used as the first tactic.",
+    "Description": "If this player kills the enemy Top Lane player, Gold provides [buff_c]10%[/color] additional Max HP until the match ends.",
+    "Goal": "Kill the enemy Top Lane player or this player is killed",
+    "Progress": "Kill the enemy Top Lane hero or {hero} is killed"
+  },
+  "AS90064": {
+    "Name": "War Tax",
+    "Condition": "",
+    "Description": "Farming Efficiency decreases by [debuff_c]30%[/color]. Each time the team kills an enemy hero, recover [buff_c]1[/color] Energy, up to [key_c]2[/color] times per turn.",
+    "Goal": "After [key_c]15[/color] turns"
+  },
+  "AS90065": {
+    "Name": "Solo Trainee",
+    "Description": "For every [key_c]2[/color] turns this tactic remains active, completing it grants this player [buff_c]2.5%[/color] Farming Efficiency until the match ends.",
+    "Goal": "After [key_c]20[/color] turns or when this player is killed",
+    "Progress": "[key_c]{remain}[/color] turns remaining or {hero} is killed"
+  },
+  "AS90066": {
+    "Name": "Mid Lane Breakthrough",
+    "Condition": "",
+    "Description": "Generate [buff_c]1[/color] Tactical Switch in the Draw Pile. The Jungler moves with the Mid Lane hero. The Jungler and Mid Lane player each lose [debuff_c]30%[/color] Farming Efficiency.",
+    "Goal": "Destroy an enemy Mid Lane Turret or play Tactical Switch"
+  },
+  "AS90067": {
+    "Name": "Free Play",
+    "Condition": "",
+    "Description": "Generate [buff_c]1[/color] Tactical Switch in the Draw Pile. Temporarily remove this player's cards and grant them +[buff_c]25%[/color] Farming Efficiency and Push Efficiency.",
+    "Goal": "Play Tactical Switch"
+  },
+  "AS90068": {
+    "Name": "Now's the Time!",
+    "Condition": "",
+    "Description": "The [key_c]5[/color]th card played in the same action phase costs no Energy.",
+    "Goal": "After [key_c]15[/color] turns"
+  },
+  "AS90069": {
+    "Name": "Objective: Dragon",
+    "Condition": "",
+    "Description": "While this tactic is active, gain [buff_c]1[/color] X counter every [key_c]3[/color] turns. On completion, immediately gain X Energy and draw X cards.",
+    "Goal": "Until [key_c]1[/color] turn before the next Dragon teamfight"
+  },
+  "AS90070": {
+    "Name": "Splash of Cold Water",
+    "Condition": "Can only be selected once.",
+    "Description": "Skip all action phases while this tactic is active. On completion, the whole team gains [buff_c]10%[/color] Gold Conversion.",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90071": {
+    "Name": "Hot Hands",
+    "Description": "Immediately generate [buff_c]3[/color] [l_card:\"SC10022\"] cards in the Discard Pile.",
+    "Goal": "Play all [l_card:\"SC10022\"] cards",
+    "Progress": "Play [l_card:\"SC10022\"] [key_c]{remain}[/color] times"
+  },
+  "AS90072": {
+    "Name": "Unleashed Potential",
+    "Description": "At each action phase, search for [key_c]1[/color] of this player's cards, add it to your hand, and reduce its cost by [buff_c]2[/color]. After completing this tactic, all of this player's cards cost [debuff_c]1[/color] more until the match ends.",
+    "Goal": "Play this player's cards [key_c]5[/color] times",
+    "Progress": "Play [key_c]{remain}[/color] of {hero}'s cards"
+  },
+  "AS90073": {
+    "Name": "Protect the Carry",
+    "Description": "At the next action phase, immediately generate [buff_c]1[/color] [l_card:\"SC10019\"] in your hand.",
+    "Goal": "After [key_c]15[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90074": {
+    "Name": "Hunter's Duel",
+    "Condition": "",
+    "Description": "Can only be selected before turn [key_c]50[/color]. Lose [debuff_c]20%[/color] Farming Efficiency. At each action phase, generate [buff_c]1[/color] single-use, [key_c]Perishable[/color] [l_card:\"TC10003\"]. On completion, immediately recover [buff_c]2[/color] Energy and grant this player [buff_c]20%[/color] additional Farming Efficiency until the match ends.",
+    "Goal": "Participate in killing the enemy Jungler once"
+  },
+  "AS90075": {
+    "Name": "Dragon Challenge: Kills",
+    "Description": "If the enemy Bottom Lane or Support players are killed a total of [key_c]2[/color] times while this tactic is active, completing it restores all Decision Points and draws up to maximum hand size.",
+    "Goal": "Until [key_c]1[/color] turn before the next Dragon teamfight",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90076": {
+    "Name": "Dragon Challenge: Turrets",
+    "Condition": "",
+    "Description": "If at least one enemy Turret is destroyed while this tactic is active, completing it restores Energy to its threshold and draws up to maximum hand size.",
+    "Goal": "Until [key_c]1[/color] turn before the next Dragon teamfight"
+  },
+  "AS90077": {
+    "Name": "",
+    "Condition": "",
+    "Description": "Generate [buff_c]1[/color] Tactical Switch in the Draw Pile. At each action phase, generate [buff_c]1[/color] single-use, Ethereal Push. Take [buff_c]25%[/color] more Poke DMG.",
+    "Goal": "Play Tactical Switch"
+  },
+  "AS90078": {
+    "Name": "Fierce Aura",
+    "Condition": "Can only be selected before turn [key_c]50[/color].",
+    "Description": "If this player participates in killing [key_c]1[/color] hero before turn [key_c]50[/color], gain [buff_c]10%[/color] Gold Conversion until the match ends.",
+    "Goal": "Participate in killing [key_c]1[/color] hero or reach turn [key_c]50[/color]",
+    "Progress": "{hero} participates in [key_c]{remain}[/color] kills or turn [key_c]50[/color] is reached"
+  },
+  "AS90079": {
+    "Name": "I'm Losing Patience",
+    "Condition": "Can only be selected after turn [key_c]80[/color].",
+    "Description": "At the start of every [key_c]2[/color] turns, gain [buff_c]1[/color] additional Decision Point.",
+    "Goal": "Until the end of the game",
+    "Progress": "Until the end of the game"
+  },
+  "AS90080": {
+    "Name": "Aggressive Laning",
+    "Description": "Each time this player uses Push, generate [buff_c]1[/color] single-use, Ethereal Poke.\nThis player's Poke cards cost [buff_c]1[/color] less.\nAt each action phase, generate [buff_c]1[/color] single-use, Ethereal Push.",
+    "Goal": "Play [key_c]3[/color] Push cards",
+    "Progress": "Play Push [key_c]{remain}[/color] times"
+  },
+  "AS90081": {
+    "Name": "Eager Miner",
+    "Condition": "",
+    "Description": "While this tactic is active, gain +[buff_c]10%[/color] Farming Efficiency. After [key_c]10[/color] turns, gain an additional +[buff_c]20%[/color]. After [key_c]20[/color] turns, gain a further +[buff_c]50%[/color].",
+    "Goal": "Lasts [key_c]30[/color] turns or until this hero is killed"
+  },
+  "AS90082": {
+    "Name": "I Don't Need This",
+    "Condition": "Can only be selected once.",
+    "Description": "Can only be selected after turn [buff_c]60[/color]. Generate [buff_c]1[/color] Resource Sacrifice in the Discard Pile.",
+    "Goal": "Play Resource Sacrifice",
+    "Progress": "Play Resource Sacrifice"
+  },
+  "AS90083": {
+    "Name": "Last Stand",
+    "Condition": "Can only be selected after completing [key_c]3[/color] Dragon teamfights.",
+    "Description": "This player's Farming Efficiency is halved. Gain [buff_c]30%[/color] Gold Conversion.",
+    "Goal": "Until the end of the game",
+    "Progress": "Until the end of the game"
+  },
+  "AS90084": {
+    "Name": "Stock Up on Potions",
+    "Condition": "",
+    "Description": "Lose [debuff_c]10%[/color] Gold income rate. This player's hero has their natural HP recovery per turn multiplied by [buff_c]300%[/color].",
+    "Goal": "After [key_c]20[/color] turns"
+  },
+  "AS90085": {
+    "Name": "Momentum",
+    "Condition": "",
+    "Description": "At each action phase, generate [buff_c]1[/color] single-use, Ethereal [l_card:\"TC10003\"].\nIf this player moves during an action phase, their next Battle card before that phase ends costs [buff_c]2[/color] less and lasts [key_c]1[/color] additional round.",
+    "Goal": "This player participates in killing [key_c]2[/color] enemy heroes"
+  },
+  "AS90086": {
+    "Name": "Faster, Faster!",
+    "Condition": "",
+    "Description": "Each participation in killing [buff_c]1[/color] enemy hero generates [buff_c]1[/color] [key_c]Single-use[/color], [key_c]Perishable[/color] Push in your hand.\nThis player's Push cards cost [buff_c]2[/color] less.",
+    "Goal": "After [key_c]15[/color] turns"
+  },
+  "AS90087": {
+    "Name": "",
+    "Condition": "",
+    "Description": "Generate [buff_c]1[/color] Place Ward in your hand and [buff_c]1[/color] Place Ward in the Discard Pile.",
+    "Goal": "Play [key_c]2[/color] Place Ward cards"
+  },
+  "AS90088": {
+    "Name": "Top Lane Privileges",
+    "Description": "At each action phase, generate [buff_c]1[/color] [l_card:\"TC10007\"]. Increase the effect of [l_card:\"TC10007\"] by [buff_c]50%[/color].\nTransfer [key_c]30%[/color] of the Jungler's rewards from Monsters in the upper jungle to this player.",
+    "Goal": "This player earns [key_c]2000[/color] Gold",
+    "Progress": "{hero} earns [key_c]{remain}[/color] Gold"
+  },
+  "AS90089": {
+    "Name": "Perfect Farming",
+    "Description": "While this tactic is active, each Farming card this player plays grants an additional [buff_c]5%[/color] Farming Efficiency until the match ends.\nGenerate [buff_c]2[/color] Farming cards in the Draw Pile.",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90090": {
+    "Name": "Overexertion",
+    "Description": "Generate [buff_c]1[/color] Adrenaline in your hand and [buff_c]1[/color] Adrenaline in the Draw Pile.\nGenerate [buff_c]4[/color] Distracted cards in the Discard Pile.",
+    "Goal": "Play [key_c]2[/color] Adrenaline cards",
+    "Progress": "Play Adrenaline [key_c]{remain}[/color] times"
+  },
+  "AS90091": {
+    "Name": "Rallying Call",
+    "Description": "Generate [buff_c]1[/color] Rally in the Discard Pile.",
+    "Goal": "Play Rally",
+    "Progress": "Play Rally"
+  },
+  "AS90092": {
+    "Name": "Theft Training",
+    "Description": "Generate [buff_c]1[/color] Stealing Jungle in your hand and [key_c]2[/color] Stealing Jungle cards in the Discard Pile. This player's Stealing Jungle cards cost [buff_c]1[/color] less.\nAfter completing this tactic, Gold provides this player [buff_c]15%[/color] additional Attack.",
+    "Goal": "Kill [key_c]8[/color] Monsters in the enemy jungle",
+    "Progress": "{hero} kills [key_c]{remain}[/color] Monsters in the enemy jungle"
+  },
+  "AS90093": {
+    "Name": "Homesick",
+    "Description": "Increase all players' automatic Recall HP threshold by [buff_c]25%[/color]. They return to lane faster after each Recall.",
+    "Goal": "After [key_c]15[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90094": {
+    "Name": "Risk Brings Rewards",
+    "Condition": "Can only be used once.",
+    "Description": "For each turn this player survives while the tactic is active, completing it grants [buff_c]1%[/color] Farming Efficiency until the match ends.\nIf they win and survive the Dragon teamfight, multiply the Farming Efficiency gained by [buff_c]1.5[/color].",
+    "Goal": "After the next Dragon teamfight or when this player is killed",
+    "Progress": "After the next Dragon teamfight or when {hero} is killed"
+  },
+  "AS90095": {
+    "Name": "Now's the Time!",
+    "Description": "Generate [buff_c]1[/color] Ambidextrous in your hand and [buff_c]2[/color] Ambidextrous cards in the Discard Pile.",
+    "Goal": "Play Ambidextrous [key_c]3[/color] times",
+    "Progress": "Play Ambidextrous [key_c]{remain}[/color] times"
+  },
+  "AS90096": {
+    "Name": "Flash Sale",
+    "Condition": "Can only be used once.",
+    "Description": "For every [key_c]750[/color] Gold earned while this tactic is active, completing it grants [buff_c]1%[/color] Gold Conversion until the match ends.\nIf this player does not die while the tactic is active, multiply the Gold Conversion gained on completion by [buff_c]1.5[/color].",
+    "Goal": "After [key_c]25[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90097": {
+    "Name": "Equal Shares",
+    "Condition": "Can only be selected after this player activates all equipment.",
+    "Description": "Lose [debuff_c]70%[/color] Farming Efficiency. Other players gain [buff_c]30%[/color] Farming Efficiency.",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90098": {
+    "Name": "Let Me In",
+    "Condition": "",
+    "Description": "Generate [buff_c]1[/color] Invade Jungle in your hand and [buff_c]1[/color] Invade Jungle in the Discard Pile.\nIf this tactic is completed within [key_c]10[/color] turns, upgrade the Invade Jungle cards.",
+    "Goal": "Participate in killing the enemy Jungler once",
+    "Progress": "{hero} participates in killing the enemy Jungler [key_c]{remain}[/color] times"
+  },
+  "AS90099": {
+    "Name": "Symmetry",
+    "Condition": "",
+    "Description": "Can only be used as the first tactic. Gain the enemy's lower jungle but lose your upper jungle until this tactic ends. (If the player chooses this tactic, the AI will not use it.)",
+    "Goal": "The first Dragon teamfight ends"
+  },
+  "AS90100": {
+    "Name": "Economic Development Zone",
+    "Condition": "",
+    "Description": "At each action phase, generate [buff_c]1[/color] single-use, Ethereal Push.\nWhen a card eliminates minions, generate [buff_c]1[/color] Clear Jungle in your hand.\nIncrease Clear Jungle's effect by [buff_c]50%[/color].",
+    "Goal": "This player earns [key_c]2000[/color] Gold",
+    "Progress": "{hero} earns [key_c]{remain}[/color] Gold"
+  },
+  "AS90101": {
+    "Name": "",
+    "Condition": "",
+    "Description": "At the end of each action phase, discard the [debuff_c]3[/color] rightmost cards in your hand, then draw [buff_c]3[/color] cards from the Draw Pile.",
+    "Goal": "After [key_c]3[/color] action phases"
+  },
+  "AS90102": {
+    "Name": "",
+    "Condition": "",
+    "Description": "Generate [buff_c]1[/color] Opportunistic Attack in your hand.\nUpgrade Opportunistic Attack when this tactic is completed.",
+    "Goal": "Have [key_c]3[/color] Opportunistic Attack cards in the deck"
+  },
+  "AS90103": {
+    "Name": "Bonus Stage",
+    "Description": "When this tactic is completed, generate [buff_c]1[/color] Gold Rush in your hand.",
+    "Goal": "Participate in killing your lane opponent once",
+    "Progress": "{hero} participates in killing their lane opponent [key_c]{remain}[/color] times"
+  },
+  "AS90104": {
+    "Name": "Minor Studies",
+    "Description": "Generate [buff_c]1[/color] Farming Jungle in your hand.\nUpgrade Farming Jungle when this tactic is completed.",
+    "Goal": "Kill [key_c]3[/color] Monsters",
+    "Progress": "{hero} kills [key_c]{remain}[/color] Monsters"
+  },
+  "AS90105": {
+    "Description": "After playing [key_c]4[/color] cards in the same turn, perform one Poke action against a random enemy hero within [key_c]1[/color] tile.",
+    "Goal": "Play [key_c]15[/color] cards",
+    "Progress": "Play [key_c]{remain}[/color] cards"
+  },
+  "AS90106": {
+    "Name": "Defensive Strategy",
+    "Description": "Add [buff_c]1[/color] Quick Recall each to the Draw Pile, your hand, and the Discard Pile.",
+    "Goal": "Play [key_c]12[/color] cards",
+    "Progress": "Play [key_c]{remain}[/color] cards"
+  },
+  "AS90107": {
+    "Description": "Add [buff_c]2[/color] New for Old cards to the Draw Pile.",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90108": {
+    "Description": "Add [buff_c]3[/color] Something from Nothing cards to the Draw Pile.",
+    "Goal": "Draw [key_c]30[/color] cards",
+    "Progress": "Draw [key_c]{remain}[/color] cards"
+  },
+  "AS90109": {
+    "Description": "Generate [buff_c]1[/color] Quick Decision in your hand.",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  },
+  "AS90110": {
+    "Description": "While this tactic is active, each card played grants this player [buff_c]1%[/color] Farming Efficiency until the match ends.",
+    "Goal": "After [key_c]20[/color] turns",
+    "Progress": "[key_c]{remain}[/color] turns remaining"
+  }
+}

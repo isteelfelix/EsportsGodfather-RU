@@ -1,0 +1,308 @@
+{
+  "ACR_0000_0": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0000_1": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0000_2": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0000_3": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0001_0": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0001_1": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0001_2": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0001_3": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0001_4": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0001_5": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0001_6": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0001_7": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0001_8": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0001_9": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0002_0": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0002_1": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0002_2": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0002_3": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0002_4": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0002_5": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0002_6": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0002_7": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0002_8": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0002_9": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0004_0": {
+    "Desc": "Does not guarantee the number of matches participated in during the regular season each month."
+  },
+  "ACR_0004_1": {
+    "Desc": "Participates in all games of at least 1 match per month during the regular season."
+  },
+  "ACR_0004_2": {
+    "Desc": "Participates in all games of at least 2 matches per month during the regular season."
+  },
+  "ACR_0004_3": {
+    "Desc": "Participates in all games of at least 3 matches per month during the regular season."
+  },
+  "ACR_0004_4": {
+    "Desc": "Participates in all games of at least 4 matches per month during the regular season."
+  },
+  "ACR_0005_0": {
+    "Desc": "Does not guarantee the performance in the next season."
+  },
+  "ACR_0005_1": {
+    "Desc": "Guarantees reaching the playoffs next season."
+  },
+  "ACR_0005_2": {
+    "Desc": "Guarantees reaching the semifinals of the playoffs next season."
+  },
+  "ACR_0005_3": {
+    "Desc": "Guarantees reaching at least the playoff finals or the World Championship quarterfinals next season."
+  },
+  "ACR_0005_4": {
+    "Desc": "Guarantees winning the league championship or reaching the World Championship semifinals next season."
+  },
+  "ACR_0006_0": {
+    "Desc": "The athlete can be listed for transfer during the contract period."
+  },
+  "ACR_0006_1": {
+    "Desc": "Guarantees that the athlete will not be listed for transfer during the contract period."
+  },
+  "ACR_0015_0": {
+    "Desc": "Does not guarantee the athlete's total attribute growth each season."
+  },
+  "ACR_0015_1": {
+    "Desc": "Guarantees that the athlete’s total attributes will increase by at least 10 points each season."
+  },
+  "ACR_0015_2": {
+    "Desc": "Guarantees that the athlete’s total attributes will increase by at least 15 points each season."
+  },
+  "ACR_0015_3": {
+    "Desc": "Guarantees that the athlete’s total attributes will increase by at least 20 points each season."
+  },
+  "ACR_0015_4": {
+    "Desc": "Guarantees that the athlete’s total attributes will increase by at least 25 points each season."
+  },
+  "ACR_0016_0": {
+    "Desc": "Does not guarantee the athlete’s hero mastery growth each season."
+  },
+  "ACR_0016_1": {
+    "Desc": "Guarantees that the athlete's hero mastery levels will increase by at least 2 levels each season."
+  },
+  "ACR_0016_2": {
+    "Desc": "Guarantees that the athlete's hero mastery levels will increase by at least 4 levels each season."
+  },
+  "ACR_0016_3": {
+    "Desc": "Guarantees that the athlete's hero mastery levels will increase by at least 6 levels each season."
+  },
+  "ACR_0016_4": {
+    "Desc": "Guarantees that the athlete's hero mastery levels will increase by at least 8 levels each season."
+  },
+  "ACR_0017_0": {
+    "Desc": "Does not guarantee the team's win rate."
+  },
+  "ACR_0017_1": {
+    "Desc": "Guarantees win rate of at least 50%."
+  },
+  "ACR_0017_2": {
+    "Desc": "Guarantees win rate of at least 60%."
+  },
+  "ACR_0017_3": {
+    "Desc": "Guarantees win rate of at least 70%."
+  },
+  "ACR_0017_4": {
+    "Desc": "Guarantees win rate of at least 80%."
+  },
+  "ACR_0018_0": {
+    "Desc": "Does not guarantee the team’s win rate against the Herald fights."
+  },
+  "ACR_0018_1": {
+    "Desc": "Guarantees a win rate of at least 50% against the Herald fights."
+  },
+  "ACR_0018_2": {
+    "Desc": "Guarantees a win rate of at least 60% against the Herald fights."
+  },
+  "ACR_0018_3": {
+    "Desc": "Guarantees a win rate of at least 70% against the Herald fights."
+  },
+  "ACR_0018_4": {
+    "Desc": "Guarantees a win rate of at least 80% against the Herald fights."
+  },
+  "ACR_0019_0": {
+    "Desc": "Does not guarantee the team’s win rate against the Dragon fights."
+  },
+  "ACR_0019_1": {
+    "Desc": "Guarantees a win rate of at least 50% against the Dragon fights."
+  },
+  "ACR_0019_2": {
+    "Desc": "Guarantees a win rate of at least 60% against the Dragon fights."
+  },
+  "ACR_0019_3": {
+    "Desc": "Guarantees a win rate of at least 70% against the Dragon fights."
+  },
+  "ACR_0019_4": {
+    "Desc": "Guarantees a win rate of at least 80% against the Dragon fights."
+  },
+  "ACR_0020_0": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0020_1": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0020_2": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0020_3": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0020_4": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0021_0": {
+    "Desc": "Does not guarantee the athlete’s emotion during the Transfer Window."
+  },
+  "ACR_0021_1": {
+    "Desc": "Guarantees the athlete's emotion is at least \"Disheartened\" during the Transfer Window."
+  },
+  "ACR_0021_2": {
+    "Desc": "Guarantees the athlete's emotion is at least \"Neutral\" during the Transfer Window."
+  },
+  "ACR_0021_3": {
+    "Desc": "Guarantees the athlete's emotion is at least \"Energized\" during the Transfer Window."
+  },
+  "ACR_0021_4": {
+    "Desc": "Guarantees the athlete's emotion is at least \"Excited\" during the Transfer Window."
+  },
+  "ACR_0022_0": {
+    "Desc": "Does not guarantee the athlete's sense of belonging to the club during the Transfer Window."
+  },
+  "ACR_0022_1": {
+    "Desc": "Guarantees the athlete's sense of belonging to the club is at least \"Aloof\" during the Transfer Window."
+  },
+  "ACR_0022_2": {
+    "Desc": "Guarantees the athlete's sense of belonging to the club is at least \"Neutral\" during the Transfer Window."
+  },
+  "ACR_0022_3": {
+    "Desc": "Guarantees the athlete's sense of belonging to the club is at least \"Trust\" during the Transfer Window."
+  },
+  "ACR_0022_4": {
+    "Desc": "Guarantees the athlete's sense of belonging to the club is at least \"Loyalty\" during the Transfer Window."
+  },
+  "ACR_0023_0": {
+    "Desc": "Does not guarantee the number of teammates with a relationship lower than \"Neutral\" with the athlete during the Transfer Window."
+  },
+  "ACR_0023_1": {
+    "Desc": "Guarantees no more than 3 teammates have a relationship lower than \"Neutral\" with the athlete during the Transfer Window."
+  },
+  "ACR_0023_2": {
+    "Desc": "Guarantees no more than 2 teammates have a relationship lower than \"Neutral\" with the athlete during the Transfer Window."
+  },
+  "ACR_0023_3": {
+    "Desc": "Guarantees no more than 1 teammate has a relationship lower than \"Neutral\" with the athlete during the Transfer Window."
+  },
+  "ACR_0023_4": {
+    "Desc": "Guarantees no teammates have a relationship lower than \"Neutral\" with the athlete during the Transfer Window."
+  },
+  "ACR_0024_0": {
+    "Desc": "Does not guarantee the number of \"Intensive Training\" sessions the athlete participates in each month during the regular season."
+  },
+  "ACR_0024_1": {
+    "Desc": "Guarantees the athlete participates in \"Intensive Training\" at least once each month during the regular season."
+  },
+  "ACR_0024_2": {
+    "Desc": "Guarantees the athlete participates in \"Intensive Training\" at least twice each month during the regular season."
+  },
+  "ACR_0024_3": {
+    "Desc": "Guarantees the athlete participates in \"Intensive Training\" at least three times each month during the regular season."
+  },
+  "ACR_0024_4": {
+    "Desc": "Guarantees the athlete participates in \"Intensive Training\" at least four times each month during the regular season."
+  },
+  "ACR_0025_0": {
+    "Desc": "Does not guarantee an increase in the athlete’s fan count each season."
+  },
+  "ACR_0025_1": {
+    "Desc": "Guarantees an increase of at least 1000 fans for the athlete each season."
+  },
+  "ACR_0025_2": {
+    "Desc": "Guarantees an increase of at least 2000 fans for the athlete each season."
+  },
+  "ACR_0025_3": {
+    "Desc": "Guarantees an increase of at least 4000 fans for the athlete each season."
+  },
+  "ACR_0025_4": {
+    "Desc": "Guarantees an increase of at least 10000 fans for the athlete each season."
+  },
+  "ACR_0026_0": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0026_1": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0026_2": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0026_3": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0026_4": {
+    "Desc": "The athlete requirement has been abolished. To protect saved files, it will be deleted after this test ends."
+  },
+  "ACR_0027_0": {
+    "Desc": "The athlete has no requirement for league level."
+  },
+  "ACR_0027_1": {
+    "Desc": "The athlete requires participation in a league not lower than League 2."
+  },
+  "ACR_0027_2": {
+    "Desc": "The athlete requires participation in a league not lower than League 1."
+  },
+  "ACR_0027_3": {
+    "Desc": "The athlete requires participation in a league not lower than Premiere League."
+  },
+  "ACR_0028_0": {
+    "Desc": "The athlete can have substitutes in the same position."
+  },
+  "ACR_0028_1": {
+    "Desc": "The athlete requires no substitutes in the same position."
+  }
+}

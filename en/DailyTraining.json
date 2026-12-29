@@ -1,0 +1,406 @@
+{
+  "CT00001": {
+    "Name": "Basic Training",
+    "Desc": "Can be used multiple times."
+  },
+  "CT00002": {
+    "Name": "Basic Training 2",
+    "Desc": "Can be used multiple times."
+  },
+  "CT00003": {
+    "Name": "Basic Training 3",
+    "Desc": "Can be used multiple times."
+  },
+  "CT00004": {
+    "Name": "Basic Training 4",
+    "Desc": "Can be used multiple times."
+  },
+  "CT00005": {
+    "Name": "Basic Training 5",
+    "Desc": "Can be used multiple times."
+  },
+  "CT00006": {
+    "Name": "Creep Score"
+  },
+  "CT00007": {
+    "Name": "Coordination"
+  },
+  "CT00008": {
+    "Name": "Skill Cast"
+  },
+  "CT00009": {
+    "Name": "Laning"
+  },
+  "CT00010": {
+    "Name": "Damaging in Teamfight",
+    "Desc": "If another \"Damaging in Teamfight\" is placed in the same column, this course +25% effect.",
+    "Desc1": "When enhancing Red course, +20 Offense EXP."
+  },
+  "CT00011": {
+    "Name": "Dodging",
+    "Desc": "The black block in this course won't provide experience."
+  },
+  "CT00012": {
+    "Name": "Roam & Support",
+    "Desc": "Other Red courses in the same column +15% effect.",
+    "Desc1": "+10% effect for each Red course in the same column."
+  },
+  "CT00013": {
+    "Name": "Creep Score 2",
+    "Desc1": "+20 Farming EXP if enhanced course is gray, and the enhanced course is regarded as Green."
+  },
+  "CT00014": {
+    "Name": "Training Partner",
+    "Desc": "Courses in the same column +20% effect."
+  },
+  "CT00015": {
+    "Name": "Watching Replays"
+  },
+  "CT00016": {
+    "Name": "Meditation",
+    "Desc": "This course does not grant EXP. The adjacent course right to this course +20% effect.",
+    "Desc1": "+15% effect of enhanced course."
+  },
+  "CT00017": {
+    "Name": "Tactical Discussions",
+    "Desc": "+25% effect if this course gets a Critical Success.",
+    "Desc1": "+15% effect if this course gets a Critical Success."
+  },
+  "CT00018": {
+    "Name": "Dodging 2",
+    "Desc": "The black block in this course won't provide experience."
+  },
+  "CT00019": {
+    "Name": "Pushing Limits",
+    "Desc": "The adjacent course left to this course ×50% effect.",
+    "Desc1": "the course ×25% effect."
+  },
+  "CT00020": {
+    "Name": "Unique Farming Practice",
+    "Desc": "+50% effect if there is no Green block in the same column.",
+    "Desc1": "Only enhancing course of single color.\n+25% effect if there is no course with the same color of the enhancing course in the same column."
+  },
+  "CT00021": {
+    "Name": "Coordination 2",
+    "Desc1": "+15 Offense and Defense EXP for each athlete participating the enhancing course."
+  },
+  "CT00022": {
+    "Name": "Training Partner 2",
+    "Desc": "Courses in the same column +30% effect.",
+    "Desc1": "Not available as an enhancement part."
+  },
+  "CT00023": {
+    "Name": "Encourage",
+    "Desc": "Single-block course in the same column +8% rate of Critical Success.",
+    "Desc1": "Single-block course in the same column +6% rate of Critical Success."
+  },
+  "CT00024": {
+    "Name": "Fight Simulation",
+    "Desc": "The black block in this course won't provide experience.",
+    "Desc1": "+35 Offense EXP if enhanced course is gray, and the enhanced course is regarded as Red."
+  },
+  "CT00025": {
+    "Name": "Learning Summary",
+    "Desc": "+20 EXP of all attributes for each Black course at the left of this course.",
+    "Desc1": "+5 EXP of all attributes for each Black course at the left of this course."
+  },
+  "CT00026": {
+    "Name": "Address Weakness",
+    "Desc": "+110 EXP of the lowest attribute.",
+    "Desc1": "+(4 each square) of all attributes of enhanced course."
+  },
+  "CT00027": {
+    "Name": "Specialization (Offense)",
+    "Desc": "+15% effect for each other Specialization course in the same row.",
+    "Desc1": "Only enhancing Specialization courses.\n+15% effect for each other Specialization course in the same row."
+  },
+  "CT00028": {
+    "Name": "Specialization (Defense)",
+    "Desc": "+15% effect for each other Specialization course in the same row.",
+    "Desc1": "Only enhancing Specialization courses.\n+15% effect for each other Specialization course in the same row."
+  },
+  "CT00029": {
+    "Name": "Specialization (Reflex)",
+    "Desc": "+15% effect for each other Specialization course in the same row.",
+    "Desc1": "Only enhancing Specialization courses.\n+15% effect for each other Specialization course in the same row."
+  },
+  "CT00030": {
+    "Name": "Specialization (Farming)",
+    "Desc": "+15% effect for each other Specialization course in the same row.",
+    "Desc1": "Only enhancing Specialization courses.\n+15% effect for each other Specialization course in the same row."
+  },
+  "CT00031": {
+    "Name": "Specialization (Mechanics)",
+    "Desc": "+15% effect for each other Specialization course in the same row.",
+    "Desc1": "Only enhancing Specialization courses.\n+15% effect for each other Specialization course in the same row."
+  },
+  "CT00032": {
+    "Name": "Training Summary",
+    "Desc": "The courses at the left of this course provide additional 25 EXP for specific attribute.\nRed for Offense, Blue for Defense, Green for Farming, Violet for Reflex and Orange for Mechanics.",
+    "Desc1": "Enhancing course will provide extra EXP according to its color.\nRed: +35 Offense EXP\nGreen: +35 Farming EXP\nViolet: +35 Reflex EXP\nOrange: +35 Mechanics EXP\nBlue: +35 Defense EXP\nGray: +7 EXP of all attributes"
+  },
+  "CT00033": {
+    "Name": "Lecture",
+    "Desc": "The adjacent course right to this course provides additional 30 EXP of Offense and Reflex.",
+    "Desc1": "EXP provided by the adjacent course right to this course gains +10."
+  },
+  "CT00034": {
+    "Name": "Supervision",
+    "Desc": "The adjacent course bottom to this course +50% effect.",
+    "Desc1": "Only enhancing Black course.\n+10% effect of enhanced course."
+  },
+  "CT00035": {
+    "Name": "Teamfight",
+    "Desc1": "+4 EXP of all attributes for each athlete participating the enhancing course."
+  },
+  "CT00036": {
+    "Name": "Farming Strategy",
+    "Desc": "Provide -25 Farming EXP for each Green course in the same column.",
+    "Desc1": "+15 Farming EXP for each square of enhancing course. but provide -10 Farming EXP for each Green course in the same column."
+  },
+  "CT00037": {
+    "Name": "Watching Replays 2",
+    "Desc1": "+20% effect of enhanced course."
+  },
+  "CT00038": {
+    "Name": "Meditation 2",
+    "Desc": "This course does not grant EXP. The adjacent course right to this course +50% effect.",
+    "Desc1": "+20% effect of enhanced course."
+  },
+  "CT00039": {
+    "Name": "Tactical Discussions 2",
+    "Desc": "+35% effect if this course gets a Critical Success.",
+    "Desc1": "+20% effect of enhanced course if Critical Success."
+  },
+  "CT00040": {
+    "Name": "Dodging 3",
+    "Desc": "The black block in this course won't provide experience."
+  },
+  "CT00041": {
+    "Name": "Encourage 2",
+    "Desc": "Single-block course in the same column +10% rate of Critical Success.",
+    "Desc1": "+10% rate of Critical Success."
+  },
+  "CT00042": {
+    "Name": "Pushing Limits 2",
+    "Desc": "The adjacent course left to this course ×25% effect.",
+    "Desc1": "the course ×25% effect."
+  },
+  "CT00043": {
+    "Name": "Creep Score 3",
+    "Desc": "Provide -15 Farming EXP for each Green block (except Creep Score) in the same row."
+  },
+  "CT00044": {
+    "Name": "Coordination 3",
+    "Desc1": "+8% effect of enhanced course for each square of the enhanced course."
+  },
+  "CT00045": {
+    "Name": "Training Partner 3",
+    "Desc": "Courses in the same column +35% effect.",
+    "Desc1": "Not available as an enhancement part."
+  },
+  "CT00046": {
+    "Name": "Escape Training",
+    "Desc": "+40 Defense EXP for each Red course in the same column.",
+    "Desc1": "+20 Defense EXP for each Red course in the same column."
+  },
+  "CT00047": {
+    "Name": "Learning Summary 2",
+    "Desc": "+30 EXP of all attributes for each Black course at the left of this course.",
+    "Desc1": "+6 EXP of all attributes for each Black course at the left of this course."
+  },
+  "CT00048": {
+    "Name": "Address Weakness 2",
+    "Desc": "+150 EXP of the lowest attribute.",
+    "Desc1": "+(4 each square) of all attributes of enhanced course."
+  },
+  "CT00049": {
+    "Name": "Specialization (Offense) 2",
+    "Desc": "+20% effect for each other Specialization course in the same row.",
+    "Desc1": "Only enhancing Specialization courses.\n+20% effect for each other Specialization course in the same row."
+  },
+  "CT00050": {
+    "Name": "Specialization (Defense) 2",
+    "Desc": "+20% effect for each other Specialization course in the same row.",
+    "Desc1": "Only enhancing Specialization courses.\n+20% effect for each other Specialization course in the same row."
+  },
+  "CT00051": {
+    "Name": "Specialization (Reflex) 2",
+    "Desc": "+20% effect for each other Specialization course in the same row.",
+    "Desc1": "Only enhancing Specialization courses.\n+20% effect for each other Specialization course in the same row."
+  },
+  "CT00052": {
+    "Name": "Specialization (Farming) 2",
+    "Desc": "+20% effect for each other Specialization course in the same row.",
+    "Desc1": "Only enhancing Specialization courses.\n+20% effect for each other Specialization course in the same row."
+  },
+  "CT00053": {
+    "Name": "Specialization (Mechanics) 2",
+    "Desc": "+20% effect for each other Specialization course in the same row.",
+    "Desc1": "Only enhancing Specialization courses.\n+20% effect for each other Specialization course in the same row."
+  },
+  "CT00054": {
+    "Name": "Training Summary 2",
+    "Desc": "The courses left to this course provide additional 50 EXP for specific attribute.\nRed for Offense, Blue for Defense, Green for Farming, Violet for Reflex and Orange for Mechanics.",
+    "Desc1": "Enhancing course will provide extra EXP according to its color.\nRed: +40 Offense EXP\nGreen: +40 Farming EXP\nViolet: +40 Reflex EXP\nOrange: +40 Mechanics EXP\nBlue: +40 Defense EXP\nGray: +8 EXP of all attributes"
+  },
+  "CT00055": {
+    "Name": "Lecture 2",
+    "Desc": "The adjacent course right to this course provides additional 80 EXP of Offense and Reflex.",
+    "Desc1": "EXP provided by the adjacent course right to this course gains +15."
+  },
+  "CT00056": {
+    "Name": "Supervision 2",
+    "Desc": "The adjacent course bottom to this course +65% effect.",
+    "Desc1": "Only enhancing Black course.\n+13% effect of enhanced course."
+  },
+  "CT00057": {
+    "Name": "Teamfight 2",
+    "Desc1": "+4 EXP of all attributes for each athlete participating the enhancing course."
+  },
+  "CT00058": {
+    "Name": "Farming Strategy 2",
+    "Desc": "Provide -30 Farming EXP for each Green course in the same column.",
+    "Desc1": "+20 Farming EXP for each square of enhancing course. but provide -15 Farming EXP for each Green course in the same column."
+  },
+  "CT00059": {
+    "Name": "Watching Replays 3",
+    "Desc1": "+25% effect of enhanced course."
+  },
+  "CT00060": {
+    "Name": "Meditation 3",
+    "Desc": "This course does not grant EXP. The adjacent course right to this course +65% effect.",
+    "Desc1": "+25% effect of enhanced course."
+  },
+  "CT00061": {
+    "Name": "Tactical Discussions 3",
+    "Desc": "+50% effect if this course gets a Critical Success.",
+    "Desc1": "+25% effect of enhanced course if Critical Success."
+  },
+  "CT00062": {
+    "Name": "Dodging 4",
+    "Desc": "The black block in this course won't provide experience."
+  },
+  "CT00063": {
+    "Name": "Encourage 3",
+    "Desc": "Single-block course in the same column +14% rate of Critical Success.",
+    "Desc1": "+14% rate of Critical Success."
+  },
+  "CT00064": {
+    "Name": "Pushing Limits 3",
+    "Desc": "The adjacent course left to this course ×25% effect.",
+    "Desc1": "the course ×25% effect."
+  },
+  "CT00065": {
+    "Name": "Creep Score 4",
+    "Desc": "Provide -25 Farming EXP for each Green course (except Creep Score) in the same row."
+  },
+  "CT00066": {
+    "Name": "Coordination 4",
+    "Desc1": "+(12 each square)% effect of enhanced course."
+  },
+  "CT00067": {
+    "Name": "Training Partner 4",
+    "Desc": "Courses in the same column +40% effect.",
+    "Desc1": "Not available as an enhancement part."
+  },
+  "CT00068": {
+    "Name": "Escape Training 2",
+    "Desc": "+60 Defense EXP for each Red course in the same column.",
+    "Desc1": "+30 Defense EXP for each Red course in the same column."
+  },
+  "CT00069": {
+    "Name": "Learning Summary 3",
+    "Desc": "+40 EXP of all attributes for each Black course at the left of this course.",
+    "Desc1": "+7 EXP of all attributes for each Black course at the left of this course."
+  },
+  "CT00070": {
+    "Name": "Address Weakness 3",
+    "Desc": "+240 EXP of the lowest attribute.",
+    "Desc1": "+(5 each square) of all attributes of enhanced course."
+  },
+  "CT00071": {
+    "Name": "Extra Holiday",
+    "Desc": "Can only be placed in the leftmost block.\nEach course in the same row +15% rate of Critical Success.\nIf this course gets a Critical Success result, then each course in the same row +100% rate of Critical Success.",
+    "Desc1": "+25% effect of enhanced course if Critical Success."
+  },
+  "CT00072": {
+    "Name": "All-Out Brawl",
+    "Desc": "All heroes in the Hero Pool gain +1 Mastery EXP. Great Success grants an additional +2 Mastery EXP."
+  },
+  "CT00073": {
+    "Name": "All-Out Brawl Lv2",
+    "Desc": "All heroes in the Hero Pool gain +1 Mastery EXP. Great Success grants an additional +1 Mastery EXP."
+  },
+  "CT00074": {
+    "Name": "Rhythm Game"
+  },
+  "CT00075": {
+    "Name": "Improve Strength",
+    "Desc": "+240 EXP of the highest attribute.",
+    "Desc1": "+30 EXP of all attributes."
+  },
+  "CTE0001": {
+    "Name": "Read Book",
+    "Desc": "Training effects in the same row +50%."
+  },
+  "TT00038": {
+    "Name": "Part-time Job",
+    "Desc": "Gain Training Points(30 for Challenger Series, 50 for League 2, 80 for League 1 and 120 for Premiere League)."
+  },
+  "CT00077": {
+    "Name": "Spectating",
+    "Desc": "+14 EXP of all attributes for each color in the same column.",
+    "Desc1": "+7 EXP of all attributes for each color in the same column."
+  },
+  "CT00079": {
+    "Name": "Preparation 2",
+    "Desc": "The adjacent course right to this course +120% effect.",
+    "Desc1": "Only enhancing Black course.\n+(5 each square)% effect of enhanced course."
+  },
+  "CT00080": {
+    "Name": "Preparation",
+    "Desc": "The adjacent course right to this course +80% effect.",
+    "Desc1": "Only enhancing Black course.\n+(4 each square)% effect of enhanced course."
+  },
+  "CT00081": {
+    "Name": "Careful Guidance",
+    "Desc": "The black block in this course won't provide experience."
+  },
+  "CT00082": {
+    "Name": "1vs1 Training"
+  },
+  "CT00085": {
+    "Name": "Spectating Lv.2",
+    "Desc": "+22 EXP of all attributes for each color in the same column.",
+    "Desc1": "Enhancing course will provide extra EXP according to its color.\nRed: +50 Offense EXP\nGreen: +50 Farming EXP\nViolet: +50 Reflex EXP\nOrange: +50 Mechanics EXP\nBlue: +50 Defense EXP\nGray: +10 EXP of all attributes"
+  },
+  "CT00086": {
+    "Name": "Preparation 3",
+    "Desc": "The adjacent course right to this course +170% effect.",
+    "Desc1": "Only enhancing Black course.\n+(7 each square)% effect of enhanced course."
+  },
+  "CT00087": {
+    "Name": "1vs1 Training 2"
+  },
+  "CT00088": {
+    "Name": "Escape Training 3",
+    "Desc": "+80 Defense EXP for each Red course in the same column.",
+    "Desc1": "+25 Defense EXP for each Red course in the same column."
+  },
+  "CT00089": {
+    "Name": "Learning Summary 4",
+    "Desc": "+50 EXP of all attributes for each Black course at the left of this course.",
+    "Desc1": "+8 EXP of all attributes for each Black course at the left of this course."
+  },
+  "CT00090": {
+    "Name": "Creep Score 5",
+    "Desc": "Provide -50 Farming EXP for each Green course (except Creep Score) in the same row.",
+    "Desc1": "+30 Farming EXP for each square of enhancing course. but provide -20 Farming EXP for each Green course in the same column."
+  },
+  "CT00091": {
+    "Name": "Training Partner 5",
+    "Desc": "Courses in the same column +50% effect.",
+    "Desc1": "Not available as an enhancement part."
+  }
+}

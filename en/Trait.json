@@ -1,0 +1,692 @@
+{
+  "PT90001": {
+    "Name": "Deadly Focus",
+    "Effect": "On an automatic harass or attack hit, gain [buff_c]1%[/color] automatic harass hit rate, up to [key_c]10%[/color]. Expires on death or leaving this lane.\nWhenever an enemy turret in the same lane is destroyed, gain [buff_c]6%[/color] Offensive Scaling, [buff_c]6%[/color] Defensive Scaling, and [buff_c]10%[/color] Farming Efficiency.",
+    "Status": "Current harass Accuracy bonus: [key_c]{Trait_PT90001_1/p1}%[/color]\nCurrent Offensive Scaling bonus: [key_c]{Trait_PT90001_1/p2}%[/color] ([buff_c]{Trait_PT90001_1/p2:ProvideAtk}[/color] ATK)\nCurrent Defensive Scaling bonus: [key_c]{Trait_PT90001_1/p2}%[/color] ([buff_c]{Trait_PT90001_1/p2:ProvideHp}[/color] HP)\nCurrent Farming Efficiency bonus: [key_c]{Trait_PT90001_1/p3}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90002": {
+    "Name": "Capitalist",
+    "Effect": "Gain [buff_c]2.5%[/color] Farming Efficiency for every [key_c]500[/color] Gold gained.",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90002_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90003": {
+    "Name": "Violent Lucky Cat",
+    "Effect": "After participating in a kill, gain [buff_c]30%[/color] Farming Efficiency until turn [buff_c]60[/color].",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90003_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90004": {
+    "Name": "Strider",
+    "Effect": "When activated: spawn[l_card:\"TC10025\"] and add it to your hand.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90005": {
+    "Name": "Technical Excellence",
+    "Effect": "Gain [buff_c]2%[/color] Field Hit, [buff_c]8%[/color] Farming Efficiency, [buff_c]8%[/color] Offensive Scaling, and [buff_c]8%[/color] Defensive Scaling.",
+    "Status": "Current ATK provided: [key_c]{Trait_PT90005_1/p2:ProvideAtk}[/color]\nCurrent HP provided: [key_c]{Trait_PT90005_1/p3:ProvideHp}[/color]",
+    "CoolDown": ""
+  },
+  "PT90006": {
+    "Name": "Fast-paced",
+    "Effect": "Gain [buff_c]1[/color] Charge each time the team wins a Dragon, Herald, or Colossus teamfight.\nMaximum [key_c]2[/color] Charges. Can only activate at maximum Charges.\nWhen activated: Generate [key_c]1[/color] [l_card:\"TC10014\"] in your hand with [key_c]Perishable[/color] and [key_c]Single-use[/color].",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90007": {
+    "Name": "Slow Starter",
+    "Effect": "Each piece of equipment gained increases Offensive Scaling and Defensive Scaling by [buff_c]20%[/color].",
+    "Status": "Current bonus Offensive Scaling and Defensive Scaling: [key_c]{Trait_PT90007_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90008": {
+    "Name": "Additive Design",
+    "Effect": "Gain +[buff_c]1[/color] Presence, +[buff_c]40%[/color] Offensive Scaling, +[debuff_c]5%[/color] automatic Poke success chance, and +[key_c]5%[/color] chance of being automatically poked.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90009": {
+    "Name": "Sharer",
+    "Effect": "For every [key_c]6[/color] jungle monsters eliminated, generate [buff_c]1[/color] [l_card:\"TC10027\"] and add it to your hand.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90010": {
+    "Name": "Ultimate Engagement",
+    "Effect": "At each action phase, if the first card played is this player's Engage card, gain +[buff_c]1[/color] range when selecting an enemy hero.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90011": {
+    "Name": "Backbone",
+    "Effect": "This player's cards start outside the Draw Pile and are added on turn [key_c]50[/color]. After turn [key_c]50[/color], gain +[buff_c]10%[/color] Fight Hit Rate and Fight Dodge Rate.",
+    "Status": "Current bonus Fight Hit Rate and Fight Dodge Rate: [key_c]{Trait_PT90011_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90012": {
+    "Name": "Fierce Aura",
+    "Effect": "Gain [buff_c]20%[/color] Offensive Scaling. When participating in a kill, generate [buff_c]1[/color] [l_card:\"TC10007\"] and add it to your hand (once per turn).",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90013": {
+    "Name": "Monster Hunter",
+    "Effect": "When participating in a Dragon teamfight, gain +[buff_c]25%[/color] Fight Hit Rate and +[key_c]25%[/color] Fight Dodge Rate.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90014": {
+    "Name": "Performer Personality",
+    "Effect": "Each card played by this athlete grants [buff_c]0.5%[/color] automatic harass hit rate, [buff_c]2%[/color] Farming Efficiency, and [buff_c]2%[/color] Offensive Scaling, stacking up to [key_c]15[/color] times.",
+    "Status": "Increased Harass Hit Rate: [buff_c]{Trait_PT90014_1/p0}%[/color]\nIncreased Farming Efficiency: [buff_c]{Trait_PT90014_1/p1}%[/color]\nIncreased Offensive Scaling: [buff_c]{Trait_PT90014_1/p1}%[/color]([buff_c]{Trait_PT90014_1/p1:ProvideAtk}[/color] Attack Power)",
+    "CoolDown": ""
+  },
+  "PT90015": {
+    "Name": "Illegal Intrusion",
+    "Effect": "Eliminating a jungle monster with a card grants [buff_c]100%[/color] extra Gold.\nEach kill participation generates [buff_c]1[/color] [l_card:\"TC10007\"] in your hand (up to [key_c]2[/color] times per turn). Scoring the kill also grants [buff_c]1[/color] [l_card:\"TC10061\"] with [buff_c]0[/color] cost, [key_c]Single-use[/color], and [key_c]Perishable[/color].",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90016": {
+    "Name": "Emerging Talent",
+    "Effect": "Every [key_c]10[/color] consecutive turns survived, generate [buff_c]1[/color] [l_card:\"TC10010\"] in your hand. Cards generated by this trait are free to play.\n\nThis athlete's [l_card:\"TC10010\"] grants an extra [buff_c]2%[/color] Offensive and Defensive Scaling.",
+    "Status": "Increased Offensive Scaling: [buff_c]{Trait_PT90016_2/p1}%[/color]([buff_c]{Trait_PT90016_2/p1:ProvideAtk}[/color] Attack Power)\nIncreased Defensive Scaling: [buff_c]{Trait_PT90016_2/p2}%[/color]([buff_c]{Trait_PT90016_2/p2:ProvideHp}[/color] Max HP)",
+    "CoolDown": ""
+  },
+  "PT90017": {
+    "Name": "Tyrannical Domination",
+    "Effect": "This player will not automatically Recall due to low HP. Gain +[buff_c]20%[/color] Poke Hit Rate and +[debuff_c]10%[/color] Poke Dodge Rate.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90018": {
+    "Name": "Eager to Fight",
+    "Effect": "Before [key_c]40[/color]th turn, the duration of [key_c]Initiate[/color] cards increases by [buff_c]1[/color] round. For each kill or assist, this effect is extended by an additional [buff_c]5[/color] turns (once the effect expires, the duration cannot be expanded further).",
+    "Status": "Remaining Duration: [key_c]{Trait_PT90018_1/LifeTime}[/color]",
+    "CoolDown": ""
+  },
+  "PT90019": {
+    "Name": "Invader",
+    "Effect": "Gold from Monsters killed in jungle areas originally belonging to the enemy is multiplied by [key_c]1.5[/color]. Add Stealing Jungle to the deck. This player's Stealing Jungle costs [key_c]0[/color] and draws [buff_c]1[/color] additional card each time it is played.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90020": {
+    "Name": "Demolition Squad",
+    "Effect": "After each Dragon teamfight, add [key_c]1[/color] Demolition to your hand. Cards deal [buff_c]50%[/color] more DMG to Turrets. Each time Demolition is played, increase DMG to non-hero units and Turrets by [buff_c]25%[/color].",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90021": {
+    "Name": "Warrior Spirit",
+    "Effect": "Gain [buff_c]1%[/color] Offensive Scaling per [key_c]200[/color] Max HP, up to [key_c]18%[/color]. At that cap, gain [buff_c]18%[/color] Defensive Scaling.",
+    "Status": "Current Offensive Scaling bonus: [key_c]{Trait_PT90021_1/p2}%[/color] ([buff_c]{Trait_PT90021_1/p2:ProvideAtk}[/color] ATK)\nCurrent Defensive Scaling bonus: [key_c]{Trait_PT90021_1/p3}%[/color] ([buff_c]{Trait_PT90021_1/p3:ProvideHp}[/color] HP)",
+    "CoolDown": ""
+  },
+  "PT90022": {
+    "Name": "Pushing the Boundaries",
+    "Effect": "Each fight participated in grants +[key_c]5%[/color] Gold Conversion. Resets on death.",
+    "Status": "Current bonus Gold Conversion: [key_c]{Trait_PT90022_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90023": {
+    "Name": "Neural Connection",
+    "Effect": "This athlete's cards return directly to the Draw Pile when played. After the first action phase, gain [buff_c]1[/color] use every [key_c]8[/color] Turns, up to [key_c]3[/color] uses.",
+    "Status": "Current uses: [key_c]{Trait_PT90023_1/Layer}[/color]",
+    "CoolDown": ""
+  },
+  "PT90024": {
+    "Name": "VIP",
+    "Effect": "Generate an additional copy of this player's chosen Trait Card in the deck.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90025": {
+    "Name": "Charge Horn",
+    "Effect": "The athlete's cards have their cost reduced by [buff_c]1[/color] before the first time they are played.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90026": {
+    "Name": "Isolated Island",
+    "Effect": "Increase Farming Efficiency by [buff_c]12%[/color].\nBefore turn [key_c]50[/color], remove all of this athlete's cards.\nOn turn [key_c]50[/color], add this athlete's Athlete Cards to the Draw Pile and Hero Cards to the Discard Pile.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90027": {
+    "Name": "Wilderness Survival",
+    "Effect": "Each time this athlete participates in a Dragon teamfight and survives, they gain [buff_c]3[/color] Strategy Points and draw [buff_c]2[/color] cards when entering the next action phase.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90028": {
+    "Name": "Financial Expert",
+    "Effect": "While executing this player's tactic, gain an additional [buff_c]20%[/color] Attack from Gold Conversion.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90029": {
+    "Name": "Fiery Determination",
+    "Effect": "Before the Dragon teamfight starts within [key_c]10[/color] turns, the cost of this athlete's [key_c]Initiate[/color] cards is reduced by [buff_c]2[/color]. This effect triggers [buff_c]1[/color] time before each Dragon teamfight.",
+    "Status": "Reduced Cost: [buff_c]{Trait_PT90029_1/p1}[/color]",
+    "CoolDown": ""
+  },
+  "PT90030": {
+    "Name": "Silver Crown",
+    "Effect": "When this athlete doesn't have the highest amount of gold in the game, their Farming Efficiency increases by [buff_c]14%[/color].",
+    "Status": "Current Farming Efficiency bonus: [key_c]{Trait_PT90030_1/p0}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90031": {
+    "Name": "Prodigy",
+    "Effect": "Before turn [key_c]60[/color], this player's tactic effects are [key_c]100%[/color] stronger.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90032": {
+    "Name": "Late-Game Specialist",
+    "Effect": "After turn [key_c]60[/color], this player's tactic effects are [key_c]100%[/color] stronger.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90033": {
+    "Name": "Born Dancer",
+    "Effect": "Before the first death, this player gains +[buff_c]10%[/color] Fight Hit Rate, Fight Dodge Rate, Poke Hit Rate, and Poke Dodge Rate, plus +[key_c]10%[/color] Farming Efficiency.",
+    "Status": "Current bonus Hit Rate, Dodge Rate, and Farming Efficiency: [key_c]{Trait_PT90033_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90034": {
+    "Name": "Surfing Lover",
+    "Effect": "When this athlete moves due to a card effect, generate [buff_c]1[/color] [l_card:\"TC10062\"] in your hand (up to [key_c]1[/color] time per Turn).\nAdd [key_c]1[/color] [l_card:\"SC10016\"] to the deck.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90035": {
+    "Name": "Phased Victory",
+    "Effect": "Each time this player's tactic is completed, gain +[buff_c]10%[/color] Farming Efficiency.",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90035_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90036": {
+    "Name": "Sunflower",
+    "Effect": "While executing this player's tactic, recover [buff_c]1[/color] Energy each time one of their cards is played.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90037": {
+    "Name": "Invoker",
+    "Effect": "At the start, discard all cards of this athlete.\nThe cost of this athlete's cards is reduced by [buff_c]1[/color].\nAt the end of each action phase, discard this athlete's cards from hand.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90038": {
+    "Name": "Sharpshooter",
+    "Effect": "This player gains +[buff_c]30%[/color] Fight Hit Rate and loses [debuff_c]15%[/color] Poke Dodge Rate.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90039": {
+    "Name": "Thrive",
+    "Effect": "While executing this player's tactic, all players on the team gain +[buff_c]5%[/color] Farming Efficiency.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90040": {
+    "Name": "Epic Heroism",
+    "Effect": "Each time a tactic is completed, reduce the cost of a random card belonging to this player by [buff_c]1[/color].",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90041": {
+    "Name": "Snowballing",
+    "Effect": "Every time you participate in a kill, recover [buff_c]2[/color] Strategy Points (limited to [key_c]1[/color] time per turn).",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90042": {
+    "Name": "Self-Learning Chip",
+    "Effect": "Each time this player's tactic is completed, gain +[buff_c]5%[/color] Gold Conversion.",
+    "Status": "Current bonus Gold Conversion: [key_c]{Trait_PT90042_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90043": {
+    "Name": "Violent Tendencies",
+    "Effect": "Before the [key_c]40[/color]th turn, this athlete's fight cards have their combat duration increased by [buff_c]1[/color] round and their cost reduced by [buff_c]2[/color].",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90044": {
+    "Name": "Poacher",
+    "Effect": "For each enemy monster eliminated, increase [buff_c]4%[/color] Farming Efficiency, Offensive Scaling and Defensive Scaling.\nWhen each action phase begins, spawn1 [l_card:\"TC10036\"] of this athlete and attach the keywords [key_c]Single-use[/color] and [key_c]Perishable[/color] to it.",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90044_2/p0:p1}[/color]\nIncreased Offensive Scaling: [buff_c]{Trait_PT90044_2/p1:p1}[/color]（[buff_c]{Trait_PT90044_2/p1:ProvideAtk}[/color] Attack Power)\nIncreased Defensive Scaling: [buff_c]{Trait_PT90044_2/p2:p1}[/color]（[buff_c]{Trait_PT90044_2/p2:ProvideHp}[/color] Max HP)",
+    "CoolDown": ""
+  },
+  "PT90045": {
+    "Name": "Ascendancy",
+    "Effect": "Each match this player wins grants +[key_c]0.2%[/color] Gold Conversion, up to [key_c]20%[/color].",
+    "Status": "Current bonus Gold Conversion: [key_c]{Trait_PT90045_2/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90046": {
+    "Name": "Champion of Initiating",
+    "Effect": "Before turn [key_c]40[/color], if this athlete's Fight card starts a fight and scores a kill, return it to the top of the Draw Pile and reduce its cost by [buff_c]2[/color] the next time it is played.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90047": {
+    "Name": "Snail",
+    "Effect": "Every [key_c]20[/color] turns, this athlete's [key_c]Initiate[/color] card costs are reduced by [buff_c]1[/color].",
+    "Status": "Reduced Cost: [buff_c]{Trait_PT90047_1/p1}[/color]",
+    "CoolDown": ""
+  },
+  "PT90048": {
+    "Name": "Combo Slash",
+    "Effect": "Each participation in killing an enemy hero generates [buff_c]1[/color] single-use, Ethereal Lane Push in your hand.\nThis player's Lane Push kills [buff_c]2[/color] additional minions.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90049": {
+    "Name": "Self-Centered",
+    "Effect": "Each card played grants this player +[key_c]3%[/color] Farming Efficiency until the next action phase starts.",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90049_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90050": {
+    "Name": "Harassment Master",
+    "Effect": "[key_c]10[/color] Turns before each Dragon teamfight, generate a [key_c]Single-use[/color], [key_c]Perishable[/color] Poke in your hand. This player's Poke upgrades to Poke+, performing a Poke action against all enemies within one tile.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90051": {
+    "Name": "Beautiful Hands",
+    "Effect": "Every [key_c]20[/color] turns, add [buff_c]1[/color] Warm-up to the Draw Pile.\nThis player's Warm-up grants an additional [buff_c]2%[/color] Gold Conversion.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90052": {
+    "Name": "Fortune Teller",
+    "Effect": "When an Athlete Card is played, generate [buff_c]1[/color] [l_card:\"TC10009\"] in your hand with [key_c]Single-use[/color] and [key_c]Perishable[/color] (up to [key_c]1[/color] time per Turn).",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90053": {
+    "Name": "Bloodlust",
+    "Effect": "When using a card to attack an enemy hero, gain [buff_c]3%[/color] Offensive Scaling, up to [key_c]30%[/color].\nWhen participating in a kill, generate [buff_c]1[/color] [l_card:\"TC10008\"] in your hand, at most once per turn.\nThis athlete's [l_card:\"TC10008\"] gains Fleeting.",
+    "Status": "Increased Offensive Scaling: [buff_c]{Trait_PT90053_1/p0}%[/color]（[buff_c]{Trait_PT90053_1/p0:ProvideAtk}[/color] Attack Power)",
+    "CoolDown": ""
+  },
+  "PT90054": {
+    "Name": "Keep Cool",
+    "Effect": "Recover [buff_c]1[/color] charge at the first action phase.\nRecover [buff_c]1[/color] charge at [key_c]50[/color]th turn.\nWhen activated: discard all hand cards, then draw [buff_c]10[/color] cards.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90055": {
+    "Name": "Unknown Fate",
+    "Effect": "At the start of the match, randomly gain one of three effects: [buff_c]20%[/color] Gold Conversion, [buff_c]8%[/color] Gold Conversion, or [buff_c]0%[/color] Gold Conversion.",
+    "Status": "Current bonus Gold Conversion: [key_c]{Trait_PT90055_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90056": {
+    "Name": "Avoidant Personality",
+    "Effect": "Lose [debuff_c]20%[/color] Farming Efficiency. When this player moves through a card, gain +[buff_c]60%[/color] Farming Efficiency for [key_c]6[/color] turns.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90057": {
+    "Name": "Chatterbox",
+    "Effect": "Recover [buff_c]1[/color] charge for each [key_c]20[/color] turns, max [key_c]2[/color] charge.\nWhen activated: draw [key_c]2[/color] cards from discard pile.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90058": {
+    "Name": "Royal Bloodline",
+    "Effect": "This player gains +[buff_c]20%[/color] Farming Efficiency. Their Farming Efficiency is unaffected by cards and tactics.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90059": {
+    "Name": "Instructor",
+    "Effect": "All ally athletes' heroes increase [buff_c]10%[/color] Farming Efficiency until the hero of this athlete is killed for the first time.",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90059_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90060": {
+    "Name": "Salvation for All",
+    "Effect": "When this player's Gold income exceeds [key_c]100%[/color], divide the amount above [key_c]100%[/color] equally among the other teammates.",
+    "Status": "Current bonus Farming Efficiency per teammate: [key_c]{Trait_PT90060_1/p2}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90061": {
+    "Name": "Energy Efficiency",
+    "Effect": "When activated: Draw [key_c]3[/color] cards and gain [buff_c]2[/color] Strategy Points.",
+    "Status": "",
+    "CoolDown": "Refresh after each Dragon Fight"
+  },
+  "PT90062": {
+    "Name": "Superpower",
+    "Effect": "Recover [buff_c]1[/color] charge for each [key_c]25[/color] turns.\nWhen activated: Search [key_c]2[/color] cards of this athelete.",
+    "Status": "",
+    "CoolDown": "[key_c]25[/color] Turns"
+  },
+  "PT90063": {
+    "Name": "Invader",
+    "Effect": "When activated: Spawn [key_c]1[/color] [l_card:\"TC10025\"] into the hand and attach the keywords [key_c]Single-use[/color] and [key_c]Perishable[/color] to it.",
+    "Status": "",
+    "CoolDown": "[key_c]30[/color] Turns"
+  },
+  "PT90064": {
+    "Name": "VIP",
+    "Effect": "When this athlete plays a Farm card, gain [buff_c]50%[/color] Farming Efficiency for [key_c]5[/color] turns. Playing another such card while active extends the remaining duration.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90065": {
+    "Name": "Take the Initiative",
+    "Effect": "When the athlete scores their first kill, gain [buff_c]8[/color] Strategy Points and draw until you have [key_c]9[/color] cards in hand.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90066": {
+    "Name": "Pursue the Advantage",
+    "Effect": "After each Dragon teamfight, the cost of the next [key_c]Initiate[/color] card is reduced by [buff_c]2[/color].",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90067": {
+    "Name": "",
+    "Effect": "Gain +[buff_c]5%[/color] automatic Poke Hit Rate. Each successful automatic Poke has a [key_c]25%[/color] chance to perform another automatic Poke.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90068": {
+    "Name": "Bigger Stage",
+    "Effect": "When each action phase begins, spawn1 [l_card:\"TC10040\"] of this athlete and attach the keywords [key_c]Single-use[/color] and [key_c]Perishable[/color] to it.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90069": {
+    "Name": "Watchdog (TOP)",
+    "Effect": "Ally TOP hero and this athlete increase [buff_c]4%[/color] Farming Efficiency.\nEvery time this athlete participates in a killing, both ally TOP hero and this athlete's hero increase [buff_c]3%[/color] Offensive Scaling. If killing enemy TOP hero, increase additional [buff_c]3%[/color] Offensive Scaling.",
+    "Status": "Increased Offensive Scaling: [buff_c]{Trait_PT90069_1/p1}%[/color]([buff_c]{Trait_PT90069_1/p1:ProvideAtk}[/color] Attack Power)",
+    "CoolDown": ""
+  },
+  "PT90070": {
+    "Name": "Fast Puncher",
+    "Effect": "When activated: During this turn, the cost of all [key_c]Initiate[/color] cards is reduced by [buff_c]4[/color], and the fight duration is reduced by [debuff_c]1[/color] round.",
+    "Status": "",
+    "CoolDown": "[key_c]25[/color] Turns"
+  },
+  "PT90071": {
+    "Name": "Tactical Expert",
+    "Effect": "Limited to [key_c]1[/color] use per game.\nWhen activated: Allied Fight Cards last [key_c]2[/color] additional Rounds until the action phase ends.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90072": {
+    "Name": "Combo Bonus",
+    "Effect": "Whenever this athlete deals damage to an enemy hero, the cost of the next [key_c]Initiate[/color] card is reduced by [buff_c]1[/color] for this turn. This effect goes on cooldown when an [key_c]Initiate[/color] card is played.",
+    "Status": "",
+    "CoolDown": "[key_c]15[/color] Turns"
+  },
+  "PT90073": {
+    "Name": "",
+    "Effect": "After [key_c]10[/color] cards have been played, this player gains [buff_c]25%[/color] Farming Efficiency.",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90073_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90074": {
+    "Name": "Rapid Growth",
+    "Effect": "Gain [buff_c]25%[/color] Farming Efficiency before the first Dragon teamfight.\nAfter each Dragon teamfight victory, increase the fight duration of the next Initiate card by [buff_c]1[/color] round.",
+    "Status": "Increased Farming Efficiency: [buff_c]{_/ProvideGoldEffect}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90075": {
+    "Name": "",
+    "Effect": "This player's Push costs [buff_c]1[/color] less. Add [key_c]1[/color] Push to the deck. Each successful Push grants [buff_c]50%[/color] Farming Efficiency for [key_c]1[/color] turn.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90076": {
+    "Name": "Zen-like",
+    "Effect": "For each action phase, the cost of this athlete's card firstly played is reduced by [buff_c]1[/color], but increased by [buff_c]1[/color] for those subsequently played.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90077": {
+    "Name": "",
+    "Effect": "At each action phase, additionally reveal up to [key_c]5[/color] cards from the top of the Draw Pile and choose one to add to your hand. Goes on cooldown after triggering.",
+    "Status": "",
+    "CoolDown": "[key_c]15[/color] Turns"
+  },
+  "PT90078": {
+    "Name": "Opportunism",
+    "Effect": "Add [key_c]1[/color] [l_card:\"TC10024\"] to the deck.\nEach enemy jungle monster eliminated increases Gold earned from enemy jungle monsters by [debuff_c]100%[/color], up to [key_c]500%[/color].",
+    "Status": "Current bonus Gold from enemy Monsters: [key_c]{Trait_PT90078_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90079": {
+    "Name": "Road Hog",
+    "Effect": "Increase [buff_c]4%[/color] harass hit rate.\nWhen this hero's HP percentage of this athlete is greater than the opponent's HP percentage, or the opponent dies, increase Farming Efficiency by [buff_c]16[/color] + [buff_c]10[/color] × opponent's death count%.",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90079_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90080": {
+    "Name": "Overloaded",
+    "Effect": "Increase [buff_c]0.75%[/color] Farming Efficiency for each turn survived. Reset upon death.",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90080_1/p1:p1}[/color]",
+    "CoolDown": ""
+  },
+  "PT90081": {
+    "Name": "",
+    "Effect": "Add [buff_c]3[/color] Warm-up cards to the deck. This player's Warm-up grants an additional [buff_c]5%[/color] Farming Efficiency.",
+    "Status": "Additional Farming Efficiency from Warm-up: [buff_c]{Trait_PT90081_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90082": {
+    "Name": "Secret Manual",
+    "Effect": "Each time the action phase begins, search for [buff_c]1[/color] of this athlete's cards and add it to your hand, with its cost reduced by [buff_c]2[/color] during this turn. This effect lasts until [key_c]4[/color] of this athlete's cards are played.",
+    "Status": "Remaining Times: [key_c]{Trait_PT90082_1/p1}[/color]",
+    "CoolDown": ""
+  },
+  "PT90083": {
+    "Name": "",
+    "Effect": "If this player participates in killing [key_c]1[/color] hero before turn [key_c]50[/color], gain [buff_c]30%[/color] Gold Conversion.",
+    "Status": "Current bonus Gold Conversion: [key_c]{Trait_PT90083_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90084": {
+    "Name": "Noble",
+    "Effect": "Until this player activates [key_c]2[/color] pieces of equipment, transfer [buff_c]50%[/color] of the Jungler's Monster Gold to them. Generate a Clear Jungle every [key_c]10[/color] turns. This player's Clear Jungle is [buff_c]50%[/color] stronger.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90085": {
+    "Name": "Investor",
+    "Effect": "Each time this athlete plays a card that increases Farming Efficiency or grants Gold, gain [buff_c]3%[/color] Farming Efficiency, including Hero Cards they use.\n\nAdd [buff_c]1[/color] [l_card:\"SC10017\"] to the deck.",
+    "Status": "Current Farming Efficiency bonus: [key_c]{Trait_PT90085_1/p1:p1}[/color]",
+    "CoolDown": ""
+  },
+  "PT90086": {
+    "Name": "",
+    "Effect": "Add [buff_c]2[/color] Stealing Jungle cards to the deck. This player's Stealing Jungle costs [buff_c]1[/color] less. After killing [key_c]6[/color] Monsters in the enemy jungle, gain [buff_c]15%[/color] Gold Conversion.",
+    "Status": "Current bonus Gold Conversion: [key_c]{Trait_PT90086_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90087": {
+    "Name": "Mercy",
+    "Effect": "Add [buff_c]1[/color] [l_card:\"TC10029\"] card to the deck.\nWhen allied hero's health falls below [key_c]50%[/color] of their Max HP, search for [l_card:\"TC10029\"] and add it to your hand.",
+    "Status": "",
+    "CoolDown": "[key_c]15[/color] Turns"
+  },
+  "PT90088": {
+    "Name": "Dragon Hunter",
+    "Effect": "Every time you participate in and win a Dragon team fight, search for all hero card of this athlete at the begin of next action phase.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90089": {
+    "Name": "",
+    "Effect": "After activating [key_c]3[/color] pieces of equipment, other players gain +[buff_c]30%[/color] Farming Efficiency.",
+    "Status": "Equipment currently activated: [key_c]{Trait_PT90089_1/p1}[/color]",
+    "CoolDown": ""
+  },
+  "PT90090": {
+    "Name": "Unexpected Inspiration",
+    "Effect": "When activated: During this action phase, reduce the cost of each hand card by [buff_c]1[/color], lasting until this card played or end of this action phase.",
+    "Status": "",
+    "CoolDown": "[key_c]25[/color] Turns"
+  },
+  "PT90091": {
+    "Name": "Machine Learning",
+    "Effect": "After turn [key_c]50[/color], gain [buff_c]25%[/color] Farming Efficiency, then gain [buff_c]1%[/color] Offensive Scaling and [buff_c]1%[/color] Defensive Scaling each subsequent turn.",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90091_1/p0}%[/color]\nIncreased Offensive Scaling: [buff_c]{Trait_PT90091_1/p1:p2}[/color]([buff_c]{Trait_PT90091_1/p1:ProvideAtk}[/color] Attack Power)\nIncreased Defensive Scaling: [buff_c]{Trait_PT90091_1/p2:p2}[/color]([buff_c]{Trait_PT90091_1/p2:ProvideHp}[/color] Max HP)",
+    "CoolDown": ""
+  },
+  "PT90092": {
+    "Name": "Vanguard",
+    "Effect": "If this athlete's hero participates in a kill before turn [key_c]35[/color], increase Farming Efficiency by [buff_c]30%[/color] and spawn4 [l_card:\"TC10010\"] cards into the discard pile.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90093": {
+    "Name": "This is my turf",
+    "Effect": "When you secure a kill, or your lane opponent is killed or recalls, generate [l_card:\"TC10064\"] in the Draw Pile.\nWhen this athlete plays [l_card:\"TC10064\"], push [buff_c]1[/color] tile.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90094": {
+    "Name": "Love Bringer",
+    "Effect": "If a card played applies an effect to allied hero, it increases the target hero's Farming Efficiency by [buff_c]10%[/color] until the next action phase.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90095": {
+    "Name": "Watchdog (MID)",
+    "Effect": "Ally MID hero and this athlete increase [buff_c]4%[/color] Farming Efficiency.\nEvery time this athlete participates in a killing, both ally MID hero and this athlete's hero increase [buff_c]3%[/color] Offensive Scaling. If killing enemy MID hero, increase additional [buff_c]3%[/color] Offensive Scaling.",
+    "Status": "Increased Offensive Scaling: [buff_c]{Trait_PT90069_1/p1}%[/color]([buff_c]{Trait_PT90069_1/p1:ProvideAtk}[/color] Attack Power)",
+    "CoolDown": ""
+  },
+  "PT90096": {
+    "Name": "Watchdog (BOT)",
+    "Effect": "Ally BOT hero and this athlete increase [buff_c]4%[/color] Farming Efficiency.\nEvery time this athlete participates in a killing, both ally BOT hero and this athlete's hero increase [buff_c]3%[/color] Offensive Scaling. If killing enemy BOT hero, increase additional [buff_c]3%[/color] Offensive Scaling.",
+    "Status": "Increased Offensive Scaling: [buff_c]{Trait_PT90069_1/p1}%[/color]([buff_c]{Trait_PT90069_1/p1:ProvideAtk}[/color] Attack Power)",
+    "CoolDown": ""
+  },
+  "PT90097": {
+    "Name": "Evolving AI",
+    "Effect": "When a card attack hits an enemy hero, gain [buff_c]1.5%[/color] Offensive Scaling, stacking without limit.\nIf this attack did not use the guaranteed hit granted by this trait, your next battlefield attack [buff_c]is guaranteed to hit[/color] (including automatic harass and card attacks).",
+    "Status": "Current Offensive Scaling bonus: [key_c]{Trait_PT90097_1/p0:p1}[/color] ([buff_c]{Trait_PT90097_1/p0:ProvideAtk}[/color] ATK)\nGuaranteed battlefield attack hits available: [key_c]{Trait_PT90097_1/p2:0}[/color]",
+    "CoolDown": ""
+  },
+  "PT90098": {
+    "Name": "Conductor",
+    "Effect": "at One turn before the first Dragon teamfight, gain [buff_c]5[/color] Strategy Points and draw [buff_c]2[/color] cards.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90099": {
+    "Name": "Gold Crown",
+    "Effect": "Each kill grants [buff_c]15%[/color] Farming Efficiency and each assist grants [buff_c]7.5%[/color]. On death, the accumulated Farming Efficiency bonus from this trait is halved and cannot fall below [key_c]0[/color].",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90099_1/p1}%[/color]",
+    "CoolDown": ""
+  },
+  "PT90100": {
+    "Name": "Skirmisher",
+    "Effect": "If this athlete participates in a kill before turn [key_c]40[/color], spawn [buff_c]3[/color] [l_card:\"TC10065\"] cards into the draw pile.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90101": {
+    "Name": "Sprinter",
+    "Effect": "Increase Farming Efficiency by [buff_c]50%[/color] until [key_c]25[/color]th turn and decrease it by [debuff_c]12.5%[/color] after the [key_c]50[/color]th turn.",
+    "Status": "Current Farming Efficiency change: [key_c]{Trait_PT90101_1/p0:p1}[/color]",
+    "CoolDown": ""
+  },
+  "PT90102": {
+    "Name": "Overspeeding",
+    "Effect": "Increase [buff_c]8%[/color] Offensive Scaling and [buff_c]4%[/color] Defensive Scaling.\nWhenever this athlete participates in a kill, push directly to the enemy Turret in this hero’s lane and deal [buff_c]1[/color] DMG to it. Kill-participation effects triggered during a fight resolve one by one upon returning to the battlefield.",
+    "Status": "Increased Attack Power: [buff_c]{Trait_PT90102_2/p0:ProvideAtk}[/color]\nIncreased Max HP: [buff_c]{Trait_PT90102_2/p1:ProvideHp}[/color]",
+    "CoolDown": ""
+  },
+  "PT90103": {
+    "Name": "Nomads",
+    "Effect": "Recover [buff_c]1[/color] charge for each [key_c]10[/color] turns, max [key_c]2[/color] charges.\nWhen attack turrets by card effect, spend [debuff_c]1[/color] charge on gaining [debuff_c]1[/color] Strategy Points and drawing [buff_c]2[/color] cards.",
+    "Status": "Current charge:[key_c]{Trait_PT90103_1/Layer}[/color]",
+    "CoolDown": ""
+  },
+  "PT90104": {
+    "Name": "Competitive",
+    "Effect": "Comparing the athlete's stats with their opponent athlete's: \nIf gold is more, increase Farming Efficiency by [buff_c]15%[/color].\nIf count of kills is more, increase Offensive Scaling by [buff_c]15%[/color].\nIf count of deaths is less, increase Defensive Scaling by [buff_c]15%[/color].",
+    "Status": "Increased Farming Efficiency: [buff_c]{Trait_PT90104_2/p1}%[/color]\nIncreased Offensive Scaling: [buff_c]{Trait_PT90104_3/p1}%[/color]([buff_c]{Trait_PT90104_3/p1:ProvideAtk}[/color] Attack Power)\nIncreased Defensive Scaling: [buff_c]{Trait_PT90104_4/p1}%[/color]([buff_c]{Trait_PT90104_4/p1:ProvideHp}[/color] Max HP)",
+    "CoolDown": ""
+  },
+  "PT90105": {
+    "Name": "Serial Killer",
+    "Effect": "Gain [buff_c]5%[/color] Offensive Scaling. Each kill participation grants another [buff_c]5%[/color], up to [key_c]6[/color] times.\nAfter participating in kills on every enemy hero, gain an additional [buff_c]10%[/color] Offensive Scaling.",
+    "Status": "Current Offensive Scaling bonus: [key_c]{Trait_PT90105_2/p0:p1}[/color] ([buff_c]{Trait_PT90105_2/p0:ProvideAtk}[/color] ATK)",
+    "CoolDown": ""
+  },
+  "PT90106": {
+    "Name": "Minimalism",
+    "Effect": "For each card of your team enter discard pile, this athlete increases [buff_c]0.5%[/color](Max [key_c]25%[/color]) Offensive Scaling.",
+    "Status": "Increased Offensive Scaling: [buff_c]{Trait_PT90106_1/p1:p1}[/color]([buff_c]{Trait_PT90106_1/p1:ProvideAtk}[/color] Attack Power)",
+    "CoolDown": ""
+  },
+  "PT90107": {
+    "Name": "Re-starter",
+    "Effect": "Each time you draw last card of draw pile, gain [buff_c]3[/color] Strategy Points. Max [key_c]4[/color] times per game.",
+    "Status": "Time triggered: [key_c]{_/Triggertimes}[/color]",
+    "CoolDown": ""
+  },
+  "PT90108": {
+    "Name": "Expedition",
+    "Effect": "Starts with [key_c]1[/color] Charge.\nDestroying an enemy Turret grants [debuff_c]1[/color] Charge (an inner Turret grants [debuff_c]1[/color] extra Charge).\n\nWhen activated: Consume all Charges, draw that many cards, and restore that many Strategy Points.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90109": {
+    "Name": "Pause Here!",
+    "Effect": "Only [key_c]3[/color] times per game.\nWhen activated: spawn [key_c]1[/color] copy of [l_card:\"TC10041\"] and add it to your hand.",
+    "Status": "",
+    "CoolDown": ""
+  },
+  "PT90110": {
+    "Name": "Imitation Master",
+    "Effect": "Gain [buff_c]4%[/color] Farming Efficiency, [buff_c]4%[/color] Offensive Scaling, and [buff_c]4%[/color] Defensive Scaling.\n\nWhen activated: Choose [key_c]1[/color] Athlete Card in hand. Generate [buff_c]1[/color] copy in your hand, controlled by this athlete, with [key_c]Single-use[/color] and [key_c]Perishable[/color].",
+    "Status": "Increased Attack Power: [buff_c]{Trait_PT90110_1/p1:ProvideAtk}[/color]\nIncreased Max HP: [buff_c]{Trait_PT90110_1/p2:ProvideHp}[/color]",
+    "CoolDown": "[key_c]15[/color] Turns"
+  },
+  "PT90111": {
+    "Name": "Low Risk",
+    "Effect": "Every [key_c]10[/color] consecutive turns survived, gain [buff_c]5%[/color] Defensive Scaling.\nIn the Showdown, gain [buff_c]20%[/color] Defensive Scaling if this athlete has never been killed.",
+    "Status": "Increased Defensive Scaling: [buff_c]{Trait_PT90111_1/p0}%[/color]([buff_c]{Trait_PT90111_1/p0:ProvideHp}[/color] Max HP)",
+    "CoolDown": ""
+  },
+  "PT90112": {
+    "Name": "Bodyguard",
+    "Effect": "All allied heroes gain [buff_c]4%[/color] Defensive Scaling.\nThis athlete gains [buff_c]10%[/color] Farming Efficiency until an allied hero dies.\nAdd [buff_c]1[/color] [l_card:\"TC10067\"] to the deck and reduce the cost of this athlete's [l_card:\"TC10067\"] by [buff_c]3[/color].",
+    "Status": "Defensive Scaling gained by all allied heroes: [buff_c]{Trait_PT90112_2/p1}%[/color]\nCurrent HP provided: [key_c]{Trait_PT90112_2/p1:ProvideHp}[/color]\nCurrent Farming Efficiency bonus: [key_c]{Trait_PT90112_1/p0}%[/color]"
+  },
+  "PT90113": {
+    "Name": "Early Bird Ticket",
+    "Effect": "Gain [buff_c]2[/color] Strategy Points when a game starts.\nGain [buff_c]1[/color] Strategy Point after each Objective Fight.",
+    "Status": ""
+  },
+  "PT90114": {
+    "Name": "Obsessed With Farming",
+    "Effect": "Skip the first Objective Fight this athlete would participate in.\nIncrease Farming Efficiency by [buff_c]16%[/color].",
+    "Status": ""
+  },
+  "PT90115": {
+    "Name": "Pioneer",
+    "Effect": "Upon entering the first action phase,gain [buff_c]2[/color] Strategy Points and add [buff_c]1[/color] copy of [l_card:\"TC10025\"] to the hand.",
+    "Status": ""
+  },
+  "PT_Rogue_001": {
+    "Name": "Noob",
+    "Effect": "This athlete has no Match Trait. You need to train them subsequently."
+  }
+}

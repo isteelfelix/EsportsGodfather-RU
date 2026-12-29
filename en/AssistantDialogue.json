@@ -1,0 +1,386 @@
+{
+  "MiniDialo00001_1": {
+    "Desc": "I have selected a group of athletes based on your preferences!"
+  },
+  "MiniDialo00001_2": {
+    "Desc": "If you are not satisfied with these athletes, you can click \"Reroll\", or the \"Back\" in the top right corner, and I will try to understand your needs again."
+  },
+  "MiniDialo00002_1": {
+    "Desc": "Hello, I am a member of the event organizing committee, and now I will introduce the rules of the selection competition."
+  },
+  "MiniDialo00002_2": {
+    "Desc": "This time in the selection competition, we are trying to make the rules more \"humanized\" by giving the audience the power to decide who can enter the professional league."
+  },
+  "MiniDialo00002_3": {
+    "Desc": "You need to gain enough audience support within 6 rounds of competition, then you can enter the second division league and become an official member of the league."
+  },
+  "MiniDialo00002_4": {
+    "Desc": "To gain more support, it's simple: just win! The more you win, the more the audience will like you. Good luck!"
+  },
+  "MiniDialo00003_1": {
+    "Desc": "Every week, you need to arrange the routine training for the team members. You have to schedule courses for each team member, allowing them to gain attribute improvements."
+  },
+  "MiniDialo00003_2": {
+    "Desc": "Some team members have already arranged their courses. You can plan for the remaining team members or make adjustments to the courses that have already been chosen."
+  },
+  "MiniDialo00003_3": {
+    "Desc": "Our club is just starting out now, so there aren't many training courses to choose from."
+  },
+  "MiniDialo00003_4": {
+    "Desc": "As our club grows and develops, the level of training will improve, and then we will have more course options available."
+  },
+  "MiniDialo00004_1": {
+    "Desc": "Here are the training results of the athletes for this week, please review them!"
+  },
+  "MiniDialo00004_2": {
+    "Desc": "You can click the \"Athlete\" button below at any time to view information about the athletes in the team."
+  },
+  "MiniDialo00005_1": {
+    "Desc": "As the game progresses, the club will achieve milestones."
+  },
+  "MiniDialo00005_2": {
+    "Desc": "When milestones are completed, a notification will pop up in the bottom left corner. Click on it to receive the corresponding rewards for the milestones."
+  },
+  "MiniDialo00005_3": {
+    "Desc": "If you forget to click, it's okay. The milestone rewards will be automatically claimed when you enter the next event."
+  },
+  "MiniDialo00005_4": {
+    "Desc": "You can click the \"Info.\" button below at any time to view the milestones you have achieved."
+  },
+  "MiniDialo00005_5": {
+    "Desc": "After each match, the athlete will gain fans, improved attribute experience, and enhanced hero mastery."
+  },
+  "MiniDialo00005_6": {
+    "Desc": "Usually, the better the athlete performs on the field, the more rewards they receive."
+  },
+  "MiniDialo00006_1": {
+    "Desc": "After each match, our club will gain fans and training points."
+  },
+  "MiniDialo00006_2": {
+    "Desc": "Training points are one of the important resources in the management of the club, represented by <img-T_Src> at the bottom of the screen. Many functions for training athletes require payment with training points."
+  },
+  "MiniDialo00007_1": {
+    "Desc": "This is the coaching license issued to you by the esports association. Congratulations on receiving official certification!"
+  },
+  "MiniDialo00007_2": {
+    "Desc": "By completing the tasks, you can advance to higher ranks and receive more resource support."
+  },
+  "MiniDialo00007_3": {
+    "Desc": "You can click the \"Info.\" button below at any time to view the current information on your coaching license."
+  },
+  "MiniDialo00007_4": {
+    "Desc": "You have earned coaching points, which are a very important resource. They are represented by <img-C_Src> at the bottom of the screen, and many functions for developing the club require payment with coaching points."
+  },
+  "MiniDialo00008_1": {
+    "Desc": "Now that you are a certified coach by the association, the association supports the development of our club. You can use coaching points to purchase services and support provided by the association, which usually take some time to complete."
+  },
+  "MiniDialo00008_2": {
+    "Desc": "Let's unlock \"Intensive Training\" now. As a beginner's benefit for every coach, it can be upgraded immediately."
+  },
+  "MiniDialo00009_1": {
+    "Desc": "Now we can provide extra training to specific athletes. This kind of intensive training offers substantial growth, but usually, it requires us to spend training points."
+  },
+  "MiniDialo00009_2": {
+    "Desc": "The opportunities for intensive training are limited each week, so please plan responsibly and carefully."
+  },
+  "MiniDialo00010_1": {
+    "Desc": "The results of this training session are really impressive! Athletes who undergo intensive training might achieve outcomes beyond expectations. In such cases, they will experience even greater growth."
+  },
+  "MiniDialo00011_1": {
+    "Desc": "After a period of matches and training, athletes will have moments of enlightenment."
+  },
+  "MiniDialo00011_2": {
+    "Desc": "Enlightenment allows the athlete to obtain 1 new athlete card to replace 1 card in their own deck. If there are no new cards to your liking, you can also choose to skip this enlightenment."
+  },
+  "MiniDialo00012_1": {
+    "Desc": "After each week's matches, the organizing committee will select the best-performing athlete."
+  },
+  "MiniDialo00013_1": {
+    "Desc": "At the beginning of each month, you need to set short-term goals for the club to achieve. Completing monthly goals will earn us rewards that match those objectives.."
+  },
+  "MiniDialo00013_2": {
+    "Desc": "Our current objective is of course to complete the selection competition. Let's click to add it to this month's objectives."
+  },
+  "MiniDialo00013_3": {
+    "Desc": "As the club develops, there will be more monthly objectives for you to choose from. Go challenge different monthly objectives to earn more rewards!"
+  },
+  "MiniDialo00014_1": {
+    "Desc": "As the club develops, there will be more and better projects available to choose from."
+  },
+  "MiniDialo00014_2": {
+    "Desc": "Now you can choose the \"Routine Training Upgrade 1\" to add more courses to our routine training."
+  },
+  "MiniDialo00015_1": {
+    "Desc": "You might have noticed that some courses include sparring sessions."
+  },
+  "MiniDialo00015_2": {
+    "Desc": "Sparring partners in a course receive no direct effects, but provide bonuses to the other members."
+  },
+  "MiniDialo00015_3": {
+    "Desc": "To better arrange the courses, you can drag and drop athletes to switch their relative positions."
+  },
+  "MiniDialo00017_1": {
+    "Desc": "This is the club we will be competing against this week. Typically, each week's matches take place after the completion of this week's training."
+  },
+  "MiniDialo00017_2": {
+    "Desc": "The match preview will list the statistical data of both sides for the season. Of course, since it's only the first round of matches, there is no reference information available yet."
+  },
+  "MiniDialo00018_1": {
+    "Desc": "The club's first match is finally about to start!"
+  },
+  "MiniDialo00018_2": {
+    "Desc": "When entering the match, you will first see information such as the data ratings of both teams, audience support, and commentators' predictions."
+  },
+  "MiniDialo00018_3": {
+    "Desc": "It seems that the opposing club has more fans at the moment... Coach, lead your team to defeat the opponent and show them that we are the team that deserves to advance!"
+  },
+  "MiniDialo00019_1": {
+    "Desc": "Next is the attribute comparison of the opposing athletes from both clubs. You can get a rough understanding of the enemy team, which will be helpful for the upcoming battle."
+  },
+  "MiniDialo00020_1": {
+    "Desc": "With this momentum, our entry into the league 2 is almost certain."
+  },
+  "MiniDialo00021_1": {
+    "Desc": "Now the athletes can engage in \"live streaming.\""
+  },
+  "MiniDialo00021_2": {
+    "Desc": "Intensive training usually consumes training points, but if you don't have enough, you can choose \"live streaming\" to earn training points."
+  },
+  "MiniDialo00022_1": {
+    "Desc": "In the last week of each month, the weekly best selection is replaced by the monthly best selection."
+  },
+  "MiniDialo00022_2": {
+    "Desc": "This month's selection is a special program for the selection competition, summarizing the performance of the athletes over the past four weeks."
+  },
+  "MiniDialo00023_1": {
+    "Desc": "The coach's note is where you record the relationships of counter and synergy between heroes. This will help you in future matches to more conveniently and accurately select and ban heroes."
+  },
+  "MiniDialo00024_1": {
+    "Desc": "Even though we lost the match, the team's impressive performance has attracted many new followers. Let's continue to give our best in the next game!"
+  },
+  "MiniDialo00025_1": {
+    "Desc": "The coach's notes can help you perform better in the Ban/Pick phase."
+  },
+  "MiniDialo00025_2": {
+    "Desc": "Clicking on the coach's notes in the bottom left corner will display the hero counter relationships you have recorded."
+  },
+  "MiniDialo00025_3": {
+    "Desc": "Accumulating knowledge over time can help you perform better in crucial moments. Make good use of the coach's notes feature!"
+  },
+  "MiniDialo00026_1": {
+    "Desc": "This athlete's attributes have reached their maximum limit and cannot grow further for now."
+  },
+  "MiniDialo00026_2": {
+    "Desc": "In this case, you need to choose a breakthrough task for him. After completing the task, this athlete's attribute limit will be raised."
+  },
+  "MiniDialo00026_3": {
+    "Desc": "Athletes may also expand their hero pool when the breakthrough is completed."
+  },
+  "MiniDialo00027_1": {
+    "Desc": "This athlete has completed the breakthrough, so you can now continue to train their attributes."
+  },
+  "MiniDialo00028_1": {
+    "Desc": "The coach's note can help you quickly view the characteristics of heroes and the relationships between heroes during the Ban/Pick phase. This will enable you to deduce reasonable team compositions as quickly as possible."
+  },
+  "MiniDialo00028_2": {
+    "Desc": "Of course, every coach has a different understanding, so their coach's manual will also be different. Therefore, you need to add appropriate tags and hero associations for each hero you understand well."
+  },
+  "MiniDialo00028_3": {
+    "Desc": "In the top right corner, select a hero, and after selecting, you can add tags and hero relationships to the hero. At the bottom right are heroes categorized by different professions."
+  },
+  "MiniDialo00028_4": {
+    "Desc": "You can drag the heroes from the bottom right corner into the corresponding hero relationship slots in the middle. This way, during the BP phase, it will be clear to see the hero's counter and synergy relationships."
+  },
+  "MiniDialo00028_5": {
+    "Desc": "On the left side, you can drag the pre-set hero tags and add the appropriate tags to the heroes you think fit. This way, you can quickly understand the characteristics of the heroes."
+  },
+  "MiniDialo00028_6": {
+    "Desc": "Finally, you can also add new custom tags in the bottom left position, as coaches who are keen observers may discover more characteristics of heroes."
+  },
+  "MiniDialo00033_1": {
+    "Desc": "Congratulations, Coach, on successfully completing all the matches this season. Next, you'll be facing the transfer window."
+  },
+  "MiniDialo00033_2": {
+    "Desc": "You have received a transfer window budget, which can only be used during the transfer window. Signing athletes depends entirely on this budget!"
+  },
+  "MiniDialo00033_3": {
+    "Desc": "You can list your team’s athletes for transfer, which means these athletes are open for trade and can be sold to gain additional transfer window budget."
+  },
+  "MiniDialo00033_4": {
+    "Desc": "If you find a desired athlete in the market, you can use the transfer window budget to acquire them and strengthen our club."
+  },
+  "MiniDialo00033_5": {
+    "Desc": "Don't worry about any leftover transfer window budget; it will be converted into coach points at the end of the transfer window at a ratio of 100:1."
+  },
+  "MiniDialo00034_1": {
+    "Desc": "Hello, everyone! Welcome to the new episode of \"Season Preview\"! I'm your host, D!"
+  },
+  "MiniDialo00034_2": {
+    "Desc": "In the new season, the league has introduced new teams and new faces. To help everyone get to know these new teams and athletes faster, D has prepared a list of teams and athletes for you here."
+  },
+  "MiniDialo00034_3": {
+    "Desc": "This list has been compiled by D based on their abilities and comments from esports professionals! It's very informative! Of course, D can't guarantee it's entirely correct!"
+  },
+  "MiniDialo00035_1": {
+    "Desc": "Coach, you can use Scrims to improve the athletes!"
+  },
+  "MiniDialo00035_2": {
+    "Desc": "You can select an opponent on the left. You can spend training points to invite strong opponents, or accept invitations from weaker teams to earn training points."
+  },
+  "MiniDialo00035_3": {
+    "Desc": "athletes can gain hero mastery EXP and attribute EXP from Scrims. The stronger the opponent, the greater the improvements you can achieve."
+  },
+  "MiniDialo00035_4": {
+    "Desc": "Generally, the results of Scrims will be revealed one week later. Have a try!"
+  },
+  "MiniDialo00036_1": {
+    "Desc": "Recently earned some medals, and now they can come into play."
+  },
+  "MiniDialo00036_2": {
+    "Desc": "These medals are small objectives you set for the athletes in this game. Completing them increases their match EXP."
+  },
+  "MiniDialo00036_3": {
+    "Desc": "Based on the growth needs of the athletes and the BP situation of this match, configure appropriate medals for the athletes."
+  },
+  "MiniDialo00037_1": {
+    "Desc": "The version update introduces a brand new hero equipment system, which will bring unprecedented changes to the hero's abilities."
+  },
+  "MiniDialo00037_2": {
+    "Desc": "Generally, each hero has three pre-selected equipment slots, and the equipment is also divided into three types according to the hero's damage type: physical, magical, and mixed."
+  },
+  "MiniDialo00037_3": {
+    "Desc": "The equipment for each hero needs to be configured after BP ends and will not be changed during the match. Equipment unlocking is done in order from left to right."
+  },
+  "MiniDialo00037_4": {
+    "Desc": "In the match, the equipment will unlock for the hero once the hero's gold reaches the required price, providing powerful enhancements to the hero's attributes and abilities."
+  },
+  "MiniDialo00037_5": {
+    "Desc": "By the way, unlocking equipment does not deduct the hero's gold."
+  },
+  "MiniDialo00037_6": {
+    "Desc": "Hero equipment will change in every version, and the strength of the heroes will also change in the current version, so please take note of this."
+  },
+  "MiniDialo00038_1": {
+    "Desc": "Coach, you can now use Team Management to adjust athletes' emotions and relationships!"
+  },
+  "MiniDialo00038_2": {
+    "Desc": "Every two weeks, you can use \"Team Management\" to adjust athletes' emotions and relationships."
+  },
+  "MiniDialo00038_3": {
+    "Desc": "Each time you enter Team Management, each management option will randomly select different athletes."
+  },
+  "MiniDialo00038_4": {
+    "Desc": "If you are not satisfied with the athletes randomly selected during this Team Management session, you can choose to skip and make adjustments during the next Team Management session."
+  },
+  "MiniDialo00038_5": {
+    "Desc": "Options that let you freely choose the athletes usually cost more, so keep that in mind."
+  },
+  "MiniDialo00038_6": {
+    "Desc": "Your current coach rank is C, so you can only use 2 default Team Management options."
+  },
+  "MiniDialo00038_7": {
+    "Desc": "As your coach rank increases, you will unlock more Team Management options in the future."
+  },
+  "MiniDialo00039_1": {
+    "Desc": "Coach, here you can see the athletes' projected emotion changes for the week."
+  },
+  "MiniDialo00039_2": {
+    "Desc": "The probability of a athlete's emotion change is influenced by their base emotion change probability, their personality adjustment rate, and the top three athletes they have the best relationships with in the club."
+  },
+  "MiniDialo00039_3": {
+    "Desc": "Additionally, when the club secures a spot in the playoffs, at the start of the playoffs, and before the playoff finals, all athletes' emotions will steadily increase by one level."
+  },
+  "MiniDialo00039_4": {
+    "Desc": "Similarly, when the club fails to qualify for the playoffs or is relegated, all athletes' emotions will inevitably drop by one level. So please keep this in mind."
+  },
+  "MiniDialo00040_1": {
+    "Desc": "Coach, you can take out loans here whenever you need funds. There are three available loan amounts to choose from, which can be selected based on your temporary needs."
+  },
+  "MiniDialo00040_2": {
+    "Desc": "After taking a loan, the interest will be settled together with the athletes' salaries at the end of each month until the principal is fully repaid."
+  },
+  "MiniDialo00040_3": {
+    "Desc": "The loan amounts and interest rates will change depending on the league level of our club."
+  },
+  "MiniDialo00040_4": {
+    "Desc": "As a gesture of support, Mr. Golden Eagle is offering a 95% off discount on the first month’s interest for each loan tier. However, the interest rate will return to normal after the first month, so please be aware of this."
+  },
+  "MiniDialo00041_1": {
+    "Desc": "Coach, this is our venue. However, the venue is still quite empty right now. You can \"Open Inventory\" and place the venue facilities from the inventory into the venue."
+  },
+  "MiniDialo00041_2": {
+    "Desc": "Seats are the most necessary venue facility, determining how many spectators the venue can accommodate. Other facilities can make the viewers more satisfied, and some even have special functions."
+  },
+  "MiniDialo00041_3": {
+    "Desc": "There are three seating arrangements: \"crowded\" allows more seats but the viewers is willing to pay less, while \"spaceful\" places fewer seats, but the viewers is willing to pay more."
+  },
+  "MiniDialo00041_4": {
+    "Desc": "After placing the facilities, you can set the ticket prices for the viewing areas based on fan feedback."
+  },
+  "MiniDialo00041_5": {
+    "Desc": "Coach, you need to be careful. The ticket price can't be too high, or fans might not buy tickets. It can't be too low either, or even if it's full, we won't make much money. This is indeed a tricky task."
+  },
+  "MiniDialo00042_1": {
+    "Desc": "Oh ho ho, the new venue! It's definitely much bigger than before. We will surely make more money and better manage the club. I am full of anticipation for the future."
+  },
+  "MiniDialo00042_2": {
+    "Desc": "The new venue requires resetting the facilities, which is inevitable. Moreover, this time we have an additional new viewing area that can be configured."
+  },
+  "MiniDialo00042_3": {
+    "Desc": "Different viewing areas, different facility combinations, and different fees. This is a new challenge!"
+  },
+  "MiniDialo00043_1": {
+    "Desc": "\"So cold, so desolate,\" this event has a bit of a poor turnout. But it's okay, this is just our first attempt."
+  },
+  "MiniDialo00043_2": {
+    "Desc": "We can lower the ticket prices or adjust the seating arrangement to attract more fans to watch."
+  },
+  "MiniDialo00043_3": {
+    "Desc": "And after the match, our fan count increased again. I believe next time will be even better!"
+  },
+  "MiniDialo00044_1": {
+    "Desc": "\"Lively!\" Our first attempt at the venue wasn't bad at all!"
+  },
+  "MiniDialo00044_2": {
+    "Desc": "However, we still have quite a few empty seats. We can moderately lower the ticket prices or adjust the seating arrangement."
+  },
+  "MiniDialo00044_3": {
+    "Desc": "And after the match, our fan count increased again. I believe next time will be even better!"
+  },
+  "MiniDialo00045_1": {
+    "Desc": "\"Hot!\" the fans really like our venue! Most of the seats are filled!"
+  },
+  "MiniDialo00045_2": {
+    "Desc": "And after this match, our fan count increased again. I think the ticket price can remain the same."
+  },
+  "MiniDialo00045_3": {
+    "Desc": "This is a good start! I am full of hope for the future of the club!"
+  },
+  "MiniDialo00046_1": {
+    "Desc": "\"Packed!\" Our first venue operation was a great success!"
+  },
+  "MiniDialo00046_2": {
+    "Desc": "Coach, you are a genius! We received such good reviews on our first time operating the venue."
+  },
+  "MiniDialo00046_3": {
+    "Desc": "And through this match, we gained quite a few new fans. We can moderately raise the ticket price for the next match!"
+  },
+  "MiniDialo00047_1": {
+    "Desc": "\"No empty seats!!\" Our venue configuration is perfect!"
+  },
+  "MiniDialo00047_2": {
+    "Desc": "It's unbelievable that our first performance was so perfect!"
+  },
+  "MiniDialo00047_3": {
+    "Desc": "And through this match, we gained quite a few new fans. We can moderately raise the ticket price for the next match! This isn't capital exploitation, it's the market law."
+  },
+  "MiniDialo00048_1": {
+    "Desc": "Oh my God! I've never seen so many people before! The venue is full, and there are still many fans outside who didn't get in! Have we become popular?"
+  },
+  "MiniDialo00048_2": {
+    "Desc": "But coach, I think maybe our ticket price is too low, or the number of seats is too few. We should be making more money."
+  },
+  "MiniDialo00048_3": {
+    "Desc": "Making money is not shameful, coach. We need more money to operate the club. This isn't capital exploitation, it's the market law."
+  }
+}

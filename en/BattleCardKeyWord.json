@@ -1,0 +1,58 @@
+{
+  "Float": {
+    "Name": "Float",
+    "Description": "Does not count toward the hand limit and is not discarded for exceeding it."
+  },
+  "Ice": {
+    "Name": "Rapid Cooling",
+    "Description": "When this card would enter the discard pile, it will be placed at the top of your draw pile instead."
+  },
+  "Initiate": {
+    "Name": "Initiate",
+    "Description": "Initiate a fight when played."
+  },
+  "Keep": {
+    "Name": "Keep",
+    "Description": "Not discarded due to exceeding the hand limit."
+  },
+  "Lock": {
+    "Name": "Lock",
+    "Description": "This card cannot be discarded."
+  },
+  "Perishable": {
+    "Name": "Perishable",
+    "Description": "Remove this card from the game if it is in hand at the end of the action phase.\nRemove this card from the game when it enters the Discard Pile."
+  },
+  "SingleUse": {
+    "Name": "Single-use",
+    "Description": "Removed when played."
+  },
+  "Stackable": {
+    "Name": "Stackable",
+    "Description": "All cards with the same name in hand are stacked."
+  },
+  "TokenX": {
+    "Name": "Token Effect",
+    "Description": "The card's effect changes with the number of counters."
+  },
+  "Vanish": {
+    "Name": "Vanish",
+    "Description": "Remove this card from the game when it enters the Discard Pile or Draw Pile."
+  },
+  "Disable": {
+    "Name": "Cannot Play",
+    "Description": "This card cannot be played."
+  },
+  "Copy": {
+    "Name": "Copy",
+    "Description": "Removed when exhausting all use chances."
+  },
+  "CardValue": {
+    "Name": "Title",
+    "Description": "xxx gains [buff_c]{0}[/color] xxx"
+  },
+  "Trait_HST00311_1": {
+    "Name": "Beloved Treasure",
+    "Description": "Costs [buff_c]1[/color] less the next time it is played, until the end of this action phase."
+  }
+}

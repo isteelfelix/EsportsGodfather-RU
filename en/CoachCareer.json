@@ -1,0 +1,8 @@
+{
+  "CoachPromote": {
+    "Desc": "Coach Rank was promoted to {0}."
+  },
+  "GamePromote": {
+    "Desc": "{0} advanced to {1}."
+  }
+}

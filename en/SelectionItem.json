@@ -1,0 +1,586 @@
+{
+  "Id": {
+    "Name": "Name",
+    "Dialog": "Dialog"
+  },
+  "StartDialog": {
+    "Name": "Opening Dialogue",
+    "Dialog": "Welcome to this month's most anticipated team selection! I'm your host, Jerry. Click to flip open the card in the middle and let's see what the theme of this selection is..."
+  },
+  "EndDialog": {
+    "Name": "Closing Dialogue",
+    "Dialog": "And the answer is revealed! {club} is the most anticipated team of the month!"
+  },
+  "Bloody": {
+    "Name": "Bloodbath",
+    "Dialog": "Bloodshed! Ahh, as everyone knows, audiences love to see intense battles. Let's see which teams are ready for some action."
+  },
+  "Rich": {
+    "Name": "Richman",
+    "Dialog": "Tycoons! Not hiding anything from our viewers, this theme is a favorite. Can't wait to see which teams are delivering stunning performances in terms of finances!"
+  },
+  "Bad": {
+    "Name": "Poor Performance",
+    "Dialog": "Poor Performance! Sometimes, poor performance can also be attention-grabbing. So, which team reached new lows this month?"
+  },
+  "Rhythm": {
+    "Name": "Rhythm",
+    "Dialog": "Rhythm! Mastering the pace of the game is crucial. Let's see which teams stood out in operations this month."
+  },
+  "Defence": {
+    "Name": "Defence",
+    "Dialog": "Fortress Holders! A team that can hold its ground without any leaks is a strong one. Making opponents helpless is certainly noteworthy."
+  },
+  "Star": {
+    "Name": "Superstar",
+    "Dialog": "Big Stars! What's most memorable in the game is the players' brilliant performances. This theme showcases the outstanding individual data of players from various teams this month."
+  },
+  "Team": {
+    "Name": "Team",
+    "Dialog": "Team Stats! The most important aspect of a team is definitely teamwork. So, team data is perfect for selecting the most anticipated team."
+  },
+  "Rat": {
+    "Name": "Ridiculous Time",
+    "Dialog": "Undercover Moments! Ahh, the delightful moments of catching someone undercover. Which players' personal data deserves the title of an undercover agent this month?"
+  },
+  "Fans": {
+    "Name": "Vote from Followers",
+    "Dialog": "Fans unanimously believe that {club}'s performance perfectly fits the theme of this month."
+  },
+  "Commenrator": {
+    "Name": "Vote from Casters",
+    "Dialog": "After the commentators' votes, {club} emerged as the team most aligned with this month's theme among commentators."
+  },
+  "CS00001_1": {
+    "Name": "First Blood",
+    "Dialog": "{club} secured the most first bloods this month!"
+  },
+  "CS00001_2": {
+    "Name": "First Blood",
+    "Dialog": "{club} is the team that secured the most first bloods this month!"
+  },
+  "CS00002_1": {
+    "Name": "First Bloods Conceded",
+    "Dialog": "{club} is the team that suffered the fewest first bloods this month. Teams needing a pace in the early game must find facing them quite a headache."
+  },
+  "CS00002_2": {
+    "Name": "First Bloods Conceded",
+    "Dialog": "It seems {club} was somewhat casual in handling the early game, as they suffered the most first bloods this month."
+  },
+  "CS00002_3": {
+    "Name": "First Bloods Conceded",
+    "Dialog": "{athlete} of {club} played the role of \"breakthrough\" very well, securing the most first bloods this month."
+  },
+  "CS00003_1": {
+    "Name": "FB Participation%",
+    "Dialog": "{athlete} transformed into the \"early game tempo engine\" this month! Having the highest first blood participation rate!"
+  },
+  "CS00004_1": {
+    "Name": "Kills",
+    "Dialog": "The player with the most kills this month is {athlete} from {club}!"
+  },
+  "CS00004_2": {
+    "Name": "Kills",
+    "Dialog": "The player with the fewest kills this month is {athlete} from {club}. Is {athlete} a support? Probably."
+  },
+  "CS00004_3": {
+    "Name": "Kills",
+    "Dialog": "{club} is the team with the highest accumulated team kills this month, bloodshed at its peak. Who would dare to challenge them head-on?"
+  },
+  "CS00005_1": {
+    "Name": "Death Count",
+    "Dialog": "{athlete}, as the player with the most deaths this month, must have had a tough time."
+  },
+  "CS00005_2": {
+    "Name": "Death Count",
+    "Dialog": "The undead king of the month is—{athlete} from {club}! The player with the fewest deaths this month!"
+  },
+  "CS00005_3": {
+    "Name": "Death Count",
+    "Dialog": "{club} is the team with the fewest deaths this month, leaving no chance for their opponents!"
+  },
+  "CS00006_1": {
+    "Name": "Player Assists",
+    "Dialog": "As the player with the fewest cumulative assists this month, {athlete} seems to need to put more effort into team coordination!"
+  },
+  "CS00006_2": {
+    "Name": "Player Assists",
+    "Dialog": "{athlete} has the most cumulative assists this month! Do you know how much {athlete} has contributed to {club}?"
+  },
+  "CS00007_1": {
+    "Name": "Kill Participation",
+    "Dialog": "The kills {club} achieved this month have almost nothing to do with {athlete}, probably making achievements elsewhere? Maybe..."
+  },
+  "CS00007_2": {
+    "Name": "Kill Participation",
+    "Dialog": "Almost all the kills of {club} are related to {athlete}, making {athlete} the undisputed core player of the team this month!"
+  },
+  "CS00008_1": {
+    "Name": "Dragons Won",
+    "Dialog": "On behalf of the Dragon Protection Association, I express deep condemnation to {club}. This month, the dragon group was almost entirely defeated by {club}."
+  },
+  "CS00008_2": {
+    "Name": "Dragons Won",
+    "Dialog": "It seems that {club} is not very interested in rewarding dragons, right? The number of dragon group battles won this month can be neglected."
+  },
+  "CS00008_3": {
+    "Name": "Dragons Won",
+    "Dialog": "{club} should strongly recognize the help of winning dragon group battles on the pace, winning the most dragon group battles this month."
+  },
+  "CS00009_1": {
+    "Name": "Pioneers Won",
+    "Dialog": "The team that won the most Vanguard group battles this month - {club}!"
+  },
+  "CS00009_2": {
+    "Name": "Pioneers Won",
+    "Dialog": "{club} won the fewest Vanguard group battles this month, receiving praise from the Vanguard Protection Association."
+  },
+  "CS00009_3": {
+    "Name": "Pioneers Won",
+    "Dialog": "In the episode that Vanguard fears the most, {club} is honored with winning the most Vanguard group battles this month!"
+  },
+  "CS00010_1": {
+    "Name": "Key Kills",
+    "Dialog": "{athlete} from {club} is the player with the most kills in the resource group battles this month!"
+  },
+  "CS00010_2": {
+    "Name": "Key Kills",
+    "Dialog": "The performance of {club} team in resource groups is quite splendid, being the team with the most kills in resource group battles this month!"
+  },
+  "CS00010_3": {
+    "Name": "Key Kills",
+    "Dialog": "The team with the most resource group kills this month - {club}! All resources must be taken!"
+  },
+  "CS00011_1": {
+    "Name": "Key Deaths",
+    "Dialog": "{athlete} has died too many times this month in resource groups. Honestly, this is not a good habit for {club}."
+  },
+  "CS00011_2": {
+    "Name": "Key Deaths",
+    "Dialog": "{club} is quite stable, being the team with the fewest deaths in resource group battles this month."
+  },
+  "CS00011_3": {
+    "Name": "Key Deaths",
+    "Dialog": "If I were {club}, I'd just concede in resource groups. No chance at all. {club} is the team with the most deaths in resource group battles this month."
+  },
+  "CS00012_1": {
+    "Name": "Average Gold Difference",
+    "Dialog": "{club} plays steadily, and the highest average money difference per game says it all."
+  },
+  "CS00012_2": {
+    "Name": "Average Gold Difference",
+    "Dialog": "{club} should put more effort into training the players' development ability next month, aiming to not be the team with the lowest average money difference next month."
+  },
+  "CS00012_3": {
+    "Name": "Average Gold Difference",
+    "Dialog": "When it comes to making money, {club} must have a deep understanding. Otherwise, how could they be the team with the highest average money difference this month?"
+  },
+  "CS00013_1": {
+    "Name": "Largest Gold Difference",
+    "Dialog": "My goodness! This {club} match is really wealthy. I guess everyone is fully equipped with gear, with such a high money difference!"
+  },
+  "CS00013_2": {
+    "Name": "Largest Gold Difference",
+    "Dialog": "No pain, no gain. {club} suffered so much in this match with such a low money difference. That's rough!"
+  },
+  "CS00013_3": {
+    "Name": "Largest Gold Difference",
+    "Dialog": "This match is definitely my favorite this month. How could {club} achieve such a high money difference? How are they going to spend it all?!"
+  },
+  "CS00014_1": {
+    "Name": "Largest Lane Gold Difference",
+    "Dialog": "As for the {athlete} player of {club} in that match, I wonder if they were watching the show. How did they manage to create such a high money difference?"
+  },
+  "CS00014_2": {
+    "Name": "Largest Lane Gold Difference",
+    "Dialog": "Um... {athlete} player, let's practice more when we get home. With such a gap in lane, I really don't know how to help you..."
+  },
+  "CS00014_3": {
+    "Name": "Largest Lane Gold Difference",
+    "Dialog": "I really have high hopes for {athlete} player! Such a marvelous difference in lane! {athlete} is my favorite player this month!"
+  },
+  "CS00015_1": {
+    "Name": "Average Gold Difference at Turn 45",
+    "Dialog": "The average halftime money difference of {club} is enough to show their early game capabilities!"
+  },
+  "CS00015_2": {
+    "Name": "Average Gold Difference at Turn 45",
+    "Dialog": "Seeing this average halftime money difference, all I can say is, {club} needs to work harder."
+  },
+  "CS00015_3": {
+    "Name": "Average Gold Difference at Turn 45",
+    "Dialog": "I've always been optimistic about {club}'s early game performance, and this average halftime money difference proves it!"
+  },
+  "CS00016_1": {
+    "Name": "Lane Gold Difference at Turn 45",
+    "Dialog": "The halftime difference in lane of {athlete} player is enough to demonstrate their early game strength!"
+  },
+  "CS00016_2": {
+    "Name": "Lane Gold Difference at Turn 45",
+    "Dialog": "Really? Can you also create such an absurd halftime difference in lane in your early game, {athlete} player?"
+  },
+  "CS00016_3": {
+    "Name": "Lane Gold Difference at Turn 45",
+    "Dialog": "{athlete} player from {club}, I'll remember you. I won't forget your halftime difference in lane for this entire month!"
+  },
+  "CS00017_1": {
+    "Name": "DMG Taken per Death",
+    "Dialog": "The biggest feature of {club} this month is being stable and solid enough, enduring the damage, tough!"
+  },
+  "CS00017_2": {
+    "Name": "DMG Taken per Death",
+    "Dialog": "As for {club} team, my evaluation is: fragile upon contact."
+  },
+  "CS00017_3": {
+    "Name": "DMG Taken per Death",
+    "Dialog": "{athlete} player is the unbreakable shield of {club}, taking on the damage to the fullest!"
+  },
+  "CS00017_4": {
+    "Name": "DMG Taken per Death",
+    "Dialog": "{athlete} player has endured so much this month, but carelessly died too many times..."
+  },
+  "CS00018_1": {
+    "Name": "Avg. KDA",
+    "Dialog": "The KDA of {club} players this month is perfect!"
+  },
+  "CS00018_2": {
+    "Name": "Avg. KDA",
+    "Dialog": "The team's average KDA is not good enough, {club} needs to step up this month..."
+  },
+  "CS00018_3": {
+    "Name": "Avg. KDA",
+    "Dialog": "The performance of {club} this month with such luxurious average KDA per team is quite satisfying!"
+  },
+  "CS00019_1": {
+    "Name": "Highest Single-Match KDA",
+    "Dialog": "{athlete} from {club} can definitely be considered the MVP of this month!"
+  },
+  "CS00019_2": {
+    "Name": "Highest Single-Match KDA",
+    "Dialog": "The highest KD this month is just this. It's recommended to train {athlete} better next month."
+  },
+  "CS00019_3": {
+    "Name": "Highest Single-Match KDA",
+    "Dialog": "In this match, almost all players from {club} had a nearly perfect KDA, a flawless game!"
+  },
+  "CS00020_1": {
+    "Name": "Turrets Destroyed per Match",
+    "Dialog": "They pushed fiercely! This month, {club} has at least ensured one thing: never letting the enemy tower go unscathed!"
+  },
+  "CS00020_2": {
+    "Name": "Turrets Destroyed per Match",
+    "Dialog": "{athlete} from {club} this month has turned into a tower-pushing machine, flattening them all!"
+  },
+  "CS00020_3": {
+    "Name": "Turrets Destroyed per Match",
+    "Dialog": "There must be a priority on tower pushing in the team strategy of {club} this month! The path to the enemy base is smooth sailing."
+  },
+  "CS00021_1": {
+    "Name": "Turrets Lost per Match",
+    "Dialog": "Defending towers is a skill, and no matter how it's achieved, {club} has shown exceptional team execution to accomplish it!"
+  },
+  "CS00021_2": {
+    "Name": "Turrets Lost per Match",
+    "Dialog": "{athlete} from {club} seems a bit... too relaxed this month?"
+  },
+  "CS00021_3": {
+    "Name": "Turrets Lost per Match",
+    "Dialog": "The control {club} has over not getting their towers destroyed the least this month is admirable!"
+  },
+  "CS00022_1": {
+    "Name": "Jungle Invasions per Match",
+    "Dialog": "{club} seems to have a fondness for the enemy jungle monsters this month!"
+  },
+  "CS00022_2": {
+    "Name": "Jungle Invasions per Match",
+    "Dialog": "This month, {club} seems only interested in farming their own territory, but actually, stealing others' monsters is quite profitable."
+  },
+  "CS00022_3": {
+    "Name": "Jungle Invasions per Match",
+    "Dialog": "As the jungler for {club}, {athlete}'s aggressiveness is truly impressive, leaving opponents with no jungle to farm."
+  },
+  "CS00022_4": {
+    "Name": "Jungle Invasions per Match",
+    "Dialog": "{club} actively invading the enemy jungle makes it extremely difficult for opponents' junglers to operate."
+  },
+  "CS00023_1": {
+    "Name": "Jungle Invasions Suffered per Match",
+    "Dialog": "{club} voluntarily relinquishing control of their own jungle this month, they need to toughen up next month, {club}!"
+  },
+  "CS00023_2": {
+    "Name": "Jungle Invasions Suffered per Match",
+    "Dialog": "Shouldn't {athlete} from {club} as a jungler pay more attention to their own jungle?"
+  },
+  "CS00023_3": {
+    "Name": "Jungle Invasions Suffered per Match",
+    "Dialog": "{club} always insists: don't let others benefit from our resources, never let opponents eat our jungle monsters!"
+  },
+  "CS00023_4": {
+    "Name": "Jungle Invasions Suffered per Match",
+    "Dialog": "This month, {club} has done a great job ensuring that opponents' junglers couldn't feast on their own monsters."
+  },
+  "CS00024_1": {
+    "Name": "DMG Dealt per Death",
+    "Dialog": "{athlete} from {club} is definitely the top-tier damage dealer this month!"
+  },
+  "CS00024_2": {
+    "Name": "DMG Dealt per Death",
+    "Dialog": "{club} had a tough month, resorting to sacrificing lives to deal damage."
+  },
+  "CS00025_1": {
+    "Name": "Kills at Turn 45",
+    "Dialog": "This month, {club} has already started killing in the early game, they're really aggressive!"
+  },
+  "CS00025_2": {
+    "Name": "Kills at Turn 45",
+    "Dialog": "The dominance of {athlete} from {club} in the early game this month is evident to everyone!"
+  },
+  "CS00025_3": {
+    "Name": "Kills at Turn 45",
+    "Dialog": "{athlete} this month has been initiating at such a rapid pace, truly functioning like a highly efficient killing machine!"
+  },
+  "CS00026_1": {
+    "Name": "Avg. Damage",
+    "Dialog": "It's brutal! It's hard to imagine how violent the matches were for {club}'s opponents this month!"
+  },
+  "CS00026_2": {
+    "Name": "Avg. Damage",
+    "Dialog": "Only {club} could achieve such luxurious average damage stats!"
+  },
+  "CS00027_1": {
+    "Name": "Highest DMG",
+    "Dialog": "Damage! Damage! {athlete} from {club} is bound to crush all opponents!"
+  },
+  "CS00027_2": {
+    "Name": "Highest DMG",
+    "Dialog": "The damage output from {club} in this match is just explosive, opponents couldn't withstand it!"
+  },
+  "CS00028_1": {
+    "Name": "Avg. Gold",
+    "Dialog": "I really favor {club}, it feels great to see such high average gold per match!"
+  },
+  "CS00028_2": {
+    "Name": "Avg. Gold",
+    "Dialog": "The stats for {club} are really good, you can't find fault in their average gold per match!"
+  },
+  "CS00029_1": {
+    "Name": "Max Gold",
+    "Dialog": "Wow! They're so impressive! {club} in this match was like mining gold!"
+  },
+  "CS00029_2": {
+    "Name": "Max Gold",
+    "Dialog": "Alright, alright, I have high hopes for {athlete}!"
+  },
+  "CS00030_1": {
+    "Name": "Double Kill",
+    "Dialog": "{athlete} from {club} secured the most double kills among players this month!"
+  },
+  "CS00030_2": {
+    "Name": "Double Kill",
+    "Dialog": "{club} got quite a few double kills this month!"
+  },
+  "CS00031_1": {
+    "Name": "Triple Kill",
+    "Dialog": "{athlete} from {club} secured the most triple kills among players this month!"
+  },
+  "CS00031_2": {
+    "Name": "Triple Kill",
+    "Dialog": "{club} got quite a few triple kills this month!"
+  },
+  "CS00032_1": {
+    "Name": "Quadra Kill",
+    "Dialog": "The number of quadra kills {athlete} from {club} achieved this month is truly remarkable!"
+  },
+  "CS00033_1": {
+    "Name": "Penta Kill",
+    "Dialog": "The most pentakills this month! From {athlete} of {club}!"
+  },
+  "CS00034_1": {
+    "Name": "Legendary",
+    "Dialog": "A player as godlike as this – from {club} team, it's {athlete}!"
+  },
+  "CS00035_1": {
+    "Name": "Wins This Month",
+    "Dialog": "The team with the most victories this month!"
+  },
+  "CS00035_2": {
+    "Name": "Wins This Month",
+    "Dialog": "The team with the most victories this month!"
+  },
+  "CS00035_3": {
+    "Name": "Wins This Month",
+    "Dialog": "The team with the most victories this month!"
+  },
+  "CS00035_4": {
+    "Name": "Wins This Month",
+    "Dialog": "The team with the most victories this month!"
+  },
+  "CS00035_5": {
+    "Name": "Wins This Month",
+    "Dialog": "The team with the most victories this month!"
+  },
+  "CS00035_6": {
+    "Name": "Wins This Month",
+    "Dialog": "The team with the most victories this month!"
+  },
+  "CS00036_1": {
+    "Name": "DMG Conversion",
+    "Dialog": "Doing more damage with less money! That's how {athlete} from {club} rolls!"
+  },
+  "CS00036_2": {
+    "Name": "DMG Conversion",
+    "Dialog": "{club} definitely adheres to the principle of using limited money to deal infinite damage!"
+  },
+  "CS00037_1": {
+    "Name": "Turret Destruction Efficiency",
+    "Dialog": "So fast! The speed at which {athlete} from {club} takes down towers is really impressive!"
+  },
+  "CS00037_2": {
+    "Name": "Turret Destruction Efficiency",
+    "Dialog": "It seems like {athlete} from {club} is focused elsewhere, their tower pushing speed is a bit slow..."
+  },
+  "CS00037_3": {
+    "Name": "Turret Destruction Efficiency",
+    "Dialog": "Tower pushing seems to be a high priority for {club}!"
+  },
+  "CS00038_1": {
+    "Name": "Turret Loss Rate",
+    "Dialog": "It's really tough to take down {club}'s defensive towers, really tough!"
+  },
+  "CS00038_2": {
+    "Name": "Turret Loss Rate",
+    "Dialog": "This data on {athlete} reminds me of one word – rapid shutdown."
+  },
+  "CS00038_3": {
+    "Name": "Turret Loss Rate",
+    "Dialog": "Did {club}'s defensive towers give out free pushes? Everyone seems eager to push!"
+  },
+  "CS00039_1": {
+    "Name": "Harass Rate",
+    "Dialog": "The performance of {club}'s players in the lanes is quite dominant!"
+  },
+  "CS00039_2": {
+    "Name": "Harass Rate",
+    "Dialog": "The lane performance of {athlete} is so dominant, whose minion is this? Oh, it's {club}'s player!"
+  },
+  "CS00039_3": {
+    "Name": "Harass Rate",
+    "Dialog": "{athlete} from {club} must have some advanced tactics to allow opponents to push like this... No, I can't think of any..."
+  },
+  "CS00040_1": {
+    "Name": "Avg. MVP Score",
+    "Dialog": "{club} secures the highest team average score this month!"
+  },
+  "CS00040_2": {
+    "Name": "Avg. MVP Score",
+    "Dialog": "{club} secures the highest team average score this month!"
+  },
+  "CS00040_3": {
+    "Name": "Avg. MVP Score",
+    "Dialog": "{club} secures the highest team average score this month!"
+  },
+  "CS00041_1": {
+    "Name": "Avg. MVP Score",
+    "Dialog": "{athlete} from {club} achieves the highest individual average score this month!"
+  },
+  "CS00041_2": {
+    "Name": "Avg. MVP Score",
+    "Dialog": "{athlete} from {club} achieves the highest individual average score this month!"
+  },
+  "CS00042_1": {
+    "Name": "Bloodiness",
+    "Dialog": "Bloodiness represents the highest level of brutality this month, the more kills and deaths per turn, the higher the bloodiness, and {club} is the team with the highest bloodiness this month!"
+  },
+  "CS00043_1": {
+    "Name": "Gold/Round",
+    "Dialog": "For {club}, the top priority every turn is to rake in the cash!"
+  },
+  "CS00043_2": {
+    "Name": "Gold/Round",
+    "Dialog": "Let's be honest, {club} is a bit broke this month."
+  },
+  "CS00043_3": {
+    "Name": "Gold/Round",
+    "Dialog": "Impressive, {club} rakes in so much gold every turn!"
+  },
+  "CS00044_1": {
+    "Name": "DMG/Gold",
+    "Dialog": "The efficiency of {club} in dealing damage is quite good, they must have planned well this month!"
+  },
+  "CS00044_2": {
+    "Name": "DMG/Gold",
+    "Dialog": "{athlete} from {club} is definitely the most cost-effective damage dealer!"
+  },
+  "CS00045_1": {
+    "Name": "Deathless Matches",
+    "Dialog": "{club} is really solid, giving opponents no chance!"
+  },
+  "CS00045_2": {
+    "Name": "Deathless Matches",
+    "Dialog": "The most solid team this month – {club}!"
+  },
+  "CS00046_1": {
+    "Name": "Total Bounty",
+    "Dialog": "Maybe opponents are all aiming for {athlete}'s bounty! But they probably won't get the chance!"
+  },
+  "CS00046_2": {
+    "Name": "Total Bounty",
+    "Dialog": "{club} is truly fierce and steady! With so many bounties, opponents must be itching with jealousy!"
+  },
+  "CS00047_1": {
+    "Name": "Highest Single-Match Bounty",
+    "Dialog": "What kind of devastating acts did {club} perform against their opponents in this match to earn such high bounties?"
+  },
+  "CS00047_2": {
+    "Name": "Highest Single-Match Bounty",
+    "Dialog": "{athlete}, run! There are people outside itching to claim your bounty!"
+  },
+  "CS00047_3": {
+    "Name": "Highest Single-Match Bounty",
+    "Dialog": "Are {club}'s players all experts at dancing on the edge of a knife? Opponents must be desperate!"
+  },
+  "CS00048_1": {
+    "Name": "Kill Streaks",
+    "Dialog": "{club} has been relentless in their killing spree, never letting up!"
+  },
+  "CS00048_2": {
+    "Name": "Kill Streaks",
+    "Dialog": "{club} is just slaughtering everything in sight!"
+  },
+  "CS00049_1": {
+    "Name": "Average Turns per Win",
+    "Dialog": "It seems like {club}'s players are not too keen on overtime, huh?"
+  },
+  "CS00050_1": {
+    "Name": "Average Turns per Loss",
+    "Dialog": "Perhaps {club} could use a surrender button that activates early, maybe around 20... no, 15 turns would do."
+  },
+  "CS00051_1": {
+    "Name": "Losses This Month",
+    "Dialog": "This month seems particularly tough for {club}..."
+  },
+  "CS00052_1": {
+    "Name": "Average Turn of Outer Turret Loss",
+    "Dialog": "{athlete}, what are you guarding?! Where are your towers?"
+  },
+  "CS00052_2": {
+    "Name": "Average Turn of Outer Turret Loss",
+    "Dialog": "There's a strong dedication among all {club} members to protect the outer towers!"
+  },
+  "CS00052_3": {
+    "Name": "Average Turn of Outer Turret Loss",
+    "Dialog": "Delaying the enemy's destruction of our defensive towers for as long as possible is strategically significant, and it seems {club} understands this well."
+  },
+  "CS00053_1": {
+    "Name": "Average Turn of Outer Turret Destruction",
+    "Dialog": "{athlete} is focusing on quick tower pushes this month!"
+  },
+  "CS00053_2": {
+    "Name": "Average Turn of Outer Turret Loss",
+    "Dialog": "Did {club}'s players receive a directive from the coach to prioritize tower pushing this month?"
+  },
+  "CS00053_3": {
+    "Name": "Average Turn of Outer Turret Loss",
+    "Dialog": "{club}'s pace is incredibly aggressive! They've almost always taken down opponents' outer towers early in each match!"
+  }
+}

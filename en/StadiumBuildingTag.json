@@ -1,0 +1,62 @@
+{
+  "0": {
+    "Name": "Viewing",
+    "Desc": "Increase Viewing Experience.",
+    "Count1": "Viewing Experience +1",
+    "Count2": "Viewing Experience +2",
+    "Count3": "Viewing Experience +5"
+  },
+  "1": {
+    "Name": "Environment",
+    "Desc": "Increase Environment.",
+    "Count1": "Environment +1",
+    "Count2": "Environment +2",
+    "Count3": "Environment +5"
+  },
+  "2": {
+    "Name": "Promotion",
+    "Desc": "All athletes gain additional fan growth after a home game victory.",
+    "Count1": "Extra 100 Followers",
+    "Count2": "Extra 200 Followers",
+    "Count3": "Extra 350 Followers",
+    "Count6": "Extra 700 Followers"
+  },
+  "3": {
+    "Name": "AD",
+    "Desc": "Each sponsor provides extra advertisement fees at the end of a home game.",
+    "Count1": "Gain Viewer number × 10 Budget",
+    "Count2": "Gain Viewer number × 20 Budget",
+    "Count3": "Gain Viewer number × 40 Budget",
+    "Count4": "Gain Viewer number × 70 Budget"
+  },
+  "4": {
+    "Name": "Store",
+    "Desc": "Excessive venue facilities reduce profits from Store facilities.",
+    "Count4": "Reduce by 60%",
+    "Count5": "Reduce by 80%"
+  },
+  "5": {
+    "Name": "Esports",
+    "Desc": "Gain an additional influence currency at the end of a home game.",
+    "Count2": "Green Coin",
+    "Count4": "Violet Coin",
+    "Count6": "Yellow Coin"
+  },
+  "6": {
+    "Name": "Crowd",
+    "Desc": "Allows for an increase in seating in the viewing area.",
+    "Count2": "Viewer Number +200",
+    "Count4": "Viewer Number +400",
+    "Count6": "Viewer Number +600"
+  },
+  "7": {
+    "Name": "Luxury",
+    "Desc": "Luxury venue facilities provide additional Viewing Experience and Environment bonuses, with higher ticket prices."
+  },
+  "8": {
+    "Name": "Supporting",
+    "Desc": "Proper facilities allow for more amenities in the viewing area.",
+    "Count2": "Facility Amount +1",
+    "Count3": "Facility Amount +2"
+  }
+}

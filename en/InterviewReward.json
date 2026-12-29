@@ -1,0 +1,50 @@
+{
+  "TrashTalk0": {
+    "Desc": "Trash Talk Next Game"
+  },
+  "TrashTalk1": {
+    "Desc": "Trash Talk the next time you face {club}"
+  },
+  "HeroExp": {
+    "Desc": "Gain Hero Mastery EXP"
+  },
+  "AggressiveExp": {
+    "Desc": "Gain Offense EXP"
+  },
+  "DefenceExp": {
+    "Desc": "Gain Defense EXP"
+  },
+  "FarmingExp": {
+    "Desc": "Gain Farming EXP"
+  },
+  "ReflectionExp": {
+    "Desc": "Gain Reflex EXP"
+  },
+  "ExerciseExp": {
+    "Desc": "Gain Mechanics EXP"
+  },
+  "AllAbilityExp": {
+    "Desc": "Gain All Attributes EXP"
+  },
+  "TrainingPoint": {
+    "Desc": "Gain Training Point"
+  },
+  "DailyTrainingItem": {
+    "Desc": "Gain Routine Training Course"
+  },
+  "Medal": {
+    "Desc": "Unlock Medal"
+  },
+  "AthleteTitle": {
+    "Desc": "Gain Title"
+  },
+  "Fans": {
+    "Desc": "Gain Followers"
+  },
+  "CoachPoint": {
+    "Desc": "Gain Coach Point"
+  },
+  "Budget": {
+    "Desc": "Gain Transfer Window Budget"
+  }
+}

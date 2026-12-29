@@ -1,0 +1,747 @@
+{
+  "D_ClubAI1": {
+    "FullName": "Rat Gaming",
+    "ShortName": "RG"
+  },
+  "D_ClubAI2": {
+    "FullName": "Abst. Joker",
+    "ShortName": "AJ"
+  },
+  "D_ClubAI3": {
+    "FullName": "Flame Pirate",
+    "ShortName": "FP"
+  },
+  "D_ClubAI4": {
+    "FullName": "Cute Frog",
+    "ShortName": "CF"
+  },
+  "D_ClubAI5": {
+    "FullName": "100 Warriors",
+    "ShortName": "100W"
+  },
+  "D_ClubAI6": {
+    "FullName": "Ugly Penguin",
+    "ShortName": "UP"
+  },
+  "C_ClubAI1": {
+    "FullName": "Team ACE",
+    "ShortName": "TACE"
+  },
+  "C_ClubAI2": {
+    "FullName": "Team 42",
+    "ShortName": "T42"
+  },
+  "C_ClubAI3": {
+    "FullName": "RNJ",
+    "ShortName": "RNJ"
+  },
+  "C_ClubAI4": {
+    "FullName": "TT Chicken",
+    "ShortName": "TTC"
+  },
+  "C_ClubAI5": {
+    "FullName": "Pizza Party",
+    "ShortName": "PP"
+  },
+  "C_ClubAI6": {
+    "FullName": "Team Bot",
+    "ShortName": "TB"
+  },
+  "C_ClubAI7": {
+    "FullName": "Titan 11",
+    "ShortName": "T11"
+  },
+  "C_ClubAI8": {
+    "FullName": "Galaxy Sub",
+    "ShortName": "GS"
+  },
+  "C_ClubAI9": {
+    "FullName": "Hotpot Gaming",
+    "ShortName": "HG"
+  },
+  "C_ClubAI10": {
+    "FullName": "Cook Monster",
+    "ShortName": "CM"
+  },
+  "C_ClubAI11": {
+    "FullName": "Cyber Dog",
+    "ShortName": "CD"
+  },
+  "C_ClubAI12": {
+    "FullName": "Team Cloud",
+    "ShortName": "TC"
+  },
+  "B_ClubAI1": {
+    "FullName": "Sword in Stone",
+    "ShortName": "SIS"
+  },
+  "B_ClubAI2": {
+    "FullName": "Starfish canned",
+    "ShortName": "SC"
+  },
+  "B_ClubAI3": {
+    "FullName": "Knights of Pink Pigs",
+    "ShortName": "KPP"
+  },
+  "B_ClubAI4": {
+    "FullName": "Three-headed Dog",
+    "ShortName": "THD"
+  },
+  "B_ClubAI5": {
+    "FullName": "MR.Q",
+    "ShortName": "MR.Q"
+  },
+  "B_ClubAI6": {
+    "FullName": "Lucky Koi",
+    "ShortName": "LK"
+  },
+  "B_ClubAI7": {
+    "FullName": "Warrior No. 0",
+    "ShortName": "no.0"
+  },
+  "B_ClubAI8": {
+    "FullName": "GG Club",
+    "ShortName": "GGC"
+  },
+  "B_ClubAI9": {
+    "FullName": "Arrow of Knee",
+    "ShortName": "KNEE"
+  },
+  "B_ClubAI10": {
+    "FullName": "UFO",
+    "ShortName": "UFO"
+  },
+  "B_ClubAI11": {
+    "FullName": "New Human",
+    "ShortName": "NH"
+  },
+  "A_ClubAI1": {
+    "FullName": "Stone Lion",
+    "ShortName": "SL"
+  },
+  "A_ClubAI2": {
+    "FullName": "Yang God",
+    "ShortName": "YG"
+  },
+  "A_ClubAI3": {
+    "FullName": "Chosen One",
+    "ShortName": "CO"
+  },
+  "A_ClubAI4": {
+    "FullName": "KAIJIU Gaming",
+    "ShortName": "KG"
+  },
+  "A_ClubAI5": {
+    "FullName": "Blue Lightning",
+    "ShortName": "BL"
+  },
+  "A_ClubAI6": {
+    "FullName": "Poisoned Apple",
+    "ShortName": "PA"
+  },
+  "A_ClubAI7": {
+    "FullName": "Code Name 7",
+    "ShortName": "C7"
+  },
+  "A_ClubAI8": {
+    "FullName": "Pharaoh Gaming",
+    "ShortName": "PG"
+  },
+  "A_ClubAI9": {
+    "FullName": "Locomotive",
+    "ShortName": "LOCO"
+  },
+  "A_ClubAI10": {
+    "FullName": "Astral Atlas",
+    "ShortName": "AA"
+  },
+  "A_ClubAI11": {
+    "FullName": "Panda King",
+    "ShortName": "PK"
+  },
+  "DA1": {
+    "FullName": "Stone Lion",
+    "ShortName": "SL"
+  },
+  "DA2": {
+    "FullName": "Yang God",
+    "ShortName": "YG"
+  },
+  "DA3": {
+    "FullName": "Chosen One",
+    "ShortName": "CO"
+  },
+  "DA4": {
+    "FullName": "KAIJIU Gaming",
+    "ShortName": "KG"
+  },
+  "DA5": {
+    "FullName": "Blue Lightning",
+    "ShortName": "BL"
+  },
+  "DA6": {
+    "FullName": "Poisoned Apple",
+    "ShortName": "PA"
+  },
+  "DA7": {
+    "FullName": "Code Name 7",
+    "ShortName": "C7"
+  },
+  "DA8": {
+    "FullName": "Pharaoh Gaming",
+    "ShortName": "PG"
+  },
+  "DA9": {
+    "FullName": "Locomotive",
+    "ShortName": "LOCO"
+  },
+  "DA10": {
+    "FullName": "Astral Atlas",
+    "ShortName": "AA"
+  },
+  "DA11": {
+    "FullName": "Panda King",
+    "ShortName": "PK"
+  },
+  "DA12": {
+    "FullName": "Black Leopard",
+    "ShortName": "BL"
+  },
+  "DA13": {
+    "FullName": "Broken Rock",
+    "ShortName": "BR"
+  },
+  "DB1": {
+    "FullName": "Sword in Stone",
+    "ShortName": "SIS"
+  },
+  "DB2": {
+    "FullName": "Starfish canned",
+    "ShortName": "SC"
+  },
+  "DB3": {
+    "FullName": "Knights of Pink Pigs",
+    "ShortName": "KPP"
+  },
+  "DB4": {
+    "FullName": "Three-headed Dog",
+    "ShortName": "THD"
+  },
+  "DB5": {
+    "FullName": "MR.Q",
+    "ShortName": "MR.Q"
+  },
+  "DB6": {
+    "FullName": "Lucky Koi",
+    "ShortName": "LK"
+  },
+  "DB7": {
+    "FullName": "Warrior No. 0",
+    "ShortName": "No.0"
+  },
+  "DB8": {
+    "FullName": "GG Club",
+    "ShortName": "GGC"
+  },
+  "DB9": {
+    "FullName": "Arrow of Knee",
+    "ShortName": "KNEE"
+  },
+  "DB10": {
+    "FullName": "UFO",
+    "ShortName": "UFO"
+  },
+  "DB11": {
+    "FullName": "New Human",
+    "ShortName": "NH"
+  },
+  "DC1": {
+    "FullName": "Team ACE",
+    "ShortName": "TACE"
+  },
+  "DC2": {
+    "FullName": "Team 42",
+    "ShortName": "T42"
+  },
+  "DC3": {
+    "FullName": "RNJ",
+    "ShortName": "RNJ"
+  },
+  "DC4": {
+    "FullName": "TT Chicken",
+    "ShortName": "TTC"
+  },
+  "DC5": {
+    "FullName": "Pizza Party",
+    "ShortName": "PP"
+  },
+  "DC6": {
+    "FullName": "Team Bot",
+    "ShortName": "TB"
+  },
+  "DC7": {
+    "FullName": "Titan 11",
+    "ShortName": "T11"
+  },
+  "DC8": {
+    "FullName": "Galaxy Sub",
+    "ShortName": "GS"
+  },
+  "DC9": {
+    "FullName": "Hotpot Gaming",
+    "ShortName": "HG"
+  },
+  "DC10": {
+    "FullName": "Cook Monster",
+    "ShortName": "CM"
+  },
+  "DC11": {
+    "FullName": "Cyber Dog",
+    "ShortName": "CD"
+  },
+  "DC12": {
+    "FullName": "Team Cloud",
+    "ShortName": "TC"
+  },
+  "DD1": {
+    "FullName": "Rat Gaming",
+    "ShortName": "RG"
+  },
+  "DD2": {
+    "FullName": "Abst. Joker",
+    "ShortName": "AJ"
+  },
+  "DD3": {
+    "FullName": "Flame Pirate",
+    "ShortName": "FP"
+  },
+  "DD4": {
+    "FullName": "Cute Frog",
+    "ShortName": "CF"
+  },
+  "DD5": {
+    "FullName": "100 Warriors",
+    "ShortName": "100W"
+  },
+  "DD6": {
+    "FullName": "Ugly Penguin",
+    "ShortName": "UP"
+  },
+  "RA1": {
+    "FullName": "Arcane Tome",
+    "ShortName": "AT"
+  },
+  "RA2": {
+    "FullName": "Backpack Gaming",
+    "ShortName": "BG"
+  },
+  "RA3": {
+    "FullName": "Frost Smilodon",
+    "ShortName": "FS"
+  },
+  "RA4": {
+    "FullName": "Red Duke",
+    "ShortName": "RD"
+  },
+  "RA5": {
+    "FullName": "Green Elf",
+    "ShortName": "GE"
+  },
+  "RA6": {
+    "FullName": "Dragon Esports",
+    "ShortName": "DE"
+  },
+  "RA7": {
+    "FullName": "Skeleton Pirate",
+    "ShortName": "SP"
+  },
+  "RA8": {
+    "FullName": "5 Leaves Clover",
+    "ShortName": "5LC"
+  },
+  "RA9": {
+    "FullName": "Red Hood",
+    "ShortName": "RH"
+  },
+  "RA10": {
+    "FullName": "Wild Horse",
+    "ShortName": "WH"
+  },
+  "RA11": {
+    "FullName": "Devine Spring",
+    "ShortName": "DS"
+  },
+  "RA12": {
+    "FullName": "Pixie Gaming",
+    "ShortName": "PG"
+  },
+  "RA13": {
+    "FullName": "Secret Guardian",
+    "ShortName": "SG"
+  },
+  "RB1": {
+    "FullName": "Wraith Gaming",
+    "ShortName": "WG"
+  },
+  "RB2": {
+    "FullName": "Team Amber",
+    "ShortName": "TA"
+  },
+  "RB3": {
+    "FullName": "Green Bottle",
+    "ShortName": "GBT"
+  },
+  "RB4": {
+    "FullName": "Wood Owl",
+    "ShortName": "WO"
+  },
+  "RB5": {
+    "FullName": "Double-layer Toast",
+    "ShortName": "DLT"
+  },
+  "RB6": {
+    "FullName": "Chibi Pathfinder",
+    "ShortName": "CPF"
+  },
+  "RB7": {
+    "FullName": "Ice Cream",
+    "ShortName": "IC"
+  },
+  "RB8": {
+    "FullName": "Nightmare Goat",
+    "ShortName": "NG"
+  },
+  "RB9": {
+    "FullName": "Officer Mike",
+    "ShortName": "OM"
+  },
+  "RB10": {
+    "FullName": "Team Faceless",
+    "ShortName": "TFL"
+  },
+  "RB11": {
+    "FullName": "Afternoon Tea",
+    "ShortName": "AFT"
+  },
+  "RC1": {
+    "FullName": "Minotaur",
+    "ShortName": "MNT"
+  },
+  "RC2": {
+    "FullName": "Forest Frog",
+    "ShortName": "FF"
+  },
+  "RC3": {
+    "FullName": "Slime Gaming",
+    "ShortName": "SLG"
+  },
+  "RC4": {
+    "FullName": "Chibi Bigfoot",
+    "ShortName": "CB"
+  },
+  "RC5": {
+    "FullName": "Eagle Sports",
+    "ShortName": "ES"
+  },
+  "RC6": {
+    "FullName": "Compass Gaming",
+    "ShortName": "CG"
+  },
+  "RC7": {
+    "FullName": "Coconut Tree",
+    "ShortName": "CT"
+  },
+  "RC8": {
+    "FullName": "Hidden Sight",
+    "ShortName": "HS"
+  },
+  "RC9": {
+    "FullName": "Grass Milk",
+    "ShortName": "GM"
+  },
+  "RC10": {
+    "FullName": "Team Foreseer",
+    "ShortName": "TF"
+  },
+  "RC11": {
+    "FullName": "Lurker Esports",
+    "ShortName": "LE"
+  },
+  "RC12": {
+    "FullName": "Camping Sports",
+    "ShortName": "CS"
+  },
+  "RC13": {
+    "FullName": "Shadow Zong",
+    "ShortName": "SZ"
+  },
+  "MA1": {
+    "FullName": "Red Shark",
+    "ShortName": "RS"
+  },
+  "MA2": {
+    "FullName": "Kungfu Gaming",
+    "ShortName": "KFG"
+  },
+  "MA3": {
+    "FullName": "Huge Chest",
+    "ShortName": "HC"
+  },
+  "MA4": {
+    "FullName": "Science Gaming",
+    "ShortName": "SCI"
+  },
+  "MA5": {
+    "FullName": "Fictional Butterfly",
+    "ShortName": "FB"
+  },
+  "MA6": {
+    "FullName": "Blue Porcelain",
+    "ShortName": "BP"
+  },
+  "MA7": {
+    "FullName": "Death Star Gaming",
+    "ShortName": "DSG"
+  },
+  "MA8": {
+    "FullName": "Team Whisky",
+    "ShortName": "TW"
+  },
+  "MA9": {
+    "FullName": "Lesser Devil",
+    "ShortName": "LD"
+  },
+  "MA10": {
+    "FullName": "Brother Crab",
+    "ShortName": "BC"
+  },
+  "MA11": {
+    "FullName": "War Wolf",
+    "ShortName": "WW"
+  },
+  "MA12": {
+    "FullName": "Mech Warrior",
+    "ShortName": "MW"
+  },
+  "MA13": {
+    "FullName": "Moe Tiger",
+    "ShortName": "MT"
+  },
+  "MB1": {
+    "FullName": "Red Ape",
+    "ShortName": "RA"
+  },
+  "MB2": {
+    "FullName": "Outstanding Bird",
+    "ShortName": "OB"
+  },
+  "MB3": {
+    "FullName": "Wasterland Boy",
+    "ShortName": "WB"
+  },
+  "MB4": {
+    "FullName": "Golden Beatles",
+    "ShortName": "GB"
+  },
+  "MB5": {
+    "FullName": "Master Mao",
+    "ShortName": "MM"
+  },
+  "MB6": {
+    "FullName": "Farmer Gaming",
+    "ShortName": "FG"
+  },
+  "MB7": {
+    "FullName": "Inside World",
+    "ShortName": "IW"
+  },
+  "MB8": {
+    "FullName": "Agent Esports",
+    "ShortName": "AE"
+  },
+  "MB9": {
+    "FullName": "Maple Gaming",
+    "ShortName": "MG"
+  },
+  "MB10": {
+    "FullName": "Clown Pro",
+    "ShortName": "CP"
+  },
+  "MB11": {
+    "FullName": "Little Lamb",
+    "ShortName": "LL"
+  },
+  "MC1": {
+    "FullName": "Otherworld Esports",
+    "ShortName": "OE"
+  },
+  "MC2": {
+    "FullName": "Jade Orb",
+    "ShortName": "JO"
+  },
+  "MC3": {
+    "FullName": "Team of Goblins",
+    "ShortName": "TOG"
+  },
+  "MC4": {
+    "FullName": "Corgis Pro",
+    "ShortName": "COR"
+  },
+  "MC5": {
+    "FullName": "Team Mammoth",
+    "ShortName": "TM"
+  },
+  "MC6": {
+    "FullName": "Soda Water",
+    "ShortName": "SW"
+  },
+  "MC7": {
+    "FullName": "Angel Team",
+    "ShortName": "AGL"
+  },
+  "MC8": {
+    "FullName": "Iron Shovel",
+    "ShortName": "IS"
+  },
+  "MC9": {
+    "FullName": "Micro Stone Gaming",
+    "ShortName": "MSG"
+  },
+  "MC10": {
+    "FullName": "Sika Deer",
+    "ShortName": "SD"
+  },
+  "MC11": {
+    "FullName": "Ghost Gaming",
+    "ShortName": "GG"
+  },
+  "MC12": {
+    "FullName": "Gold Brick",
+    "ShortName": "GBR"
+  },
+  "MC13": {
+    "FullName": "Mystery Esports",
+    "ShortName": "MYS"
+  },
+  "MD1": {
+    "FullName": "Super Hero",
+    "ShortName": "SH"
+  },
+  "MD2": {
+    "FullName": "Team Rook",
+    "ShortName": "ROOK"
+  },
+  "MD3": {
+    "FullName": "Golden Dolphin",
+    "ShortName": "GD"
+  },
+  "MD4": {
+    "FullName": "Team Serenity",
+    "ShortName": "TS"
+  },
+  "MD5": {
+    "FullName": "Ocean Dragon",
+    "ShortName": "OD"
+  },
+  "MD6": {
+    "FullName": "Overwatcher",
+    "ShortName": "OW"
+  },
+  "BA1": {
+    "FullName": "First Anniversary",
+    "ShortName": "FA"
+  },
+  "BA2": {
+    "FullName": "Hat Gang",
+    "ShortName": "HG"
+  },
+  "BA3": {
+    "FullName": "Big-bowl Noodles",
+    "ShortName": "BBN"
+  },
+  "BA4": {
+    "FullName": "Crocodile",
+    "ShortName": "CCD"
+  },
+  "BA5": {
+    "FullName": "Lonely Knight",
+    "ShortName": "LK"
+  },
+  "BA6": {
+    "FullName": "Horror Mushroom",
+    "ShortName": "HM"
+  },
+  "BA7": {
+    "FullName": "Meow-Meow Gaming",
+    "ShortName": "MMG"
+  },
+  "BA8": {
+    "FullName": "Double Axe",
+    "ShortName": "DA"
+  },
+  "BA9": {
+    "FullName": "P.E.A.K",
+    "ShortName": "PEAK"
+  },
+  "BA10": {
+    "FullName": "Little Turtle",
+    "ShortName": "LT"
+  },
+  "BA11": {
+    "FullName": "Thunder Bird",
+    "ShortName": "TB"
+  },
+  "BA12": {
+    "FullName": "Rune Two",
+    "ShortName": "RT"
+  },
+  "BA13": {
+    "FullName": "Observer",
+    "ShortName": "OBS"
+  },
+  "Test_S_ClubAI_1": {
+    "FullName": "1000Water"
+  },
+  "Test_S_ClubAI_2": {
+    "FullName": "Golden Eagle"
+  },
+  "Test_S_ClubAI_3": {
+    "FullName": "Mike"
+  },
+  "Test_S_ClubAI_4": {
+    "FullName": "OAB"
+  },
+  "Test_S_ClubAI_5": {
+    "FullName": "Brother Dong"
+  },
+  "Test_S_ClubAI_6": {
+    "FullName": "hetianz"
+  },
+  "Test_S_ClubAI_7": {
+    "FullName": "Yakumo"
+  },
+  "Test_S_ClubAI_8": {
+    "FullName": "Xiaolin"
+  },
+  "Test_S_ClubAI_9": {
+    "FullName": "XiaoPang"
+  },
+  "Test_S_ClubAI_10": {
+    "FullName": "EZA"
+  },
+  "Test_S_ClubAI_11": {
+    "FullName": "Xianyun"
+  },
+  "Test_S_ClubAI_12": {
+    "FullName": "Obsidian Figure"
+  },
+  "Test_S_ClubAI_13": {
+    "FullName": "ZY"
+  },
+  "Test_S_ClubAI_14": {
+    "FullName": "Sisyphus"
+  },
+  "Test_S_ClubAI_15": {
+    "FullName": "MOTO"
+  }
+}

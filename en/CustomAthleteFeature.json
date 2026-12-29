@@ -1,0 +1,74 @@
+{
+  "AC000": {
+    "Name": "Offensive",
+    "Desc": "Favorable towards offensive playstyle"
+  },
+  "AC001": {
+    "Name": "Defensive",
+    "Desc": "Favorable towards defensive playstyle"
+  },
+  "AC002": {
+    "Name": "Farming",
+    "Desc": "Favorable towards farming playstyle"
+  },
+  "AC003": {
+    "Name": "Aggressive",
+    "Desc": "Extremely skilled in offense"
+  },
+  "AC004": {
+    "Name": "Tanky",
+    "Desc": "Extremely skilled in defense"
+  },
+  "AC005": {
+    "Name": "Carry",
+    "Desc": "Extremely skilled in farming"
+  },
+  "AC006": {
+    "Name": "Skillful",
+    "Desc": "Skilled in Mechanics"
+  },
+  "AC007": {
+    "Name": "Talented",
+    "Desc": "Skilled in Reflex"
+  },
+  "AC008": {
+    "Name": "Balanced",
+    "Desc": "Balanced development in all aspects"
+  },
+  "AC100": {
+    "Name": "Offensive",
+    "Desc": "Favorable towards offensive playstyle"
+  },
+  "AC101": {
+    "Name": "Defensive",
+    "Desc": "Favorable towards defensive playstyle"
+  },
+  "AC102": {
+    "Name": "Farming",
+    "Desc": "Favorable towards farming playstyle"
+  },
+  "AC103": {
+    "Name": "Aggressive",
+    "Desc": "Extremely skilled in offense"
+  },
+  "AC104": {
+    "Name": "Tanky",
+    "Desc": "Extremely skilled in defense"
+  },
+  "AC105": {
+    "Name": "Carry",
+    "Desc": "Extremely skilled in farming"
+  },
+  "AC106": {
+    "Name": "Skillful",
+    "Desc": "Skilled in Mechanics"
+  },
+  "AC107": {
+    "Name": "Talented",
+    "Desc": "Skilled in Reflex"
+  },
+  "AC108": {
+    "Name": "Balanced",
+    "Desc": "Balanced development in all aspects"
+  }
+}
