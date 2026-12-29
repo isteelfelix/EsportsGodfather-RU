@@ -4,6 +4,8 @@ Push-Location $PSScriptRoot
 try {
     python tools/localization.py check
     if ($LASTEXITCODE) { throw 'Translation validation failed' }
+    python tools/check_meaning.py
+    if ($LASTEXITCODE) { throw 'Review the flagged translations against the current rules' }
     dotnet build plugin/RU.csproj -c Release "-p:GameDir=$GameDir" -p:NuGetAudit=false
     if ($LASTEXITCODE) { throw 'DLL build failed' }
     $base = Join-Path $PSScriptRoot 'dist'
